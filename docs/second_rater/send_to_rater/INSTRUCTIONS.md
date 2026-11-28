@@ -16,7 +16,7 @@ Please do not look at the manuscript, its supplement, or anyone else's scores un
 - `akpinar2025`: Akpinar & Oduncuoglu 2025, Sci Rep 15:25935. https://doi.org/10.1038/s41598-025-97067-3
 - `ghisoni2026`: Ghisoni et al. 2026, Sci Rep 16:3719. https://doi.org/10.1038/s41598-025-33825-7
 - `jahin2025`: Jahin et al. 2025, Comput Biol Med 197:110976. https://doi.org/10.1016/j.compbiomed.2025.110976
-- `chen2026`: Chen et al. 2026, Proc SPIE 13930:1393019 (prostate cancer classification, PROSTATEx multi-parametric MRI).
+- `chen2026`: Chen et al. 2026, Proc SPIE 13930:1393019 (PROSTATEx multi-parametric MRI). https://doi.org/10.1117/12.3085665
 
 ## Checklist rules
 
