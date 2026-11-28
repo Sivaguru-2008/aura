@@ -1,0 +1,24 @@
+\begin{tabular}{l l c c c c c c}
+\toprule
+\textbf{Features} & \textbf{Model (selected config)} & \textbf{Params} & \textbf{NLL} & \textbf{NLL, 4 seeds} & \textbf{Acc.} & \textbf{AUROC} & \textbf{ECE} \\
+\midrule
+PCA-8 & Logistic regression, wd 0 & 54 & 1.1230 & 1.1234 $\pm$ 0.0007 & 0.5347 & 0.7578 & 0.0296 \\
+PCA-8 & MLP (1 hidden layer), 32 units, wd 0.0001 & 486 & 1.1238 & 1.1196 $\pm$ 0.0029 & 0.5376 & 0.7578 & 0.0084 \\
+PCA-8 & VQC, data re-uploading (8 qubits), $L=2$, $s=0.5$ & 86 & 1.1445 & 1.1448 $\pm$ 0.0025 & 0.5220 & 0.7439 & 0.0276 \\
+\addlinespace
+PCA-16 & Logistic regression, wd 0 & 102 & 1.1089 & 1.1088 $\pm$ 0.0008 & 0.5414 & 0.7643 & 0.0120 \\
+PCA-16 & MLP (1 hidden layer), 32 units, wd 0.0001 & 742 & 1.1132 & 1.1165 $\pm$ 0.0030 & 0.5396 & 0.7594 & 0.0075 \\
+PCA-16 & VQC, data re-uploading (16 qubits), $L=2$, $s=0.5$ & 166 & 1.1377 & -- (1 seed)\textsuperscript{\dag} & 0.5304 & 0.7481 & 0.0256 \\
+\addlinespace
+\multicolumn{8}{l}{\textit{Context (not part of the matched comparison):}} \\
+v6 evidence (8 channels) & Logistic regression & 54 & 1.1147 & -- & 0.5435 & 0.7536 & 0.0103 \\
+Full embedding (1,024-d) & Logistic regression & 6150 & 1.1609 & -- & 0.5343 & 0.7463 & 0.0171 \\
+\midrule
+\textbf{Contrast} & \textbf{Paired $\Delta$NLL (95\% CI)} & \multicolumn{2}{c}{\textbf{TOST $p$ ($\pm$0.010)}} & \multicolumn{4}{c}{\textbf{Class-balanced $\Delta$NLL (95\% bootstrap CI)}} \\
+\midrule
+PCA-8: VQC $-$ Logistic regression & +0.0215 (+0.0195 to +0.0234) & \multicolumn{2}{c}{$>0.99$} & \multicolumn{4}{c}{+0.0408 (+0.0358 to +0.0461)} \\
+PCA-8: VQC $-$ MLP & +0.0207 (+0.0183 to +0.0231) & \multicolumn{2}{c}{$>0.99$} & \multicolumn{4}{c}{+0.0764 (+0.0708 to +0.0819)} \\
+PCA-16: VQC $-$ Logistic regression & +0.0288 (+0.0266 to +0.0310) & \multicolumn{2}{c}{$>0.99$} & \multicolumn{4}{c}{+0.0135 (+0.0081 to +0.0190)} \\
+PCA-16: VQC $-$ MLP & +0.0246 (+0.0221 to +0.0270) & \multicolumn{2}{c}{$>0.99$} & \multicolumn{4}{c}{$-$0.0100 ($-$0.0161 to $-$0.0038)} \\
+\bottomrule
+\end{tabular}

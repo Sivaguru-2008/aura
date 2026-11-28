@@ -2,22 +2,21 @@
 
 # AURA
 
-### Adaptive Uncertainty-Aware Reasoning Assistant & Clinical Audit Harness
-**A clinical decision-support copilot and forensic reproducibility platform for digital health.**
+### Adaptive Uncertainty-Aware Reasoning Assistant
+**An offline, safety-first clinical decision-support copilot engineered around calibrated doubt.**
 
-[![Paper Under Review](https://img.shields.io/badge/Manuscript-npj_Digital_Medicine_(Nature_Portfolio)-007acc.svg)](manuscript/manuscript.pdf)
-[![Pre-registration](https://img.shields.io/badge/Protocol-Pre--Registered_v6_(Commit_61e777b)-success.svg)](docs/PREREGISTRATION_v6_2026-10-03.md)
-[![Cohort Size](https://img.shields.io/badge/Confirmatory_Cohort-N%20%3D%2056%2C534_Patients-blueviolet.svg)](docs/BENCHMARKS.md)
-[![Equivalence Test](https://img.shields.io/badge/TOST_Equivalence-p_%3C_10%5E--6_(%C2%B10.010_nats)-blue.svg)](bench/revision_r4/manifest.json)
-[![Reproducibility](https://img.shields.io/badge/Reproducibility-Level_A_Verified_(%3C15s)-brightgreen.svg)](reproduce_paper.py)
-[![Python Version](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12-blue.svg)](pyproject.toml)
+[![Python](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12-3776AB.svg)](pyproject.toml)
+[![FastAPI](https://img.shields.io/badge/Gateway-FastAPI%20%2B%20WebSocket-009688.svg)](aura/gateway/)
+[![Docker](https://img.shields.io/badge/Deploy-Docker%20%7C%20Compose%20%7C%20PostgreSQL-2496ED.svg)](docker-compose.yml)
+[![Offline](https://img.shields.io/badge/Privacy-100%25_Offline_%C2%B7_Zero_PHI_Egress-2ea44f.svg)](SECURITY.md)
+[![Tests](https://img.shields.io/badge/Verification-70%2B_Pytest_Suites-blueviolet.svg)](aura/tests/)
 [![License](https://img.shields.io/badge/License-Apache_2.0-green.svg)](LICENSE)
 
 <br/>
 
-Most medical AI gives you a forced prediction. AURA's product is **calibrated doubt** — quantifying what evidence is missing, ranking which diagnostic test to run next, and possessing the mathematical license to say *"I don't know"* via conformal prediction sets instead of failing silently.
+Most medical AI forces a label even when it is guessing. AURA's core product is **calibrated doubt** — quantifying epistemic uncertainty, guaranteeing coverage with class-conditional conformal prediction sets, recommending the highest-value next diagnostic test, and refusing to guess on out-of-distribution inputs.
 
-**Fully Offline · Zero Cloud Dependencies · No API Keys · Zero PHI Leakage**
+**Fully Offline · Zero Cloud Dependencies · No API Keys · DICOM + NIfTI + Standard Imaging**
 
 <br/>
 
@@ -28,64 +27,217 @@ Most medical AI gives you a forced prediction. AURA's product is **calibrated do
 ---
 
 ## Table of Contents
-- [Executive Summary](#executive-summary)
-- [Key Scientific Findings](#key-scientific-findings)
-  - [1. Confirmatory Evaluation on 56,534 Patients](#1-confirmatory-evaluation-on-56534-patients)
-  - [2. Serving Benchmark (n=69) & Negative Result Reporting](#2-serving-benchmark-n69--negative-result-reporting)
-  - [3. Forensic Literature Audit & Collapse of Published Advantages](#3-forensic-literature-audit--collapse-of-published-advantages)
-  - [4. Measurement as a Clinical Instrument](#4-measurement-as-a-clinical-instrument)
-- [Clinical Copilot Architecture](#clinical-copilot-architecture)
-- [Quick Start in 60 Seconds](#quick-start-in-60-seconds)
-- [3-Level Reproducibility Guide](#3-level-reproducibility-guide)
-  - [Level A: 1-Command Verification (<15s)](#level-a-1-command-verification-15s)
-  - [Level B: Complete Automated Test Suite (~1-2m)](#level-b-complete-automated-test-suite-1-2m)
-  - [Level C: Statistical Significance & Calibration Audit](#level-c-statistical-significance--calibration-audit)
-- [Repository Organization](#repository-organization)
-- [Citation](#citation)
-- [Author & Acknowledgements](#author--acknowledgements)
+
+- [Why AURA](#why-aura)
+- [Core Capabilities](#core-capabilities)
+- [System Architecture](#system-architecture)
+- [Quick Start](#quick-start)
+  - [Local Setup (60 Seconds)](#local-setup-60-seconds)
+  - [Docker & Hospital-IT Deployment](#docker--hospital-it-deployment)
+- [CLI Reference](#cli-reference)
+- [Configuration & Security](#configuration--security)
+- [Testing & Verification](#testing--verification)
+- [Serving Backend & Benchmark Summary](#serving-backend--benchmark-summary)
+- [Repository Layout](#repository-layout)
+- [Contributing, Security & License](#contributing-security--license)
 
 ---
 
-## Executive Summary
+## Why AURA
 
-Medical artificial intelligence faces an ongoing reproducibility crisis, particularly surrounding claims of "quantum advantage" in digital medicine. Many published studies report dramatic performance boosts (e.g. 95–100% accuracy) from shallow variational quantum circuits (VQCs), but frequently suffer from **subtle data leakage**, **unmatched hyperparameter tuning budgets**, or **uncalibrated softmax outputs**.
+Standard clinical classifiers ship a perception backbone that outputs raw softmax probabilities — often miscalibrated, silent on out-of-distribution inputs, and disconnected from clinical workflow decisions.
 
-AURA addresses this through two interconnected systems:
-1. **The AURA Clinical Copilot:** A safety-critical diagnostic assistant combining DenseNet-121 visual feature extraction, class-conditional (Mondrian) conformal prediction sets, online Adaptive Conformal Inference (ACI), and epistemic uncertainty estimation.
-2. **Forensic Reproducibility Audit Harness:** A pre-registered 7-rule symmetric evaluation framework that re-tests quantum and classical architectures on patient-disjoint clinical datasets under identical compute and hyperparameter budgets.
+| Conventional Medical AI | What AURA Ships Instead |
+|---|---|
+| Raw softmax confidence (`0.83`) that rarely matches true probability | **Temperature-scaled + Platt-calibrated** posteriors with measured ECE |
+| Single forced class label with no coverage guarantee | **Mondrian (class-conditional) conformal prediction sets** + online **Adaptive Conformal Inference (ACI)** |
+| Hallucinates a diagnosis on corrupted or wrong-modality scans | **Structural vision gate + Energy-score OOD guard + explicit abstention policy** |
+| Standalone heatmap disconnected from the report text | **Multi-method explainability** (Grad-CAM++, IG, SmoothGrad, Occlusion, SHAP, counterfactuals) + **evidence-grounded reports** |
+| Stops at a label with no action guidance | **Missing-evidence recommender** ranking next diagnostic tests by Expected Information Gain per unit cost & risk |
+| Cloud APIs with PHI egress & external dependencies | **100% offline** local or on-prem Docker deployment (SQLite or PostgreSQL, built-in DICOM receiver) |
 
 ---
 
-## Key Scientific Findings
+## Core Capabilities
 
-### 1. Confirmatory Evaluation on 56,534 Patients
+- **Multi-Modal Plug-in Router (`aura/backend/`):** Routes incoming studies (PNG/JPG, DICOM, NIfTI, NRRD) through an allowlisted intake stage to dedicated modality engines:
+  - **AURA Thorax:** Fine-tuned DenseNet-121 chest radiograph engine (7 calibrated radiographic findings + 1,024-d embeddings, 6 acuity classes).
+  - **AURA NeuroMind:** Multi-task 3D BraTS brain MRI engine (`AURA_SKIP_BRAIN=1` available for lightweight chest-only builds).
+- **Calibrated Doubt & Safety Engine (`aura/services/safety/`):**
+  - Per-model temperature scaling on dedicated calibration splits.
+  - Class-conditional **Mondrian conformal sets** with online **Adaptive Conformal Inference (ACI)** driven by clinician feedback.
+  - **Energy-based OOD detection**, **Wasserstein Conflict Guard** (auto-fallback when fusion backends diverge), and explicit abstention.
+- **Clinical Reasoning & Missing-Evidence Engine (`aura/services/reasoning/`, `aura/services/recommend/`):**
+  - Combines image evidence with structured labs/symptoms (e.g., BNP, fever) via guideline-derived log-likelihood ratios.
+  - Ranks next diagnostic steps by **Expected Information Gain (EIG) per unit cost and risk**.
+- **Full-Resolution Explainability & Grounded Reporting (`aura/services/explain/`, `aura/services/report/`):**
+  - Grad-CAM++, Integrated Gradients, SmoothGrad, model-agnostic Occlusion, feature attribution, and live counterfactuals.
+  - Every report sentence traces back to specific evidence nodes; 1,024-d embeddings power similar-case retrieval (`aura/services/memory/`).
+- **Production Operations & Audit Trail:**
+  - FastAPI gateway + WebSocket streaming + zero-dependency clinical web console (`aura/apps/web/`).
+  - Built-in DICOM receiver (port `11112`), token auth with session cookies, site-ID database pinning, preflight health checks, and tamper-evident audit verification (`audit-verify`).
 
-Across a pre-registered confirmatory trial of **56,534 patient-disjoint held-out CheXpert studies** scored without selection under fixed frozen protocols (`docs/PREREGISTRATION_v6_2026-10-03.md`):
+---
 
-| Architecture | Parameter Count | NLL | ECE | Macro AUROC | Compute Cost |
-|---|---|---|---|---|---|
-| **Product-of-Experts (Classical PoE)** | 48 | **1.1118** | **0.0109** | **0.7875** | **1.0× (Baseline)** |
-| **Gated Multi-Head** | 128 | 1.1122 | 0.0111 | 0.7862 | 1.4× |
-| **Variational Quantum (8-Qubit VQC)** | 48 | 1.1144 | 0.0152 | 0.7696 | **92.8×** |
-| **Linear Logistic Baseline** | 48 | 1.1170 | 0.0245 | 0.7712 | 0.8× |
-
-* **Two One-Sided Tests (TOST) Equivalence:** The quantum VQC and classical Product-of-Experts are statistically equivalent within a pre-specified clinical margin of $\pm 0.010$ nats ($p_{\text{TOST}} < 10^{-6}$).
-* **Compute Penalty:** The quantum circuit requires **92.8× more compute** to achieve a statistically indistinguishable log-likelihood ($\Delta\text{NLL} = -0.0026$).
-* **Fourier Analysis (M1) & Classical Surrogates (M2):** Due to angle encoding periodicity and constant reference features ($x_8 \equiv 0$), an 8-qubit variational circuit functions as a truncated Fourier series with non-zero power concentrated at low frequencies. An order-1 classical trigonometric surrogate matches the VQC to $10^{-4}$ NLL.
+## System Architecture
 
 ```
-Forest Plot: Out-of-Sample Empirical Performance (Figure 1 in Manuscript)
------------------------------------------------------------------------------------------
-MIMIC-CXR (Matched Optimizer, n=447)     [---•---]            ΔNLL = +0.003 [-0.033, +0.039]
-CheXpert (Internal Evidence, n=1,600)         [--•--]         ΔNLL = +0.008 [-0.003, +0.018]
-Held-Out Trial (Unselected, n=56,534)             [•]         ΔNLL = -0.0026 [-0.0036, -0.0016]
------------------------------------------------------------------------------------------
-                                      Favors Classical  |  Favors Quantum
+                     [ Upload: PNG / JPG / DICOM / NIfTI ]
+                                       │
+                                       ▼
+               ┌──────────────────────────────────────────────┐
+               │   Modality Router & Intake (aura/backend/)   │
+               │   allowlist · size cap · structural QC gate  │
+               └──────────────────────┬───────────────────────┘
+                       ┌──────────────┴──────────────┐
+                       ▼                             ▼
+              AURA Thorax Engine           AURA NeuroMind Engine
+            (DenseNet-121, 224×224)       (3D BraTS Multi-Task MRI)
+                       │                             │
+                       ▼                             │
+          Evidence Encoder (x ∈ [0,1]^8)             │
+                       │                             │
+                       ▼                             │
+       Fusion Engine (Classical PoE default;         │
+        optional VQC + Wasserstein Conflict Guard)   │
+                       │                             │
+                       ▼                             │
+         Clinical Reasoner (Labs / Symptoms → LLR)   │
+                       │                             │
+                       ▼                             │
+     Safety & Calibration (Temperature · Mondrian    │
+         Conformal · Online ACI · Energy OOD)        │
+                       │                             │
+         ┌─────────────┼─────────────┐               │
+         ▼             ▼             ▼               │
+   Explainability   Missing-      Grounded ◄─────────┘
+   (Grad-CAM++,    Evidence       Report &
+    IG, SHAP, CF)  Recommender   Case Memory
+                   (EIG / cost)      │
+                                     ▼
+                       Clinician Accept / Edit / Reject
+                                     │
+                                     ▼
+                    Online ACI Update & Audit Ledger
 ```
 
-### 2. Serving Benchmark (n=69) & Negative Result Reporting
+![AURA console](media/console.png)
 
-A benchmark you only publish when it flatters you is not a benchmark. On accuracy and AUROC, the variational quantum circuit does **not** beat a fairly-calibrated classical head:
+---
+
+## Quick Start
+
+### Local Setup (60 Seconds)
+
+Pre-trained weights and calibration artifacts ship directly in `aura/artifacts/`. No external API keys or internet access are required at runtime.
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/Sivaguru-2008/aura.git
+cd aura
+
+# 2. Create a virtual environment and install dependencies
+python -m venv .venv
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+
+# 3. Launch the FastAPI gateway & clinical web console
+python -m aura.aura_cli serve
+```
+
+Open **http://localhost:8000** (or `/app` for the interactive clinical console) and upload a chest X-ray or brain MRI study.
+
+### Docker & Hospital-IT Deployment
+
+AURA ships with a production `Dockerfile` and Compose v2 stack supporting SQLite (default) or PostgreSQL 16, a DICOM listener (`11112`), strict preflight checks, and token-based access control.
+
+```bash
+# Generate an access token and save it in .env
+python -c "import secrets; print('AURA_AUTH_TOKEN=' + secrets.token_urlsafe(32))" > .env
+
+# Start with SQLite persistence (named volume: aura-state)
+docker compose up -d --build
+
+# Or start with PostgreSQL 16
+docker compose --profile postgres up -d --build
+
+# Run deployment preflight diagnostics
+docker compose run --rm aura preflight
+
+# Follow logs
+docker compose logs -f aura
+```
+
+> For lightweight chest-only builds without the 86 MB 3D brain checkpoint, set `AURA_SKIP_BRAIN=1`. See `docs/HOSPITAL_IT_INSTALL.md` before deploying on a clinical network.
+
+---
+
+## CLI Reference
+
+All workflows are exposed through `python -m aura.aura_cli`:
+
+| Command | Description | Example |
+|---|---|---|
+| `serve` | Start FastAPI gateway, WebSocket server, and web console | `python -m aura.aura_cli serve` |
+| `predict` | Run single-study inference, calibration, conformal set, and report | `python -m aura.aura_cli predict --image aura/sample.jpg --out out/` |
+| `explain` | Generate Grad-CAM++, IG, SmoothGrad, and attribution overlays | `python -m aura.aura_cli explain --image aura/sample.jpg --no-scorecam` |
+| `agent` | Run iterative missing-evidence acquisition loop until confidence/entropy target | `python -m aura.aura_cli agent --image aura/sample.jpg --confidence 0.85 --max-tests 3` |
+| `evaluate` | Evaluate calibrated accuracy, NLL, ECE, and bootstrapped AUROC | `python -m aura.aura_cli evaluate --bootstrap 1000 --calibrate` |
+| `calibrate` | Fit temperature scaling and conformal quantiles on calibration split | `python -m aura.aura_cli calibrate` |
+| `bench` | Benchmark classical vs quantum fusion backends | `python -m aura.aura_cli bench` |
+| `audit-verify` | Verify integrity of the clinician feedback & decision audit ledger | `python -m aura.aura_cli audit-verify --limit 50` |
+| `migrate` | Run or inspect SQLite/PostgreSQL schema migrations | `python -m aura.aura_cli migrate upgrade` |
+| `demo` | Launch interactive console demonstration | `python -m aura.aura_cli demo` |
+
+---
+
+## Configuration & Security
+
+Key environment variables (see `.env.example` and `docker-compose.yml`):
+
+| Variable | Default | Purpose |
+|---|---|---|
+| `AURA_AUTH_TOKEN` | *(empty — loopback only)* | Shared secret for API (`x-aura-token`) and browser session login |
+| `AURA_ALLOW_OPEN_ACCESS` | `0` | Set `1` only on isolated demo networks; preflight warns on boot |
+| `AURA_PREFLIGHT` | `strict` | `strict` (halt on failed check), `warn`, or `skip` |
+| `AURA_ALLOW_FALLBACK_VISION` | `0` | Prevents silent fallback to dummy vision weights if model load fails |
+| `AURA_FUSION_BACKEND` | `classical` | Serves calibrated Classical PoE by default (`quantum` opt-in for benchmarks) |
+| `AURA_DB_PATH` / `AURA_DATABASE_URL` | `/var/lib/aura/aura.db` | Persistent SQLite path or PostgreSQL connection URI |
+| `AURA_SITE_ID` | *(unset)* | Pins database to a specific hospital/site ID to prevent cross-site mixups |
+| `AURA_RATE_LIMIT_RPM` | `0` | Optional per-principal requests-per-minute cap |
+| `AURA_SKIP_BRAIN` | `0` | Skip loading 3D BraTS checkpoint for chest-only deployments |
+
+Health check endpoint: `GET /v1/health` (returns HTTP 200 when models, calibration files, and database are ready).
+
+---
+
+## Testing & Verification
+
+AURA enforces automated testing across contracts, calibration math, conformal coverage, and numerical reproducibility:
+
+```bash
+# 1. Automated test suite (70+ pytest modules: conformal sets, DeLong, contracts, gateway)
+pytest aura/tests/ -q
+
+# 2. Fast artifact & numerical drift verification (<20s)
+python reproduce_paper.py
+
+# 3. Statistical significance & calibration audit (DeLong, McNemar, bootstrap CIs)
+python audit_all.py
+```
+
+---
+
+## Serving Backend & Benchmark Summary
+
+AURA ships with an **open, falsifiable benchmarking harness** comparing its classical Product-of-Experts (PoE), Logistic Regression, Gated Head, and optional 8-qubit Variational Quantum Circuit (VQC) fusion backends under matched optimization and per-model calibration.
+
+**Why AURA serves the Classical backend by default:**
+- **Confirmatory evaluation ($N = 56,534$ held-out CheXpert patients, pre-registered):** under matched default training, classical PoE outperforms the VQC (NLL `1.1157` vs `1.1362`, $\Delta	ext{NLL} = +0.0205$ nats). After a matched 36-configuration search, the selected VQC checkpoint is population-equivalent (`1.1144` vs `1.1170`); post hoc, its 10-seed mean difference is $+0.0001$ nats, equivalence fails under class-balanced averaging ($\Delta	ext{NLL}_{	ext{macro}} = +0.0301$ nats; Malignancy $+0.1446$ nats), and the search needs **92.7× more training compute** (`14,969 s` vs `161 s`).
+- **Simple classical surrogates achieve lower loss:** order-1 trigonometric (`1.1097`, s = 0.5) and polynomial (`1.1092`) logistic regressions beat both the tuned VQC (`1.1144`) and PoE (`1.1170`).
+- **Institutional transfer (MIMIC-CXR → CheXpert):** across 10 retrained seeds all heads degrade comparably (+0.120 to +0.143 nats).
+
+Small built-in benchmark on real MIMIC-CXR evidence, each backend temperature-scaled on its own calibration split (`py -m aura.aura_cli bench` → `aura/artifacts/benchmark.json`):
 
 | backend (real held-out, n=69) | accuracy | ECE | macro AUROC |
 |---|---|---|---|
@@ -93,213 +245,51 @@ A benchmark you only publish when it flatters you is not a benchmark. On accurac
 | classical PoE | **0.6957** | 0.2194 | **0.7875** |
 | learnable head | 0.6232 | **0.1879** | 0.7306 |
 
-That gap is **four cases out of 69** and is not statistically resolvable — McNemar p ≥ 0.125 under every possible pairing of the discordant cases. We also publish the entanglement ablation, which finds the CNOT ring **significantly worse on NLL** (Δ +0.056, CI [+0.022, +0.090], n=447). The 185-subject quantum-kernel comparison is withdrawn: its grade labels do not trace to BraTS 2020 (`docs/DATA_LICENSES.md`, provenance audit). On the 55 BraTS 2020 subjects that do trace, the quantum kernel shows no significant difference from a classical RBF kernel (`artifacts/brain/qkl_training_report.json`).
+At n=69 these differences are not statistically resolvable (McNemar p ≥ 0.125 under every pairing).
 
-### 3. Forensic Literature Audit & Collapse of Published Advantages
-
-We reimplemented and audited 5 accessible published clinical QML papers across 6 diagnostic tasks (diabetic retinopathy, chest radiography, Alzheimer's MRI, glioma grading, COVID-19 CT, and chronic kidney disease):
-
-| Audited Publication | Claimed Quantum Metric | Audited Leak-Free Metric | Root Mechanism of Claimed Advantage | Status |
-|---|---|---|---|---|
-| **Aksoy et al. (2024)** | 100.0% Accuracy | **52.1% (Chance Level)** | Slice-level train/test leakage of identical patients | **COLLAPSED** |
-| **PeerJ CS (2025)** | +2.9% Quantum Lead | **-9.6% (Reversed)** | Imbalanced hyperparameter tuning favoring quantum | **REVERSED** |
-| **Sci Rep Glioma (2025)**| +1.0% Quantum Lead | **0.0% (Equivalence)** | Quantum fidelity kernel reduces analytically to RBF | **COLLAPSED** |
-| **IEEE Access (2024)** | +4.2% Quantum Lead | **-0.8% (Indistinguishable)**| Uncalibrated softmax thresholds; ECE gap | **CONFIRM FAIL** |
-| **Frontiers Med (2024)**| 98.4% Accuracy | **61.2%** | Synthetic feature collinearity | **COLLAPSED** |
-
-Full audit data, PRISMA flowcharts, and verification certificates are available in [`docs/audits/`](docs/audits/).
-
-### 4. Measurement as a Clinical Instrument
-
-On quantum hardware precision is bought via shot count: $\text{Var}[\langle Z \rangle] = (1 - \langle Z \rangle^2) / n_{\text{shots}}$. AURA exploits this property to answer a question classical softmax cannot resolve:
-> *Is this clinical case unresolved because we haven't measured enough, or because the model genuinely cannot separate the differential diagnoses?*
-
-| Verdict | Mathematical Mechanism | Clinical Action |
-|---|---|---|
-| **Measurement-Limited** | Margin exceeds quantum shot variance; under-sampled | Run circuit longer ($n$ additional shots reported live) |
-| **Model-Limited** | Top two classes tied at infinite precision | Escalate immediately to human attending; no compute will settle it |
-
-Over 447 patient-disjoint clinical studies: **86.4% commit** with a median budget of **128 shots** (out of 512). Of 61 abstentions, **1 was measurement-limited and 60 were model-limited**.
+Full benchmark scripts, pre-registration protocol, and accompanying manuscript are maintained separately in `bench/`, `docs/`, and `manuscript/`.
 
 ---
 
-## Clinical Copilot Architecture
-
-```
-[DICOM / Image Input]
-        │
-        ▼
-[DenseNet-121 Vision Backbone] ──► [Saliency: Grad-CAM / SmoothGrad]
-        │
-        ▼ (Evidence Vector)
-[Epistemic Variance Estimator] ──► [OOD Energy Scoring]
-        │
-        ▼
-[Fusion Layer: Classical PoE / Quantum VQC]
-        │
-        ▼
-[Mondrian Conformal Safety Net] ──► [Online Adaptive Conformal Inference (ACI)]
-        │
-        ▼
-[Selective Classifier: Commit vs Calibrated Abstain]
-        │
-        ├─► [Missing Evidence Recommender: Next Best Diagnostic Test]
-        └─► [Grounded Report Generator: Traced to Specific Image Nodes]
-```
-
-![AURA console](media/console.png)
-
----
-
-## Quick Start in 60 Seconds
-
-AURA runs 100% offline. Pre-trained weights and calibrated temperature scalings are shipped in `aura/artifacts/`.
-
-```bash
-# 1. Clone the repository
-git clone https://github.com/Sivaguru-2008/aura.git
-cd aura
-
-# 2. Set up environment
-python -m venv .venv
-source .venv/bin/activate  # On Windows: .venv\Scripts\activate
-pip install -r requirements.txt
-
-# 3. Launch the clinical copilot gateway
-python -m aura.aura_cli serve
-```
-
-Open **http://localhost:8000** in your browser. Upload any CXR study (or click the sample study in `/app`) to see real-time calibrated triage, conformal prediction sets, and explainability maps.
-
----
-
-## 3-Level Reproducibility Guide
-
-AURA enforces three strict levels of independent verification.
-
-### Level A: 1-Command Verification (<15s)
-Verifies cryptographic SHA-256 hashes of all released intermediate artifacts and runs numerical drift tests ensuring that **every single number published in the manuscript matches the code to machine precision**:
-
-```bash
-python reproduce_paper.py
-```
-
-```
-[1/5] Input provenance: pinned SHA-256 of fusion evidence ...... [OK]
-[2/5] Figure 1: Forest plot generation ......................... [OK]
-[3/5] Figure 2: Mechanism spectrum & kernel sweep .............. [OK]
-[4/5] Drift tests: 31 manuscript claims matched ................ [OK]
-[5/5] Manifest verification: 8 Revision R4 artifacts verified .. [OK]
-All 5 steps passed in 13s.
-```
-
-### Level B: Complete Automated Test Suite (~1-2m)
-Run over 70 automated test suites covering DeLong ROC tests, Mondrian conformal coverage, calibration guarantees, and clinical contract schemas:
-
-```bash
-pytest aura/tests/ -q
-```
-
-### Level C: Statistical Significance & Calibration Audit
-Run DeLong, McNemar, and bootstrap significance tests directly:
-
-```bash
-python audit_all.py
-```
-
----
-
-## Repository Organization
+## Repository Layout
 
 ```
 aura/
-├── aura/                              # Core Clinical Copilot Package
-│   ├── artifacts/                     # Calibrated weights, temperature scalings, registries
-│   ├── core/                          # Settings, contracts, database models
-│   ├── gateway/                       # FastAPI routes, WebSocket streaming, auth
-│   ├── ml/                            # Machine learning & statistical pipelines
-│   │   ├── vision/                    # DenseNet-121 feature extractors & Grad-CAM
-│   │   ├── quantum/                   # PennyLane & Qiskit 8-qubit VQC circuits
-│   │   ├── fusion/                    # Bayesian PoE, Gated Heads, and VQC heads
-│   │   ├── safety/                    # Conformal sets, ACI, and OOD energy guards
-│   │   └── evaluation/                # DeLong, ECE, Brier, and TOST statistics
-│   ├── tests/                         # 70+ automated pytest test modules
-│   └── ui/                            # Clean, dependency-free clinical interface
-│
-├── bench/                             # Benchmarking & Verification Harnesses
-│   ├── field_audit/                   # Qsim and empirical evaluation scripts
-│   └── revision_r4/                   # Multi-seed confirmatory harness & manifest
-│
-├── docs/                              # Comprehensive Documentation & Audits
-│   ├── audits/                        # Forensic literature audits & PRISMA reports
-│   ├── strategy/                      # Systems strategy, clinical reasoning, judge QA
-│   ├── figures/                       # Vector figures (PDF/PNG) for publication
-│   ├── MANUSCRIPT_v6_npjDM.md         # Final audited manuscript text
-│   └── manuscript_v6_numbers.json     # Machine-verifiable numerical registry
-│
-├── manuscript/                        # Submission Artifacts (npj Digital Medicine)
-│   ├── manuscript.pdf                 # Authoritative 16-page compiled PDF
-│   ├── supplementary_information.pdf  # Comprehensive supplementary PDF
-│   ├── manuscript.tex                 # LaTeX source code
-│   └── COVER_LETTER_npjDM.md          # Submission cover letter
-│
-├── scripts/                           # Utility & Experiment Scripts
-│   ├── compile_latex_paper.py         # LaTeX build and reference validator
-│   ├── generate_assets.py             # Saliency overlay & asset generator
-│   └── run_failure_demo.py            # Safety failure demonstration
-│
-├── results/                           # Verifiable Intermediate Artifacts
-│   ├── revision_r4/                   # Multi-seed summaries, shift analysis, order spectra
-│   └── independent_verification_results.json
-│
-├── reproduce_paper.py                 # Primary entrypoint for Level A verification (<15s)
-├── audit_all.py                       # Statistical significance & calibration audit
-├── demo.py                            # Interactive console demo
-├── pyproject.toml                     # Modern PEP 517/518 packaging configuration
-├── requirements.txt                   # Production dependencies
-├── CITATION.cff                       # Machine-readable academic citation metadata
-├── CONTRIBUTING.md                    # Open-science contribution guidelines
-├── SECURITY.md                        # HIPAA & responsible disclosure policy
-└── LICENSE                            # Apache 2.0 Open Source License
+├── aura/                       # Core clinical copilot package
+│   ├── apps/web/               # Zero-dependency clinical web console
+│   ├── artifacts/              # Shipped weights, temperature scalings, registries
+│   ├── backend/                # Modality router, DICOM/NIfTI intake, BraTS brain engine
+│   ├── common/                 # Shared utilities, config, logging
+│   ├── gateway/                # FastAPI HTTP/WebSocket routes, auth, preflight
+│   ├── ml/                     # Training, calibration, conformal, quantum & evaluation code
+│   ├── schemas/                # Shared Pydantic contracts
+│   ├── services/               # Modular engines (vision, fusion, reasoning, safety, explain, recommend, report, memory)
+│   ├── tests/                  # 70+ automated pytest suites
+│   └── aura_cli.py             # Main CLI entrypoint
+├── bench/                      # Symmetric benchmarking & multi-seed evaluation harnesses
+├── deploy/                     # Deployment configs & hospital-IT helpers
+├── docs/                       # Architecture guides, install docs, audits, figures
+├── manuscript/                 # Accompanying evaluation manuscript & supplementary materials
+├── media/                      # UI screenshots & visual assets
+├── results/                    # Verified benchmark artifacts & manifests
+├── scripts/                    # Asset generation & utility scripts
+├── Dockerfile                  # Production container image
+├── docker-compose.yml          # Single-host & PostgreSQL deployment stack
+├── pyproject.toml              # Package metadata & backend defaults
+├── reproduce_paper.py          # 1-command artifact & drift verification
+├── audit_all.py                # Statistical significance & calibration audit
+├── WHAT_IS_AURA.md             # Deep-dive product & pipeline walkthrough
+├── CONTRIBUTING.md             # Contribution guidelines
+├── SECURITY.md                 # Security, HIPAA & responsible disclosure policy
+└── LICENSE                     # Apache 2.0
 ```
 
 ---
 
-## Citation
+## Contributing, Security & License
 
-If you use AURA in your research, cite the software and manuscript as:
-
-```bibtex
-@article{murugan2026aura,
-  title   = {AURA: Pre-Registered Symmetric Evaluation and Forensic Audit of Quantum Machine Learning in Clinical Decision Support},
-  author  = {Murugan, Sivaguru},
-  journal = {npj Digital Medicine (Nature Portfolio)},
-  year    = {2026},
-  note    = {Under Review. Pre-registered protocol commit: 61e777b},
-  url     = {https://github.com/Sivaguru-2008/aura}
-}
-```
-
-Or use the machine-readable [`CITATION.cff`](CITATION.cff) file via GitHub's **"Cite this repository"** button.
-
----
-
-## Author & Acknowledgements
-
-**Sivaguru Murugan**  
-Independent Researcher / Antigravity Research  
-- **Email:** [sivagurumurugan1@gmail.com](mailto:sivagurumurugan1@gmail.com)  
-- **GitHub:** [@Sivaguru-2008](https://github.com/Sivaguru-2008)  
-- **LinkedIn:** [linkedin.com/in/sivaguru-murugan](https://linkedin.com/in/sivaguru-murugan)  
-
-We gratefully acknowledge:
-- **Stanford AIMI** for CheXpert dataset access.
-- **PhysioNet** and the **MIT Laboratory for Computational Physiology** for credentialed MIMIC-CXR access.
-- **IBM Quantum** for access to `ibm_marrakesh` hardware (Job `d9js49rjf64c739haeg0`).
-- The **PennyLane** team at Xanadu and the **Qiskit** team at IBM for open-source quantum computing frameworks.
-
----
-
-<div align="center">
-<sub>Built with mathematical rigor, empirical humility, and clinical integrity.</sub>
-</div>
+- **Walkthrough:** Read [WHAT_IS_AURA.md](WHAT_IS_AURA.md) for a detailed stage-by-stage explanation of the pipeline.
+- **Contributing:** See [CONTRIBUTING.md](CONTRIBUTING.md) for development workflow, code style, and test requirements.
+- **Security & Privacy:** See [SECURITY.md](SECURITY.md) for vulnerability reporting and clinical deployment safeguards.
+- **License:** Released under the [Apache 2.0 License](LICENSE).
+- **Maintainer:** Sivaguru R. M. ([@Sivaguru-2008](https://github.com/Sivaguru-2008) · [sivagurumurugan1@gmail.com](mailto:sivagurumurugan1@gmail.com))

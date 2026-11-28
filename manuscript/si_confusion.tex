@@ -1,0 +1,5 @@
+\textbf{Argmax confusion matrices ($N = 56{,}534$; rows true, columns predicted; ordered Normal, Pneumonia, Heart Failure, Malignancy, Pneumothorax):}
+\[
+C_{\text{VQC}} = \begin{pmatrix}13,690 & 2,614 & 1,270 & 26 & 92 \\ 4,117 & 9,208 & 3,447 & 58 & 222 \\ 2,774 & 6,311 & 7,241 & 27 & 137 \\ 796 & 1,049 & 225 & 104 & 18 \\ 912 & 1,367 & 423 & 26 & 380\end{pmatrix}, \qquad C_{\text{PoE}} = \begin{pmatrix}13,873 & 2,095 & 1,615 & 23 & 86 \\ 4,321 & 7,977 & 4,460 & 70 & 224 \\ 2,852 & 5,045 & 8,428 & 34 & 131 \\ 843 & 883 & 332 & 116 & 18 \\ 954 & 1,151 & 609 & 33 & 361\end{pmatrix}.
+\]
+Under unweighted argmax assignment, PoE correctly assigns 1,187 more Heart Failure cases than VQC (8,428 vs 7,241; sensitivity 51.11\% vs 43.91\%), and the two models assign the same top-1 class to 92.90\% of patients.

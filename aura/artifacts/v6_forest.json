@@ -1,8 +1,8 @@
 {
   "panel_a": [
     {
-      "group": "MIMIC-CXR, each arm's own optimiser (n=447)",
-      "label": "vs product-of-experts",
+      "group": "MIMIC-CXR, author-selected optimizers (n = 447)",
+      "label": "vs Product-of-Experts",
       "delta": -0.017270012864630813,
       "ci95": [
         -0.06465964036346952,
@@ -11,8 +11,8 @@
       "n": 447
     },
     {
-      "group": "MIMIC-CXR, each arm's own optimiser (n=447)",
-      "label": "vs gated head",
+      "group": "MIMIC-CXR, author-selected optimizers (n = 447)",
+      "label": "vs Gated Head",
       "delta": 0.019048792221167617,
       "ci95": [
         -0.023896370497866342,
@@ -21,8 +21,8 @@
       "n": 447
     },
     {
-      "group": "MIMIC-CXR, each arm's own optimiser (n=447)",
-      "label": "vs logistic regression",
+      "group": "MIMIC-CXR, author-selected optimizers (n = 447)",
+      "label": "vs Logistic Regression",
       "delta": 0.05433390276698059,
       "ci95": [
         0.0047847275205495435,
@@ -31,8 +31,8 @@
       "n": 447
     },
     {
-      "group": "MIMIC-CXR, matched optimiser (n=447)",
-      "label": "vs product-of-experts",
+      "group": "MIMIC-CXR, matched optimizer & calibration (n = 447)",
+      "label": "vs Product-of-Experts",
       "delta": 0.003349249466436513,
       "ci95": [
         -0.03287905132270055,
@@ -41,8 +41,8 @@
       "n": 447
     },
     {
-      "group": "MIMIC-CXR, matched optimiser (n=447)",
-      "label": "vs gated head",
+      "group": "MIMIC-CXR, matched optimizer & calibration (n = 447)",
+      "label": "vs Gated Head",
       "delta": 0.010379864297511764,
       "ci95": [
         -0.029389405650808765,
@@ -51,8 +51,8 @@
       "n": 447
     },
     {
-      "group": "CheXpert, out-of-sample evidence (n=1,600)",
-      "label": "vs product-of-experts",
+      "group": "CheXpert, out-of-sample development test (n = 1,600)",
+      "label": "vs Product-of-Experts",
       "delta": 0.007623061642520869,
       "ci95": [
         -0.0028986465744872377,
@@ -61,8 +61,8 @@
       "n": 1600
     },
     {
-      "group": "CheXpert, out-of-sample evidence (n=1,600)",
-      "label": "vs gated head",
+      "group": "CheXpert, out-of-sample development test (n = 1,600)",
+      "label": "vs Gated Head",
       "delta": 0.008744210963379358,
       "ci95": [
         -0.0017194576302994556,
@@ -71,8 +71,8 @@
       "n": 1600
     },
     {
-      "group": "CheXpert, frozen transfer (n=4,800)",
-      "label": "vs product-of-experts",
+      "group": "CheXpert, frozen institutional transfer (n = 4,800)",
+      "label": "vs Product-of-Experts",
       "delta": 0.15892493893741333,
       "ci95": [
         0.14218497746922223,
@@ -81,8 +81,8 @@
       "n": 4800
     },
     {
-      "group": "CheXpert, frozen transfer (n=4,800)",
-      "label": "vs logistic regression",
+      "group": "CheXpert, frozen institutional transfer (n = 4,800)",
+      "label": "vs Logistic Regression",
       "delta": 0.19670692284548144,
       "ci95": [
         0.17849063769621215,
@@ -91,8 +91,8 @@
       "n": 4800
     },
     {
-      "group": "Held-out patients, scored without selection (n=56,534)",
-      "label": "matched optimiser, vs product-of-experts",
+      "group": "Confirmatory held-out patients, untouched (n = 56,534)",
+      "label": "C1 default matched, vs Product-of-Experts",
       "delta": 0.02049446662888257,
       "ci95": [
         0.018584714225670346,
@@ -101,8 +101,8 @@
       "n": 56534
     },
     {
-      "group": "Held-out patients, scored without selection (n=56,534)",
-      "label": "matched optimiser, vs gated head",
+      "group": "Confirmatory held-out patients, untouched (n = 56,534)",
+      "label": "C1 default matched, vs Gated Head",
       "delta": 0.019643873492248557,
       "ci95": [
         0.017964429889315976,
@@ -111,65 +111,109 @@
       "n": 56534
     },
     {
-      "group": "Held-out patients, scored without selection (n=56,534)",
-      "label": "36-config search per arm, vs product-of-experts",
-      "delta": -0.0026,
+      "group": "Confirmatory held-out patients, untouched (n = 56,534)",
+      "label": "C2 36-config search (checkpoint), vs Product-of-Experts",
+      "delta": -0.0025970172152992585,
       "ci95": [
-        -0.00359,
-        -0.0016
+        -0.003591256475760139,
+        -0.0016027779548383782
       ],
       "n": 56534
+    },
+    {
+      "group": "Confirmatory held-out patients, untouched (n = 56,534)",
+      "label": "C2 36-config search (10-seed mean), vs Product-of-Experts",
+      "delta": 9.763548874892613e-05,
+      "ci95": [
+        -0.001709852661132454,
+        0.0019051236386303063
+      ],
+      "n": 10
     }
   ],
   "panel_b": [
     {
-      "label": "CKD (PeerJ CS 2025)\naccuracy",
+      "key": "ckd",
+      "label": "Chronic kidney disease (PeerJ CS 2025)\naccuracy",
       "reported": 0.029000000000000026,
+      "reported_comparator": "RBF network",
+      "author_repro": -0.14249999999999985,
       "delta": -0.09649999999999999,
       "ci95": [
         -0.14917765844404313,
         -0.043822341555956844
       ],
+      "p": 0.0009149765954233426,
       "verdict": "REVERSED"
     },
     {
-      "label": "Glioma grade (Sci Rep 2025)\naccuracy",
-      "reported": 0.010000000000000009,
+      "key": "glioma",
+      "label": "Glioma grading (Sci Rep 2025)\naccuracy",
+      "reported": -0.010000000000000009,
+      "reported_comparator": "XGBoost",
+      "author_repro": 0.0023952095808382756,
       "delta": 0.0019090390647276934,
       "ci95": [
-        -0.012199045634079534,
-        0.01601712376353492
+        -0.012235382387971082,
+        0.01605346051742647
       ],
+      "p": 0.7829689346976024,
       "verdict": "NOT SUPPORTED"
     },
     {
-      "label": "Parkinson's (Sci Rep 2026)\nspecificity",
+      "key": "stack_parkinsons",
+      "label": "Parkinson's voice (Sci Rep 2026)\nspecificity (32 subjects)",
       "reported": 0.22799999999999998,
+      "reported_comparator": "RBF-SVM",
+      "author_repro": 0.27083333333333337,
       "delta": 0.003333333333333337,
       "ci95": [
-        -0.24968596855056854,
-        0.2563526352172352
+        -0.2606480124112468,
+        0.2673146790779135
       ],
+      "p": 0.9794240395943463,
       "verdict": "NOT SUPPORTED"
     },
     {
-      "label": "Diabetes (Sci Rep 2026)\nsensitivity",
+      "key": "stack_pima",
+      "label": "Pima diabetes (Sci Rep 2026)\nsensitivity",
       "reported": 0.06799999999999995,
+      "reported_comparator": "RBF-SVM",
+      "author_repro": 0.13059701492537312,
       "delta": -0.05302585604472397,
       "ci95": [
-        -0.10997871232806247,
-        0.003927000238614538
+        -0.11009884082323695,
+        0.00404712873378902
       ],
+      "p": 0.06714546107556525,
       "verdict": "NOT SUPPORTED"
     },
     {
+      "key": "eeg_qsvm",
       "label": "Schizophrenia EEG (J Med Syst 2024)\naccuracy",
       "reported": 0.0,
+      "reported_comparator": "LR (Cz)",
+      "author_repro": -0.17384615384615387,
       "delta": -0.07602941176470587,
       "ci95": [
-        -0.23011369913598065,
-        0.0780548756065689
+        -0.23417565773817048,
+        0.08211683420875873
       ],
+      "p": 0.33098580158907703,
+      "verdict": "NOT SUPPORTED"
+    },
+    {
+      "key": "heart_qnn",
+      "label": "Heart disease (Sci Rep 2026)\naccuracy (10% training)",
+      "reported": 0.017800000000000038,
+      "reported_comparator": "perceptron_10pct",
+      "author_repro": -0.05942028985507253,
+      "delta": -0.026404133998574483,
+      "ci95": [
+        -0.24752602771458548,
+        0.19471775971743654
+      ],
+      "p": 0.8074297485262574,
       "verdict": "NOT SUPPORTED"
     }
   ]

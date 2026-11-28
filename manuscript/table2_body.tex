@@ -1,0 +1,27 @@
+\begin{tabular}{p{6.2cm} c c c p{2.4cm}}
+\toprule
+\textbf{Cell} & \textbf{Quantum vs comparator (\%)} & \textbf{$\Delta$ (95\% CI)} & \textbf{$p$} & \textbf{Reading} \\
+\midrule
+\multicolumn{5}{l}{\textbf{Parkinson's voice (Daga et al.)} --- specificity, quantum minus comparator, 10-fold $\times$ seeds 0-4 (recording-level cells); subject-grouped cells\textsuperscript{\dag}: 5-fold $\times$ 10 seeds} \\
+\textbf{Published protocol:} global PCA, recording-level folds, untuned RBF-SVM & 86.0 vs 57.8 & +28.2 (+6.7 to +49.7) & $p = 0.0112$ & gap present \\
+Fix PCA only (in-fold PCA) & 87.3 vs 57.4 & +29.9 (+9.4 to +50.4) & $p = 0.00516$ & gap present \\
+Fix fold unit only (subject-grouped folds)\textsuperscript{\dag} & 43.2 vs 38.5 & +4.7 ($-$15.6 to +25.0) & $p = 0.646$ & no detectable gap \\
+Fix comparator only (nested-selected classical model) & 86.0 vs 85.9 & +0.1 ($-$12.9 to +13.1) & $p = 0.988$ & no detectable gap \\
+\textbf{All three fixed}\textsuperscript{\dag} & 45.5 vs 41.8 & +3.7 ($-$21.5 to +28.8) & $p = 0.771$ & no detectable gap \\
+\midrule
+\multicolumn{5}{l}{\textbf{Pima diabetes (Daga et al.)} --- sensitivity, quantum minus comparator, 10-fold $\times$ seeds 0-4} \\
+\textbf{Published protocol:} global PCA, untuned RBF-SVM & 70.0 vs 55.1 & +14.8 (+9.8 to +19.9) & $p < 0.001$ & gap present \\
+Fix PCA only (in-fold PCA) & 69.3 vs 55.1 & +14.2 (+9.3 to +19.1) & $p < 0.001$ & gap present \\
+Fix comparator only (nested-selected classical model) & 70.0 vs 74.1 & $-$4.1 ($-$9.7 to +1.4) & $p = 0.143$ & no detectable gap \\
+\textbf{Both fixed:} in-fold PCA, nested-selected comparator & 69.3 vs 75.3 & $-$6.0 ($-$11.9 to $-$0.05) & $p = 0.0498$ & comparator better \\
+\midrule
+\multicolumn{5}{l}{\textbf{Schizophrenia EEG} (Aksoy et al.) --- accuracy, 200 random 70/30 splits; epoch-level vs subject-grouped} \\
+\textit{Epoch length, model} & \textit{Accuracy: epoch vs subject split (\%)} & \textit{Splits reaching 100\%} & & \\
+1s epochs (60/subject), QSVM ($k=5$) & 63.5 (epoch) vs 60.9 (subject) & 0.0\% vs 0.0\% of splits at 100\% & & not sufficient \\
+1s epochs (60/subject), Logistic regression & 63.4 (epoch) vs 60.5 (subject) & 0.0\% vs 0.0\% of splits at 100\% & & not sufficient \\
+2s epochs (30/subject), QSVM ($k=5$) & 65.1 (epoch) vs 61.7 (subject) & 0.0\% vs 0.0\% of splits at 100\% & & not sufficient \\
+2s epochs (30/subject), Logistic regression & 65.4 (epoch) vs 61.8 (subject) & 0.0\% vs 0.0\% of splits at 100\% & & not sufficient \\
+5s epochs (12/subject), QSVM ($k=5$) & 66.4 (epoch) vs 63.0 (subject) & 0.0\% vs 0.0\% of splits at 100\% & & not sufficient \\
+5s epochs (12/subject), Logistic regression & 69.4 (epoch) vs 65.5 (subject) & 0.0\% vs 0.0\% of splits at 100\% & & not sufficient \\
+\bottomrule
+\end{tabular}

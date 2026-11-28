@@ -40,8 +40,10 @@ def fold_metrics(y: np.ndarray, p: np.ndarray) -> dict[str, float]:
         "accuracy": accuracy_score(y, yhat),
         "balanced_accuracy": balanced_accuracy_score(y, yhat),
         "f1": f1_score(y, yhat, zero_division=0),
-        "sensitivity": recall_score(y, yhat, pos_label=1, zero_division=0),
-        "specificity": recall_score(y, yhat, pos_label=0, zero_division=0),
+        "sensitivity": (recall_score(y, yhat, pos_label=1, zero_division=0)
+                        if np.any(y == 1) else float("nan")),
+        "specificity": (recall_score(y, yhat, pos_label=0, zero_division=0)
+                        if np.any(y == 0) else float("nan")),
         "nll": log_loss(y, p, labels=[0, 1]),
     }
     out["auroc"] = roc_auc_score(y, p) if len(np.unique(y)) == 2 else float("nan")
@@ -210,7 +212,10 @@ def run_symmetric(X: np.ndarray, y: np.ndarray, *, arms: Sequence[Arm],
     for r in results:
         log(r["line"])
     return {"per_fold": per_arm, "chosen": chosen,
-            "n_train": results[-1]["n_train"], "n_test": results[-1]["n_test"],
+            "n_train": float(np.mean([r["n_train"] for r in results])),
+            "n_test": float(np.mean([r["n_test"] for r in results])),
+            "n_train_folds": [int(r["n_train"]) for r in results],
+            "n_test_folds": [int(r["n_test"]) for r in results],
             "primary": primary, "selection_metric": sel,
             "train_fraction": train_fraction, "grouped": groups is not None}
 

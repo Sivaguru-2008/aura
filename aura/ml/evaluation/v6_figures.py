@@ -10,8 +10,9 @@ symmetric-protocol difference with its Nadeau–Bengio 95% CI (filled).
 
 Every number is read from a released artifact or recomputed from per-study predictions;
 nothing is typed in except the published claims' reported figures, which are quoted from the
-papers via ``bench/field_audit/results/*.json``. Writes ``docs/figures/fig_v6_forest.{png,pdf}``
-and ``aura/artifacts/v6_forest.json`` (the plotted values, for the drift test).
+papers via ``bench/field_audit/results/*.json``. Writes ``docs/figures/legacy_v6/fig_v6_forest.{png,pdf}`` (legacy; the paper figures come from
+bench/revision_r5/make_r5_figures.py)
+and ``docs/figures/legacy_v6/v6_forest_legacy.json`` (the plotted values, for the drift test).
 """
 from __future__ import annotations
 
@@ -24,7 +25,7 @@ from scipy import stats
 from aura.common.config import ARTIFACTS
 
 ROOT = Path(__file__).resolve().parents[3]
-FIGDIR = ROOT / "docs" / "figures"
+FIGDIR = ROOT / "docs" / "figures" / "legacy_v6"   # superseded by bench/revision_r5/make_r5_figures.py; kept apart so it never overwrites paper figures
 FA = ROOT / "bench" / "field_audit" / "results"
 
 
@@ -199,7 +200,7 @@ def main():
     FIGDIR.mkdir(parents=True, exist_ok=True)
     for ext in ("png", "pdf"):
         fig.savefig(FIGDIR / f"fig_v6_forest.{ext}", bbox_inches="tight")
-    (ARTIFACTS / "v6_forest.json").write_text(json.dumps({"panel_a": A, "panel_b": B},
+    (FIGDIR / "v6_forest_legacy.json").write_text(json.dumps({"panel_a": A, "panel_b": B},
                                                          indent=2, default=float))
     print(json.dumps({"panel_a": A, "panel_b": B}, indent=1, default=float)[:3000])
 
@@ -256,7 +257,6 @@ def mechanism_figure():
     fig.subplots_adjust(left=0.08, right=0.90, top=0.88, bottom=0.18, wspace=0.55)
     for ext in ("png", "pdf"):
         fig.savefig(FIGDIR / f"fig_v6_mechanism.{ext}", bbox_inches="tight")
-        fig.savefig(ROOT.parent / f"fig_v6_mechanism.{ext}", bbox_inches="tight")
 
 
 if __name__ == "__main__":

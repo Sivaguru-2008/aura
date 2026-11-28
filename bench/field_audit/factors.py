@@ -87,23 +87,34 @@ def _cell(X, y, groups, pca_scope, cv_unit, comparator, metric):
     from joblib import Parallel, delayed
 
     folds = []
-    for s in SEEDS:
-        if cv_unit == "subject":
-            it = StratifiedGroupKFold(10, shuffle=True, random_state=s).split(X, y, groups)
-        else:
+    if cv_unit == "subject":
+        min_cls_subj = min(len(set(groups[y == c])) for c in np.unique(y))
+        k_splits = 5 if min_cls_subj < 10 else 10
+        seeds = range(50 // k_splits)
+        scheme_note = f"{k_splits}-fold StratifiedGroupKFold x {len(seeds)} seeds"
+        for s in seeds:
+            it = StratifiedGroupKFold(k_splits, shuffle=True, random_state=s).split(X, y, groups)
+            folds += [(s, tr, te) for tr, te in it]
+    else:
+        scheme_note = "10-fold StratifiedKFold x 5 seeds"
+        for s in SEEDS:
             it = StratifiedKFold(10, shuffle=True, random_state=s).split(X, y)
-        folds += [(s, tr, te) for tr, te in it]
+            folds += [(s, tr, te) for tr, te in it]
     g = groups if cv_unit == "subject" else None
-    res = Parallel(n_jobs=int(__import__("os").environ.get("FA_JOBS", "4")), backend="loky")(
+    res = Parallel(n_jobs=int(__import__("os").environ.get("FA_JOBS", "8")), backend="loky")(
         delayed(_one_cell_fold)(X, y, g, tr, te, pca_scope, comparator, metric, s)
         for s, tr, te in folds)
-    q = np.array([r[0] for r in res])
-    c = np.array([r[1] for r in res])
-    ntr, nte = int(np.mean([r[2] for r in res])), int(np.mean([r[3] for r in res]))
+    q = np.array([r[0] for r in res], dtype=float)
+    c = np.array([r[1] for r in res], dtype=float)
+    valid = ~(np.isnan(q) | np.isnan(c))
+    q, c = q[valid], c[valid]
+    ntr = float(np.mean([r[2] for r, ok in zip(res, valid) if ok]))
+    nte = float(np.mean([r[3] for r, ok in zip(res, valid) if ok]))
     nb = nadeau_bengio(q - c, ntr, nte)
     return {"pca_scope": pca_scope, "cv_unit": cv_unit, "comparator": comparator,
+            "cv_scheme": scheme_note,
             "quantum_mean": float(q.mean()), "comparator_mean": float(c.mean()),
-            "delta": nb, "folds": len(q),
+            "delta": nb, "folds": int(len(q)),
             "advantage_reproduces": bool(nb["mean"] > 0 and nb["p"] < 0.05)}
 
 
@@ -183,9 +194,14 @@ def _z_states_product(A: np.ndarray) -> np.ndarray:
 
 
 def _fast_z_kernel(A, B):
+    # Product over qubits of per-qubit overlaps, accumulated in 2-D. Identical to
+    # prod_q |<a_q|b_q>|^2 but never materialises the (n, m, k) complex array, which
+    # needed 2.7 GB for the 1-second EEG epochs and crashed the run on this machine.
     sa, sb = _z_states_product(A), _z_states_product(B)
-    ov = np.einsum("aqi,bqi->abq", sa.conj(), sb)
-    return np.prod(np.abs(ov) ** 2, axis=-1)
+    K = np.ones((len(A), len(B)))
+    for q in range(A.shape[1]):
+        K *= np.abs(sa[:, q, :].conj() @ sb[:, q, :].T) ** 2
+    return K
 
 
 class FastPauliZQSVM(Q.PauliQSVM):
@@ -231,8 +247,11 @@ def _eeg_split_run(X, y, subj, scheme, seed):
         tr, te = train_test_split(np.arange(len(y)), test_size=0.3, stratify=y,
                                   random_state=seed)
     else:
-        tr, te = next(GroupShuffleSplit(1, test_size=0.3, random_state=seed)
-                      .split(X, y, subj))
+        u_subj, first_idx = np.unique(subj, return_index=True)
+        u_tr, u_te = train_test_split(u_subj, test_size=0.3, stratify=y[first_idx],
+                                      random_state=seed)
+        tr = np.where(np.isin(subj, u_tr))[0]
+        te = np.where(np.isin(subj, u_te))[0]
     sc = StandardScaler().fit(X[tr])
     A, B = sc.transform(X[tr]), sc.transform(X[te])
     out = {}

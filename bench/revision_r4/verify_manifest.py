@@ -41,7 +41,8 @@ def verify():
         if actual_hash != expected_hash:
             failed.append(f"HASH MISMATCH: {fname} (expected {expected_hash[:12]}..., got {actual_hash[:12]}...)")
         else:
-            print(f"  [OK] {fname} ({meta['bytes']} bytes, SHA-256: {actual_hash[:12]}...)")
+            tag = "  [OK, SUPERSEDED - not cited]" if meta.get("status") == "superseded" else "  [OK]"
+            print(f"{tag} {fname} ({meta['bytes']} bytes, SHA-256: {actual_hash[:12]}...)")
             
     if failed:
         print("\nLevel A Verification FAILED:")

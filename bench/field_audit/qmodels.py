@@ -273,12 +273,15 @@ class HeartQNN:
     @staticmethod
     def _ry_real(psi, n, q, th):
         B = psi.shape[0]
-        v = psi.reshape(B, 2 ** (n - q - 1), 2, 2 ** q)
+        v = psi.view(B, 1 << (n - q - 1), 2, 1 << q)
         c, s = torch.cos(th / 2), torch.sin(th / 2)
         if th.dim() == 1 and th.shape[0] == B:
             c, s = c.view(B, 1, 1), s.view(B, 1, 1)
         a0, a1 = v[:, :, 0, :], v[:, :, 1, :]
-        return torch.stack([c * a0 - s * a1, s * a0 + c * a1], dim=2).reshape(B, -1)
+        out = torch.empty_like(v)
+        out[:, :, 0, :] = c * a0 - s * a1
+        out[:, :, 1, :] = s * a0 + c * a1
+        return out.view(B, -1)
 
     def _signs(self, n, device):
         idx = torch.arange(2 ** n, device=device)
@@ -302,6 +305,14 @@ class HeartQNN:
 
     def _out(self, theta, X, mask=None, encoded=None):
         n = X.shape[1]
+        if self.layers == 1 and n >= 3:
+            th = theta if mask is None else theta * mask
+            u = X + th[:n]
+            cu, su = torch.cos(u), torch.sin(u)
+            phi = th[n:2 * n - 2]
+            partners = [j ^ 1 for j in range(1, n - 1)]
+            mid = torch.cos(phi) * cu[:, 1:n - 1] - torch.sin(phi) * su[:, 1:n - 1] * cu[:, partners]
+            return torch.sigmoid(cu[:, 0] + cu[:, n - 1] + mid.sum(dim=1))
         if (not hasattr(self, "_sg") or self._sg[2].shape[0] != 2 ** n
                 or self._sg[2].device != X.device):
             self._sg = self._signs(n, X.device)
@@ -344,6 +355,7 @@ class HeartQNN:
                            np.random.default_rng(self.seed))
 
     def _train(self, A_tr, y_tr, A_va, y_va, rng):
+        torch.set_num_threads(1)
         dev = self.device
         A = A_tr
         Xtr, ytr, Xva, yva = (T(A_tr).to(dev), T(y_tr).to(dev),
@@ -355,21 +367,35 @@ class HeartQNN:
         opt = torch.optim.Adam([theta], lr=self.lr)
         best, best_theta, since, since_lr = float("inf"), theta.detach().clone(), 0, 0
         per_layer = n + (n - 2)
-        Etr, Eva = self._encode(Xtr), self._encode(Xva)
+        Etr = None if self.layers == 1 else self._encode(Xtr)
+        Eva = None if self.layers == 1 else self._encode(Xva)
+        Eboth = None if self.layers == 1 else torch.cat([Etr, Eva], dim=0)
+        Xboth = torch.cat([Xtr, Xva], dim=0) if self.layers == 1 else Xtr
+        ntr = len(ytr)
         for _ in range(self.max_epochs):
             mask = None
+            any_drop = False
             if self.dropout:
-                mask = torch.ones(P, dtype=qsim.RDTYPE, device=dev)
                 for l in range(self.layers):
                     if rng.random() < 0.05:
+                        if mask is None:
+                            mask = torch.ones(P, dtype=qsim.RDTYPE, device=dev)
                         drop = torch.as_tensor(rng.random(per_layer) < 0.2, device=dev)
                         mask[l * per_layer:(l + 1) * per_layer][drop] = 0.0
+                        any_drop = True
             opt.zero_grad()
-            loss = _bce(self._out(theta, Xtr, mask, encoded=Etr), ytr)
-            loss.backward()
-            opt.step()
-            with torch.no_grad():
-                v = float(_bce(self._out(theta, Xva, encoded=Eva), yva))
+            if not any_drop:
+                pboth = self._out(theta, Xboth, None, encoded=Eboth)
+                loss = _bce(pboth[:ntr], ytr)
+                v = float(_bce(pboth[ntr:].detach(), yva))
+                loss.backward()
+                opt.step()
+            else:
+                loss = _bce(self._out(theta, Xtr, mask, encoded=Etr), ytr)
+                loss.backward()
+                opt.step()
+                with torch.no_grad():
+                    v = float(_bce(self._out(theta, Xva, encoded=Eva), yva))
             if v < best - 1e-6:
                 best, best_theta, since, since_lr = v, theta.detach().clone(), 0, 0
             else:

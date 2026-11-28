@@ -1,0 +1,155 @@
+{
+  "description": "Immutable SHA-256 provenance manifest for npj Digital Medicine submission (Rule P6)",
+  "artifacts": {
+    "aura/artifacts/v6_confirmatory.json": {
+      "sha256": "d8f726aef0b5ae1963bec79a7e484d90e93e307154ba1100b01129e386cc0210",
+      "bytes": 25234
+    },
+    "aura/artifacts/v6_mechanism.json": {
+      "sha256": "c222e11263836d796e011807ffddc0c50d52b0837ee07ab9bcd04eaed049b666",
+      "bytes": 13858
+    },
+    "aura/artifacts/v6_forest.json": {
+      "sha256": "034b62d2c10941c4c073c19a10b7539c5019099a7d9dd28a7c70d0dbbc3d6db1",
+      "bytes": 6196
+    },
+    "aura/artifacts/chexpert_external.json": {
+      "sha256": "db92448f5ea2b25c1cae0b1a527e286563607037c2c15f6ab5d8494257bb4711",
+      "bytes": 9121
+    },
+    "aura/artifacts/chexpert_internal.json": {
+      "sha256": "dbba3619cd3bb61019cd8959a7a71072d5b527a0a5f77d78854e8ad3f46ed8a7",
+      "bytes": 14999
+    },
+    "aura/artifacts/fusion_matched_optimiser.json": {
+      "sha256": "fba0858a852b867ce5257a58e2942fa9a9c9546e5c2376f9f8c95eda31e0bdc6",
+      "bytes": 8917
+    },
+    "aura/artifacts/nonlinear_control.json": {
+      "sha256": "b3e6f95b167ea7d64b855c349aa9adc9d68cd976ce673b48c7b514464d0d0162",
+      "bytes": 28792
+    },
+    "aura/artifacts/revision_v51.json": {
+      "sha256": "e9d6ac07ed424014ec33761aa53465499b0ff8d99530c6d8b33032feb0188a72",
+      "bytes": 15942
+    },
+    "aura/artifacts/v7/v7_capacity.json": {
+      "sha256": "95d7c96355953b6113278f5c03f19aa328738aeef428412ac15ba5f1c5eb1edb",
+      "bytes": 7602
+    },
+    "aura/artifacts/brain/qkl_brats2020_official_heldout111.json": {
+      "sha256": "d9bb109208c1bf2485a5df90f4e67fd290cdde63aa74574b660f5ece618b940d",
+      "bytes": 7065
+    },
+    "bench/field_audit/results/ckd.json": {
+      "sha256": "2706b795a0af0e6faf0feae310740a62a0eeb5019476fe6be8f4766aafdf96ee",
+      "bytes": 29969
+    },
+    "bench/field_audit/results/glioma.json": {
+      "sha256": "812d396c46a291421795a9f48b830a29e50e4667a16bf2a1fa0344934dd19b01",
+      "bytes": 33760
+    },
+    "bench/field_audit/results/stack_parkinsons.json": {
+      "sha256": "d309f9de932c45d31a813ad57467929dc48d4b3b0a6b3d20eaeb407cc37281f9",
+      "bytes": 32434
+    },
+    "bench/field_audit/results/stack_pima.json": {
+      "sha256": "16fc1e93dc410a8509551e8670ec94031ba10f0d1f9e27d81050a14709cf601a",
+      "bytes": 32542
+    },
+    "bench/field_audit/results/eeg_qsvm.json": {
+      "sha256": "88f599eeb4aadcf40105e391a9ea90b6d2b0b0fb28c0383c4307c083cb0a7b2e",
+      "bytes": 32373
+    },
+    "bench/field_audit/results/heart_qnn.json": {
+      "sha256": "9abd05cf3df2caef935c953c4b293860bb4f78a917b04a6217d2950cbf3a7560",
+      "bytes": 33709
+    },
+    "bench/field_audit/results/factors_parkinsons.json": {
+      "sha256": "faa65a4079c1440c013216826a19a2b274b70394f366a5a3d702900da9b06218",
+      "bytes": 6977
+    },
+    "bench/field_audit/results/factors_pima.json": {
+      "sha256": "f89a2b164353b08c71fc595b7e2f555a7c41505227caee6e99de9b20917edfae",
+      "bytes": 4071
+    },
+    "bench/field_audit/results/factors_eeg.json": {
+      "sha256": "a799801e5ff1281c8a83d038a097a420410fab616c010c95a7aebf6211a5f628",
+      "bytes": 5659
+    },
+    "results/revision_r5/r5_canonical.json": {
+      "sha256": "a42f089cf98b0e6882ab89862eccba1364e8d1001333569492f7efa6fd8d8d2d",
+      "bytes": 68333
+    },
+    "results/revision_r5/r5_mechanisms.json": {
+      "sha256": "64fafab5642f353ce1fc2b2bdc516cc32b602296dc164aba014056975cc4ba45",
+      "bytes": 81693
+    },
+    "results/revision_r5/r5_seeds.json": {
+      "sha256": "62681c8d7fc3e7e70d27c0117c7049bdae64a4a880eabbbd841ebe20a9a2ea58",
+      "bytes": 39623
+    },
+    "results/revision_r6/r6_fixes.json": {
+      "sha256": "bbfdafa19a3fab92a04a64a1afc3cb797382a1d719f13df6b453ca873ace70eb",
+      "bytes": 45585
+    },
+    "aura/artifacts/v6/C2_probs_canonical.npz": {
+      "sha256": "99ba7e3e1007c1239d304803a937db4c68e68a22cf666b3e40cc7e40052739bb",
+      "bytes": 7761009
+    },
+    "bench/field_audit/search/pubmed_records.json": {
+      "sha256": "e64da4b327449d10d37499268d6cb45a3a6c8db524cb3d881601b2f57cde43b8",
+      "bytes": 744273
+    },
+    "bench/field_audit/search/stage1_medical.json": {
+      "sha256": "7337e45ab1a1fbae65459d5a75ea5af620752ef7ba52b157781b523a78ba6530",
+      "bytes": 1809
+    },
+    "bench/field_audit/search/s2_decisions.csv": {
+      "sha256": "ac5fd337d9a112df29c5835cfaf8cadba40403902f1ad4fb5feaad71414b86aa",
+      "bytes": 21119
+    },
+    "bench/field_audit/search/s3_decisions.csv": {
+      "sha256": "d0dace3f8441c016f14f4b1883f1e0b653b252a11ddbfdb3542654264e47f979",
+      "bytes": 4745
+    }
+  },
+  "scripts_and_sources": {
+    "bench/revision_r5/run_r5_canonical.py": {
+      "sha256": "f882dec8464f609ee8aa9f3f44011901ff6edbf451f0a1aa434c766d2668b03f",
+      "bytes": 11413
+    },
+    "bench/revision_r5/run_r5_mechanisms_and_stress.py": {
+      "sha256": "bef89edcf391982e168397119c3224afbb7146b25151408eebf1bb04e90c8697",
+      "bytes": 31326
+    },
+    "bench/revision_r5/run_r5_seeds.py": {
+      "sha256": "ad82ff6d29ad64f04b68f8eb6d9f82a697c8d0aafbad18b2bacf62103f4323d9",
+      "bytes": 17477
+    },
+    "bench/revision_r5/make_r5_figures.py": {
+      "sha256": "25f59c0e3078802d69366dc8869e1c95cefaa46f0783fe90258764821bc60bc9",
+      "bytes": 40226
+    },
+    "bench/revision_r6/run_r6_fixes.py": {
+      "sha256": "e831d84eb4151d14d7d3eb23f743a9860d056e9695784ab894d0ce4f35e57425",
+      "bytes": 18606
+    },
+    "bench/revision_r6/make_r6_tables.py": {
+      "sha256": "0bee3e04ff1287788ddc9defc886c562b4ef6a08080c4d4bb011fedf9883976b",
+      "bytes": 6415
+    },
+    "bench/revision_r6/make_table2.py": {
+      "sha256": "6199354e81d925b9f35d9d1f56fd9b9728907441a4d704b3f43b5e9a68f9a435",
+      "bytes": 4665
+    },
+    "bench/revision_r6/make_table5.py": {
+      "sha256": "6b89928f48da3fd66204a45d4c2756a526c382ad140db81f3d5a5aab81ec8931",
+      "bytes": 3477
+    },
+    "aura/tests/test_manuscript_tex_numbers.py": {
+      "sha256": "b8309d8c56f5d6b441b8c7184239ccc0b1f58d2e178200c4f9f765b7df8942c9",
+      "bytes": 12487
+    }
+  }
+}

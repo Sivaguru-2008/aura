@@ -1,0 +1,209 @@
+{
+  "analysis": "F3 \u2014 EEG epoch-level vs subject-level splitting",
+  "preregistration": "docs/PREREGISTRATION_v6_2026-10-03.md \u00a75 (commit 61e777b)",
+  "kernel_check_max_abs_diff_vs_qsim": 2.220446049250313e-15,
+  "by_epoch_length": {
+    "5s": {
+      "epochs": 1008,
+      "subjects": 84,
+      "epochs_per_subject": 12,
+      "epoch_random": {
+        "QSVM_Z_k5": {
+          "mean": 0.6640264026402641,
+          "sd": 0.021273692897007687,
+          "share_100pct": 0.0
+        },
+        "QSVM_Z_k15": {
+          "mean": 0.6786633663366337,
+          "sd": 0.022525030523314397,
+          "share_100pct": 0.0
+        },
+        "LR": {
+          "mean": 0.6941254125412541,
+          "sd": 0.023589303709209912,
+          "share_100pct": 0.0
+        },
+        "RF": {
+          "mean": 0.7042739273927393,
+          "sd": 0.02512133849476849,
+          "share_100pct": 0.0
+        },
+        "SVM": {
+          "mean": 0.7126072607260727,
+          "sd": 0.02311494232674501,
+          "share_100pct": 0.0
+        }
+      },
+      "subject_grouped": {
+        "QSVM_Z_k5": {
+          "mean": 0.6301442307692308,
+          "sd": 0.04981154645930323,
+          "share_100pct": 0.0
+        },
+        "QSVM_Z_k15": {
+          "mean": 0.6272596153846155,
+          "sd": 0.04375064278197856,
+          "share_100pct": 0.0
+        },
+        "LR": {
+          "mean": 0.6550160256410257,
+          "sd": 0.04947245685325629,
+          "share_100pct": 0.0
+        },
+        "RF": {
+          "mean": 0.6345512820512821,
+          "sd": 0.044402259524573454,
+          "share_100pct": 0.0
+        },
+        "SVM": {
+          "mean": 0.6576442307692306,
+          "sd": 0.04796576626425243,
+          "share_100pct": 0.0
+        }
+      },
+      "reading": {
+        "QSVM_Z_k5": false,
+        "QSVM_Z_k15": false,
+        "LR": false,
+        "RF": false,
+        "SVM": false
+      },
+      "epoch_splitting_sufficient_for_near_perfect": false
+    },
+    "1s": {
+      "epochs": 5040,
+      "subjects": 84,
+      "epochs_per_subject": 60,
+      "epoch_random": {
+        "QSVM_Z_k5": {
+          "mean": 0.6353604497354497,
+          "sd": 0.009984204946063549,
+          "share_100pct": 0.0
+        },
+        "QSVM_Z_k15": {
+          "mean": 0.6270006613756614,
+          "sd": 0.009596658274768983,
+          "share_100pct": 0.0
+        },
+        "LR": {
+          "mean": 0.6344047619047619,
+          "sd": 0.009407626499493138,
+          "share_100pct": 0.0
+        },
+        "RF": {
+          "mean": 0.6301124338624338,
+          "sd": 0.010135182264228331,
+          "share_100pct": 0.0
+        },
+        "SVM": {
+          "mean": 0.6360780423280423,
+          "sd": 0.009374460502566203,
+          "share_100pct": 0.0
+        }
+      },
+      "subject_grouped": {
+        "QSVM_Z_k5": {
+          "mean": 0.6090705128205127,
+          "sd": 0.0396489645871574,
+          "share_100pct": 0.0
+        },
+        "QSVM_Z_k15": {
+          "mean": 0.5922147435897436,
+          "sd": 0.03323539591065428,
+          "share_100pct": 0.0
+        },
+        "LR": {
+          "mean": 0.6053846153846154,
+          "sd": 0.03980320177818453,
+          "share_100pct": 0.0
+        },
+        "RF": {
+          "mean": 0.5930865384615385,
+          "sd": 0.030620693655287537,
+          "share_100pct": 0.0
+        },
+        "SVM": {
+          "mean": 0.5988910256410256,
+          "sd": 0.0361519542831067,
+          "share_100pct": 0.0
+        }
+      },
+      "reading": {
+        "QSVM_Z_k5": false,
+        "QSVM_Z_k15": false,
+        "LR": false,
+        "RF": false,
+        "SVM": false
+      },
+      "epoch_splitting_sufficient_for_near_perfect": false
+    },
+    "2s": {
+      "epochs": 2520,
+      "subjects": 84,
+      "epochs_per_subject": 30,
+      "epoch_random": {
+        "QSVM_Z_k5": {
+          "mean": 0.6511838624338625,
+          "sd": 0.01442757163015485,
+          "share_100pct": 0.0
+        },
+        "QSVM_Z_k15": {
+          "mean": 0.6435714285714286,
+          "sd": 0.014597590182898005,
+          "share_100pct": 0.0
+        },
+        "LR": {
+          "mean": 0.6537698412698413,
+          "sd": 0.013889991137919541,
+          "share_100pct": 0.0
+        },
+        "RF": {
+          "mean": 0.6543055555555556,
+          "sd": 0.013822971252142695,
+          "share_100pct": 0.0
+        },
+        "SVM": {
+          "mean": 0.6589484126984128,
+          "sd": 0.014709195439896365,
+          "share_100pct": 0.0
+        }
+      },
+      "subject_grouped": {
+        "QSVM_Z_k5": {
+          "mean": 0.6165320512820512,
+          "sd": 0.042671396568912,
+          "share_100pct": 0.0
+        },
+        "QSVM_Z_k15": {
+          "mean": 0.5991730769230769,
+          "sd": 0.03722055589850614,
+          "share_100pct": 0.0
+        },
+        "LR": {
+          "mean": 0.6175961538461539,
+          "sd": 0.043386581133104514,
+          "share_100pct": 0.0
+        },
+        "RF": {
+          "mean": 0.6002435897435897,
+          "sd": 0.034451986141765846,
+          "share_100pct": 0.0
+        },
+        "SVM": {
+          "mean": 0.6081089743589743,
+          "sd": 0.041226060433212225,
+          "share_100pct": 0.0
+        }
+      },
+      "reading": {
+        "QSVM_Z_k5": false,
+        "QSVM_Z_k15": false,
+        "LR": false,
+        "RF": false,
+        "SVM": false
+      },
+      "epoch_splitting_sufficient_for_near_perfect": false
+    }
+  },
+  "runtime_seconds": 1640
+}

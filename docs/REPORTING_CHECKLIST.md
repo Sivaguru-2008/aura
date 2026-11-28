@@ -1,129 +1,81 @@
-# Reporting checklist — TRIPOD+AI and CLAIM
+# Reporting Checklist Mapping — TRIPOD+AI, PRISMA 2020, and CLAIM
 
-**Auditing quantum machine learning in digital health: one deployed system and five published claims under symmetric evaluation** (manuscript v5.1)
+**Manuscript:** *Symmetric evaluation of shallow quantum machine learning in healthcare*  
+**Target Journal:** *npj Digital Medicine* (Article)  
+**Author:** Sivaguru R. M.
 
-This document maps the manuscript against TRIPOD+AI (Collins et al., *BMJ* 2024;385:e078378): 27 items, 52 sub-items. It also maps the imaging components against CLAIM (Mongan et al., *Radiol Artif Intell* 2020;2:e200029).
+This document maps the manuscript and Supplementary Information against three established biomedical reporting guidelines appropriate to its hybrid design (pre-registered confirmatory model comparison + imaging feature pipeline + systematic literature re-implementation audit):
+1. **TRIPOD+AI** — Collins, G. S. et al. *TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods.* *BMJ* **385**, e078378 (2024). (27 main items, 52 sub-items)
+2. **PRISMA 2020** — Page, M. J. et al. *The PRISMA 2020 statement: an updated guideline for reporting systematic reviews.* *BMJ* **372**, n71 (2021). (Applied to the PubMed-scoped clinical QML audit)
+3. **CLAIM** — Mongan, J., Moy, L. & Kahn, C. E. Jr. *Checklist for Artificial Intelligence in Medical Imaging (CLAIM).* *Radiol. Artif. Intell.* **2**, e200029 (2020).
 
-> **Before submission:** the item descriptions below are paraphrases. The numbering and sub-item structure follow the published statement: 27 items and 52 sub-items, with open science at item 18 and patient and public involvement at item 19. That structure is cross-checked against the statement's own text (PMID 38626948). The paraphrases of 12d–12g, however, were reconstructed without the official form. Transfer this mapping onto the official template (the statement's supplementary table 2) and check every item's wording there. **The previous version of this file used TRIPOD 2015 numbering under a TRIPOD+AI heading. It is replaced, not amended.**
+**Design Note:** This study is a methodological evaluation and comparative audit rather than a clinical deployment claim for a diagnostic device. No clinical deployment of any evaluated quantum or classical model is recommended.
 
-**Scope.** This is a methodological comparison study, not a clinical prediction-model report. The models exist so that the comparison can be made. Several items concern claims the manuscript deliberately does not make: it makes no clinical performance claim and recommends no clinical use.
-
-Legend: **✔** reported · **◐** partly reported, with the limit stated · **✘** not reported (a genuine gap) · **n/a** not applicable to this design. Section numbers refer to v5.1. §S refers to the Supplementary.
-
----
-
-## TRIPOD+AI
-
-### Title and abstract
-
-| # | Item (paraphrase) | Status | Location / note |
-|---|---|:--:|---|
-| 1 | Title identifies a study developing or evaluating a prediction model, the population and the outcome | ◐ | Title names the study as an audit of comparisons, not a prediction-model report |
-| 2 | Abstract per TRIPOD+AI for Abstracts | ◐ | Structured abstract. Not separately checked against the 13-item abstract checklist |
-
-### Introduction
-
-| # | Item | Status | Location / note |
-|---|---|:--:|---|
-| 3a | Healthcare context and rationale | ✔ | §1 |
-| 3b | Target population and intended purpose in the care pathway | ◐ | §1 and Disclaimer: no intended clinical use. The system is a test bed |
-| 3c | Known health inequalities between groups | ✘ | Not discussed |
-| 4 | Objectives, including development vs evaluation | ✔ | §1, final paragraphs |
-
-### Methods
-
-| # | Item | Status | Location / note |
-|---|---|:--:|---|
-| 5a | Data sources and their representativeness | ◐ | Methods "Data"; §S1. Representativeness of MIMIC-CXR/CheXpert/BraTS populations not discussed |
-| 5b | Dates of data collection | ◐ | Corpus versions named; date ranges are corpus properties, not restated |
-| 6a | Setting and centres | ✔ | Methods "Data" (two chest centres, BraTS multi-institution) |
-| 6b | Eligibility criteria | ✔ | Methods "Data"; one study per patient (most recent) for fusion; frontal views for CheXpert |
-| 6c | Treatments received | n/a | Imaging interpretation only |
-| 7 | Data preparation and quality checks, incl. across groups | ◐ | §S1 (standardisation); `grade_mapping_check.json` label-integrity check (§3.1). Not by demographic group |
-| 8a | Outcome definition, time horizon, and why | ✔ | Methods "Prediction target"; §S2. **The chest target is rule-derived from reports, not a clinical reference standard** (§2.4, §3.1) |
-| 8b | Qualifications and demographics of outcome assessors, if subjective | ◐ | The rule labeller is automatic. The 66-report reference read was done by the author, a single non-radiologist (§S5.2) |
-| 8c | Blinding of outcome assessment | ✘ | The 66-report reader was not blinded to the labeller's output (§S5.2) |
-| 9a | Choice of initial predictors and pre-selection | ✔ | Methods "System"; §S1. The eight-channel evidence vector has one identically zero channel, which is disclosed (§2.5) |
-| 9b | Predictor definitions and measurement | ✔ | §S1 |
-| 9c | Qualifications and demographics of predictor assessors | n/a | Predictors are model outputs, not human assessments |
-| 10 | Sample size and its justification | ◐ | No prospective calculation. Minimum detectable effects are reported instead (§S7.1). The external cohort size was fixed in its pre-registration. The TOST interval (§2.3) shows that n = 447 cannot resolve differences below about 0.03 nats |
-| 11 | Missing data handling | ✔ | CheXpert uncertainty policy pre-specified (§2.8) |
-| 12a | How data were used (development / tuning / evaluation) | ✔ | Methods; 1,338/446/447 train/calibration/test; per-arm temperature on calibration only (P1) |
-| 12b | Predictor handling in the analysis | ✔ | §S1 |
-| 12c | Model type, building, hyperparameter tuning, internal validation | ✔ | Methods "Matched optimiser protocol" (§2.3); §S4.2 |
-| 12d | Heterogeneity across clusters (e.g. centres) | ◐ | Two chest centres are analysed separately (§2.8). There is no within-corpus cluster analysis |
-| 12e | Performance measures and rationale, incl. in subgroups | ◐ | Methods "Statistics": NLL as the primary proper scoring rule, plus accuracy, ECE and macro AUROC. **No subgroup measures** |
-| 12f | Model updating and recalibration | ✔ | Frozen weights and one temperature refit per arm (§2.8). Boundary pre-registered |
-| 12g | For evaluation, how predictions were computed | ✔ | Methods; all prediction arrays released (`*_predictions.npz`) |
-| 13 | Class imbalance and its handling | ✔ | Per-class capping; majority-class floors reported for every comparison |
-| 14 | Fairness approaches and rationale | ✘ | **Not assessed.** Sex, age and race are available in MIMIC-CXR metadata and were not used (§S8) |
-| 15 | Model output and how it was derived | ✔ | Six-way calibrated posterior |
-| 16 | Differences between development and evaluation data | ✔ | §2.8: prevalence, site, reachable categories. The text warns that internal and external accuracy are not comparable |
-| 17 | Ethical approval | ✔ | Declarations "Ethics" (public de-identified data; PhysioNet credentialed DUA) |
-
-### Open science
-
-| # | Item | Status | Location / note |
-|---|---|:--:|---|
-| 18a | Funding | ✔ | Declarations: none |
-| 18b | Conflicts of interest | ✔ | Declarations: none |
-| 18c | Protocol availability | ✔ | `PREREGISTRATION_CHEXPERT.md`, `FIELD_AUDIT_PROTOCOL.md`, `PREREGISTRATION_ADDENDUM_2026-10.md`, all in the repository |
-| 18d | Study registration | ◐ | Each document is registered by its git commit, not on an external registry (OSF/ClinicalTrials). **Only §2.8 and the §2.5 re-split and re-uploading analyses were blind at registration.** The addendum states that §2.3's TOST and §2.5's bootstrap were not blind |
-| 18e | Data availability | ✔ | Declarations; credentialed corpora are not redistributed |
-| 18f | Code availability | ✔ | Declarations; claim-to-artifact map in §S9.1 |
-| 19 | Patient and public involvement | ✘ | None. State this explicitly in Declarations |
-
-### Results
-
-| # | Item | Status | Location / note |
-|---|---|:--:|---|
-| 20a | Participant flow, with diagram | ◐ | Split sizes at every stage. **No flow diagram.** For the field audit, the screening funnel 231 → 129 → 41 → 8 → 4 studies / 5 claims is in §2.1 |
-| 20b | Participant characteristics, incl. demographics | ◐ | Outcome distribution per split (§S2). **No demographics** |
-| 20c | Comparison of development and evaluation data | ✔ | §2.8 |
-| 21 | Number of participants and outcome events per analysis | ✔ | Per-class support for every split (§S2, §S4.6); 23 LGG in the 111-subject glioma cohort (§2.7) |
-| 22 | Full model specification | ✔ | §S1; all weights released |
-| 23a | Performance with CIs, incl. key subgroups | ◐ | Jeffreys, bootstrap and t intervals; Holm-adjusted *p*. **No subgroups** |
-| 23b | Heterogeneity across clusters | ◐ | Internal vs external only (§2.8) |
-| 24 | Model updating results | ✔ | Refit temperatures per arm (§2.8) |
-
-### Discussion
-
-| # | Item | Status | Location / note |
-|---|---|:--:|---|
-| 25 | Interpretation, incl. fairness | ◐ | §3. Fairness is not discussed (follows from 14) |
-| 26 | Limitations, incl. non-representative data and bias | ✔ | §3; §S7, including the defect register |
-| 27a | Handling of poor-quality or unavailable input data at deployment | ◐ | §S1 (intake QC, modality gate); not discussed in the manuscript body |
-| 27b | Whether users need to interact with or interpret inputs/outputs, and the expertise required | n/a | No clinical use is recommended |
-| 27c | Future research and open questions | ✔ | §S8 |
+Legend: **Reported** = fully addressed · **Partial (limitation stated)** = addressed to the extent supported by de-identified retrospective corpora, with boundary conditions stated in *Discussion — Limitations* · **N/A** = not applicable to secondary methodological evaluation.
 
 ---
 
-## Summary of TRIPOD+AI gaps
+## 1. TRIPOD+AI Checklist Mapping (Collins et al., *BMJ* 2024)
 
-| Gap | Items | Fixable before submission? |
-|---|---|---|
-| No fairness / subgroup analysis | 3c, 12e, 14, 20b, 23a, 25 | **Not with the data on disk.** The MIMIC-CXR derivative used (`mimic_cxr_aug_*.csv`) carries no age, sex or race, and the evidence cache stores no patient IDs, so test studies cannot be linked to demographics. Doing so needs the MIMIC-IV `patients` table. This needs a re-download and a rebuild with IDs retained. Even then, the 447-study test set gives wide subgroup intervals, which should be reported as descriptive |
-| No patient and public involvement | 19 | State "none" explicitly in Declarations |
-| Unblinded single-reader reference read | 8b, 8c | No; disclose (already done) |
-| No flow diagram | 20a | Yes; numbers already exist |
-| Registration is by git commit, not an external registry | 18d | Partly: deposit the three protocol files on OSF with their commit hashes |
+| Item | Guideline Requirement | Status | Manuscript / Supplement Location |
+| :--- | :--- | :---: | :--- |
+| **1** | Title identifies evaluation of prediction models, target domain, and study focus | Reported | Title (*Symmetric evaluation of shallow quantum machine learning in healthcare*) |
+| **2** | Abstract summarizes background, methods, cohorts, results, and interpretation | Reported | Abstract ($\le 150$ words, unstructured per *npj Digital Medicine* format) |
+| **3a** | Healthcare context, rationale for auditing quantum ML claims in digital health | Reported | *Introduction*, paragraphs 1–3 |
+| **3b** | Intended context and role in clinical pathway | Reported | *Introduction*, paragraphs 4–5; *Discussion* (research testbed; not intended or validated for clinical use); *Limitations* #3 |
+| **3c** | Health inequalities and condition-level disparities | Partial (limitation stated) | Condition-stratified disparities across rare/acute vs common diagnoses reported in *Results* (Table 4, Fig. 4); demographic fairness attributes (age/sex/race) not linked in cached feature tensors (*Limitations*) |
+| **4** | Study objectives (internal audit, published-claim re-implementation, confirmatory test) | Reported | *Introduction*, paragraph 4 |
+| **5a** | Sources of data and study design | Reported | *Methods — Cohorts, Deduplication, and Circuit Architecture*; Supplementary Notes 1 & 5 |
+| **5b** | Study dates / dataset release versions | Reported | *Methods* (MIMIC-CXR-JPG v2.0.0, CheXpert-v1.0-Small, BraTS 2020, TCGA, UCI, MSU EEG; PubMed search window 2019-01-01 to 2026-08-31) |
+| **6a** | Clinical setting and originating institutions | Reported | *Results* & *Methods* (Beth Israel Deaconess Medical Center for MIMIC-CXR; Stanford Hospital for CheXpert; multi-center TCIA/BraTS) |
+| **6b** | Eligibility criteria (frontal AP/PA views, one encounter per unique subject) | Reported | *Methods — Cohorts, Deduplication, and Circuit Architecture* (confirmatory cohort properties 1–6) (`study_index = -1`, `test_one_study_per_patient.py`) |
+| **6c** | Treatments received if relevant to outcome | N/A | Retrospective baseline diagnostic imaging and tabular benchmarks |
+| **7** | Data preparation, deduplication, and leak-free in-fold preprocessing | Reported | *Methods* (Algorithm 1, Rules P1–P3); Supplementary Notes 1, 2 & 5 |
+| **8a** | Outcome definition and derivation | Reported | *Methods — Cohorts, Deduplication, and Circuit Architecture*; Supplementary Note 2 (weighted report-NLP triage mapping; unreachable Class 3 COPD in CheXpert explicitly disclosed) |
+| **8b** | Outcome assessor qualifications / automated labeler characteristics | Reported | *Results* & *Limitations* #5 (automated CheXpert NLP report labeler, Irvin et al. 2019; non-adjudicated heuristic target) |
+| **8c** | Blinding of outcome assessment to predictors | Reported | Report NLP labels were derived from radiology text prior to and independently of DenseNet-121 image feature extraction |
+| **9a** | Predictor definitions, channel structure, and dimensionality reduction | Reported | *Results* & *Methods* (7 DenseNet-121 finding probabilities + `prior_risk = 0.0` channel; PCA-8 and PCA-16 of 1,024-d DenseNet embeddings in Supplementary Table 6; Supplementary Note 2) |
+| **9b** | Timing and measurement of predictors | Reported | Single frontal chest radiograph per unique patient encounter; tabular baseline clinical/molecular predictors in Table 1 cohorts |
+| **9c** | Predictor assessor qualifications | N/A | Automated neural network embeddings and public tabular measurements |
+| **10** | Sample size and statistical power / precision rationale | Reported | *Results* ($n = 447$ MIMIC-CXR, $n = 1{,}600$ / $4{,}800$ CheXpert dev/transfer, $N = 56{,}534$ untouched confirmatory CheXpert patients yielding $\text{SE} \approx 0.0005\text{--}0.0010$ nats vs $\pm 0.010$-nat equivalence margin); Supplementary Note 8 |
+| **11** | Handling of missing data and uncertain radiology labels | Reported | *Results* & *Methods* (in-fold median imputation in tabular audits; pre-registered `y_u0` uncertain-as-negative primary and `y_u1` uncertain-as-positive sensitivity analyses in C1 and C2) |
+| **12a** | Partitioning across training, calibration/selection, and untouched test cohorts | Reported | *Methods* (`perm[:6400]` training, `perm[6400:8000]` calibration/selection, $N = 56{,}534$ untouched test patients; $5 \times 5$ nested CV in literature audit) |
+| **12b** | Feature scaling, angle encoding, and basis transformations | Reported | *Methods — Mechanistic Analyses* ($R_Y(\pi s x_i)$, classical trigonometric/polynomial surrogates M2, synthetic scale-drift stress test Fig. 3c–d) |
+| **12c** | Hyperparameter tuning budgets and convergence rules | Reported | *Methods — Fusion Heads, Training and Hyperparameter Search* (matched 36-configuration search in C2; 16-configuration 3-fold inner CV in Table 1; wall-clock compute Pareto analysis in Fig. 2d; Supplementary Note 7) |
+| **12d** | Clustering and institutional heterogeneity | Reported | Single-study-per-patient deduplication; subject-grouped CV (`StratifiedGroupKFold`) for repeated recordings; MIMIC-CXR $\to$ CheXpert cross-institution transfer |
+| **12e** | Performance metrics (proper scoring rules, discrimination, calibration, clinical utility) | Reported | Global & class-conditional NLL, Brier score, ECE, paired $\Delta\text{ECE}$/$\Delta\text{Brier}$, 5-class Macro-AUROC, Decision Curve Analysis (Net Benefit, Fig. 4b–c; paired bootstrap ΔNB CIs, Supplementary Table 7), sensitivity/specificity/PPV/AUPRC (Supplementary Table 5) |
+| **12f** | Post-hoc calibration and recalibration protocols | Reported | Separate per-model scalar temperature scaling on `perm[6400:8000]` (Rule P1); post-hoc 12-parameter vector scaling ablation (*Results*) |
+| **12g** | Computation of test predictions and seed-stability inference | Reported | Frozen checkpoint evaluation + 10-seed initialization variance ($\nu = 9$ Student-$t$ TOST and $t$-calibrated hierarchical variance) |
+| **13** | Class imbalance handling and macro-vs-micro evaluation | Reported | Class-prevalence vs class-balanced macro-NLL TOST (Table 4, Fig. 4a); balanced class weights in imbalanced tabular benchmarks |
+| **14** | Algorithmic fairness across demographic groups | Partial (limitation stated) | Disease-acuity subgroup disparities audited thoroughly (Table 4, Fig. 4, Supplementary Table 5); demographic subgroup attributes unavailable in released feature caches (*Limitations*) |
+| **15** | Output specification and decision thresholds | Reported | Calibrated 6-way posterior probabilities evaluated across continuous Net Benefit threshold probabilities $p_t \in [0.01, 0.50]$ (Fig. 4b–c) and argmax triage (Supplementary Table 5) |
+| **16** | Comparison of development vs external/confirmatory cohorts | Reported | *Results* (MIMIC-CXR vs CheXpert domain shift, prior shift on unreachable COPD Class 3, scale-drift stress test) |
+| **17** | Ethics and data governance | Reported | *Methods — Ethics Statement and Governance* (credentialed de-identified secondary analysis under PhysioNet DUA 1.5.0, Stanford AIMI DUA, TCIA) |
+| **18a–f** | Open science: funding, competing interests, pre-registration, data & code availability | Reported | *Funding*, *Competing Interests*, *Data Availability*, *Code Availability*; `ADDITIONAL_FILE_1_PROTOCOL_REGISTRY.md` (`commit 61e777b`); `reproduce_paper.py` |
+| **19** | Patient and public involvement (PPI) | Reported | *Methods — Patient and Public Involvement* (none; methodological secondary analysis of de-identified public cohorts) |
+| **20–24** | Participant flow, cohort counts, model specs, subgroup & calibration results | Reported | Tables 1–5, Figures 1–4, Supplementary Fig. 1 (PRISMA 2020), Supplementary Notes 1–9, Supplementary Tables 1–5 |
+| **25–27** | Interpretation, governance implications, boundary conditions, future work | Reported | *Discussion* and *Limitations* #1–#12 (#12: confirmatory vs post-hoc analyses, multiplicity) |
 
 ---
 
-## CLAIM — imaging-specific items
+## 2. PRISMA 2020 Key Item Mapping (Literature Audit Component)
 
-Applies to the chest-radiograph model (§S5.1) and the brain-MRI model (§S5.3).
+| Topic | PRISMA 2020 Item | Location |
+| :--- | :---: | :--- |
+| Eligibility criteria (S1 medical, S2 empirical claim, S3a–d data/feature/model/metric) | 5 | *Results*; Supplementary Note 1.1; `docs/FIELD_AUDIT_PROTOCOL.md` |
+| Information sources & exact PubMed search string (`2019-01-01` to `2026-08-31`) | 6–7 | Supplementary Note 1.1; `bench/field_audit/search/pubmed_records.json` |
+| Selection process & single-rater full-text verification disclosure | 8–9 | *Limitations* #10; Supplementary Note 1; `second_rater/` packet |
+| Risk of asymmetric evaluation assessment (17-item checklist) | 11 | Table 1; Supplementary Note 1.2–1.3; Supplementary Table 1 (all 7 text-assessable studies incl. Chen et al.) |
+| Synthesis & dependency-corrected re-implementation statistics (Nadeau–Bengio) | 13–14 | *Results*; Tables 1–2; Figure 1b; Supplementary Table 4 |
+| Study selection flow (`231 -> 129 -> 41 sought -> 4 unretrieved -> 37 assessed -> 8 eligible -> 5 re-run`) | 16a–b | *Results*; Supplementary Note 1.1; Supplementary Figure 1 (`fig_prisma_2020.pdf`); `s3_decisions.csv` |
+
+---
+
+## 3. CLAIM Key Item Mapping (Medical Imaging Component)
 
 | Topic | Status | Location |
-|---|:--:|---|
-| Imaging protocol, acquisition parameters | ◐ | Properties of the public corpora; the standardisation applied (224 × 224, per-finding preprocessing; per-slice z-score for MRI) is stated in §S1 |
-| Data de-identification | ✔ | Declarations — all three corpora are released de-identified |
-| Definition of ground truth and how it was established | ✔ | §S2; §S5.2, including the explicit statement that the category map is **not** validated |
-| Ground-truth rater qualifications and adjudication | ◐ | Stated and stated as a limitation: a single non-radiologist annotator, no second reader, no adjudication (§S5.2) |
-| Train/validation/test partition and independence | ✔ | Methods; patient-, volume- and subject-disjoint at the correct unit (P3) |
-| Model architecture, initialisation, training | ✔ | §S1; Methods |
-| Performance metrics, including at the operating point | ✔ | §S5.1 — AUROC, AUPRC with prevalence baseline, sensitivity, specificity, **PPV**, NPV and F1. Macro PPV 0.264 is reported prominently as the clinically decisive quantity |
-| Calibration | ✔ | Per-finding Platt scaling, ECE 0.181 → 0.026 (§S5.1); presence head 0.095 → 0.018 (§S5.3) |
-| Failure analysis | ✔ | §S5.2 — the nodule failure is disclosed, localised to the image model rather than the labeller, and traced through to the malignancy category |
-| Comparison with other methods | ◐ | §S5.3 states explicitly that the cited nnU-Net/SwinUNETR/MONAI figures are **published literature values, not measurements on these data**, and that pooled-2-D and per-case-3-D Dice are not comparable |
-| External validation | ◐ | Present for the fusion comparison (§2.8). **Absent for both imaging models**; §S8 item 1 |
+| :--- | :---: | :--- |
+| De-identified public imaging sources (MIMIC-CXR-JPG, CheXpert, BraTS 2020) | Reported | *Methods — Cohorts, Deduplication, and Circuit Architecture* & *Ethics Statement and Governance* |
+| Image encoder provenance & strict patient-disjoint holdout | Reported | DenseNet-121 (`best_model.pt`) trained strictly on MIMIC-CXR; zero overlap with 8,000 dev and 56,534 confirmatory CheXpert patients; 111 BraTS subjects held out from MRI encoder |
+| Ground-truth label definition and noise-ceiling disclosure | Reported | *Methods — Cohorts* (confirmatory cohort property 5); *Limitations* #5; Supplementary Note 2 |
+| Calibration, operating-point metrics, and failure-mode analysis | Reported | Tables 3–4, Supplementary Table 6; Figure 3c–d (synthetic scale-drift stress test); Figure 4 (Decision Curve Analysis & per-class reliability); Supplementary Table 5 (sensitivity, specificity, PPV, AUROC, AUPRC, confusion matrices) |

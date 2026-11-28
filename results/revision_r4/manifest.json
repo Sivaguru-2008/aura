@@ -27,19 +27,25 @@
       "script": "bench/revision_r4/run_a1_quantum_seeds.py",
       "description": "10-seed evaluation of C1 default VQC and C2 tuned VQC, paired t-tests, seed-level TOST, and hierarchical bootstrap.",
       "sha256": "07c7778c35d9955a15218e1da7be9a247e0ab31e8fbc63e1a69d630d006b95ca",
-      "bytes": 9395
+      "bytes": 9395,
+      "status": "superseded",
+      "superseded_note": "SUPERSEDED (R6): computed with calibration on perm[:1600] (training rows); retained for audit only; no manuscript number is taken from it."
     },
     "a2_selection_robustness.json": {
       "script": "bench/revision_r4/run_a2_selection_robustness.py",
       "description": "36-config selection stability across 20 resampled dev splits, plus full 60 classical grid sensitivity analysis.",
       "sha256": "301193f7a10a7173163dd395f6e5889dd02b5af9c1dc5e8a3f0c63f4d5357280",
-      "bytes": 48226
+      "bytes": 48226,
+      "status": "superseded",
+      "superseded_note": "SUPERSEDED (R6): computed with calibration on perm[:1600] (training rows); retained for audit only; no manuscript number is taken from it."
     },
     "a3_class_analysis.json": {
       "script": "bench/revision_r4/run_a3_class_analysis.py",
       "description": "Class-conditional DeltaNLL with 95% bootstrap CIs, macro-mean TOST failure, and vector scaling ablation.",
       "sha256": "ee0d9ea07ef0f493e441d7954855eb717db1906681f337b2e5ee5f4eafd8dabd",
-      "bytes": 6331
+      "bytes": 6331,
+      "status": "superseded",
+      "superseded_note": "SUPERSEDED (R6): computed with calibration on perm[:1600] (training rows); retained for audit only; no manuscript number is taken from it."
     },
     "domain_shift_analysis.json": {
       "script": "bench/revision_r4/run_a4_domain_shift.py",
@@ -65,5 +71,6 @@
       "sha256": "57c4f1ea7682e7f4b8f79a1bd1e6fdeee492572c21fae7575359147a7c0c239d",
       "bytes": 48608
     }
-  }
+  },
+  "superseded_by": "results/revision_r6/manifest.json (R5 canonical-split artifacts + R6 re-analyses)"
 }

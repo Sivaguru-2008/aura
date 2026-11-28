@@ -1,6 +1,6 @@
 """One command to reproduce the manuscript's numbers.
 
-    python reproduce_paper.py            # quick: verify inputs, rebuild figures, run the drift tests
+    python reproduce_paper.py            # quick: verify artifacts, rebuild tables + figures, run the drift tests
     python reproduce_paper.py --full     # also re-run every analysis from cached evidence (hours)
     python reproduce_paper.py --list     # print each step and the artifact it writes
 
@@ -8,6 +8,10 @@ Data are not redistributed (MIMIC-CXR and CheXpert require credentialed access).
 mode needs only the released artifacts. The full mode needs the cached evidence tensors,
 which are regenerated from the images by the scripts named in each step and require
 ``AURA_MIMIC_ROOT`` and the CheXpert-v1.0-small path in ``chexpert_external.CHEXPERT_ROOT``.
+
+The manuscript directory is resolved by bench/revision_r6/paths.py ($AURA_MANUSCRIPT_DIR, then
+../manuscript, then the in-repo mirror manuscript/). After a --full run, rebuild the manifest with
+``python bench/revision_r5/verify_r5_manifest.py --write`` before the quick steps.
 
 Every step is a subprocess, so a failure names the step and stops the run; nothing is
 skipped silently.
@@ -28,14 +32,22 @@ M = "aura.ml.evaluation."
 QUICK = [
     ("Input provenance: pinned SHA-256 of the fusion evidence and predictions",
      [PY, "-m", M + "provenance"], "evidence_ledger.json"),
-    ("Figure 1: forest plot (every evaluation choice; published claims re-tested)",
-     [PY, "-m", M + "v6_figures"], "docs/figures/fig_v6_forest.png, v6_forest.json"),
-    ("Figure 2: mechanism (interaction-order spectrum; kernel bandwidth sweep)",
-     [PY, "-m", M + "v6_figures", "mechanism"], "docs/figures/fig_v6_mechanism.png"),
-    ("Drift tests: every manuscript number equals its artifact",
-     [PY, "-m", "pytest", "-q", "aura/tests/test_manuscript_numbers.py",
+    ("Artifact manifest: SHA-256 of every result file the paper cites (R5 + R6)",
+     [PY, "bench/revision_r5/verify_r5_manifest.py"], "results/revision_r6/manifest.json"),
+    ("Table 2 (factorial dissections) from factors_*.json",
+     [PY, "-m", "bench.revision_r6.make_table2"], "<manuscript>/table2_body.tex"),
+    ("Supplementary Table 6 (capacity analysis) from v7_capacity.json",
+     [PY, "-m", "bench.revision_r6.make_table5"], "<manuscript>/table5_body.tex, table5_note.tex"),
+    ("Supplementary Tables 5, 7, 8 and confusion matrices from r6_fixes.json / r5_mechanisms.json",
+     [PY, "-m", "bench.revision_r6.make_r6_tables"], "<manuscript>/si_table*_body.tex, si_confusion.tex"),
+    ("Figures 1-4 and Supplementary Figure 1 from the pinned artifacts",
+     [PY, "-m", "bench.revision_r5.make_r5_figures"], "docs/figures/fig_*.{pdf,png} + <manuscript>/"),
+    ("Mirror the submission sources into the repository",
+     [PY, "-m", "bench.revision_r6.sync_manuscript"], "manuscript/"),
+    ("Drift tests: every registered number in manuscript.tex / SI equals its artifact",
+     [PY, "-m", "pytest", "-q", "-p", "no:cacheprovider", "aura/tests/test_manuscript_tex_numbers.py",
       "aura/tests/test_doc_numbers.py"], "(test report)"),
-    ("Revision R4: Level A integrity verification of all new artifacts in results/revision_r4/manifest.json",
+    ("Revision R4 audit trail: hash check (a1/a2/a3 flagged superseded, not cited)",
      [PY, "bench/revision_r4/verify_manifest.py"], "results/revision_r4/manifest.json"),
 ]
 
@@ -74,8 +86,18 @@ FULL = [
                             "import subprocess,sys;[subprocess.check_call([sys.executable,'-m',"
                             "'aura.ml.evaluation.v6_mechanism',k]) for k in ('m1','m2','m3')]"],
      "v6_mechanism.json"),
+    ("R5 canonical-split re-analysis (Table 4, DCA, y_u1, paired calibration)",
+     [PY, "-m", "bench.revision_r5.run_r5_canonical"], "results/revision_r5/r5_canonical.json"),
+    ("R5 10-seed retraining of the C1/C2 selected configurations (hours)",
+     [PY, "-m", "bench.revision_r5.run_r5_seeds"], "results/revision_r5/r5_seeds.json"),
+    ("R5 mechanisms M1-M3, stress test, Pareto, mean-fold Nadeau-Bengio",
+     [PY, "-m", "bench.revision_r5.run_r5_mechanisms_and_stress"], "results/revision_r5/r5_mechanisms.json"),
+    ("R6 re-analyses requested by the R5 review (no retraining)",
+     [PY, "-m", "bench.revision_r6.run_r6_fixes"], "results/revision_r6/r6_fixes.json"),
     ("Field audit: re-test of published claims",
      [PY, "-m", "bench.field_audit.studies", "all"], "bench/field_audit/results/*.json"),
+    ("Field audit: heart QNN symmetric arm at the 10% training fraction",
+     [PY, "-m", "bench.field_audit.run_heart_10pct"], "bench/field_audit/results/heart_qnn.json"),
     ("Field audit: factor separation F1-F3", [PY, "-c",
      "import subprocess,sys;[subprocess.check_call([sys.executable,'-m',"
      "'bench.field_audit.factors',k]) for k in ('parkinsons','pima','eeg')]"],
