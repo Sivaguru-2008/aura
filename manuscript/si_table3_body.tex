@@ -1,0 +1,23 @@
+\begin{tabular}{p{5.0cm} c c c c}
+\toprule
+\textbf{Comparison / Sensitivity Run} & \textbf{Estimate $\Delta$NLL} & \textbf{95\% CI} & \textbf{$p$ (two-sided)} & \textbf{$p_{\text{TOST}}$ ($\pm 0.010$)} \\
+\midrule
+\multicolumn{5}{l}{\textbf{A. Pre-Registered Confirmatory 6-Class CheXpert (commit \texttt{61e777b}, $N=56{,}534$)}} \\
+C1 (6-class): Default VQC $-$ PoE ($y_{u0}$) & +0.02049 & [+0.01858, +0.02240] & $7.65 \times 10^{-98}$ & $>0.99$ \\
+C1 (6-class): Default VQC $-$ PoE ($y_{u1}$) & +0.00742 & [+0.00593, +0.00892] & $2.56 \times 10^{-22}$ & $0.0004$ \\
+C1b (6-class): Ring CNOT $-$ No-CNOT (10 seeds) & +0.01035 & [+0.00527, +0.01543] & $0.0013$ & --- \\
+C2 (6-class): Tuned VQC $-$ Tuned PoE ($y_{u0}$) & $-$0.00260 & [$-$0.00359, $-$0.00160] & $3.07 \times 10^{-7}$ & $0.00 \times 10^{-300}$ \\
+C2 (6-class): Tuned VQC $-$ Tuned Gated ($y_{u0}$) & $-$0.00116 & [$-$0.00192, $-$0.00041] & $0.0025$ & $0.00 \times 10^{-300}$ \\
+\midrule
+\multicolumn{5}{l}{\textbf{B. Post-Hoc Sensitivity: 5-Class CheXpert (COPD dropped, $N=56{,}534$)}} \\
+C1 (5-class): Default VQC $-$ PoE ($y_{u0}$) & +0.01813 & [+0.01634, +0.01992] & $1.96 \times 10^{-87}$ & $>0.99$ \\
+C1 (5-class): Default VQC $-$ PoE ($y_{u1}$) & +0.00787 & [+0.00640, +0.00935] & $1.78 \times 10^{-25}$ & $0.0024$ \\
+C1b (5-class): Ring CNOT $-$ No-CNOT (10 seeds) & +0.00957 & [+0.00044, +0.01869] & $0.0418$ & --- \\
+C2 (5-class): Tuned VQC $-$ Tuned PoE ($y_{u0}$) & $-$0.00165 & [$-$0.00251, $-$0.00079] & $0.0002$ & $2.29 \times 10^{-80}$ \\
+C2 (5-class): Tuned VQC $-$ Tuned Gated ($y_{u0}$) & +0.00053 & [$-$0.00020, +0.00127] & $0.154$ & $1.29 \times 10^{-140}$ \\
+C2 (5-class): Tuned VQC $-$ Tuned PoE ($y_{u1}$) & $-$0.00355 & [$-$0.00435, $-$0.00276] & $2.74 \times 10^{-18}$ & $1.38 \times 10^{-56}$ \\
+C2 10-Seed (hier. CI): VQC $-$ PoE & $-$0.00180 & [$-$0.00354, $-$0.00005] & $0.0251$ & $1.08 \times 10^{-6}$ \\
+C2 10-Seed (hier. CI): VQC $-$ Gated & +0.00081 & [$-$0.00057, +0.00219] & $0.185$ & $5.35 \times 10^{-8}$ \\
+M2: Tuned VQC $-$ Order-2 Fourier LR & +0.00664 & [+0.00576, +0.00752] & $2.42 \times 10^{-49}$ & --- \\
+\bottomrule
+\end{tabular}

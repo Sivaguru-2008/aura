@@ -1,0 +1,214 @@
+[
+  {
+    "label": "qbiobench2026 [18]",
+    "kind": "doi",
+    "id": "10.1088/2058-9565/aeb71e",
+    "resolved": true,
+    "title": "QBioBench: benchmark of quantum machine learning for peripheral biosignals on real hardware",
+    "authors": [
+      "Sokol, Marek",
+      "Hejda, Jan",
+      "Volf, Petr",
+      "Kut\u00edlek, Patrik"
+    ],
+    "container": "Quantum Science and Technology",
+    "volume": "11",
+    "page_or_article": "0450a6",
+    "year": 2026,
+    "abstract": "Abstract Claims of quantum advantage in machine learning often rest on classical comparators that lack the same features, on simulation alone, and on unreported hardware cost. QBioBench is a benchmark of quantum machine learning on peripheral biosignals that holds quantum and classical models to the same features and reports calibration and hardware cost. It comprises three clinical tasks, 12-lead ECG diagnosis (PTB-XL), single-lead apnea detection (Apnea-ECG), and wearable stress detection, each reduced to six to eight shared dimensions. A factorial grid of projected and fidelity quantum kernels and variational classifiers is screened in noisy simulation, and the promoted configurations are evaluated in an exploratory study on an IBM Nighthawk r2 processor on the full test pools of 510 apnea minutes and 512 PTB-XL records. Every prediction is recovered from the device records, intervals resample recordings or patients, and classical baselines are trained on the same units and tested on the same executed inputs. No quantum model reaches its matched support vector machine in ROC-AUC on either primary task, and none is separably better in balanced accuracy. The angle-encoded fidelity and projected kernels reach ROC-AUC 0.697 and 0.693 on apnea, paired differences of \u2212 0.127 and \u2212 0.119 to the support vector machine, and both are classical by construction, since the entangling layer of the encoding cancels from the fidelity kernel and leaves closed-form local expectations in the projected kernel. A variational classifier comes closest, reaching 0.797 on apnea (difference \u2212 0.012 , 95% interval [ \u2212 0.052 , + 0.027 ] ), and falls to chance without its two-qubit gates. Test sets of the size that circuit budgets favor are unreliable, as random 80-minute subsets of the apnea pool give the fidelity kernel a central 95% range of ROC-AUC from 0.589 to 0.797. Readout mitigation changed ROC-AUC by at most 0.015."
+  },
+  {
+    "label": "hashmi2026 [19]",
+    "kind": "doi",
+    "id": "10.1007/s10278-026-02270-x",
+    "resolved": true,
+    "title": "Do Quantum Kernels Improve Medical Image Classification? A Leakage-Controlled Benchmark Against Classical RBF-SVM",
+    "authors": [
+      "Hashmi, M. Usman",
+      "Hashmi, M. Adnan",
+      "Ali, Muazzam",
+      "Sarwar, Raheem"
+    ],
+    "container": "Journal of Imaging Informatics in Medicine",
+    "volume": null,
+    "page_or_article": null,
+    "year": 2026,
+    "abstract": "Abstract Quantum kernel methods are often proposed as a route to improved medical image classification because quantum feature maps can embed data into high-dimensional Hilbert spaces. However, their practical value remains unclear when compared with strong classical kernels under leakage-controlled conditions. This study benchmarks two simulated quantum kernel support vector machines, QSVM-ZZ and QSVM-Pauli, against logistic regression, linear SVM, fixed-default RBF-SVM, and a compact multi-layer perceptron on BrainTumorMRI and BreastMNIST. All models used identical frozen ResNet18 features, train-only standardisation, PCA compression to four and eight dimensions, three random seeds, and matched classifier-training budgets where applicable. Across 24 seed-level matched comparisons, the best quantum kernel model never outperformed the best classical model. The mean quantum-minus-classical macro-F1 gap was \u2212 0.2230, with all 24 gaps negative. Fixed pairwise comparisons confirmed that RBF-SVM exceeded both quantum kernels individually. QSVMs also required approximately 50 \u00d7 to more than 220 \u00d7 higher runtime. These findings show that, for compressed ResNet18 medical image features under noiseless simulation, the tested QSVM-ZZ and QSVM-Pauli kernels did not provide a practical advantage over fixed-default RBF-SVM."
+  },
+  {
+    "label": "saad2026 [20]",
+    "kind": "arxiv",
+    "id": "2611.32942",
+    "resolved": true,
+    "title": "Quantum kernels on breast data: concentration, surrogates, and two ways an advantage gets manufactured",
+    "authors": [
+      "Rana Saad",
+      "Achraf Toufah",
+      "Moulay Youssef El Hafidi"
+    ],
+    "published": "2026-11-24T16:46:58Z",
+    "abstract": "Quantum-kernel advantage claims on breast data are usually a single number: one quantum arm, one comparator, one test split. We asked what that number measures once the full comparator set and selection history are visible. We report three active benchmarks, all exact classical statevector simulations of 8-qubit fidelity kernels with no quantum component in the inference path: a sample-efficiency sweep on Wisconsin Diagnostic Breast Cancer at ten training-set sizes; raw-versus-processed arms on 1,200 M-SYNTH simulated mammograms with a matched closed-form dequantisation surrogate, five classical methods at the same input and eleven kernel families; and a 30-seed selection-inflation measurement on BreastMNIST. A CMMD D1 clinical arm is withdrawn as a result arm because its frozen splits leak the label through patient serial order, a defect reported in a separate study; it is retained only as a worked example. All three active arms are negative. On M-SYNTH raw an apparent +0.1736 (p = 5.2e-06) against a tuned RBF-SVM falls to +0.0019 (p = 0.937) against a random forest at the same input, and a Laplacian kernel wins on validation. On WDBC, with model selection confined to training data, the quantum kernel is below the selected classical arm at every training-set size, with 2 of 200 paired subsamples ahead. Best-of-30 seed selection adds +0.0210 on BreastMNIST. One result does not fit: at bandwidth 2pi the matched closed-form Gaussian surrogate failed to reproduce the M-SYNTH raw kernel (0.5410 against 0.7045, p = 6.3e-06). Comparator choice and selection each produce effects larger than any quantum-classical difference we measured; we give a reporting standard that removes both."
+  },
+  {
+    "label": "fairness2026 [21]",
+    "kind": "arxiv",
+    "id": "2610.37819",
+    "resolved": true,
+    "title": "Responsible Quantum Machine Learning for Medical Imaging: A Fairness Audit Across Sensitive Subgroups",
+    "authors": [
+      "Giovanni dos Santos Franco",
+      "Felipe Mahlow",
+      "Ellison Fernando Cardoso",
+      "Jos\u00e9 Adenaldo Santos Bittencourt",
+      "Felipe Fanchini"
+    ],
+    "published": "2026-10-27T18:33:17Z",
+    "abstract": "Quantum machine learning (QML) is increasingly explored for medical classification, yet its behaviour under subgroup-aware fairness criteria remains understudied. We present an empirical fairness audit of classical and quantum classifiers for medical imaging, assuming QML is not inherently fair. Two scenarios are evaluated: dermatological lesions on DDI (sensitive attribute: Fitzpatrick skin type) and chest X-rays on CheXpert-derived data (sensitive attribute: age group). Using ResNet-18 embeddings, we train SVM, MLP, QSVM and QCNN under a baseline and three mitigation settings: differentiable Equalized Odds (EO) regularisation, Gradient Reversal Learning (GRL), and both combined. Foundation models (PanDerm, EVA-X) serve as external references. Quantum classifiers may achieve competitive aggregate performance while still exhibiting subgroup disparities. Since a smaller subgroup AUC gap may stem from degrading the best group rather than improving the worst, each mitigation is also tested against a pre-specified non-inferiority margin relative to its baseline. Under this criterion, several configurations with the smallest disparity, notably QCNN with GRL on DDI, are not clinically acceptable due to loss of global discrimination. On DDI, QSVM with GRL+EO performed best and approached PanDerm in the performance/fairness trade-off; on CheXpert, QCNN with GRL achieved the highest aggregate performance but increased disparity, and EVA-X remained stronger. Fairness effects are model- and dataset-dependent, so QML requires empirical subgroup-aware evaluation. All quantum models run in classical simulation; we claim no quantum advantage."
+  },
+  {
+    "label": "daga2026 [23]",
+    "kind": "doi",
+    "id": "10.1038/s41598-026-56928-1",
+    "resolved": true,
+    "title": "Adaptive quantum kernel selection via leakage-free stacking for clinical diagnostics on NISQ hardware",
+    "authors": [
+      "Daga, Miit",
+      "Naole, Saransh",
+      "Parikh, Dhriti",
+      "Bommineni, Kundanika Reddy",
+      "Ramu, Swarna Priya"
+    ],
+    "container": "Scientific Reports",
+    "volume": "16",
+    "page_or_article": "26840",
+    "year": 2026,
+    "abstract": ""
+  },
+  {
+    "label": "ghisoni2026 [26]",
+    "kind": "doi",
+    "id": "10.1038/s41598-025-33825-7",
+    "resolved": true,
+    "title": "A large scale statistical analysis of quantum and classical neural networks in the medical domain",
+    "authors": [
+      "Ghisoni, Francesco",
+      "Borrotti, Matteo",
+      "Mariani, Paolo"
+    ],
+    "container": "Scientific Reports",
+    "volume": "16",
+    "page_or_article": "3719",
+    "year": 2026,
+    "abstract": "Abstract Classical neural networks (NNs) have shown strong performance in medical data analysis. However, they typically require large labeled datasets and may struggle in data-scarce scenarios, common in clinical practice. Quantum Neural Networks (QNNs) have emerged as a promising alternative. This paper presents a comparative study between NNs and QNNs for heart disease prediction, addressing the limitations of current models in low-data regimes. We systematically evaluate 460 QNNs (using 11-13 qubits) and 4,480 NN architectures, analyzing key design parameters: encoding schemes, re-uploading strategies, circuit depth, and dropout (for QNNs), as well as hidden layers, neurons per layer, and dropout (for classical NNs). Top-performing models are selected for a direct comparison in terms of accuracy and sample complexity. Our results show QNNs achieve comparable accuracy and demonstrate potential advantages in data-scarce settings. Our study presents a structured and reproducible methodology for evaluating QNNs in clinical contexts, thereby supporting the broader investigation of quantum machine learning in applied healthcare domains."
+  },
+  {
+    "label": "tudisco2025 [27]",
+    "kind": "arxiv",
+    "id": "2505.20804",
+    "resolved": true,
+    "title": "Quantum Machine Learning in Healthcare: Evaluating QNN and QSVM Models",
+    "authors": [
+      "Antonio Tudisco",
+      "Deborah Volpe",
+      "Giovanna Turvani"
+    ],
+    "published": "2025-05-27T07:09:09Z",
+    "abstract": "Effective and accurate diagnosis of diseases such as cancer, diabetes, and heart failure is crucial for timely medical intervention and improving patient survival rates. Machine learning has revolutionized diagnostic methods in recent years by developing classification models that detect diseases based on selected features. However, these classification tasks are often highly imbalanced, limiting the performance of classical models. Quantum models offer a promising alternative, exploiting their ability to express complex patterns by operating in a higher-dimensional computational space through superposition and entanglement. These unique properties make quantum models potentially more effective in addressing the challenges of imbalanced datasets. This work evaluates the potential of quantum classifiers in healthcare, focusing on Quantum Neural Networks (QNNs) and Quantum Support Vector Machines (QSVMs), comparing them with popular classical models. The study is based on three well-known healthcare datasets -- Prostate Cancer, Heart Failure, and Diabetes. The results indicate that QSVMs outperform QNNs across all datasets due to their susceptibility to overfitting. Furthermore, quantum models prove the ability to overcome classical models in scenarios with high dataset imbalance. Although preliminary, these findings highlight the potential of quantum models in healthcare classification tasks and lead the way for further research in this domain."
+  },
+  {
+    "label": "tudisco2025_doi [27]",
+    "kind": "doi",
+    "id": "10.1109/ijcnn64981.2025.11227750",
+    "resolved": true,
+    "title": "Quantum Machine Learning in Healthcare: Evaluating QNN and QSVM Models",
+    "authors": [
+      "Tudisco, Antonio",
+      "Volpe, Deborah",
+      "Turvani, Giovanna"
+    ],
+    "container": "2025 International Joint Conference on Neural Networks (IJCNN)",
+    "volume": null,
+    "page_or_article": "1-8",
+    "year": 2025,
+    "abstract": ""
+  },
+  {
+    "label": "li2026 [28]",
+    "kind": "doi",
+    "id": "10.1038/s41598-026-62606-z",
+    "resolved": true,
+    "title": "Quantum-classical hybrid learning framework for Parkinson\u2019s disease prediction using acoustic and clinical features",
+    "authors": [
+      "Li, Jiahua",
+      "Rao, N. Rama",
+      "Kumar, C. H. N. Santhosh",
+      "Rao, G. Madhukar",
+      "Halder, Pranto",
+      "Singh, Shakti",
+      "Keskin, Do\u011fan"
+    ],
+    "container": "Scientific Reports",
+    "volume": "16",
+    "page_or_article": "32849",
+    "year": 2026,
+    "abstract": ""
+  },
+  {
+    "label": "abdulsalam2023 [29]",
+    "kind": "doi",
+    "id": "10.32604/iasc.2023.032262",
+    "resolved": true,
+    "title": "Explainable Heart Disease Prediction Using Ensemble-Quantum Machine Learning Approach",
+    "authors": [
+      "Abdulsalam, Ghada",
+      "Meshoul, Souham",
+      "Shaiba, Hadil"
+    ],
+    "container": "Intelligent Automation &amp; Soft Computing",
+    "volume": "36",
+    "page_or_article": "761-779",
+    "year": 2023,
+    "abstract": ""
+  },
+  {
+    "label": "chen2026 [31]",
+    "kind": "doi",
+    "id": "10.1117/12.3085665",
+    "resolved": true,
+    "title": "Prostate cancer classification using quantum machine\u2011learning on multiparametric MRI",
+    "authors": [
+      "Chen, Peng",
+      "Safari, Mojtaba",
+      "Barker-Clarke, Rowan",
+      "Yang, Xiaofeng",
+      "Scott, Jacob G."
+    ],
+    "container": "Medical Imaging 2026: Imaging Informatics",
+    "volume": null,
+    "page_or_article": "40",
+    "year": 2026,
+    "abstract": ""
+  },
+  {
+    "label": "choi2026 [32]",
+    "kind": "doi",
+    "id": "10.1016/j.cmpb.2026.109343",
+    "resolved": true,
+    "title": "Performance evaluation of quantum support vector machine for COVID-19 biomarker analysis",
+    "authors": [
+      "Choi, Junggu",
+      "Yu, Chansu",
+      "Jung, Kyle L.",
+      "Foo, Suan-Sin",
+      "Chen, Weiqiang",
+      "Comhair, Suzy AA",
+      "Jehi, Lara",
+      "Jung, Jae U."
+    ],
+    "container": "Computer Methods and Programs in Biomedicine",
+    "volume": "281",
+    "page_or_article": "109343",
+    "year": 2026,
+    "abstract": ""
+  }
+]

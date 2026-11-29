@@ -1,0 +1,27 @@
+\begin{tabular}{l c c c c c}
+\toprule
+\textbf{Class (Test $n$, Prev.)} & \textbf{Checkpoint (Seed 7)} & \textbf{10-Seed Mean $\Delta$NLL} & \textbf{10-Seed SD} & \textbf{95\% $t_9$ CI} & \textbf{Seed Range [min, max]} \\
+\midrule
+\multicolumn{6}{l}{\textbf{A. Per-Class 10-Seed $\Delta$NLL (VQC $-$ PoE) Breakdown (T7)}} \\
+Normal (17,692, 31.29\%) & +0.0028 & +0.0164 & 0.0261 & [$-$0.0023, +0.0350] & [$-$0.0295, +0.0675] \\
+Pneumonia (17,052, 30.16\%) & $-$0.0194 & $-$0.0467 & 0.0559 & [$-$0.0867, $-$0.0067] & [$-$0.1333, +0.0336] \\
+Heart Failure (16,490, 29.17\%) & +0.0145 & +0.0113 & 0.0757 & [$-$0.0429, +0.0654] & [$-$0.1176, +0.1049] \\
+Lung lesion (2,192, 3.88\%) & +0.1050 & +0.1298 & 0.1672 & [+0.0101, +0.2494] & [$-$0.0969, +0.4574] \\
+Pneumothorax (3,108, 5.50\%) & $-$0.0907 & $-$0.0209 & 0.1362 & [$-$0.1183, +0.0765] & [$-$0.2267, +0.2312] \\
+\textbf{Class-Balanced Macro} & \textbf{+0.0024} & \textbf{+0.0180} & 0.0232 & [+0.0014, +0.0346] & $p_{\text{TOST}}=0.847$ \\
+\midrule
+\multicolumn{6}{l}{\textbf{B. Leave-One-Out Pooling Influence Across 10 Audited Tasks (T5)}} \\
+\textbf{Dropped Task} & \textbf{Metric} & \textbf{Task $\Delta$} & \textbf{Remaining $k=9$ RE Mean} & \textbf{95\% CI} & \textbf{$I^2$ (\%)} \\
+\midrule
+CKD (Parthasarathi et al.) & accuracy & $-$9.65\% & $-$4.45\% & [$-$8.20, $-$0.70] & 66.5\% \\
+Parkinson's Voice (Daga et al.) & specificity & +0.33\% & $-$5.36\% & [$-$9.26, $-$1.46] & 76.8\% \\
+Pima Diabetes (Daga et al.) & sensitivity & $-$5.30\% & $-$5.25\% & [$-$9.54, $-$0.96] & 75.4\% \\
+Schizophrenia EEG (Aksoy & Cattan) & accuracy & $-$7.60\% & $-$5.12\% & [$-$9.06, $-$1.18] & 76.4\% \\
+Glioma Grading (Akpinar & Oduncuoglu) & accuracy & +0.19\% & $-$6.78\% & [$-$9.16, $-$4.40] & 3.0\% \\
+Heart Disease 10% (Ghisoni et al.) & accuracy & $-$2.64\% & $-$5.32\% & [$-$9.24, $-$1.40] & 76.8\% \\
+Heart Failure (Tudisco et al.) & f1 & $-$10.76\% & $-$4.75\% & [$-$8.65, $-$0.85] & 74.4\% \\
+Diabetes QSVM (Tudisco et al.) & f1 & $-$9.16\% & $-$4.55\% & [$-$8.39, $-$0.71] & 67.8\% \\
+Parkinson's Telemonitoring (Li et al.) & accuracy & +0.89\% & $-$6.04\% & [$-$10.26, $-$1.82] & 76.5\% \\
+Cleveland Heart (Abdulsalam et al.) & accuracy & $-$6.14\% & $-$5.12\% & [$-$9.34, $-$0.90] & 74.8\% \\
+\bottomrule
+\end{tabular}

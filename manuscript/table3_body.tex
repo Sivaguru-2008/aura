@@ -1,0 +1,37 @@
+\begin{tabular}{p{4.1cm} c c c c c c c}
+\toprule
+\textbf{Cohort / Evaluation Arm} & \textbf{Active (Total) Params} & \textbf{NLL} & \textbf{ECE} & \textbf{AUROC} & \textbf{$\Delta$NLL vs Ref (95\% CI)} & \textbf{$p_{\text{TOST}}$} & \textbf{Compute} \\
+\midrule
+\multicolumn{8}{l}{\textbf{Panel 0: Pre-Registered Confirmatory Benchmark --- 6-Class CheXpert (commit \texttt{61e777b}, $N = 56{,}534$)}} \\
+C1 (6-class): PoE baseline & 45 (54) & 1.1157 & 0.0131 & 0.7534 & Ref. & --- & $1.0\times$ \\
+C1 (6-class): Gated Head & 117 (126) & 1.1165 & 0.0085 & 0.7553 & --- & --- & $1.0\times$ \\
+C1 (6-class): Multinomial LR & 45 (54) & 1.1152 & 0.0128 & 0.7534 & --- & --- & $1.0\times$ \\
+C1 (6-class): Default VQC (8q, $L=3$) & 85 (102) & 1.1362 & 0.0076 & 0.7436 & --- & --- & $1.0\times$ \\
+\quad \textit{C1 (6-class): VQC $-$ PoE} & --- & --- & --- & --- & \textbf{+0.02049} [+0.01858, +0.02240] & $>0.99$ & --- \\
+C2 (6-class): Tuned PoE (36 configs) & 45 (54) & 1.1170 & 0.0125 & 0.7527 & --- & --- & 1.0$\times$ \\
+C2 (6-class): Tuned Gated (36 configs) & 117 (126) & 1.1155 & 0.0082 & 0.7548 & --- & --- & 1.4$\times$ \\
+C2 (6-class): Tuned VQC ($L=4, s=0.5$) & 101 (118) & 1.1144 & 0.0111 & 0.7550 & --- & --- & 92.7$\times$ \\
+\quad \textit{C2 (6-class): VQC $-$ PoE / Gated} & --- & --- & --- & --- & $-$0.00260 [$-$0.00359, $-$0.00160] / $-$0.00116 & $0.00 \times 10^{-300}$ / $0.00 \times 10^{-300}$ & --- \\
+\midrule
+\multicolumn{8}{l}{\textbf{Panel A: Post-Hoc Sensitivity --- 5-Class CheXpert (COPD dropped, $N = 56{,}534$)}} \\
+C1 (5-class): PoE baseline & 36 (45) & 1.1158 & 0.0106 & 0.7538 & Ref. & --- & 1.0$\times$ \\
+C1 (5-class): Gated Head & 108 (117) & 1.1161 & 0.0111 & 0.7538 & --- & --- & 1.0$\times$ \\
+C1 (5-class): Multinomial LR & 36 (45) & 1.1152 & 0.0129 & 0.7534 & --- & --- & 1.0$\times$ \\
+C1 (5-class): Default VQC (8q, $L=3$) & 76 (93) & 1.1339 & 0.0097 & 0.7456 & --- & --- & 1.0$\times$ \\
+\quad \textit{C1 (5-class): VQC $-$ PoE} & --- & --- & --- & --- & \textbf{+0.01813} [+0.01634, +0.01992] & $>0.99$ & --- \\
+\addlinespace
+C2 (5-class): Tuned PoE (36 configs) & 36 (45) & 1.1166 & 0.0101 & 0.7532 & --- & --- & 1.0$\times$ \\
+C2 (5-class): Tuned Gated (36 configs) & 108 (117) & 1.1144 & 0.0086 & 0.7539 & --- & --- & 1.1$\times$ \\
+C2 (5-class): Tuned VQC ($L=6, s=0.5$) & 124 (141) & 1.1149 & 0.0080 & 0.7533 & --- & --- & 41.6$\times$ \\
+\quad \textit{C2 (5-class): VQC $-$ PoE / Gated} & --- & --- & --- & --- & $-$0.00165 [$-$0.00251, $-$0.00079] / +0.00053 & $2.29 \times 10^{-80}$ / $1.29 \times 10^{-140}$ & --- \\
+\quad \textit{C2 10-Seed (hier. CI): vs PoE / Gated} & --- & --- & --- & --- & $-$0.00180 [$-$0.00354, $-$0.00005] / +0.00081 & $1.08 \times 10^{-6}$ & --- \\
+M2: Order-1 / Order-2 Fourier LR ($s=0.5$) & 60 (75) / 396 (495) & 1.1097 / \textbf{1.1083} & 0.0105 & 0.7591 & VQC worse by +0.0066 & $2.42 \times 10^{-49}$ & $<0.03\times$ \\
+\midrule
+\multicolumn{8}{l}{\textbf{Panel B: Post-Hoc External Cohort --- UCI Diabetes 130-US Hospitals EHR ($N = 63{,}518$ unique patients)}} \\
+B5: Tuned PoE (36 configs) & 9 (18) & 0.29390 & 0.0205 & 0.5849 & --- & --- & 1.0$\times$ \\
+B5: Tuned Gated Head (36 configs) & 81 (90) & 0.29405 & 0.0211 & 0.5853 & --- & --- & 1.0$\times$ \\
+B5: Tuned VQC (8q, 36 configs) & 65 (82) & 0.29468 & 0.0217 & 0.5836 & --- & --- & 35.9$\times$ \\
+B5: Order-1 Fourier LR Surrogate & 17 (34) & \textbf{0.29279} & 0.0193 & \textbf{0.5944} & VQC $-$ Trig1: +0.00189 & $2.73 \times 10^{-13}$ & $0.006\times$ \\
+\quad \textit{B5 Contrasts: VQC $-$ PoE / Gated} & --- & --- & --- & --- & +0.00078 [+0.00013, +0.00143] & $2.00 \times 10^{-169}$ / $1.67 \times 10^{-203}$ & 35.9$\times$ \\
+\bottomrule
+\end{tabular}

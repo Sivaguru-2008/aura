@@ -1,0 +1,13 @@
+{
+  "analysis": "C2 validation-selection audit for independent test-set TOST",
+  "n_configs": 36,
+  "selection_factor": null,
+  "proposed_iid_normal_selection_factor": 2.17,
+  "selection_correction_applied": false,
+  "adjusted_margin_nats": 0.01,
+  "tost_p_adjusted": null,
+  "tost_p_unadjusted": 2.2933356728624597e-80,
+  "test_n": 56534,
+  "conclusion": "No Hobbs-Liechty adjustment is applied to the reported test-set TOST: the 36-config search was ranked on development calibration data and the contrast was evaluated once on the untouched test cohort. The pre-registered \u00b10.010-nat margin is retained; the test-set TOST p-value is unchanged. The 2.17 expected-maximum factor would apply to selected validation estimates, not this independent test estimate.",
+  "source": "results/revision_r7/r7_chexpert_5class.json"
+}

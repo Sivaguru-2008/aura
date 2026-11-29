@@ -1,0 +1,245 @@
+{
+  "why_5class_matches_6class_m2": "sklearn.linear_model.LogisticRegression drops unobserved classes automatically; because COPD (class 3) has zero occurrences in train, calibration, and test splits, both the R5 6-class script and the R7/R8 5-class script fit the identical 5-class weights on identical feature matrices and non-COPD targets (COPD logit receives zero mass).",
+  "m2_fresh": {
+    "trig_order1_s0.5": {
+      "label": "Order-1 Fourier LR (s=0.5)",
+      "selected_C": 100.0,
+      "n_classes_fitted": 5,
+      "n_features": 14,
+      "parameters_total": 75,
+      "parameters_active": 60,
+      "fit_seconds": 2.46,
+      "temperature": 1.1324,
+      "nll": 1.1097062192904934,
+      "accuracy": 0.5404358439169349,
+      "ece": 0.01054849100701326,
+      "macro_auroc": 0.7591471123521388,
+      "delta_vs_poe": {
+        "mean": -0.006884339727730463,
+        "se": 0.0005752163493097646,
+        "ci95": [
+          -0.008011767193773367,
+          -0.00575691226168756
+        ],
+        "t": -11.968261569740465,
+        "p": 5.71213544564101e-33
+      },
+      "vqc_minus_surrogate": {
+        "mean": 0.005234346820187212,
+        "se": 0.0005634772039538192,
+        "ci95": [
+          0.004129928148866581,
+          0.006338765491507844
+        ],
+        "t": 9.289367490749818,
+        "p": 1.6052021977241108e-20
+      }
+    },
+    "trig_order1_s1.0": {
+      "label": "Order-1 Fourier LR (s=1.0)",
+      "selected_C": 1.0,
+      "n_classes_fitted": 5,
+      "n_features": 14,
+      "parameters_total": 75,
+      "parameters_active": 60,
+      "fit_seconds": 2.0,
+      "temperature": 1.1289,
+      "nll": 1.1123280051585658,
+      "accuracy": 0.5402589592103867,
+      "ece": 0.012834708672878945,
+      "macro_auroc": 0.7571652518418994,
+      "delta_vs_poe": {
+        "mean": -0.00426255385965808,
+        "se": 0.0005388326012213307,
+        "ci95": [
+          -0.0053186689630365545,
+          -0.0032064387562796047
+        ],
+        "t": -7.910720045514088,
+        "p": 2.6051453604281205e-15
+      },
+      "vqc_minus_surrogate": {
+        "mean": 0.0026125609521148287,
+        "se": 0.0005260138464285501,
+        "ci95": [
+          0.0015815706843763564,
+          0.003643551219853301
+        ],
+        "t": 4.966715172714945,
+        "p": 6.829459904590197e-07
+      }
+    },
+    "trig_order2_s0.5": {
+      "label": "Order-2 Fourier LR (s=0.5, 98 feat.)",
+      "selected_C": 1.0,
+      "n_classes_fitted": 5,
+      "n_features": 98,
+      "parameters_total": 495,
+      "parameters_active": 396,
+      "fit_seconds": 6.88,
+      "temperature": 1.1248,
+      "nll": 1.1082993093055478,
+      "accuracy": 0.5429476067499204,
+      "ece": 0.011036099306801212,
+      "macro_auroc": 0.758746835896807,
+      "delta_vs_poe": {
+        "mean": -0.00829124971267604,
+        "se": 0.0005646364149390212,
+        "ci95": [
+          -0.009397940444422673,
+          -0.007184558980929408
+        ],
+        "t": -14.684227749589029,
+        "p": 1.0006489846061414e-48
+      },
+      "vqc_minus_surrogate": {
+        "mean": 0.006641256805132789,
+        "se": 0.00044932595285235,
+        "ci95": [
+          0.005760575264944449,
+          0.00752193834532113
+        ],
+        "t": 14.780487890747606,
+        "p": 2.420728927986954e-49
+      }
+    },
+    "poly_deg2": {
+      "label": "Polynomial LR (x, x^2)",
+      "selected_C": 100.0,
+      "n_classes_fitted": 5,
+      "n_features": 14,
+      "parameters_total": 75,
+      "parameters_active": 60,
+      "fit_seconds": 1.53,
+      "temperature": 1.1317,
+      "nll": 1.1092342399345885,
+      "accuracy": 0.5405950401528283,
+      "ece": 0.010114913643027483,
+      "macro_auroc": 0.7594200030040371,
+      "delta_vs_poe": {
+        "mean": -0.007356319083635336,
+        "se": 0.0005633459810272717,
+        "ci95": [
+          -0.008460480557239417,
+          -0.006252157610031253
+        ],
+        "t": -13.058261408417174,
+        "p": 6.49190052606426e-39
+      },
+      "vqc_minus_surrogate": {
+        "mean": 0.005706326176092085,
+        "se": 0.0005538952699748997,
+        "ci95": [
+          0.004620688152363627,
+          0.006791964199820542
+        ],
+        "t": 10.30217531258332,
+        "p": 7.24671895678514e-25
+      }
+    }
+  },
+  "comparison_r5_vs_r7_vs_fresh": {
+    "trig_order1_s0.5": {
+      "fresh_nll": 1.1097062192904934,
+      "r7_nll": 1.1097062192904934,
+      "r5_6class_nll": 1.1097062192657061,
+      "abs_diff_fresh_vs_r5": 2.4787283336991095e-11,
+      "fresh_auroc": 0.7591471123521388,
+      "r5_6class_auroc": 0.7591471123521388,
+      "abs_diff_auroc": 0.0
+    },
+    "trig_order1_s1.0": {
+      "fresh_nll": 1.1123280051585658,
+      "r7_nll": 1.1123280051585658,
+      "r5_6class_nll": 1.112328005340601,
+      "abs_diff_fresh_vs_r5": 1.8203527574200962e-10,
+      "fresh_auroc": 0.7571652518418994,
+      "r5_6class_auroc": 0.7571652518418994,
+      "abs_diff_auroc": 0.0
+    },
+    "trig_order2_s0.5": {
+      "fresh_nll": 1.1082993093055478,
+      "r7_nll": 1.1082993093055478,
+      "r5_6class_nll": 1.1082993093905429,
+      "abs_diff_fresh_vs_r5": 8.499512205162318e-11,
+      "fresh_auroc": 0.758746835896807,
+      "r5_6class_auroc": 0.758746835896807,
+      "abs_diff_auroc": 0.0
+    },
+    "poly_deg2": {
+      "fresh_nll": 1.1092342399345885,
+      "r7_nll": 1.1092342399345885,
+      "r5_6class_nll": 1.109234239897149,
+      "abs_diff_fresh_vs_r5": 3.743938492561938e-11,
+      "fresh_auroc": 0.7594200030040371,
+      "r5_6class_auroc": 0.7594200030040371,
+      "abs_diff_auroc": 0.0
+    }
+  },
+  "parameter_audit": {
+    "chexpert_5class": {
+      "C1_classical": {
+        "total": 45,
+        "active": 36
+      },
+      "C1_learnable": {
+        "total": 117,
+        "active": 108
+      },
+      "C1_quantum": {
+        "total": 93,
+        "active": 76
+      },
+      "C1_logistic": {
+        "total": 45,
+        "active": 36
+      },
+      "C2_classical": {
+        "total": 45,
+        "active": 36
+      },
+      "C2_learnable": {
+        "total": 117,
+        "active": 108
+      },
+      "C2_quantum": {
+        "total": 141,
+        "active": 124
+      },
+      "M2_trig_order1_s0.5": {
+        "total": 75,
+        "active": 60
+      },
+      "M2_trig_order1_s1.0": {
+        "total": 75,
+        "active": 60
+      },
+      "M2_trig_order2_s0.5": {
+        "total": 495,
+        "active": 396
+      },
+      "M2_poly_deg2": {
+        "total": 75,
+        "active": 60
+      }
+    },
+    "diabetes_b5_2class": {
+      "B5_classical": {
+        "total": 18,
+        "active": 9
+      },
+      "B5_learnable": {
+        "total": 90,
+        "active": 81
+      },
+      "B5_quantum": {
+        "total": 82,
+        "active": 65
+      },
+      "B5_trig1_surrogate": {
+        "total": 34,
+        "active": 17
+      }
+    }
+  }
+}

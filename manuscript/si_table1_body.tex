@@ -1,0 +1,26 @@
+\begin{tabular}{c p{6.2cm} c c c}
+\toprule
+\textbf{\#} & \textbf{Checklist Item (Rater Rule)} & \textbf{Classical ($n=20$)} & \textbf{Clinical QML ($n=10$)} & \textbf{Delta} \\
+\midrule
+1 & Independent probability calibration (core) & 12/20 (60.0\%) & 0/10 (0.0\%) & +60.0\% \\
+2 & Validation-only calibration fitting (core) & 8/20 (40.0\%) & 0/10 (0.0\%) & +40.0\% \\
+3 & Calibration / clinical utility metrics (core) & 13/20 (65.0\%) & 0/10 (0.0\%) & +65.0\% \\
+4 & Matched tuning budget across comparators (core) & 9/20 (45.0\%) & 4/10 (40.0\%) & +5.0\% \\
+5 & Nested CV / isolated validation selection (core) & 8/20 (40.0\%) & 3/10 (30.0\%) & +10.0\% \\
+6 & Competitive nonlinear classical baselines & 19/20 (95.0\%) & 10/10 (100.0\%) & -5.0\% \\
+7 & Architecture \& hyperparameter disclosure & 20/20 (100.0\%) & 10/10 (100.0\%) & +0.0\% \\
+8 & Patient-disjoint split / external cohort (core) & 18/20 (90.0\%) & 7/10 (70.0\%) & +20.0\% \\
+9 & Grouped repeated measures when present (core) & 8/9 (88.9\%) & 0/3 (0.0\%) & +88.9\% \\
+10 & In-fold preprocessing only (core) & 2/20 (10.0\%) & 3/10 (30.0\%) & -20.0\% \\
+11 & Paired inferential test / uncertainty CI (core) & 16/20 (80.0\%) & 2/10 (20.0\%) & +60.0\% \\
+12 & CV overlap dependency correction & 2/20 (10.0\%) & 0/10 (0.0\%) & +10.0\% \\
+13 & Multiplicity adjustment & 2/20 (10.0\%) & 0/10 (0.0\%) & +10.0\% \\
+14 & Formal equivalence / non-inferiority test (TOST) & 0/20 (0.0\%) & 0/10 (0.0\%) & +0.0\% \\
+15 & Complete comparator \& negative disclosure & 15/20 (75.0\%) & 10/10 (100.0\%) & -25.0\% \\
+16 & Public code + cryptographic hashes & 0/20 (0.0\%) & 0/10 (0.0\%) & +0.0\% \\
+17 & Mechanistic architectural ablation & 14/20 (70.0\%) & 1/9 (11.1\%) & +58.9\% \\
+\midrule
+\multicolumn{5}{l}{\textbf{Overall mean:} Classical 50.3\% vs QML 30.9\% (Mann--Whitney $U=179.0$, $p=0.0003$);} \\
+\multicolumn{5}{l}{\textbf{Core 9 asymmetry items:} Classical 58.8\% vs QML 35.0\% ($U=163.5$, $p=0.0026$); public code repos: 13/20 vs 7/10.} \\
+\bottomrule
+\end{tabular}

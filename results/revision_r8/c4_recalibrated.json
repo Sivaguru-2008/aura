@@ -1,0 +1,88 @@
+{
+  "n_cal": 1600,
+  "n_subsample": 5000,
+  "shots": 1024,
+  "backend_model": "FakeMarrakesh (physical chain q0..q7)",
+  "transpiled_depth": 391,
+  "transpiled_two_qubit_gates": 153,
+  "poe": {
+    "regime": "classical_poe",
+    "n": 5000,
+    "nll": 1.1256075880318888,
+    "accuracy": 0.5346,
+    "ece": 0.017164216633366616
+  },
+  "analytic": {
+    "regime": "analytic",
+    "shots": null,
+    "n": 5000,
+    "nll": 1.1230496635991916,
+    "accuracy": 0.54,
+    "ece": 0.009856151900629238,
+    "delta_nll_vs_poe": -0.0025579244326972023,
+    "ci95_vs_poe": [
+      -0.005501772226440056,
+      0.00038592336104565153
+    ],
+    "temperature": 1.0361
+  },
+  "shot_noise_only": {
+    "no_recalibration": {
+      "temperature": 1.0361,
+      "nll": 1.1521454822091228,
+      "accuracy": 0.5244,
+      "ece": 0.021363789378781493,
+      "delta_nll_vs_poe": 0.02653789417723417,
+      "ci95_vs_poe": [
+        0.019753388327082344,
+        0.033322400027386
+      ],
+      "p_vs_poe": 1.765789568332132e-14
+    },
+    "recalibrated": {
+      "temperature": 1.0747316638196318,
+      "nll": 1.1524733138184495,
+      "accuracy": 0.5244,
+      "ece": 0.011895332532264607,
+      "delta_nll_vs_poe": 0.0268657257865609,
+      "ci95_vs_poe": [
+        0.020264014343649602,
+        0.033467437229472194
+      ],
+      "p_vs_poe": 1.5086074970493641e-15
+    }
+  },
+  "noise_model": {
+    "no_recalibration": {
+      "temperature": 1.0361,
+      "nll": 1.2197597540414924,
+      "accuracy": 0.5086,
+      "ece": 0.06556887478124701,
+      "delta_nll_vs_poe": 0.0941521660096039,
+      "ci95_vs_poe": [
+        0.08350829881053012,
+        0.10479603320867767
+      ],
+      "p_vs_poe": 2.4509166800718842e-67
+    },
+    "recalibrated": {
+      "temperature": 0.8355386817629115,
+      "nll": 1.202217582272054,
+      "accuracy": 0.5086,
+      "ece": 0.020217736773105937,
+      "delta_nll_vs_poe": 0.07660999424016532,
+      "ci95_vs_poe": [
+        0.06624086338112753,
+        0.08697912509920311
+      ],
+      "p_vs_poe": 1.597100211910092e-47
+    }
+  },
+  "ece_ratios": {
+    "fake_norecal_over_poe": 3.82,
+    "fake_norecal_over_analytic": 6.65,
+    "fake_recal_over_poe": 1.18,
+    "fake_recal_over_analytic": 2.05
+  },
+  "total_runtime_seconds": 605.6
+}

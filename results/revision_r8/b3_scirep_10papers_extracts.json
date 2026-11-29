@@ -1,0 +1,625 @@
+[
+  {
+    "pmcid": "PMC13324143",
+    "pmid": "42062420",
+    "doi": "10.1038/s41598-026-50991-4",
+    "journal": "Scientific Reports",
+    "year": "2026",
+    "title": "Machine learning outperforms large language models for survival prediction in advanced hepatocellular carcinoma: a multicenter study.",
+    "abstract": "Accurate prognostic prediction remains a critical unmet need in advanced hepatocellular carcinoma (HCC). While machine learning (ML) models have demonstrated value in outcome prediction, the ability of large language models (LLMs) to perform structured clinical prognostic tasks remains unclear. In this multicenter retrospective study, 1031 patients with HCC receiving interventional therapy combined with targeted treatment were analyzed and randomly divided into training (n = 717) and test (n = 314) cohorts. Six ML algorithms were developed and compared with two LLMs (ChatGPT-4o and DeepSeek-v3). Seven variables, including age, comorbidities, albumin-bilirubin grade, tumor burden, portal vein tumor thrombus, and alpha-fetoprotein level, were identified as key predictors. In the test cohort, SVM achieved the highest performance (AUC = 0.658), followed by XGBoost (AUC = 0.654), whereas LLMs showed limited discriminative ability (AUC = 0.590-0.591; P < 0.05 vs ML). ML models effectively stratified patients into risk groups with significantly different 1-year survival, while LLM-based predictions failed to distinguish outcomes. These findings indicate that ML models outperform current LLMs in structured prognostic prediction and provide more reliable support for risk stratification and clinical decision-making in advanced HCC.",
+    "extract": {
+      "n_chars": 39054,
+      "journal_xml": "Scientific Reports",
+      "flags": {
+        "mentions_calibration": true,
+        "mentions_temp_or_platt": false,
+        "mentions_tuning": true,
+        "mentions_baseline_tuning": true,
+        "mentions_patient_split": false,
+        "mentions_smote_or_pre": true,
+        "mentions_paired_test": true,
+        "mentions_multiplicity": false,
+        "mentions_tost": false,
+        "mentions_code_repo": false,
+        "mentions_ablation": false
+      },
+      "passages": {
+        "calibration": [
+          " large language models (LLMs) to perform structured clinical prognostic tasks remains unclear. In this multicenter retrospective study, 1031 patients with HCC receiving interventional therapy combined with targeted treatment were analyzed and randomly divided into training (n = 717) and test (n = 314) cohorts. Six ML algorithms were developed and compared with two LLMs (ChatGPT-4o",
+          "formatics, Oncology, Risk factors status released display-pdf yes is-olf no is-manuscript no is-preprint no is-journal-matter no is-scanned no is-retracted no Received 2026 Mar 24; Accepted 2026 Apr 24; Collection date 2026. Introduction Hepatocellular carcinoma (HCC) is one of the most prevalent malignancies worldwide and remains a major cause of cancer-related mortality. Over th",
+          "ents who are most likely to benefit from specific therapeutic strategies is essential for optimizing individualized treatment and improving clinical outcomes. Recent advances in artificial intelligence (AI) have created new opportunities for improving clinical decision-making. By integrating and analyzing multidimensional medical data, AI systems can identify complex patterns acro",
+          "advanced HCC. Materials and methods Patients selection This multicenter retrospective study included patients with advanced hepatocellular carcinoma (HCC) who received interventional therapy combined with targeted treatment at two tertiary hospitals in China between January 2019 and June 2022. A total of 1,168 eligible patients were enrolled. All patients underwent either transart"
+        ],
+        "tuning": [
+          "ndom Forest, K-Nearest Neighbors (KNN), eXtreme Gradient Boosting (XGBoost), Gradient Boosting Machine (GBM), Support Vector Machine (SVM), and Neural Network. Hyperparameter tuning was performed using grid search combined with 10-fold cross-validation within the training set. Model performance was evaluated based on the area under the receiver operating characteristic curve (AUC). To addres",
+          "treme Gradient Boosting (XGBoost), Gradient Boosting Machine (GBM), Support Vector Machine (SVM), and Neural Network. Hyperparameter tuning was performed using grid search combined with 10-fold cross-validation within the training set. Model performance was evaluated based on the area under the receiver operating characteristic curve (AUC). To address potential class imbalance, the Synthe"
+        ],
+        "baselines": [
+          "idities, albumin\u2013bilirubin grade, tumor burden, portal vein tumor thrombus, and alpha-fetoprotein level, were identified as key predictors. In the test cohort, SVM achieved the highest performance (AUC = 0.658), followed by XGBoost (AUC = 0.654), whereas LLMs showed limited discriminative ability (AUC = 0.590\u20130.591; P < 0.05 vs ML). ML models effectively stratified patients into r",
+          "r thrombus, and alpha-fetoprotein level, were identified as key predictors. In the test cohort, SVM achieved the highest performance (AUC = 0.658), followed by XGBoost (AUC = 0.654), whereas LLMs showed limited discriminative ability (AUC = 0.590\u20130.591; P < 0.05 vs ML). ML models effectively stratified patients into risk groups with significantly different 1-year survival, while LLM-b",
+          "earning methods to predict disease progression in patients with intermediate-stage HCC following transarterial chemoembolization (TACE), demonstrating that the CatBoost model outperformed conventional staging systems in predicting treatment outcomes. Similarly, a systematic review by Feng et al. 9 highlighted the growing value of machine learning in improving diagnostic accuracy and pr",
+          "reatment; and (4) concomitant malignancies other than HCC. All patients underwent contrast-enhanced CT or MRI within one week prior to treatment initiation for baseline imaging assessment. Patients with incomplete key clinical variables were excluded prior to model development. The study was designed based on the Helsinki Declaration and authorized by the Ethics Committee of the First "
+        ],
+        "splitting": [
+          "t at a ratio of 7:3. The training set was used for model development, while the test set served as an internal validation cohort to evaluate model performance. Feature selection was performed using the Least Absolute Shrinkage and Selection Operator (LASSO) regression method. Variables with non-zero coefficients were retained for model construction. Based on the selected features, multiple mach",
+          " Gradient Boosting Machine (GBM), Support Vector Machine (SVM), and Neural Network. Hyperparameter tuning was performed using grid search combined with 10-fold cross-validation within the training set. Model performance was evaluated based on the area under the receiver operating characteristic curve (AUC). To address potential class imbalance, the Synthetic Minority Oversampling Technique (SM",
+          "rformance was evaluated based on the area under the receiver operating characteristic curve (AUC). To address potential class imbalance, the Synthetic Minority Oversampling Technique (SMOTE) was applied to the training data during cross-validation. Large language model-based prediction Two large language models (LLMs), ChatGPT-4o and DeepSeek-v3, were evaluated for survival prediction. ",
+          "based on the area under the receiver operating characteristic curve (AUC). To address potential class imbalance, the Synthetic Minority Oversampling Technique (SMOTE) was applied to the training data during cross-validation. Large language model-based prediction Two large language models (LLMs), ChatGPT-4o and DeepSeek-v3, were evaluated for survival prediction. For each patient, st"
+        ],
+        "inference": [
+          "nalysis Continuous variables were expressed as mean \u00b1 standard deviation or median with interquartile range, depending on data distribution, and compared using t-tests or Wilcoxon rank-sum tests. Categorical variables were expressed as counts and percentages and compared using chi-square or Fisher\u2019s exact tests. Differences in AUC values were compared using the DeLong test. Optimal c",
+          "tinuous variables were expressed as mean \u00b1 standard deviation or median with interquartile range, depending on data distribution, and compared using t-tests or Wilcoxon rank-sum tests. Categorical variables were expressed as counts and percentages and compared using chi-square or Fisher\u2019s exact tests. Differences in AUC values were compared using the DeLong test. Optimal cutoff values ",
+          "cal variables were expressed as counts and percentages and compared using chi-square or Fisher\u2019s exact tests. Differences in AUC values were compared using the DeLong test. Optimal cutoff values were determined using the maximum Youden index. Survival curves were estimated using the Kaplan\u2013Meier method and compared using the log-rank test. All analyses were performed using R software",
+          "he curve, KNN K-nearest neighbors, XGBoost eXtreme gradient boosting, GBM gradient boosting machine, SVM support vector machine. Pairwise comparisons using the DeLong test showed that only the difference between XGBoost and GBM among machine learning models was statistically significant ( P = 0.023), whereas no significant differences were observed among the remaining models. In cont"
+        ],
+        "artifacts": [
+          "K.S. and Q.Z. provided the clinical data of the patients. H.N reviewed the manuscript and gave it final approval. All authors read and approved the manuscript. Data availability All data in this study are available through contacting the corresponding author on reasonable request. Declarations Competing interests The authors declare no competing interests. Footnotes Publisher\u2019s note Springer Na",
+          "boli, A. et al. Chat-GPT in triage: Still far from surpassing human expertise - An observational study. Am. J. Emerg. Med. 92 , 165\u2013171 (2025). Associated Data Data Availability Statement All data in this study are available through contacting the corresponding author on reasonable request."
+        ],
+        "ablation": []
+      }
+    }
+  },
+  {
+    "pmcid": "PMC13530164",
+    "pmid": "42297925",
+    "doi": "10.1038/s41598-026-57045-9",
+    "journal": "Scientific Reports",
+    "year": "2026",
+    "title": "Machine learning versus deep learning for screening ischemic stroke among asymptomatic population.",
+    "abstract": "Ischemic stroke puts great health burden in public. However, the diagnosis is based on head CT or MRI scanning. We aim to develop classifier models to screen asymptomatic ischemic stroke based on clinical data without imaging. The subjects (age\u2009\u2265\u200920 years) were recruited into our study who attended health examination. We developed models to classify subjects with or without ischemic stroke using support vector machine (SVM), random forest (RF), extreme gradient boosting (XGBoost), and convolutional neural network (CNN). The candidate variables included sex, age, height, weight, blood pressure, blood lipid levels, fasting plasma glucose, hyperlipidemia, smoke history, alcohol drinking, diabetes, hypertension and coronary heart disease. Models included 141 subjects with small artery occlusion (SAO), 70 with large-artery atherosclerosis (LAA) and 211 controls. Classifier models to diagnose ischemic stroke, and further SAO and LAA, were developed with machine learning and deep learning algorithms. The best performance of model was based on RF, followed by CNN. The blood pressure, blood lipid and fasting plasma glucose were important factors and contributed to classifier models with machine learning algorithms. In conclusion, classifier models for ischemic stroke could be developed with machine learning and deep learning algorithms based on laboratory testing data without imaging. The models with RF showed best performance, followed by CNN. Those models may provide a tool for primary care doctors to screen asymptomatic stroke in general population, which could benefit to stroke patients from early diagnosis.",
+    "extract": {
+      "n_chars": 39724,
+      "journal_xml": "Scientific Reports",
+      "flags": {
+        "mentions_calibration": true,
+        "mentions_temp_or_platt": false,
+        "mentions_tuning": false,
+        "mentions_baseline_tuning": false,
+        "mentions_patient_split": true,
+        "mentions_smote_or_pre": false,
+        "mentions_paired_test": false,
+        "mentions_multiplicity": false,
+        "mentions_tost": false,
+        "mentions_code_repo": false,
+        "mentions_ablation": false
+      },
+      "passages": {
+        "calibration": [
+          "earning algorithm and deep learning algorithm. The sample size of training data was 337. The performance of machine learning models showed that the area under receiver operating characteristic curve (AUC) of SVM, RF and XGBoost models was 0.873, 0.906 and 0.903, respectively. The accuracy of SVM, RF and XGBoost models was 0.812, 0.859 and 0.788, respectively. The positive predicti",
+          "91. The negative predictive value (NPV) was 0.667, 0.829 and 0.730. The sensitivity was 0.680, 0.880 and 0.800. The specificity was 0.914, 0.829 and 0.771. The Brier score was 0.151, 0.113 and 0.132. The F1 score was 0.813, 0.859 and 0.789. (Fig. 1 ; Table 2 , Supplement file 1) Fig. 1 AUC of models for classifying stroke patients from controls. SVM: support vector machine. XGBoost:",
+          "atients from controls. SVM: support vector machine. XGBoost: extreme gradient boosting. CNN: convolutional neural network. ROC AUC: area under curve under the receiver operating characteristic curve. Table 2 Model performance in testing dataset. Model SVM Random forest XGBoost CNN Stroke Accuracy 0.812 (0.747\u20130.847) 0.859 (0.776\u20130.871) 0.788 (0.765\u20130.865) 0.800 (0.770\u20130.859) PPV 0",
+          "4 (0.843\u20130.986) 0.829 (0.743\u20130.886) 0.771 (0.743\u20130.886) 0.829 (0.828\u20130.994) AUC 0.873 (0.771\u20130.880) 0.906 (0.886\u20130.925) 0.903 (0.867\u20130.932) 0.900 (0.885\u20130.933) Brier score 0.151 (0.147\u20130.241) 0.113 (0.101\u20130.212) 0.132 (0.129\u20130.235) 0.124 (0.118\u20130.188) F1 score 0.813 (0.755\u20130.848) 0.859 (0.789\u20130.860) 0.789 (0.766\u20130.860) 0.825 (0.824\u20130.865) SAO Accuracy 0.831(0.821\u20130.844) 0.915 (0.873"
+        ],
+        "tuning": [],
+        "baselines": [
+          "ecruited into our study who attended health examination. We developed models to classify subjects with or without ischemic stroke using support vector machine (SVM), random forest (RF), extreme gradient boosting (XGBoost), and convolutional neural network (CNN). The candidate variables included sex, age, height, weight, blood pressure, blood lipid levels, fasting plasma glucose, h",
+          "ed into our study who attended health examination. We developed models to classify subjects with or without ischemic stroke using support vector machine (SVM), random forest (RF), extreme gradient boosting (XGBoost), and convolutional neural network (CNN). The candidate variables included sex, age, height, weight, blood pressure, blood lipid levels, fasting plasma glucose, hyperlipidemia, s",
+          "ed health examination. We developed models to classify subjects with or without ischemic stroke using support vector machine (SVM), random forest (RF), extreme gradient boosting (XGBoost), and convolutional neural network (CNN). The candidate variables included sex, age, height, weight, blood pressure, blood lipid levels, fasting plasma glucose, hyperlipidemia, smoke history, alcohol drinking, ",
+          "on. We developed models to classify subjects with or without ischemic stroke using support vector machine (SVM), random forest (RF), extreme gradient boosting (XGBoost), and convolutional neural network (CNN). The candidate variables included sex, age, height, weight, blood pressure, blood lipid levels, fasting plasma glucose, hyperlipidemia, smoke history, alcohol drinking, diabetes,"
+        ],
+        "splitting": [
+          "hon.org ), scikit-learn 22.2 library ( https://scikit-learn.org/stable/ ). With training dataset, hyper parameters were estimated using grid-search and 10-fold cross-validation. The kernel of SVM was linear. The SVM feature importance was selected by recursive feature elimination (RFE) from feature_selection.RFE in training dataset across 10-fold cross-validation . The feature importance score",
+          "of SVM was linear. The SVM feature importance was selected by recursive feature elimination (RFE) from feature_selection.RFE in training dataset across 10-fold cross-validation . The feature importance scores of ranking were computed on the training set. Deep learning model was developed with CNN algorithm under Keras 2.3.1 environment using Tensor Flow 2.0.1 as backend and Python 3.7.6 ( http",
+          "s00484-024-02818-y 12. Gete KY Ayele AA Deep-learning-based non-contrast CT for detecting acute ischemic stroke: a systematic review and HSROC meta-analysis of patient-level diagnostic accuracy BMC Neurol. 2025 25 1 507 10.1186/s12883-025-04528-3 41398240 PMC12706894 Gete, K. Y. & Ayele, A. A. Deep-learning-based non-contrast CT for detecting acute ischemic stroke: a systematic review and H",
+          " PMC12706894 Gete, K. Y. & Ayele, A. A. Deep-learning-based non-contrast CT for detecting acute ischemic stroke: a systematic review and HSROC meta-analysis of patient-level diagnostic accuracy. BMC Neurol. 25 (1), 507 (2025). 41398240 10.1186/s12883-025-04528-3 PMC12706894 13. Shen W Peng J Lu J Artificial Intelligence for Ischemic Stroke Detection in Non-contrast CT: A Systematic Review a"
+        ],
+        "inference": [
+          "\u20130.246) 0.094 (0.088\u20130.210) 0.108 (0.105\u20130.246) 0.112 (0.107\u20130.125) F1 score 0.819 (0.739\u20130.893) 0.840 (0.777\u20130.895) 0.881 (0.752\u20130.896) 0.640 (0.625\u20130.642) CI confidence interval, PPV positive predictive value, NPV negative predictive value, AUC area under curve under the receiver operating characteristic curve, SVM support vector machine, XGBoost extreme gradient boosting, CNN convolutional neu",
+          "ronary Disease 27 , or he had medical history of CHD and were taking medicine for treatment. Statistical analysis Difference between groups were analyzed using t-test or chi-square test. P values < 0.05 were considered to be statistically significant. Statistical analyses were performed using R 4.4.3. Group data are expressed as the mean\u00b1standard deviation (SD). Machine learning mode"
+        ],
+        "artifacts": [
+          "nding This work was supported by the Guilin scientific and technology project (20222E394473), and Guangxi Key Research and Development Plan (Guike AB24010096). Data availability The dataset generated and/or analyzed during the current study are not publicly available but are available from the corresponding author and the first author on reasonable request. Declarations Competing interests The ",
+          "73), and Guangxi Key Research and Development Plan (Guike AB24010096). Data availability The dataset generated and/or analyzed during the current study are not publicly available but are available from the corresponding author and the first author on reasonable request. Declarations Competing interests The authors declare no competing interests. References 1. Liu J Epidemiology and future trend "
+        ],
+        "ablation": []
+      }
+    }
+  },
+  {
+    "pmcid": "PMC13233955",
+    "pmid": "41957161",
+    "doi": "10.1038/s41598-026-45770-0",
+    "journal": "Scientific Reports",
+    "year": "2026",
+    "title": "AI-driven integration of Framingham Heart Study data with machine learning, deep learning, and explainable AI for enhanced pharmaceutical marketing.",
+    "abstract": "AI algorithms, in drug discovery, support target identification by recognizing biological patterns and molecular interactions linked to disease mechanisms. They further aid in lead compound optimization, virtual screening of large chemical libraries, and do drug design, thereby reducing time and cost constraints traditionally associated with laboratory-based approaches. This research proposes a novel framework that integrates the Framingham Heart Study (FHS)\u2014a gold standard longitudinal dataset in cardiovascular research\u2014with advanced machine learning (ML), deep learning (DL), and explainable artificial intelligence (XAI) techniques to predict the risk of death or survival probability based on cardiovascular risk factors and to enhance pharmaceutical marketing precision. The study leverages structured data from FHS, encompassing risk factors such as age, cholesterol levels, blood pressure, smoking status, and diabetes incidence, to model predictive relationships that inform patient-specific therapeutic interventions. Using reliability-centric ensemble ML approaches like random forest and XG Boost, alongside DL architectures including feedforward neural networks, the approach uncovers non-linear patterns and latent associations in patient behavior and treatment outcomes. To address the opacity often associated with complex models, XAI methods such as SHAP values and LIME are deployed to render outputs interpretable, thus aligning with medical ethics and regulatory standards. The results and Explainable AI methods, such as SHAP and LIME that are employed to interpret complex model predictions and ensure transparency for stakeholders, demonstrate how the insights can be translated into evidence-based pharmaceutical marketing mix modeling, supporting targeted interventions, efficient market segmentation, and personalized patient engagement strategies. The proposed approach bridges the gap between clinical research and marketing strategy, offering a data-driven pathway to enhance decision-making in the pharmaceutical sector while maintaining patient-centered practices. In this study, multiple machine learning and deep learning models, including support vector machine (SVM), random forest, XGBoost, logistic regression, feed forward neural network (FFNN), and multi-layer perceptron (MLP), were systematically evaluated for predicting cardiovascular disease outcomes using the Framingham Heart Study dataset. The SVM model demonstrated superior performance, achieving the highest test accuracy (96.65%), precision (96.55%), recall (87.50%), F1 score (91.80%), and ROC AUC (99.00%), outperforming all other baseline and deep learning models. In contrast, the FFNN and MLP models exhibited moderate performance, with final test accuracies of approximately 79.88% and 95.98%, respectively. The ensemble base learners, including XGBoost, random forest, and logistic regression, achieved lower accuracies (ranging from 71% to 79%) and reduced recall rates, indicating limitations in correctly identifying high-risk cases. Interpretability through LIME further validated the SVM\u2019s robust decision boundaries and its alignment with clinically significant risk factors. Overall, the comparative results establish the SVM as the most reliable and generalizable predictive model for early cardiovascular risk stratification in the Framingham cohort.",
+    "extract": {
+      "n_chars": 210596,
+      "journal_xml": "Scientific Reports",
+      "flags": {
+        "mentions_calibration": true,
+        "mentions_temp_or_platt": false,
+        "mentions_tuning": true,
+        "mentions_baseline_tuning": true,
+        "mentions_patient_split": true,
+        "mentions_smote_or_pre": true,
+        "mentions_paired_test": false,
+        "mentions_multiplicity": false,
+        "mentions_tost": false,
+        "mentions_code_repo": false,
+        "mentions_ablation": false
+      },
+      "passages": {
+        "calibration": [
+          "-level disease trends, predicted patient behaviors, and treatment efficacy clusters 4 . By adopting reliability-centric evaluation metrics\u2014including precision, calibration, and robustness assessments\u2014this integrative approach ensures that the models not only perform well statistically but also retain clinical and ethical fidelity 5 . The research presented herein underscores the potential",
+          "oundwork for understanding cardiovascular risk factors across generations 12 . While the original Framingham Risk Score continues to guide clinical decisions, recent advances in machine learning (ML) and deep learning (DL) have renewed interest in using the FHS dataset to build more accurate and individualized prediction models 13 . Recent studies show that traditional regression ",
+          "n machine learning (ML) and deep learning (DL) have renewed interest in using the FHS dataset to build more accurate and individualized prediction models 13 . Recent studies show that traditional regression models, although robust, may not fully capture the non-linear and high-dimensional interactions among risk factors in CVD 14 . Researchers like Alaa and Schaar 15 and Alkhanbou",
+          "have become widely adopted for interpreting complex model predictions 21 , 22 . Caruana et al. 23 and Samek et al. 24 argue that XAI is no longer optional but necessary for responsible AI deployment in high-stakes areas like cardiovascular risk prediction. In practical terms, combining ML, DL, and XAI helps balance predictive performance with interpretability 25 . Vimbi et al. 26 "
+        ],
+        "tuning": [
+          "is steeper with people who survived versus those who died. We can attribute this to causation: blood pressure increases with a higher Body mass Index. Bayesian Hyperparameter Optimisation is the chosen method. It has a few advantages that are worth mentioning. It will not brute force its way through the problem as other methods would. This means that we can still get quality results, efficie",
+          "ansparent, supporting data-driven pharmaceutical marketing strategies that target relevant risk segments with greater precision. Table 3 Summary of the optimal hyperparameters identified for the three ML algorithms applied. S.No. ML algorithm Best loss Time required 1. XG boost 0.21146788990825693 It takes 2.6438944816589354 min 2. Random forest 0.213914373088685 It takes 1.8111060897509257 ",
+          " when deploying or iterating models in real-world applications. The random forest classifier achieved a best loss of approximately 0.214, indicating that after hyperparameter tuning, the model has a low classification error when predicting survival outcomes based on the Framingham Heart Study data. The short tuning time (~ 1.81 min) demonstrates that the random forest is efficient to optimiz",
+          "or explaining survival outcomes in the Framingham Heart Study. Interpreting the table results as follows: Table 3 presents a comparative summary of the optimal hyperparameter tuning results for the three machine learning algorithms applied\u2014XGB classifier, random forest classifier, and logistic regression\u2014using the Framingham Heart Study dataset. Among the models tested, logistic regression a"
+        ],
+        "baselines": [
+          "etes incidence, to model predictive relationships that inform patient-specific therapeutic interventions. Using reliability-centric ensemble ML approaches like random forest and XG Boost, alongside DL architectures including feedforward neural networks, the approach uncovers non-linear patterns and latent associations in patient behavior and treatment outcomes. To address the opacity often ",
+          "tical sector while maintaining patient-centered practices. In this study, multiple machine learning and deep learning models, including support vector machine (SVM), random forest, XGBoost, logistic regression, feed forward neural network (FFNN), and multi-layer perceptron (MLP), were systematically evaluated for predicting cardiovascular disease outcomes using the Framingham Hear",
+          "sector while maintaining patient-centered practices. In this study, multiple machine learning and deep learning models, including support vector machine (SVM), random forest, XGBoost, logistic regression, feed forward neural network (FFNN), and multi-layer perceptron (MLP), were systematically evaluated for predicting cardiovascular disease outcomes using the Framingham Heart Study dataset.",
+          "intaining patient-centered practices. In this study, multiple machine learning and deep learning models, including support vector machine (SVM), random forest, XGBoost, logistic regression, feed forward neural network (FFNN), and multi-layer perceptron (MLP), were systematically evaluated for predicting cardiovascular disease outcomes using the Framingham Heart Study dataset. The SVM "
+        ],
+        "splitting": [
+          "itioning 29 , 30 . In the pharmaceutical industry, MMM traditionally relies on aggregate sales data and marketing spend to estimate ROI, but it often overlooks patient-level clinical insights that could enable more precise targeting. Emerging studies point to the potential of integrating health risk predictions into MMM. Xia et al. 31 showed that supplementing MMM frameworks with external p",
+          "ques. Study/source Dataset used Methodologies applied Key outcomes Relevance to your work Dubey et al. (2024) FHS Stacked generalization with 7 ML classifiers; SMOTE balancing; IQR outlier detection Achieved 97.2% accuracy on CHD prediction Demonstrates ensemble learning and data balancing for high-performance modelling EDA & ML Modelling (GitHub) FHS Exploratory Data Analysis; ML p",
+          "sing state-of-the-art Explainable AI (XAI) methods such as SHAP and LIME to ensure transparency and trustworthiness in individual risk predictions. The derived patient-level risk probabilities and their key contributing factors are then integrated into a Marketing Mix Modelling (MMM) framework. In this framework, the predicted risk segments (low, medium, high) are incorporated as moderators",
+          "several ways: Model benchmarking : DL models provide a non-linear, flexible benchmark to test whether simpler models capture the main risk patterns adequately. Cross-validation : If MLP results align closely with traditional models, this strengthens confidence in the overall modeling framework. Explainability integration : When paired with Explainable AI (XAI) tools such as SHAP, the hidden la"
+        ],
+        "inference": [
+          "dation : If MLP results align closely with traditional models, this strengthens confidence in the overall modeling framework. Explainability integration : When paired with Explainable AI (XAI) tools such as SHAP, the hidden layers\u2019 output can be interpreted to reveal how specific input features influence prediction outcomes, addressing the typical \u201cblack-box\u201d criticism of neural netw",
+          "lainable AI applications to highlight which risk factors have the greatest influence on health outcomes. Mathematical representation of random forest : Step 1: Bootstrapping . For each tree \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidema",
+          "amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$\\:{T}_{b}$$\\end{document} \u200b: Draw a bootstrap sample \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} ",
+          "t}$$\\:\\varDelta\\:{I}_{b}$$\\end{document} \u200b is the impurity decrease at each split using feature j. 3. Out-of-bag (OOB) error estimate Each tree is trained on a bootstrap sample, so ~ 1/3 of the data is not used to train that tree (out-of-bag). For each data point \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackag"
+        ],
+        "artifacts": [
+          "mprehensive health data from a large community cohort to understand the causes and risk factors for cardiovascular disease (CVD). This study utilizes data from publicly available repository. Much of this data has been digitized and made available through publicly accessible online datasets for researchers worldwide, under strict ethical and privacy guidelines. The rich dataset serves as a founda",
+          "s Nourah bint Abdulrahman University Researchers Supporting Project number (PNURSP2026R757), Princess Nourah bint Abdulrahman University, Riyadh, Saudi Arabia. Data availability Data supporting the findings of this study are available from the corresponding author upon reasonable request. Declarations Competing interests The authors declare no competing interests. References 1. Mahmood SS Levy "
+        ],
+        "ablation": []
+      }
+    }
+  },
+  {
+    "pmcid": "PMC13201779",
+    "pmid": "41792193",
+    "doi": "10.1038/s41598-026-41042-z",
+    "journal": "Scientific Reports",
+    "year": "2026",
+    "title": "A preprocessing-enhanced stacking classifier for generalized cardiovascular disease detection across diverse datasets.",
+    "abstract": "Cardiovascular diseases (CVDs) remain a major global health challenge, requiring early-detection models that are both accurate and generalizable across diverse data settings. This study introduces a preprocessing-enhanced stacking ensemble for binary CVD prediction, explicitly designed to improve robustness under heterogeneous feature distributions. The preprocessing pipeline incorporates feature transformation, derived attribute construction, encoding, and K-modes clustering, all applied after strict train\u2013test separation to preserve evaluation validity. The proposed stacking architecture integrates three complementary tree-based base learners i.e., Random Forest, Decision Tree, and Extra Trees with Logistic Regression as a meta-learner to aggregate out-of-fold predictions. The framework was evaluated on three heterogeneous datasets. The ensemble achieved accuracies of 93.26%, 72%, and 99% on Datasets I, II, and III, respectively, with performance stability confirmed using 95% confidence intervals across five random seeds. Statistical significance analysis using McNemar\u2019s test demonstrated that the proposed model significantly outperformed several strong baselines (p\u2009<\u20090.05), including Random Forest, Logistic Regression, and XGBoost on Dataset I; CNN on Dataset II; and Decision Tree and Logistic Regression on Dataset III. These results indicate that the proposed framework maintains consistent performance across varying data modalities, noise levels, and feature structures.",
+    "extract": {
+      "n_chars": 71287,
+      "journal_xml": "Scientific Reports",
+      "flags": {
+        "mentions_calibration": true,
+        "mentions_temp_or_platt": false,
+        "mentions_tuning": true,
+        "mentions_baseline_tuning": false,
+        "mentions_patient_split": false,
+        "mentions_smote_or_pre": false,
+        "mentions_paired_test": true,
+        "mentions_multiplicity": false,
+        "mentions_tost": false,
+        "mentions_code_repo": true,
+        "mentions_ablation": false
+      },
+      "passages": {
+        "calibration": [
+          "h care, Mathematics and computing status released display-pdf yes is-olf no is-manuscript no is-preprint no is-journal-matter no is-scanned no is-retracted no Received 2025 Sep 4; Accepted 2026 Feb 17; Collection date 2026. Introduction Cardiovascular diseases remain the leading cause of mortality worldwide, accounting for nearly one-third of global deaths and placing a substantia",
+          "ge or asymptomatic conditions 5 . These limitations underscore the need for objective, data-driven tools capable of identifying subtle clinical patterns that precede overt disease. Machine learning (ML) has emerged as a powerful complement to conventional diagnostics by enabling the automatic extraction of complex relationships from clinical data 6 . Despite significant progress, ",
+          "lt, their performance often degrades when applied to new populations or datasets that differ in demographics, feature distributions, or measurement standards. Recent biomedical ML research has repeatedly highlighted this limitation, emphasizing the need for robust, reproducible frameworks that can maintain performance across heterogeneous datasets 8 . Motivated by these gaps, this",
+          " et al. 16 and Kumar et al. 17 , compared classical models such as logistic regression and decision tree C4.5, reporting accuracies of 84.80% and 83.40%. More recently, Javid et al. 18 further demonstrated the effectiveness of gradient boosting methods, particularly XGBoost, for CVD risk prediction, reinforcing the value of tree-based ensembles as strong baselines. While these wor"
+        ],
+        "tuning": [
+          " learning models (FFNN, CNN, TabNet), an additional validation set was created from the training portion to monitor learning progress and mitigate overfitting. Hyperparameter optimization was systematically performed for each model to ensure a fair and comparable evaluation across all datasets. Recognizing that no single configuration is universally optimal, key hyperparameters were selected",
+          "y performed for each model to ensure a fair and comparable evaluation across all datasets. Recognizing that no single configuration is universally optimal, key hyperparameters were selected based on empirical performance, computational efficiency, and established best-practice guidelines. For traditional machine learning models, tuning emphasized parameters such as the number of estimators, ",
+          "ochs and patience of 10 to ensure robust convergence. For the proposed preprocessing-enhanced stacking classifier, the base learners were configured with major hyperparameters: Random Forest (n_estimators = 300, max_depth = None, n_jobs = \u2212 1), Extra Trees (n_estimators = 550, max_depth = None, n_jobs = \u2212 1), and Decision Tree (max_depth = 10, min_samples_split = 2, min_samples_leaf = 4). Th",
+          "linear, and max_iter = 100 to ensure stable and efficient training while integrating predictions from diverse base models. A consolidated overview of the major hyperparameters for all traditional ML models, deep neural networks, and the proposed stacking classifier is provided in Table 5 . This unified configuration ensures transparency, reproducibility, and methodological clarity across the"
+        ],
+        "baselines": [
+          " strict train\u2013test separation to preserve evaluation validity. The proposed stacking architecture integrates three complementary tree-based base learners i.e., Random Forest, Decision Tree, and Extra Trees with Logistic Regression as a meta-learner to aggregate out-of-fold predictions. The framework was evaluated on three heterogeneous datasets. The ensemble achieved accuracies of 93.26%, 7",
+          "n validity. The proposed stacking architecture integrates three complementary tree-based base learners i.e., Random Forest, Decision Tree, and Extra Trees with Logistic Regression as a meta-learner to aggregate out-of-fold predictions. The framework was evaluated on three heterogeneous datasets. The ensemble achieved accuracies of 93.26%, 72%, and 99% on Datasets I, II, and III, respectively, wit",
+          "across five random seeds. Statistical significance analysis using McNemar\u2019s test demonstrated that the proposed model significantly outperformed several strong baselines ( p < 0.05), including Random Forest, Logistic Regression, and XGBoost on Dataset I; CNN on Dataset II; and Decision Tree and Logistic Regression on Dataset III. These results indicate that the proposed framework maint",
+          "ical significance analysis using McNemar\u2019s test demonstrated that the proposed model significantly outperformed several strong baselines ( p < 0.05), including Random Forest, Logistic Regression, and XGBoost on Dataset I; CNN on Dataset II; and Decision Tree and Logistic Regression on Dataset III. These results indicate that the proposed framework maintains consistent performance across var"
+        ],
+        "splitting": [
+          "l the proposed models perform across diverse populations, feature distributions, or clinical settings. Furthermore, many studies apply preprocessing steps post-splitting or without explicit leakage controls, potentially inflating performance metrics and limiting real-world applicability. These gaps highlight the need for methodologies that rigorously evaluate performance across vari",
+          "across diverse populations, feature distributions, or clinical settings. Furthermore, many studies apply preprocessing steps post-splitting or without explicit leakage controls, potentially inflating performance metrics and limiting real-world applicability. These gaps highlight the need for methodologies that rigorously evaluate performance across varied datasets and ensure robustnes",
+          "d applicability. These gaps highlight the need for methodologies that rigorously evaluate performance across varied datasets and ensure robustness against data leakage, thereby strengthening the rationale for the present study. In the domain of ML, several studies have employed a wide range of algorithms to identify patterns in CVD data and predict disease outcomes. For instance, Gara",
+          "nces, such as varying feature spaces or inconsistent clinical variable availability. More importantly, many studies do not explicitly test for or mitigate data leakage, which can lead to overly optimistic performance claims. Collectively, existing research demonstrates rapid methodological progress but also underscores persistent gaps related to dataset diversity, leakage control, and"
+        ],
+        "inference": [
+          "ous datasets. The ensemble achieved accuracies of 93.26%, 72%, and 99% on Datasets I, II, and III, respectively, with performance stability confirmed using 95% confidence intervals across five random seeds. Statistical significance analysis using McNemar\u2019s test demonstrated that the proposed model significantly outperformed several strong baselines ( p < 0.05), including Random Forest, Logistic R",
+          "I, and III, respectively, with performance stability confirmed using 95% confidence intervals across five random seeds. Statistical significance analysis using McNemar\u2019s test demonstrated that the proposed model significantly outperformed several strong baselines ( p < 0.05), including Random Forest, Logistic Regression, and XGBoost on Dataset I; CNN on Dataset II; and Decision Tree a",
+          "e base models used in this stacking classifier are: Random forest classifier A Random Forest consists of decision trees, where each tree (for ) is trained on a bootstrap sample of the training data, and features are randomly sampled at each split to reduce correlation between trees. For a given input , the Random Forest outputs a probability vector for class . 2 where is the probability",
+          "or hyperparameters Decision Tree max_depth = 7, criterion = \u201cgini\u201d (default), random_state = 42 Random Forest n_estimators = 100, min_impurity_decrease = 0.01, bootstrap = True, class_weight = \u201cbalanced\u201d, random_state = 42 XGBoost n_estimators = 100, max_depth = 3, learning_rate = 0.01, objective = \u201cbinary: logistic\u201d, random_state = 42 Logistic Regression penalty = \u201cl1\u201d or \u201cl2\u201d, solver "
+        ],
+        "artifacts": [
+          "d reproducibility support. M.S.H.A. and A.A*. contributed to project administration and overall coordination. Funding No funding was acquired under this study. Data availability Our experiments utilized three datasets: two publicly available from Kaggle can be obtained following the specific citation, and one locally collected dataset, which can be freely accessed for academic use upon request.",
+          "oject administration and overall coordination. Funding No funding was acquired under this study. Data availability Our experiments utilized three datasets: two publicly available from Kaggle can be obtained following the specific citation, and one locally collected dataset, which can be freely accessed for academic use upon request. While the detailed code files can be freely accessed on Github ",
+          "y collected dataset, which can be freely accessed for academic use upon request. While the detailed code files can be freely accessed on Github through https://github.com/AyshaSaddiqa/CVC-detection. Declarations Competing interests The authors declare no competing interests. Footnotes Publisher\u2019s note Springer Nature remains neutral with regard to jurisdictional claims in published maps ",
+          " artificial neural network, and a genetic algorithm for the precise prediction of cardiovascular disease risk. Mathematics 12 (9), 1303 (2024). Associated Data Data Availability Statement Our experiments utilized three datasets: two publicly available from Kaggle can be obtained following the specific citation, and one locally collected dataset, which can be freely accessed for academic use upo"
+        ],
+        "ablation": []
+      }
+    }
+  },
+  {
+    "pmcid": "PMC13493798",
+    "pmid": "42270697",
+    "doi": "10.1038/s41598-026-53138-7",
+    "journal": "Scientific Reports",
+    "year": "2026",
+    "title": "A multi-view autoencoder architecture with self-adaptive feature recalibration and confidence-aware ensemble for heart disease classification.",
+    "abstract": "Heart disease continues to pose a major challenge to global health, underscoring the need for early, accurate prediction models. In this study, we introduce a new hybrid intelligent framework designed to significantly improve heart disease classification. Our approach combines multi-view deep feature extraction, self-adaptive feature recalibration, and dynamic ensemble learning to deliver more reliable predictions. The process begins with a multi-view autoencoder that separately captures latent features from demographic, clinical, and diagnostic data. This separation preserves the unique information each data type offers, leading to richer and more meaningful feature representations. Next, we apply a self-adaptive feature recalibration mechanism that assigns importance weights to each feature based on the data itself. This ensures that features with stronger clinical relevance play a greater role in the model's decision-making. Finally, we integrate a confidence-aware ensemble of three powerful classifiers-Extra Trees, Random Forest, and XGBoost. This ensemble dynamically adjusts the influence of each model depending on how confident they are at the instance level. We tested the proposed framework across five well-known heart disease datasets, using 10-fold cross-validation to ensure robustness. The results are promising: the model achieved an accuracy of 92.45%, sensitivity of 93.2%, specificity of 91.4%, and an F1-score of 91.4%. It consistently outperformed traditional machine learning methods, recent hybrid ensembles, and even state-of-the-art deep learning models like TabNet, SAINT, NODE, and TabTransformer. Statistical significance was confirmed via Friedman and Wilcoxon signed-rank tests (p\u2009<\u20090.001). To support interpretability, we used SHAP analysis, which highlighted key medical predictors such as chest pain type, number of major vessels, and ST depression. In summary, our results demonstrate that combining multi-view representation learning with self-adaptive feature recalibration and dynamic ensemble strategies leads to a highly effective, interpretable, and clinically relevant tool for early heart disease prediction. This framework holds strong promise for integration into smart clinical decision support systems, with future research aimed at validating it on larger and more diverse patient populations. Not applicable. This research does not involve a clinical trial or any prospective human experimentation.",
+    "extract": {
+      "n_chars": 77103,
+      "journal_xml": "Scientific Reports",
+      "flags": {
+        "mentions_calibration": true,
+        "mentions_temp_or_platt": false,
+        "mentions_tuning": true,
+        "mentions_baseline_tuning": false,
+        "mentions_patient_split": true,
+        "mentions_smote_or_pre": false,
+        "mentions_paired_test": true,
+        "mentions_multiplicity": false,
+        "mentions_tost": false,
+        "mentions_code_repo": false,
+        "mentions_ablation": true
+      },
+      "passages": {
+        "calibration": [
+          "13493798 PMC13493798.1 13493798 13493798 42270697 10.1038/s41598-026-53138-7 53138 1 Article A multi-view autoencoder architecture with self-adaptive feature recalibration and confidence-aware ensemble for heart disease classification Altufaili Abulfadhel Amer Saihood abulfadhel.altufaili@atu.edu.iq 1 Shleej Dunya Mohammed 2 1 https://ror.org/04hsvhf62 grid.512734.6 0000 0004 7474 9276 De",
+          "ent framework designed to significantly improve heart disease classification. Our approach combines multi-view deep feature extraction, self-adaptive feature recalibration, and dynamic ensemble learning to deliver more reliable predictions. The process begins with a multi-view autoencoder that separately captures latent features from demographic, clinical, and diagnostic data. This separa",
+          "preserves the unique information each data type offers, leading to richer and more meaningful feature representations. Next, we apply a self-adaptive feature recalibration mechanism that assigns importance weights to each feature based on the data itself. This ensures that features with stronger clinical relevance play a greater role in the model\u2019s decision-making. Finally, we integrate a",
+          "n accuracy of 92.45%, sensitivity of 93.2%, specificity of 91.4%, and an F1-score of 91.4%. It consistently outperformed traditional machine learning methods, recent hybrid ensembles, and even state-of-the-art deep learning models like TabNet, SAINT, NODE, and TabTransformer. Statistical significance was confirmed via Friedman and Wilcoxon signed-rank tests ( p < 0.001). To suppor"
+        ],
+        "tuning": [
+          "hich measures stability and robustness. This evaluation plan achieves reproducibility and justifies the cashability of the said performance gains, There was no hyperparameter or model selection on test data. Results and discussion Table 2 highlights how each added component in the proposed hybrid model gradually improves heart disease classification performance. Starting with autoencoders us"
+        ],
+        "baselines": [
+          "ical relevance play a greater role in the model\u2019s decision-making. Finally, we integrate a confidence-aware ensemble of three powerful classifiers\u2014Extra Trees, Random Forest, and XGBoost. This ensemble dynamically adjusts the influence of each model depending on how confident they are at the instance level. We tested the proposed framework across five well-known heart disease datasets, usin",
+          " a greater role in the model\u2019s decision-making. Finally, we integrate a confidence-aware ensemble of three powerful classifiers\u2014Extra Trees, Random Forest, and XGBoost. This ensemble dynamically adjusts the influence of each model depending on how confident they are at the instance level. We tested the proposed framework across five well-known heart disease datasets, using 10-fold cro",
+          " data and uses a self-adaptive feature recalibration process to adjust the importance of each variable dynamically. Then, it applies an ensemble of classifiers\u2014Random Forest, Extra Trees, and XGBoost\u2014to improve accuracy and generalize results across different datasets. What sets this framework apart is its unique approach. Unlike traditional models, it uses a multi-view autoencoder that sep",
+          "eature recalibration process to adjust the importance of each variable dynamically. Then, it applies an ensemble of classifiers\u2014Random Forest, Extra Trees, and XGBoost\u2014to improve accuracy and generalize results across different datasets. What sets this framework apart is its unique approach. Unlike traditional models, it uses a multi-view autoencoder that separates demographic, clinic"
+        ],
+        "splitting": [
+          " model depending on how confident they are at the instance level. We tested the proposed framework across five well-known heart disease datasets, using 10-fold cross-validation to ensure robustness. The results are promising: the model achieved an accuracy of 92.45%, sensitivity of 93.2%, specificity of 91.4%, and an F1-score of 91.4%. It consistently outperformed traditional machine learning ",
+          "asses by plotting sensitivity against 1 \u2212 specificity at various thresholds. A higher AUC indicates better performance across different classification cutoffs. Cross-validation protocol To ensure the model\u2019s reliability and avoid overfitting, we used a 10-fold cross-validation approach. The dataset was randomly split into ten equal parts\u2014nine were used for training, and one was used for testin",
+          "etter performance across different classification cutoffs. Cross-validation protocol To ensure the model\u2019s reliability and avoid overfitting, we used a 10-fold cross-validation approach. The dataset was randomly split into ten equal parts\u2014nine were used for training, and one was used for testing. This process was repeated ten times, with each fold serving as the test set once. The final result",
+          "toffs. Cross-validation protocol To ensure the model\u2019s reliability and avoid overfitting, we used a 10-fold cross-validation approach. The dataset was randomly split into ten equal parts\u2014nine were used for training, and one was used for testing. This process was repeated ten times, with each fold serving as the test set once. The final results were averaged across all runs to provid"
+        ],
+        "inference": [
+          "ensembles, and even state-of-the-art deep learning models like TabNet, SAINT, NODE, and TabTransformer. Statistical significance was confirmed via Friedman and Wilcoxon signed-rank tests ( p < 0.001). To support interpretability, we used SHAP analysis, which highlighted key medical predictors such as chest pain type, number of major vessels, and ST depression. In summary, our results d",
+          "citation (SE) blocks achieved a reduced F1-score by 1.2% making the use of our custom adaptive technique worthwhile. Statistical significance testing Alongside McNemar\u2019s test, we also used the Friedman and Wilcoxon signed-rank tests on the 10-fold cross-validation results. The Friedman test showed significant differences across all models (\u03c7\u00b2 = 48.72, p < 0.001), and the Wilcoxon test",
+          "re by 1.2% making the use of our custom adaptive technique worthwhile. Statistical significance testing Alongside McNemar\u2019s test, we also used the Friedman and Wilcoxon signed-rank tests on the 10-fold cross-validation results. The Friedman test showed significant differences across all models (\u03c7\u00b2 = 48.72, p < 0.001), and the Wilcoxon test confirmed that the proposed hybrid model signi",
+          " signed-rank tests on the 10-fold cross-validation results. The Friedman test showed significant differences across all models (\u03c7\u00b2 = 48.72, p < 0.001), and the Wilcoxon test confirmed that the proposed hybrid model significantly outperformed SVM, Random Forest, XGBoost, and other SOTA methods ( p < 0.001). Additionally, 95% confidence intervals for both accuracy and F1-score reinforced"
+        ],
+        "artifacts": [
+          "cript for submission.All authors reviewed and approved the final version of the manuscript. Funding No funding was received for this study (as already stated). Data availability All data generated or analyzed during this study are included in this article. Declarations Competing interests The authors declare no competing interests. Consent for publication The study uses secondary anonymized dat",
+          " is not required. Ethics approval This study did not involve human participants, animal subjects, or any form of intervention. The analysis was conducted using publicly available and fully anonymized datasets; therefore, ethics approval was not required. Ethics declaration: Not applicable. Consent to participate No human participants were recruited for this study, and no personal or sensitive in"
+        ],
+        "ablation": [
+          "dsidemargin}{-69pt} \\begin{document}$$y = \\arg\\max_c \\sum_{t=1}^{T} C_t(x) I(h_t(x) = c)$$\\end{document} The latent space dimension h was set to 32 based on an ablation analysis testing values in {8, 16, 32, 64}. It was observed that \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsf",
+          "eatures at the instance level, preventing them from corrupting the final prediction. To assess the contribution of each component in our model, we conducted an ablation study. We evaluated the model\u2019s performance after removing (a) the feature recalibration block, and (b) the ensemble step. Results showed a 3.4% drop in F1-score without recalibration and 4.1% without ensemble voting, c",
+          "step. Results showed a 3.4% drop in F1-score without recalibration and 4.1% without ensemble voting, confirming the synergistic value of both modules. Extended Ablation Study : An extensive ablation study was carried out to measure how each part of the proposed framework contributes to its overall performance. The experiments tested the impact of: removing the multi-view structure, dis",
+          "op in F1-score without recalibration and 4.1% without ensemble voting, confirming the synergistic value of both modules. Extended Ablation Study : An extensive ablation study was carried out to measure how each part of the proposed framework contributes to its overall performance. The experiments tested the impact of: removing the multi-view structure, disabling feature recalibration, "
+        ]
+      }
+    }
+  },
+  {
+    "pmcid": "PMC13022381",
+    "pmid": "41723213",
+    "doi": "10.1038/s41598-026-40565-9",
+    "journal": "Scientific Reports",
+    "year": "2026",
+    "title": "A comparative analysis of data-driven models for breast cancer survival prediction.",
+    "abstract": "Breast cancer is the most frequently diagnosed cancer among women and persists as a societal problem worldwide. It remains a leading cause of cancer associated morbidity and mortality, specifically in low- and middle-income countries where access to timely diagnosis and treatment is often limited. This study aims to compare survival and classical machine learning models for predicting breast cancer survival in Ethiopia to identify approaches that balance predictive accuracy with interpretability. The study utilized retrospective data from 1164 women treated at Tikur Anbesa Specialized Hospital and Hiwot Fana Specialized University Hospital between 2019 and 2024. Methods like Kaplan-Meier estimation, Cox proportional hazards, random survival forests (RSF), DeepSurv, and classical machine learning (SVM, XGBoost, LGBM, and RF) classifiers were used with evaluation metrics such as AUC, C-index, and Integrated Brier Score (IBS). The Shapley additive explanation approach was used to ensure the interpretability of results from models such as RSF, DeepSurv, and random forests (RF). It allowed the identification of important predictors of breast cancer outcome by indicating consistent predictors across models. The findings demonstrated that random survival forest and random forest achieved the highest performance (C-index: 0.754; IBS: 0.091) and (0.729\u2009\u00b1\u20090.006), respectively, outperforming the other models under consideration. The Shapley Additive Explanations (SHAP) analysis for the RSF model showed that age, tumour size, metastasis, stage, comorbidities, and marital status as the most important predictors of breast cancer survival. Furthermore, the SHAP analysis for the RF model indicated that the higher age category (45 and above), metastasis status (M1), stage four, and larger tumour size contribute a strong influence on predictions. Among the machine learning models, the random forest algorithm effectively identifies the key predictors of breast cancer outcomes. For the survival analysis methods, the RSF offers robust capabilities for handling time-to-event data and censoring, making it well-suited for accurate survival prediction. By combining these approaches, we were able to gain clearer insights and better identify the key factors influencing breast cancer prognosis. This study highlights the value of data-driven methods in helping healthcare professionals identify high-risk patients with greater precision and take timely, informed actions to support their care.",
+    "extract": {
+      "n_chars": 91277,
+      "journal_xml": "Scientific Reports",
+      "flags": {
+        "mentions_calibration": true,
+        "mentions_temp_or_platt": false,
+        "mentions_tuning": true,
+        "mentions_baseline_tuning": false,
+        "mentions_patient_split": false,
+        "mentions_smote_or_pre": false,
+        "mentions_paired_test": false,
+        "mentions_multiplicity": true,
+        "mentions_tost": false,
+        "mentions_code_repo": true,
+        "mentions_ablation": false
+      },
+      "passages": {
+        "calibration": [
+          "(RSF), DeepSurv, and classical machine learning (SVM, XGBoost, LGBM, and RF) classifiers were used with evaluation metrics such as AUC, C-index, and Integrated Brier Score (IBS). The Shapley additive explanation approach was used to ensure the interpretability of results from models such as RSF, DeepSurv, and random forests (RF). It allowed the identification of important predictors",
+          "ucture for screening, lack of awareness, and resource limitations within the health sector 8 . Of the five patients detected for breast cancer cases, only one received a diagnosis of breast cancer. Some of the risk factors for the development of breast cancer are family history, lack of breastfeeding, high cholesterol, and the use of processed foods 9 . These contextual problems u",
+          "itations, there is a rising demand for advanced analytical approaches that can accommodate nonlinearities, interactions, and high-dimensional data structures. Recently, in addition to classical survival data analysis models, machine learning techniques have been developed as promising tools for event prediction in oncology. Methods such as Support Vector Machine (SVM), Random Fore",
+          "nlinear relationships in public health data. This is where a data-driven approach becomes essential for guiding practitioners in selecting appropriate models. Recent studies have systematically benchmarked both traditional and machine learning models for breast cancer survival prediction 25 . Compared Cox proportional hazards (CPH), random survival forests (RSF), DeepSurv, and sev"
+        ],
+        "tuning": [
+          "odel testing. In addition, there are strategies used for validation and tuning for DeepSurv using 20% of the training dataset. This strategy was used to adjust hyperparameters and check performance for early stopping. The model was further trained by adjusting options such as the number of layers, dropout rate, and learning rate, using Optuna 37 for optimization. To increase the model reliab",
+          "d check performance for early stopping. The model was further trained by adjusting options such as the number of layers, dropout rate, and learning rate, using Optuna 37 for optimization. To increase the model reliability, a 10-fold cross-validation was conducted on the training dataset. For CPH and RSF models, 5-fold cross-validation was employed on the training dataset to evaluate ",
+          "e were tested. Furthermore, log-rank and log-rank score ways of splitting were used to compare which worked better. Similarly, other ML models were tuned using grid search or random search with 5-fold cross-validation. For RSF, we have used random-state = 42 and enabled parallel computation. The hyperparameters were tuned using/random search. The maximum tree depth (1\u20139), minimum samples ",
+          "Furthermore, log-rank and log-rank score ways of splitting were used to compare which worked better. Similarly, other ML models were tuned using grid search or random search with 5-fold cross-validation. For RSF, we have used random-state = 42 and enabled parallel computation. The hyperparameters were tuned using/random search. The maximum tree depth (1\u20139), minimum samples per leaf (25\u201350),"
+        ],
+        "baselines": [
+          "between 2019 and 2024. Methods like Kaplan\u2013Meier estimation, Cox proportional hazards, random survival forests (RSF), DeepSurv, and classical machine learning (SVM, XGBoost, LGBM, and RF) classifiers were used with evaluation metrics such as AUC, C-index, and Integrated Brier Score (IBS). The Shapley additive explanation approach was used to ensure the interpretability of results ",
+          "en 2019 and 2024. Methods like Kaplan\u2013Meier estimation, Cox proportional hazards, random survival forests (RSF), DeepSurv, and classical machine learning (SVM, XGBoost, LGBM, and RF) classifiers were used with evaluation metrics such as AUC, C-index, and Integrated Brier Score (IBS). The Shapley additive explanation approach was used to ensure the interpretability of results from mode",
+          "tegrated Brier Score (IBS). The Shapley additive explanation approach was used to ensure the interpretability of results from models such as RSF, DeepSurv, and random forests (RF). It allowed the identification of important predictors of breast cancer outcome by indicating consistent predictors across models. The findings demonstrated that random survival forest and random forest achieved t",
+          "n of important predictors of breast cancer outcome by indicating consistent predictors across models. The findings demonstrated that random survival forest and random forest achieved the highest performance (C-index: 0.754; IBS: 0.091) and (0.729 \u00b1 0.006), respectively, outperforming the other models under consideration. The Shapley Additive Explanations (SHAP) analysis for the RSF model sh"
+        ],
+        "splitting": [
+          "of random forest, a user-friendly method, and fairly robust. It needs to set a random selection of the number of predictors, the number of trees grown, and the splitting rule to be used. Furthermore, RSF is a highly data-adaptive and model assumption-free 13 . Most of the classical models, like CPH, depend on limiting assumptions. However, there is an interest in determining when th",
+          "age{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$\\:p$$\\end{document} predictor variables as candidate splitters, and split the node on the candidate that maximizes the survival difference between daughter nodes. In random survival forests (RSF), the most common splitting rules are the log-rank and log-rank-score rules (with v",
+          "epackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$\\:p$$\\end{document} predictor variables as candidate splitters, and split the node on the candidate that maximizes the survival difference between daughter nodes. In random survival forests (RSF), the most common splitting rules are the log-rank and log-rank-score rules (with variants such as",
+          "splitters, and split the node on the candidate that maximizes the survival difference between daughter nodes. In random survival forests (RSF), the most common splitting rules are the log-rank and log-rank-score rules (with variants such as conservation-of-events or random log-rank also used); these rules evaluate splits by how well they separate individuals with different survival "
+        ],
+        "inference": [
+          "ups. It means that the category with a lower curve had a worse survival as compared to the category with the higher curve. We used pairwise log-rank tests with Bonferroni-adjusted p-values to find specific differences between groups. Albeit, KM does not detect a difference when survival curves overlap. Hence, it is used to estimate the survival of patients at each time point. The KM esti",
+          "ts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$\\:B$$\\end{document} bootstrap samples from the original dataset; here \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\",
+          "\\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$\\:B$$\\end{document} is the number of resamples. On average, each bootstrap sample excludes about \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddside",
+          "{document} of the observations. These are the out-of-bag (OOB) data, which can be used for an unbiased assessment of model performance on unseen data. For each bootstrap sample, grow a survival tree. At each node, randomly select \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\u"
+        ],
+        "artifacts": [
+          " concept and methods. KT and DGC collaborated on the data analysis and manuscript preparation. Both authors critically reviewed and approved the final version. Data availability The datasets used and/or analyzed during the current study are available from the corresponding author on reasonable request. Code Availability All data preprocessing, modelling and visualizations for all models are pub",
+          " final version. Data availability The datasets used and/or analyzed during the current study are available from the corresponding author on reasonable request. Code Availability All data preprocessing, modelling and visualizations for all models are publicly available at https://github.com/Kasahun100/DeedSurv_Kasahun and provided as supplementary document. Declarations Competing interests The a",
+          "dy are available from the corresponding author on reasonable request. Code Availability All data preprocessing, modelling and visualizations for all models are publicly available at https://github.com/Kasahun100/DeedSurv_Kasahun and provided as supplementary document. Declarations Competing interests The authors declare no competing interests. Ethics approval and consent to participate This stud",
+          "esponding author on reasonable request. Code Availability All data preprocessing, modelling and visualizations for all models are publicly available at https://github.com/Kasahun100/DeedSurv_Kasahun and provided as supplementary document. Declarations Competing interests The authors declare no competing interests. Ethics approval and consent to participate This study was conducted in acc"
+        ],
+        "ablation": []
+      }
+    }
+  },
+  {
+    "pmcid": "PMC13039421",
+    "pmid": "41912593",
+    "doi": "10.1038/s41598-026-43073-y",
+    "journal": "Scientific Reports",
+    "year": "2026",
+    "title": "DengueGNN: Graph-based deep learning for modeling disease spread dynamics and prediction.",
+    "abstract": "Dengue fever is a mosquito-borne disease that is rapidly spreading across the world due to climate, human mobility and other regional connections, making it a serious challenge for public health. Statistical and machine learning models that are commonly used do not adequately represent the complex spatio-temporal patterns of disease transmission and thus produce poor forecast and delayed response for dengue transmission. This study proposes Dynamic Spatio-Temporal Graph Neural Network (ST-GNN), which accurately predicts dengue fever regionally. The model produces a dynamic graph whose nodes are regions, the human mobility or adjacency is represented by edges, and other environmental and historical epidemiological characteristics are used for the graph nodes. Graph convolution layers are used for representing spatial dependence and attention augmented LSTMs are used for representing temporally evolving data. The graph convolution and attention layers make it possible to fuse the environmental and mobility features for the purpose of enhancing predictions. Experimental validation done on OpenDengue dataset indicates that ST-GNN outperforms the 10 baseline models with RMSE of 6.1, MAE of 4.9 and MAPE of 12.0% for a one-week prediction and RMSE of 10.9, MAE of 8.8 and MAPE of 22.4% for a four-week prediction with minimal RMSE observed for one-week prediction and highest correlation in space (Moran\u2019s I: 0.76 and 0.68 respectively). To validate the importance of dynamic graphs, temporal attention and mobility features, we performed ablation experiments. In addition, the GNNExplainer and Integrated Gradients showed a region with high risk and key environmental drivers. Taken together, the proposed framework enables the graspable multi-horizon forecasting to guide proactive dengue prevention and corresponding public health interventions.",
+    "extract": {
+      "n_chars": 69644,
+      "journal_xml": "Scientific Reports",
+      "flags": {
+        "mentions_calibration": true,
+        "mentions_temp_or_platt": false,
+        "mentions_tuning": true,
+        "mentions_baseline_tuning": false,
+        "mentions_patient_split": false,
+        "mentions_smote_or_pre": false,
+        "mentions_paired_test": true,
+        "mentions_multiplicity": false,
+        "mentions_tost": false,
+        "mentions_code_repo": false,
+        "mentions_ablation": true
+      },
+      "passages": {
+        "calibration": [
+          "seases, Mathematics and computing status released display-pdf yes is-olf no is-manuscript no is-preprint no is-journal-matter no is-scanned no is-retracted no Received 2025 Dec 21; Accepted 2026 Mar 2; Collection date 2026. Introduction Dengue is a disease transmitted by the Aedes mosquito, and it remains one of the most important public health problems in tropical and subtropical",
+          "demiological, and mobility data to encode complex spatial, temporal, and inter-personal correlations that traditional approaches are not well suited to do so. Recent work has established the effectiveness of graph-based approaches for tasks, such as predicting dengue case severity and case forecasting. Dhote et al. 13 developed a GNN with Attention Mechanism (GNN-AM) for predictin",
+          " representative sample of a large clinical dataset and outperforming a large cohort of traditional models. However, while highly effective, further testing is necessary to determine generalizability across a broader population and healthcare contexts 18 . Zhu et al. 19 proposed the Graph Attention-based Spatial Temporal (GAST) model for epidemic forecasting, incorporating spatial ",
+          "ere are the population of regions i and j, and is the geographic distance. When real mobality data is available, is multiplied by observed mobality flow The adjecenty matrix is symmetrically normalized and it is represented by the Eq. ( 4 ) 4 where is the degree matrix of . Spatial encoder (graph convolution layer) The spatial encoder identifies spatial relationships among nodes b"
+        ],
+        "tuning": [
+          " which allows capture of the dynamics that are specific to each horizon, improving the short term and the medium term forecast accuracy. Data preprocessing and hyperparameter tuning Missing data handling Environmental and mobility variables with missing values are filled in with linear interpolation for short intervals and median for longer intervals. Regions which contain more than 20% miss",
+          "d. All the features are z-score normalized. Temporal alignment All variables are resampled to weekly resolution and matched with the incidence count of dengue. Hyperparameter tuning A grid search is done on the validation set with the same search space for all the deep learning baselines (learning rate, hidden units, dropout, batch size). The best configuration is chosen on the basis of vali",
+          "z-score normalized. Temporal alignment All variables are resampled to weekly resolution and matched with the incidence count of dengue. Hyperparameter tuning A grid search is done on the validation set with the same search space for all the deep learning baselines (learning rate, hidden units, dropout, batch size). The best configuration is chosen on the basis of validation RMSE in order ",
+          "t was performed using a rolling window approach with the last 20% of the observations as a holdout test dataset other than the validation split of the data for hyperparameter tuning. To guarantee that the variability is taken into consideration each model was trained and tested using 5 random seeds, rolling folds and the reported values are the mean values. The performance was expressed as r"
+        ],
+        "baselines": [
+          "tal and mobility features for the purpose of enhancing predictions. Experimental validation done on OpenDengue dataset indicates that ST-GNN outperforms the 10 baseline models with RMSE of 6.1, MAE of 4.9 and MAPE of 12.0% for a one-week prediction and RMSE of 10.9, MAE of 8.8 and MAPE of 22.4% for a four-week prediction with minimal RMSE observed for one-week prediction and highest co",
+          " ARIMA, SARIMA) 4 are unsuited for modelling nonlinear temporal processes and interdependence between regions while traditional machine learning methods (i.e., Random Forest, XGBoost) are unsuitable in modelling spatiotemporal spreading processes involving vector-borne disease 5 . With the advance of deep learning technology, such as recurrent neural network (RNN) 6 , long short term memory",
+          " 4 are unsuited for modelling nonlinear temporal processes and interdependence between regions while traditional machine learning methods (i.e., Random Forest, XGBoost) are unsuitable in modelling spatiotemporal spreading processes involving vector-borne disease 5 . With the advance of deep learning technology, such as recurrent neural network (RNN) 6 , long short term memory (LSTM) 7",
+          "aph construction, spatial and temporal encoder, and feature fusion. Section \" Experiments \" describes the dataset, experimental setup, evaluation measures, and baseline comparisons. Section \" Experiments \" discusses the result, ablation studies and explainability analyses before concluding remarks and future research directions presented in Section \" Conclusion and future recommendatio"
+        ],
+        "splitting": [
+          "paration of the dataset was performed using a rolling window approach with the last 20% of the observations as a holdout test dataset other than the validation split of the data for hyperparameter tuning. To guarantee that the variability is taken into consideration each model was trained and tested using 5 random seeds, rolling folds and the reported values are the mean values. The",
+          "Augmented LSTM is used for dynamic temporal learning, and feature fusion is used to consider the environmental and mobility factors. In order to avoid temporal leakage, a stringent chronological rolling window evaluation protocol was adopted. For every forecasting window, all the training and validation samples strictly come before the test samples in time. No observations or covariat",
+          "ON) , 833\u2013838. (IEEE, 2024). 10.1109/PEEIACON63629.2024.10800244. 37. Kuo, C.-Y., Yang, W.-W. & Su, E.-Y. Improving dengue fever predictions in Taiwan based on feature selection and random forests. BMC Infect. Dis. 24 (Suppl 2), 334. 10.1186/s12879-024-09220-4 (2024). 38. Chowdhury, A. H. Comparison of deep learning and gradient boosting: ANN versus XGBoost for climate\u2010based dengue prediction i"
+        ],
+        "inference": [
+          ". By creating predictions by region, it allows for public health to occur with precision. This layer is flexible and can be extended to probabilistic output or confidence intervals. It is simple and thus easily interpretable, while it is related to rich fused embeddings to preserve prediction accuracy for land dynamic dengue outbreaks. The fusion is then used for generating fused embeddings from ",
+          "reaks. Table 6 Statistical significance and ablation study of the proposed ST-GNN. Comparison/Variant \u0394RMSE Vs proposed method \u0394MAE Vs proposed method p-value (Wilcoxon) Effect size (r) ST-GCN + 0.8 + 0.7 0.012 0.56 DCRNN + 1.1 + 0.9 0.008 0.62 Ablation: Static graph + 0.7 + 0.6 \u2013 \u2013 Ablation: No attention + 0.5 + 0.4 \u2013 \u2013 Ablation: No mobility features + 1.2 + 1.0 \u2013 \u2013 Figure 5 shows how",
+          "% prediction intervals always include the observed cases of dengue during both the outbreak surges as well as during the inter-epidemic periods. Restoring high confidence intervals based on the uncertainty in measures of effect: Importance and ability to model temporal uncertainty is necessary for risk-aware public health planning and early warning systems. Discussions The proposed Dynamic Spatio"
+        ],
+        "artifacts": [
+          "tured different aspects of the results and lend to interpretation of forecastability of the ST-GNN model. Dataset This study uses OpenDengue database, which is publicly available and is a standardized, repository of dengue cases that have been collated from several national and subnational Health Surveillance Systems in many parts of the world. The OpenDengue database provides weekly incidence o",
+          "tional and subnational Health Surveillance Systems worldwide Spatial resolution National ( adm0 ), regional ( adm1 ), and district ( adm2 ) levels depending on data availability Temporal resolution Weekly incidence of dengue cases Historical coverage In many regions, data available from the early 1990 s onward Metadata Includes reporting source, case definition, and geospatial identifiers Integ",
+          "mate data, mobility indicators) Use cases Long-term trend analysis, seasonality modeling, spatio-temporal forecasting, reproducible model testing Accessibility Publicly available and open access Standardization Provides a unifying framework for heterogeneous data sources in a common format The summary statistics of the OpenDengue dataset in Table 2 illustrate the variability of dengue incidence ",
+          "administration: W.H. and R.B.G All authors have read and agreed to the published version of the manuscript. Funding This research received no external funding. Data availability The data is available publicly in this link https://opendengue.org/data.html . The data details are given in this article. Declarations Competing interests The authors declare no competing interests. Footnotes Publisher"
+        ],
+        "ablation": [
+          "relation in space (Moran\u2019s I: 0.76 and 0.68 respectively). To validate the importance of dynamic graphs, temporal attention and mobility features, we performed ablation experiments. In addition, the GNNExplainer and Integrated Gradients showed a region with high risk and key environmental drivers. Taken together, the proposed framework enables the graspable multi-horizon forecasting to",
+          "Section \" Experiments \" describes the dataset, experimental setup, evaluation measures, and baseline comparisons. Section \" Experiments \" discusses the result, ablation studies and explainability analyses before concluding remarks and future research directions presented in Section \" Conclusion and future recommendations \". Related works There has been great interest in modeling and fo",
+          "percentage error for accuracy of the prediction and Moran\u2019s I measuring the spatial correlation between predicted and observed values. Finally, we also perform ablation studies to assess the effectiveness of different groups of features and architectural components in the framework, thereby providing the validity for both framework and model interpretability 27 . The model is multi-hor",
+          " of weather, mobility, and multiple persons were evaluated in the models for the predictions using various evaluation metrics (RMSE, MAE, MAPE, and Moran\u2019s I), ablation, and explainability studies. The metrics captured different aspects of the results and lend to interpretation of forecastability of the ST-GNN model. Dataset This study uses OpenDengue database, which is publicly availa"
+        ]
+      }
+    }
+  },
+  {
+    "pmcid": "PMC13379390",
+    "pmid": "42288527",
+    "doi": "10.1038/s41598-026-54057-3",
+    "journal": "Scientific Reports",
+    "year": "2026",
+    "title": "Enhancing prediction accuracy for Parkinson's disease using advanced machine learning models.",
+    "abstract": "Globally, Parkinson's disease (PD), a neurological disorder, has a negative influence on the health of older adults. PD has no validated means of treatment, and thus, affects both social (i.e., mental) and physical health among individuals who experience PD. Therefore, it is essential to develop new methods for detecting PD to benefit the health of everyone involved. There is an opportunity to improve PD detection and accuracy by leveraging structured data sources and employing machine learning (ML). Ultimately, the goal of this research work is to provide an overall descriptive ML approach to diagnose PD utilizing acoustical data from the UCI Parkinson's disease dataset and comparing XGBoost, random forest (RF), Support vector machine (SVM), and K-nearest neighbours (KNN), four of the most common algorithms for classifying data, in their ability to classify PD. The research project was conducted in four phases: (1) establishing a baseline model; (2) Stratifying a 10-Fold cross-validation; (3) Balancing the classes with synthetic minority oversampling (SMOTE); and (4) Reducing dimensions with principal component analysis (PCA). XGBoost achieved the highest accuracy (97.22%) among all models for classifying PD across all four phases of the research project, and also the highest Matthews correlation coefficient among all algorithms tested. This proves that XGBoost is better suited to model non-linear relationships. The results of the experiment showed that using SMOTE significantly improved the performance of the ML classification algorithm, especially that of the KNN algorithm. PCA significantly reduced the dataset's dimensionality without sacrificing discriminative information. The outcomes demonstrated that the ML classification algorithms exhibited apparent performance differences, which diminished after applying SMOTE and PCA. Hence, it can be concluded that all machine learning classification algorithms had statistically similar classifier performance after the use of SMOTE and PCA. The results show that machine learning classification algorithms, particularly XGBoost and KNN, are effective at detecting PD early. The integration of SHAP-based explainability demonstrates that the proposed framework is not only accurate but also interpretable, thereby bridging the gap between predicted and clinically obtained results in PD diagnosis.",
+    "extract": {
+      "n_chars": 96031,
+      "journal_xml": "Scientific Reports",
+      "flags": {
+        "mentions_calibration": true,
+        "mentions_temp_or_platt": false,
+        "mentions_tuning": true,
+        "mentions_baseline_tuning": true,
+        "mentions_patient_split": true,
+        "mentions_smote_or_pre": true,
+        "mentions_paired_test": true,
+        "mentions_multiplicity": false,
+        "mentions_tost": false,
+        "mentions_code_repo": false,
+        "mentions_ablation": false
+      },
+      "passages": {
+        "calibration": [
+          "inical applications when false negatives must be avoided. After applying SMOTE, performance improved significantly for the SVM and KNN models, reinforcing the necessity of class balancing in imbalanced medical datasets. In addition, PCA reduced feature dimensionality while preserving most of the discriminative information in the original high-dimensional feature space, resulting i",
+          ".7014 (2024). 13. Gaddala, L. K. et al. Examining Machine Learning Methods for Accurate Parkinson\u2019s Disease Identification. in 5th International Conference on Recent Trends in Computer Science and Technology (ICRTCST) pp. 527\u2013532. 10.1109/ICRTCST61793.2024.10578488 (IEEE, 2024). 14. Niloofar Fadavi & Fadavi, N. Early recognition of parkinson\u2019s disease through acoustic analysis and",
+          "0.1007/s13369-020-04357-1 (2020). 47. Bala ND Machine Learning Algorithms for Detection of Parkinson\u2019s Disease using Motor Symptoms: Speech and Tremor Int. J. Recent. Technol. Eng. 2020 8 6 47 50 10.35940/ijrte.f7129.038620 Bala, N. D. Machine learning algorithms for detection of Parkinson\u2019s disease using motor symptoms: Speech and tremor. Int. J. Recent. Technol. Eng. 8 (6), 47\u20135",
+          "7 50 10.35940/ijrte.f7129.038620 Bala, N. D. Machine learning algorithms for detection of Parkinson\u2019s disease using motor symptoms: Speech and tremor. Int. J. Recent. Technol. Eng. 8 (6), 47\u201350. 10.35940/ijrte.f7129.038620 (2020). 48. Little MA McSharry PE Hunter EJ Spielman J Ramig LO Suitability of dysphonia measurements for telemonitoring of Parkinson\u2019s disease IEEE Trans. Biom"
+        ],
+        "tuning": [
+          "pplied, retaining approximately 97% of the variance across nine components. Four machine learning models\u2014XGBoost, RF, SVM, and KNN\u2014were trained using optimised hyperparameters obtained via Grid Search. Performance of each model was calculated using various metrics, including accuracy, precision, recall, F1-score, MCC, and ROC-AUC, and further validated using statistical tests such as the Fri",
+          "ly 97% of the variance across nine components. Four machine learning models\u2014XGBoost, RF, SVM, and KNN\u2014were trained using optimised hyperparameters obtained via Grid Search. Performance of each model was calculated using various metrics, including accuracy, precision, recall, F1-score, MCC, and ROC-AUC, and further validated using statistical tests such as the Friedman test and Nemenyi pos",
+          "ors. \u2192 Measures how far apart the two data points are. Exp \u2192 The exponential function , ensuring the kernel output decays smoothly with distance. Gamma (\u03b3) \u2192 A hyperparameter controlling the spread (or width) of the kernel. \u2192 Must be a positive real number \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\u",
+          " 10-fold cross-validation in this work are provided in Sect. 4. Class distribution in each fold is explained in detail in Sect. 4.6. ii. Model optimisation and hyperparameter setting. Tuning the model refers to adjusting its hyperparameters to achieve optimal performance. The parameters adjusted before training to result in the best outcomes are known as hyperparameters 53 . In this experime"
+        ],
+        "baselines": [
+          " research work is to provide an overall descriptive ML approach to diagnose PD utilizing acoustical data from the UCI Parkinson\u2019s disease dataset and comparing XGBoost, random forest (RF), Support vector machine (SVM), and K-nearest neighbours (KNN), four of the most common algorithms for classifying data, in their ability to classify PD. The research project was conducted in four pha",
+          " work is to provide an overall descriptive ML approach to diagnose PD utilizing acoustical data from the UCI Parkinson\u2019s disease dataset and comparing XGBoost, random forest (RF), Support vector machine (SVM), and K-nearest neighbours (KNN), four of the most common algorithms for classifying data, in their ability to classify PD. The research project was conducted in four phases: (1) establ",
+          "L approach to diagnose PD utilizing acoustical data from the UCI Parkinson\u2019s disease dataset and comparing XGBoost, random forest (RF), Support vector machine (SVM), and K-nearest neighbours (KNN), four of the most common algorithms for classifying data, in their ability to classify PD. The research project was conducted in four phases: (1) establishing a baseline model; (2) Strat",
+          "four of the most common algorithms for classifying data, in their ability to classify PD. The research project was conducted in four phases: (1) establishing a baseline model; (2) Stratifying a 10-Fold cross-validation; (3) Balancing the classes with synthetic minority oversampling (SMOTE); and (4) Reducing dimensions with principal component analysis (PCA). XGBoost achieved the highes"
+        ],
+        "splitting": [
+          "ssifying data, in their ability to classify PD. The research project was conducted in four phases: (1) establishing a baseline model; (2) Stratifying a 10-Fold cross-validation; (3) Balancing the classes with synthetic minority oversampling (SMOTE); and (4) Reducing dimensions with principal component analysis (PCA). XGBoost achieved the highest accuracy (97.22%) among all models for classifyi",
+          " was conducted in four phases: (1) establishing a baseline model; (2) Stratifying a 10-Fold cross-validation; (3) Balancing the classes with synthetic minority oversampling (SMOTE); and (4) Reducing dimensions with principal component analysis (PCA). XGBoost achieved the highest accuracy (97.22%) among all models for classifying PD across all four phases of the research project, and als",
+          " in four phases: (1) establishing a baseline model; (2) Stratifying a 10-Fold cross-validation; (3) Balancing the classes with synthetic minority oversampling (SMOTE); and (4) Reducing dimensions with principal component analysis (PCA). XGBoost achieved the highest accuracy (97.22%) among all models for classifying PD across all four phases of the research project, and also the high",
+          "0-Fold cross-validation; (3) Balancing the classes with synthetic minority oversampling (SMOTE); and (4) Reducing dimensions with principal component analysis (PCA). XGBoost achieved the highest accuracy (97.22%) among all models for classifying PD across all four phases of the research project, and also the highest Matthews correlation coefficient among all algorithms tested. Thi"
+        ],
+        "inference": [
+          "model-specific rather than uniformly distributed across all classifiers. Implementation of SMOTE SMOTE improves the quality of models trained on baseline data. Paired T-tests have been conducted to determine whether class balancing with SMOTE has a statistically significant impact on the models\u2019 performance. Table 9 Paired T-test results (Baseline vs. SMOTE). Model Random forest SVM ",
+          "pecific rather than uniformly distributed across all classifiers. Implementation of SMOTE SMOTE improves the quality of models trained on baseline data. Paired T-tests have been conducted to determine whether class balancing with SMOTE has a statistically significant impact on the models\u2019 performance. Table 9 Paired T-test results (Baseline vs. SMOTE). Model Random forest SVM KNN XGB",
+          ". Paired T-tests have been conducted to determine whether class balancing with SMOTE has a statistically significant impact on the models\u2019 performance. Table 9 Paired T-test results (Baseline vs. SMOTE). Model Random forest SVM KNN XGBoost t-value 0.534 -3.206 2.840 -0.179 p-value 0.6061 0.0107 0.0194 0.8617 The results in Table 9 indicate no statistical differences in the performanc",
+          "d T-tests have been conducted to determine whether class balancing with SMOTE has a statistically significant impact on the models\u2019 performance. Table 9 Paired T-test results (Baseline vs. SMOTE). Model Random forest SVM KNN XGBoost t-value 0.534 -3.206 2.840 -0.179 p-value 0.6061 0.0107 0.0194 0.8617 The results in Table 9 indicate no statistical differences in the performance of RF"
+        ],
+        "artifacts": [
+          "y is used to quantify each feature\u2019s contribution to model predictions. Dataset and attributes The performance and classification of PD were evaluated with the publicly available UCI Parkinson\u2019s dataset. The original dataset comprises 195 biomedical voice recordings from 31 unique people , including both PD patients and healthy individuals. Each person provided multiple voice recordings, resulti",
+          "s Nourah bint Abdulrahman University Researchers Supporting Project number (PNURSP2026R197), Princess Nourah bint Abdulrahman University, Riyadh, Saudi Arabia. Data availability Data is provided within the manuscript. Declarations Competing interests The authors declare no competing interests. References 1. Fathima M Dhilsath SP Raja K Jayanthi Hariharan R OptiStack classifier: optimised stacki"
+        ],
+        "ablation": []
+      }
+    }
+  },
+  {
+    "pmcid": "PMC12881615",
+    "pmid": "41535484",
+    "doi": "10.1038/s41598-026-36245-3",
+    "journal": "Scientific Reports",
+    "year": "2026",
+    "title": "Optimizing sepsis mortality prediction using hybrid federated learning and explainable AI framework.",
+    "abstract": "Sepsis is a life-threatening condition resulting from a dysregulated host response to infection, frequently leading to organ failure and high mortality in hospital settings. Early identification of sepsis is critical for reducing mortality; however, conventional diagnostic approaches often fail to capture complex clinical patterns at an early stage. Recent advances in machine learning (ML) and explainable artificial intelligence (XAI) have demonstrated potential for improving predictive accuracy while supporting clinical interpretability. Nevertheless, concerns related to data privacy and model transparency continue to limit real-world clinical adoption. To address these challenges, this study proposes a hybrid framework that integrates federated learning with ensemble-based machine learning models and explainable AI techniques for sepsis mortality prediction. The framework employs Random Forest, LightGBM, XGBoost, K-Nearest Neighbors, and Logistic Regression models, trained in a decentralized manner to preserve patient data privacy. Model interpretability is enhanced using SHapley Additive exPlanations (SHAP), Local Interpretable Model-agnostic Explanations (LIME), and Partial Dependence Plots (PDP), enabling transparent and clinician-oriented decision support. The proposed framework is evaluated using standard performance metrics, including accuracy, precision, recall, F1-score, and area under the receiver operating characteristic curve (ROC\u2013AUC), in both centralized and federated settings. Experimental results demonstrate that ensemble models, particularly Random Forest and gradient boosting methods, achieve high predictive performance while maintaining robustness in a federated environment. The findings indicate that combining FL with XAI enables accurate, privacy-preserving, and interpretable sepsis mortality prediction, supporting reliable clinical decision-making and potential deployment in real-time intensive care unit applications.",
+    "extract": {
+      "n_chars": 81617,
+      "journal_xml": "Scientific Reports",
+      "flags": {
+        "mentions_calibration": true,
+        "mentions_temp_or_platt": false,
+        "mentions_tuning": true,
+        "mentions_baseline_tuning": true,
+        "mentions_patient_split": false,
+        "mentions_smote_or_pre": true,
+        "mentions_paired_test": true,
+        "mentions_multiplicity": false,
+        "mentions_tost": false,
+        "mentions_code_repo": false,
+        "mentions_ablation": false
+      },
+      "passages": {
+        "calibration": [
+          "n of sepsis is critical for reducing mortality; however, conventional diagnostic approaches often fail to capture complex clinical patterns at an early stage. Recent advances in machine learning (ML) and explainable artificial intelligence (XAI) have demonstrated potential for improving predictive accuracy while supporting clinical interpretability. Nevertheless, concerns related ",
+          "ues for sepsis mortality prediction. The framework employs Random Forest, LightGBM, XGBoost, K-Nearest Neighbors, and Logistic Regression models, trained in a decentralized manner to preserve patient data privacy. Model interpretability is enhanced using SHapley Additive exPlanations (SHAP), Local Interpretable Model-agnostic Explanations (LIME), and Partial Dependence Plots (PDP)",
+          " decision support. The proposed framework is evaluated using standard performance metrics, including accuracy, precision, recall, F1-score, and area under the receiver operating characteristic curve (ROC\u2013AUC), in both centralized and federated settings. Experimental results demonstrate that ensemble models, particularly Random Forest and gradient boosting methods, achieve high pre",
+          "nclude altered mental condition, hypotension, decreased urine output, cold or mottled skin, and profound fatigue 18 . These symptoms can evolve rapidly, which necessitates continuous monitoring and intervention to prevent organ damage. Delays in treatment can significantly increase mortality. The increased mortality rate due to sepsis signifies the necessity of innovative approach"
+        ],
+        "tuning": [
+          "ea under the curve through 10-fold cross-validation, not to mention generalizability. Fig. 8 FL-enabled XAI proposed framework for predicting sepsis mortality. Hyperparameter tuning strategy The optimization of model performance with Grid Search Cross-Validation (GridSearchCV) was carried out in order to hyper-optimize the model performance of each base learner within the ensemble. The tunin",
+          "lizability. Fig. 8 FL-enabled XAI proposed framework for predicting sepsis mortality. Hyperparameter tuning strategy The optimization of model performance with Grid Search Cross-Validation (GridSearchCV) was carried out in order to hyper-optimize the model performance of each base learner within the ensemble. The tuning was to the training set with 10-fold cross-validation. In Random Fore",
+          "0, 200] were used as parameters. The values that provided the largest average of the AUC across the validation folds were finally selected by each model. These hyperparameters tuned in were later applied in centralized and federated training pipelines. Random forest Random Forest was used to address classification and regression tasks by using an ensemble technique. It works by aggregating t",
+          "ter preprocessing, the data is utilized by ML models for predicting sepsis. To improve performance and reliability in ML models, the predictions are tuned with hyperparameter tuning. To address the issue of the black box, XAI methods are employed to explain the model\u2019s outputs of the ML algorithms. XAI provides a complete breakdown of the decision-making process of as proposed ML and XAI-bas"
+        ],
+        "baselines": [
+          " integrates federated learning with ensemble-based machine learning models and explainable AI techniques for sepsis mortality prediction. The framework employs Random Forest, LightGBM, XGBoost, K-Nearest Neighbors, and Logistic Regression models, trained in a decentralized manner to preserve patient data privacy. Model interpretability is enhanced using SHapley Additive exPlanations (SHAP),",
+          "erated learning with ensemble-based machine learning models and explainable AI techniques for sepsis mortality prediction. The framework employs Random Forest, LightGBM, XGBoost, K-Nearest Neighbors, and Logistic Regression models, trained in a decentralized manner to preserve patient data privacy. Model interpretability is enhanced using SHapley Additive exPlanations (SHAP), Local Int",
+          "rning with ensemble-based machine learning models and explainable AI techniques for sepsis mortality prediction. The framework employs Random Forest, LightGBM, XGBoost, K-Nearest Neighbors, and Logistic Regression models, trained in a decentralized manner to preserve patient data privacy. Model interpretability is enhanced using SHapley Additive exPlanations (SHAP), Local Interpretabl",
+          "learning models and explainable AI techniques for sepsis mortality prediction. The framework employs Random Forest, LightGBM, XGBoost, K-Nearest Neighbors, and Logistic Regression models, trained in a decentralized manner to preserve patient data privacy. Model interpretability is enhanced using SHapley Additive exPlanations (SHAP), Local Interpretable Model-agnostic Explanations (LIME), and Part"
+        ],
+        "splitting": [
+          "ision-making and potential deployment in real-time intensive care unit applications. Keywords Systemic inflammatory response syndrome (SIRS) Synthetic minority oversampling technique (SMOTE) Machine learning (ML) Federated learning (FL) Logistic regression (LR) Random forest (RF) K-nearest neighbors (KNN) Light gradient boosting machine (GBM) EXtreme gradient boosting (XGBoost) Explaina",
+          "al deployment in real-time intensive care unit applications. Keywords Systemic inflammatory response syndrome (SIRS) Synthetic minority oversampling technique (SMOTE) Machine learning (ML) Federated learning (FL) Logistic regression (LR) Random forest (RF) K-nearest neighbors (KNN) Light gradient boosting machine (GBM) EXtreme gradient boosting (XGBoost) Explainable artificial intel",
+          "el more transparent to assist clinicians in a consistent detection of sickle cells. Vivek Khanna et al. 52 created an ensemble machine learning model that uses SMOTE-ENN sampling and different XAI tools: SHAP, LIME, Anchor, and QLattice to predict the presence of gestational diabetes. The proposed model had an accuracy of 96% and important predictors, including Visceral Adipose Depo",
+          "than the instances of sepsis. In order to overcome this problem and eliminate the tendency of the models to the majority in the classes, the Synthetic Minority Oversampling Technique (SMOTE) was used. Unlike naive oversampling, SMOTE generates synthetic minority class instances through interpolation between existing samples. This method aids in maintaining the structure of the underlyin"
+        ],
+        "inference": [],
+        "artifacts": [
+          " the Deanship of Scientific Research, Vice Presidency for Graduate Studies and Scientific Research, King Faisal University, Saudi Arabia [Grant No. KFU252815]. Data availability The datasets analysed during the current study are publicly available in the Kaggle repository at: Prediction of Sepsis (https://www.kaggle.com/datasets/salikhussaini49/prediction-of-sepsis). The dataset is fully anonym",
+          "udies and Scientific Research, King Faisal University, Saudi Arabia [Grant No. KFU252815]. Data availability The datasets analysed during the current study are publicly available in the Kaggle repository at: Prediction of Sepsis (https://www.kaggle.com/datasets/salikhussaini49/prediction-of-sepsis). The dataset is fully anonymized and contains no personally identifiable patient information. Decl"
+        ],
+        "ablation": []
+      }
+    }
+  },
+  {
+    "pmcid": "PMC13332052",
+    "pmid": "42399352",
+    "doi": "10.1038/s41598-026-59983-w",
+    "journal": "Scientific Reports",
+    "year": "2026",
+    "title": "Integrating DNA methylation biomarkers for breast cancer risk prediction using artificial intelligence.",
+    "abstract": "Breast cancer remains a major cause of morbidity and mortality among women worldwide, highlighting the necessity for predictive tools to identify at-risk individuals prior to the manifestation of symptoms. Standard imaging, like mammography, has limited sensitivity in dense breasts and relies on visible morphological changes. In contrast, circulating DNA methylation biomarkers provide a minimally invasive, stable alternative that detects systemic epigenetic changes before tumors develop. This study analyzes DNA methylation profiles from the GSE51032 EPIC-Italy cohort (Illumina HumanMethylation450K platform), involving 845 participants, including only 658 cancer-free and breast cancer samples. After quality control (QC), 224 pre-diagnostic breast cancer cases and 418 controls are included, totaling 642 samples across 483,848 CpG sites. Differential methylation analysis identifies 4621 CpG sites with significant methylation differences (FDR\u2009<\u20090.1, |\u0394\u03b2| >= 0.03). These features are subsequently utilized to train and evaluate a variety of machine learning (ML) and deep learning (DL) classifiers. Among these, the random forest demonstrated the highest overall performance, attaining an area under the curve (AUC) of 0.849 and an accuracy of 0.798. These findings highlight the potential of integrating high-dimensional epigenomic biomarkers with artificial intelligence (AI) to enable early prediction of breast cancer risk, thereby promoting minimally invasive screening and personalized prevention strategies.",
+    "extract": {
+      "n_chars": 73953,
+      "journal_xml": "Scientific Reports",
+      "flags": {
+        "mentions_calibration": true,
+        "mentions_temp_or_platt": false,
+        "mentions_tuning": true,
+        "mentions_baseline_tuning": true,
+        "mentions_patient_split": false,
+        "mentions_smote_or_pre": true,
+        "mentions_paired_test": false,
+        "mentions_multiplicity": true,
+        "mentions_tost": false,
+        "mentions_code_repo": false,
+        "mentions_ablation": false
+      },
+      "passages": {
+        "calibration": [
+          "ce, visit http://creativecommons.org/licenses/by/4.0/ . Breast cancer remains a major cause of morbidity and mortality among women worldwide, highlighting the necessity for predictive tools to identify at-risk individuals prior to the manifestation of symptoms. Standard imaging, like mammography, has limited sensitivity in dense breasts and relies on visible morphological changes.",
+          "beneficial. As a result, researchers have increasingly sought more sensitive and biologically informative biomarkers that capture early molecular alterations preceding tumor development 14 , 15 . In recent years, multiple classes of molecular biomarkers have been explored for disease risk prediction and early detection, including mRNA-, long non-coding RNA (lncRNA)-, and microRNA ",
+          "e increasingly sought more sensitive and biologically informative biomarkers that capture early molecular alterations preceding tumor development 14 , 15 . In recent years, multiple classes of molecular biomarkers have been explored for disease risk prediction and early detection, including mRNA-, long non-coding RNA (lncRNA)-, and microRNA (miRNA)-based markers. These transcripto",
+          "arkers also provide systemic representation of cancer-associated changes and hold strong potential for early detection, prognosis, and disease monitoring 21 . Recent epigenetic profiling studies further highlight the promise of peripheral blood DNA methylation signatures, although challenges remain in identifying robust and reproducible markers across large-scale population cohort"
+        ],
+        "tuning": [
+          "ration, and feature selection, were performed in R (version 4.5.1) using Bioconductor packages ( minfi , limma , watermelon ), while subsequent model training, hyperparameter tuning, and evaluation were conducted in Python (version 3.11.3) within Google Colab using ML libraries such as scikit-learn , XGBoost , LightGBM , TensorFlow , and PyTorch . Fig. 1 Block diagram of the DNA methylation ",
+          "utional neural network (1-D CNN). Model performance is evaluated on the independent test set using accuracy, AUC, precision, recall, F1-score, and specificity. Hyperparameter tuning for classical ML models was performed exclusively on the training set using 5-fold stratified cross-validation with GridSearchCV and model-specific parameter grids (e.g., Logistic Regression C values, SVM C / \u03b3 ,",
+          "UC monitoring. Machine learning models 1. Support Vector Machine (SVM) \u2013 Radial Basis Function (RBF) Kernel In this study, the SVM employed a RBF kernel, and a grid search was performed over the penalty parameter (C) and the kernel width parameter (\u03b3). Candidate values included (C{0.1, 1, 10}) and (gamma{0.1, 0.01, 0.001}). Five-fold cross-validation maximized the ROC AUC metric to select",
+          "ngs included objective = \u2018binary: logistic\u2019, eval_metric = \u2018auc\u2019, tree_method = ' hist\u2019, max_bin = 256, n_jobs = 1, random_state = 42, and verbosity = 0. These hyperparameters control the degree of aggressive fitting per tree and help mitigate overfitting. The sequential boosting procedure learns from errors of previous trees to improve predictive performance. 4. KNN Classifier In this study"
+        ],
+        "baselines": [
+          "= 0.03). These features are subsequently utilized to train and evaluate a variety of machine learning (ML) and deep learning (DL) classifiers. Among these, the random forest demonstrated the highest overall performance, attaining an area under the curve (AUC) of 0.849 and an accuracy of 0.798. These findings highlight the potential of integrating high-dimensional epigenomic biomarkers with ",
+          "n the future. Gao et al. 15 investigated cell-free DNA methylation markers for breast cancer diagnosis and prognosis using ML and statistical models, including random forest, support vector machine (SVM), Elastic Net, logistic regression, and Cox regression. The study analyzed in-house Illumina 850 K data, the public Cancer Genome Atlas (TCGA) breast invasive carcinoma (BRCA) and Gene Expre",
+          "d cell-free DNA methylation markers for breast cancer diagnosis and prognosis using ML and statistical models, including random forest, support vector machine (SVM), Elastic Net, logistic regression, and Cox regression. The study analyzed in-house Illumina 850 K data, the public Cancer Genome Atlas (TCGA) breast invasive carcinoma (BRCA) and Gene Expression Omnibus (GEO) datasets,",
+          "hylation markers for breast cancer diagnosis and prognosis using ML and statistical models, including random forest, support vector machine (SVM), Elastic Net, logistic regression, and Cox regression. The study analyzed in-house Illumina 850 K data, the public Cancer Genome Atlas (TCGA) breast invasive carcinoma (BRCA) and Gene Expression Omnibus (GEO) datasets, and a Cell-free DNA (cfDNA) valida"
+        ],
+        "splitting": [
+          "m \u03b2-values to M-values for statistically robust downstream analysis. Following preprocessing, diagnostic analyses (density plots, principal component analysis (PCA), and correlation heatmaps) were used to confirm data quality. A final (samples \u00d7 CpGs) matrix was constructed. A critical methodological step was the stratified 80/20 train\u2013test split performed before any feature selec",
+          "eatmaps) were used to confirm data quality. A final (samples \u00d7 CpGs) matrix was constructed. A critical methodological step was the stratified 80/20 train\u2013test split performed before any feature selection, ensuring strict separation between training and testing data to prevent information leakage. All subsequent steps related to feature selection and model development were conducted",
+          "rm data quality. A final (samples \u00d7 CpGs) matrix was constructed. A critical methodological step was the stratified 80/20 train\u2013test split performed before any feature selection, ensuring strict separation between training and testing data to prevent information leakage. All subsequent steps related to feature selection and model development were conducted using the training set only. Within th",
+          "e stratified 80/20 train\u2013test split performed before any feature selection, ensuring strict separation between training and testing data to prevent information leakage. All subsequent steps related to feature selection and model development were conducted using the training set only. Within the training data, differential methylation analysis was performed using limma , incorporating "
+        ],
+        "inference": [],
+        "artifacts": [
+          "ylation scoring, along with random resampling, stepwise regression, random forest, and ROC analysis, to construct a methylation-derived Depression Index (mDI). Publicly available peripheral blood DNA methylation data from GEO datasets ( GSE128235 , GSE113725 , and GSE51032 from the EPIC-Italy cohort) generated using the Illumina HumanMethylation450K platform were analyzed. The proposed models ac",
+          "ided by The Science, Technology & Innovation Funding Authority (STDF) in cooperation with The Egyptian Knowledge Bank (EKB). There is no funding for this work. Data availability The dataset used in this paper is GEO series GSE51032 (EPIC\u2013Italy at HuGeF). This dataset is publicly available from the website: https://www.omicsdi.org/dataset/geo/ GSE51032 . Declarations Competing interests The auth",
+          "e Bank (EKB). There is no funding for this work. Data availability The dataset used in this paper is GEO series GSE51032 (EPIC\u2013Italy at HuGeF). This dataset is publicly available from the website: https://www.omicsdi.org/dataset/geo/ GSE51032 . Declarations Competing interests The authors declare no competing interests. Ethics approval This work does not include any studies involving human parti"
+        ],
+        "ablation": []
+      }
+    }
+  }
+]
