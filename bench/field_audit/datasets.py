@@ -7,32 +7,12 @@ study's pipeline — never here — so nothing a loader does can leak across a s
 from __future__ import annotations
 
 import csv
-import io
 import re
-import urllib.request
-import zipfile
 from pathlib import Path
 
 import numpy as np
 
 DATA = Path(__file__).parent / "data"
-CKD_UCI_URL = "https://archive.ics.uci.edu/static/public/336/chronic+kidney+disease.zip"
-
-
-def _ensure_ckd_arff(path: Path) -> None:
-    """Download and extract the public UCI CKD ARFF (id 336) if missing locally."""
-    if path.exists():
-        return
-    path.parent.mkdir(parents=True, exist_ok=True)
-    req = urllib.request.Request(CKD_UCI_URL, headers={"User-Agent": "aura-audit/1.0"})
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        data = resp.read()
-    with zipfile.ZipFile(io.BytesIO(data)) as zf:
-        for member in zf.namelist():
-            if member.endswith("chronic_kidney_disease_full.arff"):
-                path.write_bytes(zf.read(member))
-                return
-    raise FileNotFoundError(f"chronic_kidney_disease_full.arff not found in {CKD_UCI_URL}")
 
 
 # --------------------------------------------------------------------------- #
@@ -44,7 +24,6 @@ def ckd():
     dropping empty fields, which recovers exactly 25 fields on all 400 rows.
     """
     path = DATA / "ckd" / "Chronic_Kidney_Disease" / "chronic_kidney_disease_full.arff"
-    _ensure_ckd_arff(path)
     lines = path.read_text(encoding="latin-1").splitlines()
     names, nominal = [], {}
     rows = []
