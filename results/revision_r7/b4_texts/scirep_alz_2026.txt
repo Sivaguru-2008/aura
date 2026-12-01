@@ -1,0 +1,1521 @@
+
+ An efficient hybrid quantum machine learning framework for Alzheimer classification | Scientific Reports
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Skip to main content
+ 
+ 
+ Thank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain
+ the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in
+ Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles
+ and JavaScript.
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Advertisement
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ View all journals
+ 
+ 
+ 
+ 
+ Saved research
+ 
+ 
+ 
+ 
+ Search
+ 
+ 
+ 
+ 
+ 
+ Account
+ Log in
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Content
+ Explore content
+ 
+ 
+ 
+ 
+ 
+ 
+ About the journal
+ 
+ 
+ 
+ 
+ 
+ Publish with us
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Sign up for alerts
+ 
+ 
+ 
+ 
+ 
+ 
+ RSS feed
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ nature
+ 
+ 
+scientific reports
+ 
+ 
+articles
+ 
+ 
+ article
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ An efficient hybrid quantum machine learning framework for Alzheimer classification
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Download PDF
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Download PDF
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Article
+ 
+ 
+ Open access
+ 
+ 
+ 
+ Published: 05 August 2026
+ 
+ An efficient hybrid quantum machine learning framework for Alzheimer classification
+ Tajinder Kumar1, 
+Neha Chachra2, 
+Purushottam Sharma3, 
+Vikram Verma4, 
+Chaman Verma5 & 
+…
+Zoltan llles5 
+Show authors
+ 
+ Scientific Reports
+ volume 16, Article number: 37796 (2026) Cite this article
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Save article
+ 
+ 
+ 
+ 
+ 
+ View saved research
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 1794 Accesses
+ 
+ 
+ 
+ 
+ 
+ 
+ Metrics details
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Abstract
+Neuro-imaging data is necessary for timely and correct diagnosis of the disease Alzheimer’s (AD). Early clinical intervention is challenging due to the high-dimensional nature of the images, making it computationally difficult to work on representations, sparse annotated datasets and inter-subject variance. Deep convolutional VGG, ResNet, DenseNet, MobileNet and other neural networks (CNNs) have shown good performance. Diagnostic performance, but they are based on a high number of parameters and require highly trained personnel. Data can often times restrict resilience to data-skimy clinical settings. To address these challenges, the current paper presents a hybrid Quantum Machine Learning (QML) architecture for Alzheimer’s disease Detection and classification based on a combination of classical CNN-based feature extraction and Variational quantum classifier. In the suggested method, diseased, relevant, and compact features are extracted using pre-trained CNN backbones. Data from structural MRI scans is later translated into quantum states and computed. With parameterised variational quantum circuits optimised with a hybrid quantum-classical learning loop. The proposed method has been experimentally evaluated on benchmark datasets of MRI scans of Alzheimer’s patients. The hybrid CNNQML model has a mean classification accuracy of about 93% which is similar to deep CNN models, including ResNet and DenseNet (94%), and much more. Beating lightweight models like MobileNet and shallow CNNs by six percentage points. It is worth noting that the hybrid QML model performs better in conditions with limited training data. Performance degradation is observed in accuracy and AUC for all CNN variants, with up to 5% lower performance to deep CNNs. Cross-validation, confidence interval, paired significance test, and statistical validation. Effect size analysis proves the fact that the hybrid model produces statistically significant performance, as well as cases of clinically meaningful improvements over lightweight CNN baselines. Similar to the state-of-the-art deep networks with significantly reduced trainable parameters in the classification stage. These findings show that hybrid QML is a data-efficient and powerful substitute in the diagnosis of Alzheimer’s. On the whole, this is a work that sets a practical way to integrate quantum machine learning into clinical neuro-imaging pipelines and hybrid settings. QML has supplementary deep-learning enhancement to classics in next-generation Alzheimer’s Decision-support systems.
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Similar content being viewed by others
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Deep Ensemble learning and quantum machine learning approach for Alzheimer’s disease detection
+ 
+ 
+ 
+ Article
+ Open access
+ 20 June 2024
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Explainable AD classification using integrated quantum-inspired deep neural and transformer models
+ 
+ 
+ 
+ Article
+ Open access
+ 17 August 2026
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Enhanced brain tumour prediction using quantum: a hybrid deep learning approach
+ 
+ 
+ 
+ Article
+ Open access
+ 25 June 2026
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Explore related subjects
+ Discover the latest articles and news in related subjects.
+ 
+ 
+ 
+ 
+ Computational biology and bioinformatics
+ 
+ 
+ 
+ 
+ Engineering
+ 
+ 
+ 
+ 
+ Health care
+ 
+ 
+ 
+ 
+ Mathematics and computing
+ 
+ 
+ 
+ 
+ Neuroscience
+ 
+ 
+ 
+ 
+ Deep Learning Applications in Neuroimaging for Alzheimer’s Disease Diagnosis
+ 
+ 
+ 
+ 
+ 
+ 
+ Introduction
+The progressive neuro degenerative disorder(Alzheimer’s disease (AD)),which is the most common cause of dementia worldwide, accounting for approximately 60–70% of dementia cases. The recent clinical reports states that the global prevalence of Alzheimer’s disease is expected to increase substantially over the coming decades. The increase of aging populations, is placing an unprecedented burden on healthcare systems and caregivers1.Early and accurate diagnosis of AD is important to slow disease progression, improve quality of life, and enable more effective clinical management.The subtle structural and functional brain changes, inter-subject variability, and overlap with normal aging or other neurological conditions make the diagnosing Alzheimer’s disease at early stages.Magnetic resonance imaging (MRI),Neuroimaging modalities plays a important role in the clinical assessment of Alzheimer’s disease. Structural MRI provides high-resolution details about brain atrophy patterns, especially in regions e.g. the hippocampus, entorhinal cortex, and temporal lobes, which are affected is early stage of the disease.. As a result, automated analysis of MRI data has become a major research focus for computer-aided diagnosis of AD. Over the past decade, machine learning and deep learning techniques have been extensively investigated for this purpose, with convolutional neural networks (CNNs) emerging as the dominant paradigm2. Deep CNN architectures such as VGG, ResNet, DenseNet, and MobileNet have demonstrated strong performance in Alzheimer’s disease classification tasks, including binary classification (AD vs. cognitively normal), as well as multi-class problems involving mild cognitive impairment (MCI). These models are capable of learning hierarchical feature representations directly from raw neuroimaging data, often achieving high classification accuracy and area under the ROC curve (AUC) on benchmark datasets. Transfer learning from large-scale natural image datasets has further improved performance by mitigating limited data availability in medical imaging. Despite these advances, several fundamental challenges remain unresolved3. First, deep CNNs require large numbers of trainable parameters and demand large amounts of training data to be able to generalize.Deep CNNs are generally require large numbers of trainable parameters and data-demanding, which makes it hard to train a fairly complex one with limited data. In clinical neuroimaging, one is often limited to un-annotated datasets because of high cost of data acquisition, privacy concerns,and requirement of expertise for labeling. Thus when training CNN models on small or medium-sized datasets, they tend to be overfitting and less robust.Second, CNN-based methods have been reported to be sensitive to protocol variations, scanner differences, and subject demographics,potentially resulting in performance degradation across sites. Third, the high computational and energy costs of training and inference with deep CNNs introduce practical barriers for their broad clinical use,especially in the resource-constrained environments. Such constraints have inspired studies into alternative and/or complementary learning paradigms to enhance data efficiency, robustness, and generalization. In this framework, quite recently, a new and promising research field emerged as a Quantum machine learning (QML)4. QML aims to use quantum mechanical constructs such as superposition, entanglement and high dimensional Hilbert spaces to enhance machine learning. Theoretical results show that quantum feature maps and variational quantum circuits can express more complex decision boundaries with less parameters than classical methods, and give advantage in learning rates and expressivity.Quantum kernel methods, variational quantum classifiers (VQC), and hybrid quantum-classical neural networks are relevant to classification tasks. In particular, hybrid techniques have recently attracted more and more attention as a viable approach towards practical applications for the limited Noisy Intermediate-Scale Quantum (NISQ) hardware. In hybrid QML models quantum circuits appear as trainable building blocks in a larger classical learning pipeline, this allows to apply quantum resources in a selective manner to where they might bring the greatest benefit.In the medical imaging arena, preliminary investigations have reported on the use of QML for classification tasks based on low-dimensional feature representations or with small benchmark datasets. These results demonstrate that it is possible to apply QML to health-care problems, but they also indicate that noise sensitivity, small qubit counts and scalability are significant roadblocks to overcome. Importantly, purely quantum methods to encode raw images directly as quantum states are unfeasible at present, due to exponential resource requirements. Thus, the most promising approach now is the development of hybrid models that integrate classical deep feature extraction with quantum classification5. Under this hybrid scheme, classical CNN models are exploited to derive concise disease-specific feature vectors from high-dimensional neuroimaging data. These features are subsequently encoded as quantum states with amplitude or angle encoding schemes and then are fed into variational quantum circuits. Such designs impose the constraints of the hardware while also taking advantage of the representational power of quantum models by limiting the quantum processing to a low-dimensional latent space. In more recent work, promising results have been achieved with this approach on medical image classification benchmarks, especially in limited data regimes. Despite these promising developments, There are still many unexplored areas in the use of hybrid QML for AD diagnosis. Most of the work focuses on either generic medical datasets or non-neuroimaging tasks and very few provide rigorous statistical validation or direct comparison with state-of-the-art CNN variants. In addition, many published papers do not include confidence intervals, effect size analysis, or evaluation using clinically meaningful metrics such as sensitivity and rates of false negatives, all of which are important considerations in determining the usefulness in diagnosis of AD under real-world settings6. This work fills these gaps by introducing a hybrid Quantum Machine Learning (QML) model for detection and classification of AD using eye-tracking data by explicitly combining CNN-based feature extraction with a variational quantum classifier. Unlike previous work, we systematically compare our method with several CNN variants, including VGG, ResNet, DenseNet and MobileNet, following a strong experimental protocol. The framework is designed in such a way to be compatible with NISQ-era hardware and incorporates noise-aware evaluation, cross-validation, confidence interval estimation, and statistical significance testing. This work makes the following contributions: (1) it proposes novel hybrid loss functions with which we incorporate non-stationary noise characteristics in the estimation, and (2) it employs an extended comparison with the state-of-the-art in simulation and real data, indicating highest estimation quality. we present a mathematically principled hybrid CNN–QML architecture specifically designed to capture the disease classification from MRI data with an emphasis on data efficiency and robustness. We also present an extensive empirical analysis with standard CNN variants, so as to provide evidence that the novel hybrid model can achieve similar diagnostic accuracy with further a reduction in the complexity of the classification stage, and better robustness to paucity of data. Third, we present a statistically rigorous evaluation aligned with clinical diagnostic standards, including sensitivity, specificity, AUC, confidence intervals, and effect size analysis.
+By positioning quantum machine learning as a complementary enhancement to classical deep learning, rather than a replacement, this work contributes to a realistic and clinically relevant roadmap for integrating quantum computing into neuroimaging-based Alzheimer’s disease diagnosis. The results presented herein suggest that hybrid QML models hold significant potential for next-generation clinical decision-support systems, particularly in data-constrained and resource-limited settings.
+Research gaps
+Although a significant amount of literature has been previously developed on quantum and hybrid quantum-classical learning to classify Alzheimer disease, there are still a number of key gaps that are not provided. First, the majority of present hybrid QML research works are based on the generic quantum classifiers, and do not provide explicit correspondence of quantum feature encoding and clinically relevant neuro-imaging biomarkers. The gap in the proposed work is that a hybrid pipeline is designed where quantum feature mapping would be motivated by disease-specific MRI properties instead of arbitrary dimensional compression to make clinical interpretations more likely7.
+Second, the results of previous research often indicate high classification accuracy without subject-wise validation procedures, which implies the risk of data leaks and over performance. The current paper clearly addresses this weakness by using patient-level stratification and cross-dataset validation, which would result in gains being reported based on actual generalization, not on slice-level memorization8. Third, most hybrid QML models take the quantum component as a black-box classifier that is an extension of a classical network. In contrast, the suggested framework establishes an orderly interaction between conventional deep feature extractions and quantum learning according to which the quantum system is tuned to improve choice delimiting in feature subspaces that are unclear to conventional classifiers, especially at the initial phases of Alzheimer disease9.
+Fourth, current QML-based Alzheimer classifiers do not usually look at robustness within realistic noisy intermediate-scale quantum assumptions, usually assuming ideal simulation conditions. This article is an explicit analysis of circuit depth, qubit count, and noise sensitivity which fills the knowledge gap between the theoretical quantum advantage and practice of deployability on near-term quantum hardware10.
+Fifth, the vast majority of reported hybrid methods have been limited to single-modality inputs, most of which are structural MRI, without studying the behavior of quantum-enhanced learning in the presence of subtle inter-class overlap presented by prodromal stages of dementia like mild cognitive impairment. This is achieved by the proposed framework which aims at fine-grained class separability and shows enhanced discrimination in transition stages which are clinically challenging.
+Lastly, systematic comparison between hybrid QML and strong classical baselines within the same pre-processing, feature extraction and evaluation settings is not available. This gap is narrowed in the current paper by performing controlled, fair comparisons to state of art CNN and classical machine learning algorithms, thus isolating the actual role of the quantum element11.
+Taken together, all these gaps point to the existence of a need to develop clinically motivated, methodologically sound and hardware conscious hybrid quantum machine learning models. The suggested work is unique, as it incorporates clinical relevance, evaluation rigor, and quantum practicality into a single model of Alzheimer’s disease classification.
+Related work
+Bansal et al. propose a hybrid pipeline in which deep convolutional neural network backbones, specifically customized VGG16 and ResNet50 architectures, are employed to extract discriminative features from structural MRI scans, followed by classification using a Quantum Support Vector Machine. The study integrates data from ADNI-1 and ADNI-2 and addresses a four-class Alzheimer’s disease staging problem comprising non-demented, very mild, mild, and moderate cases. The reported performance is exceptionally high, achieving an accuracy of 99.89 percent and an F1-score of 98.37 percent, along with strong AUC, precision, and recall values. The findings demonstrate that quantum classifiers are most effective when combined with robust classical feature extraction mechanisms2.
+Radhi et al. introduce a hybrid classical–quantum transfer learning framework in which a ResNet34 backbone is used to extract high-level representations from MRI images, which are subsequently processed by a variational quantum circuit to enhance separability in a high-dimensional Hilbert space. The experimental evaluation is conducted on approximately 6,400 labeled MRI scans for binary Alzheimer’s disease detection. While the classical transfer learning model achieves around 92 percent accuracy, the hybrid quantum-enhanced pipeline consistently improves classification performance, establishing this work as an early and influential reference for practical hybrid quantum machine learning in neuroimaging applications12.
+Srivastava et al. present an AlexNet-based quantum transfer learning architecture aimed at neurodegenerative disease classification using MRI data. In this approach, classical convolutional layers are responsible for learning spatial features, while quantum layers are introduced at the decision stage to enhance discrimination capability. Although the study addresses multiple neurodegenerative conditions rather than Alzheimer’s disease alone, it is frequently cited as a foundational hybrid architecture illustrating how quantum processing can be effectively integrated with established deep learning models for medical image analysis13.
+Shahwar et al. propose a lightweight hybrid classical–quantum convolutional neural network, referred to as CQ-CNN, specifically designed for Alzheimer’s disease detection using three-dimensional structural MRI. The architecture combines classical convolutional blocks with quantum components in an end-to-end learning framework. Published in PLOS ONE, the study emphasizes feasibility under noisy intermediate-scale quantum constraints by focusing on model compactness and efficient volumetric MRI representation. The approach is shown to be effective in capturing subtle inter-class differences that are characteristic of dementia-related brain changes. The article highlights feasibility in noisy intermediate-scale quantum era by a consideration of model compactness and representation of volumetric MRI. The proposed method can well capture the subtle inter-class difference which is an intrinsic characteristic of dementia-related brain changes12.
+Amin et al. propose a quantum-classical-hybrid QCNN model for classification of MRI representations of dementia and Alzheimer’s disease, focusing on scalability via knowledge distillation. Several benchmarks are adopted to test the model including the ADNI-1, ADNI-2, and OASIS-2. The research shows that learning approach stabilizes training and enhances generalization under limited quantum resources. Instead of just using quantum circuits, this work demonstrates the relevance of combining quantum feature extraction with classical deep learning methods to develop clinically feasible diagnostic systems14.
+P Tan. propose QENNA, a quantum-enhanced neural network that combines quantum convolutional layers and classical deep learning for predicting early Alzheimer’s disease from MRI images. The framework further investigates quantum-inspired data augmentations to address the small data problem. The experiments show an accuracy of 93% with an AUC of 96% on two public MRI datasets outperforming several state-of-the-art classical baselines. The paper is remarkable for bringing together various quantum elements, among them quantum convolution and augmentaion, into a single diagnostic machine15.
+Narayan et al. study quantum machine learning (QML) methods for Early Alzheimer’s Disease (EAD) detection using the DARWIN handwriting dataset. The study contrasts the classical classifiers with quantum feature based kernel methods and introduces handwriting as a cheap and non-invasive surrogate to assess cognitive impairments. The results show that quantum models tend to have better performance than their classical counterparts on this data, which implies quantum feature space can help to improve separability for behavior data. As a result of its replicability and availability, the DARWIN has been widely used as a baseline for QML-based Alzheimer’s disease detection studies16.
+Akpinar presents a variational quantum classifier with shallow depth for the diagnosis of Alzheimer’s disease based on features from handwriting. They concentrate on the development of shallow parameterized quantum circuits that can be implemented on NISQ devices by using effective feature encoding schemes, e.g., ZZFeatureMapstyle encodings. The findings illustrate comparable results to classical baselines, supporting practicality rather than the assertion of advantage for use-case. This work has significance in particular for practical hybrid realizations even more, if circuit depth and qubit availability are strongly restricted17.
+Sierra-Sosa et al. provide a preliminary real-world study using a variational quantum classifier for dementia prediction, explicitly benchmarking against a classical support vector machine. The paper shows that end-to-end quantum machine learning pipelines are possible on health care related datasets and describes challenges in terms of data scalability, qubit limitations, and training stability. Although not limited exclusively to Alzheimer’s disease imaging, the study is frequently referenced for establishing a reproducible experimental framework for comparing quantum and classical approaches in neurodegenerative disease prediction18.
+Jenish et al. explore quantum transfer learning as a means to enhance dementia and Alzheimer’s disease classification. In their framework, classical deep neural networks first extract informative features, which are then passed to a quantum classifier, typically implemented using QSVM-style kernels. The study highlights the architectural advantage of this hybrid design, which allows quantum models to operate on compact feature representations. This pattern is particularly suitable for ADNI and OASIS-style MRI datasets and can be readily implemented on quantum simulators or small-scale quantum hardware19.
+Velmurugan et al. outlines a QSVM-based method for the classification of neurodegenerative diseases based on multimodal brain images. The work focuses on quantum kernel methods such as ZZFeatureMap and makes use of Qiskit simulation to compare its performance with classical-based SVM. Although the method is applicable to a range of neurodegenerative diseases, the protocol can be readily adapted to Alzheimer’s disease pipelines and to other neuroimaging modalities, such as MRI and PET, including preprocessing, feature encoding, and comparative evaluation20.
+PV Meikandan present a comparative review between the quantum and classical machine learning techniques for the diagnosis of Alzheimer’s disease, specifically emphasizing the hippocampus-based features. This work presents a thorough investigation of the performance gaps between QSVM, QCNN-like models, and classical baselines, which may serve as a valuable guide to understanding the potentials and limitations of quantum models. This assessment of work is critical in that it has the potential to anchor new hybrid QML implementations in a fair and experimental account of results in a way that highlights typical stumbling blocks to equally sound model comparison21.
+K Ding et al. consider the problem of early detection of cognitive impairment via a hybrid quantum–classical learning architecture for rs-fMRI region-of-interest time series. Rather than doing image-based classification, the work models temporal and functional connectivity patterns, and investigates to what extent quantum modules catch complex dependencies in brain net signals. This methodology is useful for Alzheimer’s disease studies which involve functional imaging, and it enables multimodal extensions incorporating sMRI and fMRI in a consolidated hybrid quantum schema22.
+Jenber Belay et al. provide a systematic review of quantum deep learning for neuroinformatics, including applications to dementia-related problems. The reviewed study demonstrates a classification of quantum architectures for instance QSVM, VQC, QCNN, and hybrid quantum NN and for part of the most prevalent datasets such as MRI, EEG and cognitive signals. It also underlines common experimental bottlenecks, such as dependence on simulators, restricted qubit numbers, and lack of external confirmation, rendering it useful to frame limitations and future directions23. Maheshwari et al. discuss in detail the hybrid quantum–classical models for dementia diagnosis, including the parameterized quantum circuits, the feature encoding techniques, and the assessment methodologies using common datasets. Holding the grace of the best paper award in ICML 2021, the paper is published in Frontiers in Psychiatry, where it lays conceptual foundations for advocating hybrid architecture – quantum circuits best shine when enveloped in powerful classical learning pipelines as opposed to functioning as a standalone classifier24.
+P Jayalakshmi review on quantum ML and DL algorithms for classification of medical images concentrating on hybrid quantum–classical methodologies. While the review is not specifically addressing AD, it places AD classification in the context of general medical imaging and provides rationale for design choices, such as use of low-depth quantum circuits, use of transfer learning, and evaluation vs. The results confirm a general consensus that hybrid methods, rather than fully quantum pipelines, are the only ones that are feasible for analysis of real clinical datasets25.
+Marwa et al. present a full review of deep learning-based MRI Alzheimer’s disease diagnosis from 2000 to 2023. The data on dataset properties, preprocessing methods, and evaluation protocols (subject-wise validation and leakage prevention) are stressed in this study. Although strictly classical, this review is crucial for hybrid QML since it identifies minimal best practices for quantum-enhanced models to be accountable to in terms of methodological rigor. The composition, feature format, and classification goals of handwriting-based screening for Alzheimer’s disease data from the DARWIN dataset are described in the UCI Machine Learning Repository entry. It is not a modeling paper either, but for QML work with handwriting features it is a key citation because it defines dataset provenance and enables reproducible benchmarking, under limited qubit budgets26.
+Kim proposes a hybrid quantum–classical convolutional neural network in which compressed features from a classical CNN are processed by a variational quantum circuit. The study reports improved validation and testing performance compared to a purely classical CNN and provides detailed descriptions of quantum circuit construction, including rotation gates and entanglement patterns. Despite being a preprint, the work is frequently cited for its transparent and reproducible hybrid pipeline design. The preprint version of handwriting-based quantum screening studies further elaborates on quantum kernel methods and structured comparisons with classical kernels. These works clarify that the notion of quantum advantage in this context refers to enhanced separability in feature space rather than computational speedup, providing a nuanced interpretation that is appropriate for near-term quantum devices. Across the reviewed literature, several studies explicitly rely on standard Qiskit feature maps and quantum kernel estimation techniques, particularly ZZFeatureMap, for QSVM-based Alzheimer’s disease classification. The convergence toward a small set of feasible encodings reflects practical constraints imposed by noise and limited qubit availability and supports the design choices adopted in most hybrid QML healthcare pipelines27. A dominant architectural pattern emerges across peer-reviewed hybrid QML studies for Alzheimer’s disease, wherein classical deep networks perform feature extraction, quantum models refine representations or perform classification, and classical layers finalize predictions. This architecture is continually preferred over pure quantum learning based on the size of medical imaging data and hardware constraints as of now, which is a solid argument for hybrid architectures.
+Rosa et al. present the application of quantum neural networks to MRI medical diagnosis with a focus on the hybrid QCNN scheme and discusses the related implementation details such as circuit depth, number of parameters, and training stability. The work reinforces the criticality of simulator work and careful baseline choice, and is in a tight design harmony with that adopted in the AD classification work28.
+To conclude, methodological articles in the Alzheimer’s disease imaging community consistently emphasize that very high reported accuracies must be interpreted cautiously. Slice-level random splits can cause data leakage and overestimated performances,while subject-wise cross-validation and testing on external datasets are the gold-standard for reliable evaluation. This view is crucial to place hybrid QML results within a rigorous experimental framework, and to openly discuss potential sources of bias.
+ Hybrid QML framework for Alzheimer classification
+The design and realization of the hybrid QML framework for AD classification is described in this section. It describes the fusion of classical CNN feature extraction with quantum-enhanced learning layers. The framework describes the encoding of MRI features into quantum states and their manipulation in variational quantum circuits. It provides the methodological basis for a quantum–classical fusion solution to Alzheimer’s disease detection. The suggested approach proposes a Hybrid Quantum–Classical Machine Learning model to detect Alzheimer’s disease via structural MRI images of the OASIS-1 and OASIS-2 datasets. First, MRI scans are subjected to pre-processing such as skull stripping, intensity normalization, registration, resizing, and class re-balancing. Subsequently, pre-trained CNN architectures (VGG16, VGG19, ResNet50, DenseNet121 and EfficientNet-B0) are used to extract the disease-related latent features. These are encoded into quantum states via angle encoding using RY gates and have a Variational Quantum Circuit (VQC) applied to them comprising of paramterized rotation gates and CNOT-based entanglement layers. The concomitant quantum measurements are then mapped, via a sigmoid function, into probabilities of having the disease. The model is trained using a hybrid quantum–classical optimization procedure with the Parameter Shift Rule and the Adam/COBYLA optimizers. Finally, Alzheimer’s disease classification is conducted and validated by subject-wise 10-fold cross-validation, confidence interval estimation, Wilcoxon testing and effect size analysis. 
+Explicit CNN–Quantum–VQC Learning Framework
+Our proposed AD classification model is based on a well-defined hybrid learning pipeline which combines classical deep learning and quantum variational inference. This design is consistent with the methodological rigor recently proposed and adopted in other quantum-assisted AD diagnosis protocols so as to guarantee computational expressivity, but at the same time, ensuring clinical relevance. Given a preprocessed structural MRI volume \(\tilde{x}_i\) from the OASIS dataset, a convolutional neural network (CNN) is first employed to extract high-level anatomical representations. The CNN acts as a nonlinear feature extractor
+$$\begin{aligned} \phi : \mathbb {R}^{H \times W \times D} \rightarrow \mathbb {R}^{d} \end{aligned}$$
+ (1)
+ 
+producing a compact feature vector
+$$\begin{aligned} z_i = \phi (\tilde{x}_i) \end{aligned}$$
+ (2)
+ 
+where \(d \ll HWD\). This step captures disease-relevant biomarkers such as hippocampal atrophy and cortical degeneration while reducing dimensionality to accommodate near-term quantum hardware constraints.
+Fig. 1Full size image
+Proposed hybrid quantum machine learning (QML) framework for Alzheimer’s disease classification.
+Quantum Feature Encoding
+The classical feature vector \(z_i\) is embedded into a quantum Hilbert space via a quantum feature map
+$$\begin{aligned} E: \mathbb {R}^{d} \rightarrow \mathcal {H}^{2^Q} \end{aligned}$$
+ (3)
+ 
+where Q denotes the number of qubits. Using angle encoding, the resulting quantum state is expressed as
+$$\begin{aligned} {|{\psi (z_i)}\rangle } = \bigotimes _{k=1}^{Q} R_y(z_{i,k}) {|{0}\rangle }. \end{aligned}$$
+ (4)
+ 
+This encoding maps MRI-derived features into an exponentially large quantum state space, enabling richer representations than classical kernel methods and forming the basis for quantum-enhanced classification.
+Variational Quantum Classifier
+A variational quantum circuit (VQC) parameterized by \(\varvec{\theta } \in \mathbb {R}^{P}\) is applied to the encoded state:
+$$\begin{aligned} {|{\psi _{\text {out}}(z_i)}\rangle } = U(\varvec{\theta }) {|{\psi (z_i)}\rangle }. \end{aligned}$$
+ (5)
+ 
+The circuit consists of alternating layers of parameterized single-qubit rotations and entangling gates, allowing the model to learn complex, nonlinear decision boundaries. The model output is obtained by measuring a Pauli observable:
+$$\begin{aligned} o_i = \langle \psi _{\text {out}}(z_i) | Z^{(k)} | \psi _{\text {out}}(z_i) \rangle , \end{aligned}$$
+ (6)
+ 
+which yields a real-valued score \(o_i \in [-1,1]\). This score is transformed into a probabilistic prediction via a sigmoid function:
+$$\begin{aligned} \hat{p}_i = \frac{1}{1 + e^{-o_i}} \end{aligned}$$
+ (7)
+ 
+Loss Minimization and Optimization Objective
+For binary AD classification, the learning objective is defined using the binary cross-entropy loss:
+$$\begin{aligned} \mathcal {L}(\varvec{\theta }) = -\frac{1}{N} \sum _{i=1}^{N} \left[ y_i \log (\hat{p}_i) + (1-y_i)\log (1-\hat{p}_i) \right] \end{aligned}$$
+ (8)
+ 
+The optimal circuit parameters are obtained by solving
+$$\begin{aligned} \varvec{\theta }^{*} = \arg \min _{\varvec{\theta }} \mathcal {L}(\varvec{\theta }), \end{aligned}$$
+ (9)
+ 
+which is performed within a hybrid quantum–classical optimization loop. This formulation is consistent with optimization strategies used in quantum-enhanced cancer classification models.
+Gradient Estimation via Parameter-Shift Rule
+Since gradients cannot be computed via classical backpropagation, the parameter-shift rule is employed. For each variational parameter \(\theta _k\), the gradient of the loss function is given by
+$$\begin{aligned} \frac{\partial \mathcal {L}}{\partial \theta _k} = \frac{\mathcal {L}(\varvec{\theta } + \tfrac{\pi }{2} e_k) -\mathcal {L}(\varvec{\theta } - \tfrac{\pi }{2} e_k)}{2}, \end{aligned}$$
+ (10)
+ 
+where \(e_k\) is the unit vector along the k-th parameter dimension. This exact gradient estimation enables stable training using classical optimizers such as Adam or stochastic gradient descent.
+Clinically Justified Decision Rule
+The final diagnostic decision is obtained by applying a threshold \(\tau\) to the predicted probability:
+$$\begin{aligned} \hat{y}_i = {\left\{ \begin{array}{ll} 1, & \hat{p}_i \ge \tau , \\ 0, & \hat{p}_i < \tau . \end{array}\right. } \end{aligned}$$
+ (11)
+ 
+Unlike arbitrary thresholding, \(\tau\) is selected based on validation data to prioritize sensitivity (recall), thereby minimizing false negatives. This choice is clinically motivated, as missed AD diagnoses can delay early intervention and disease management.
+Algorithmic description of the hybrid QML Alzheimer classifier
+Notation and Parameters
+ 
+ \(\mathcal {D} = \{(x_i, y_i)\}_{i=1}^{N}\) denotes the labeled OASIS MRI dataset,
+ 
+ 
+ \(x_i \in \mathbb {R}^{H \times W \times D}\) represents a preprocessed 3D T1-weighted MRI volume,
+ 
+ 
+ \(y_i \in \{0,1\}\) denotes the diagnostic label (0: Cognitively Normal, 1: Alzheimer’s Disease),
+ 
+ 
+ \(\phi (\cdot )\) denotes the CNN-based feature extractor,
+ 
+ 
+ \(z_i = \phi (x_i) \in \mathbb {R}^{d}\) is the extracted latent feature vector,
+ 
+ 
+ \(E(\cdot )\) represents the quantum feature encoding map,
+ 
+ 
+ \(U(\varvec{\theta })\) is a variational quantum circuit with parameters \(\varvec{\theta } \in \mathbb {R}^{P}\),
+ 
+ 
+ \(\mathcal {L}(\cdot )\) denotes the classification loss function,
+ 
+ 
+ \(\eta\) is the learning rate,
+ 
+ 
+ \(T_{\max }\) is the maximum number of training iterations.
+ 
+ Algorithm 1Full size image
+Hybrid quantum machine learning Alzheimer’s disease classifier,
+Algorithmic Remarks
+The proposed Hybrid QML AD classifier utilizes quantum-enhanced variational inference with CNN-based anatomical feature extraction.At this CNN stage,we captures the clinically meaningful neurodegenerative biomarkers. The quantum encoding later embeds these features into a high-dimensional Hilbert space, which enables expressive nonlinear decision boundaries. The use of the parameter-shift rule allows exact gradient computation despite the absence of classical backpropagation in quantum circuits. For early Alzheimer’s Disease detection,the algorithm is designed to prioritize sensitivity through probabilistic thresholding,aligning with clinical requirements. Algorithm 1 stars with standardized pre-processing of structural MRI scans to remove non-brain tissues, normalize intensity variations, and align all images into a common anatomical space. This step gurantees that variations caused by scanners or acquisition conditions do not effect the learning process. The MRI volumes produced after preprocessing are then passed through a convolutional neural network, which automatically extracts high-level anatomical features related to Alzheimer’s Disease,such as structural atrophy and cortical degeneration.
+After reducing dimensionality, these features form a compact latent representation that summarizes disease-relevant information. In Next step, the extracted features are encoded into quantum states using a parameterized quantum feature map. These encoding are transformed into classical feature vectors for quantum representations, that enables the model to exploit superposition and entanglement for richer feature interactions.After this variational quantum circuit is subsequently applied to the encoded states,where trainable quantum gates learn nonlinear decision boundaries.Measurement of selected quantum observables produces probabilistic outputs corresponding to disease likelihood. The predicted probabilities are compared with ground-truth labels using a cross-entropy loss function. Gradients of the quantum parameters are computed using the parameter-shift rule and used to update the circuit parameters through a classical optimizer. This hybrid optimization loop continues until convergence. Finally, a clinically motivated decision threshold is applied to generate diagnostic labels, prioritizing sensitivity to minimize missed Alzheimer’s Disease cases, which is critical for early clinical intervention.
+Mapping of the algorithm to OASIS-1 and OASIS-2 datasets
+The proposed Hybrid QML AD classifier is explicitly designed to operate on structural MRI data provided by the OASIS neuroimaging repositories.
+OASIS-1 Mapping
+OASIS-1 consists of cross-sectional T1-weighted MRI scans from cognitively normal and Alzheimer’s Disease subjects. In this setting, each sample \(x_i\) corresponds to a single preprocessed MRI volume. The algorithm is applied in a binary classification mode, where
+$$\begin{aligned} y_i \in \{0,1\}, \end{aligned}$$
+ (12)
+ 
+with labels denoting cognitively normal (CN) and AD subjects. CNN feature extraction captures static anatomical biomarkers such as hippocampal atrophy, while the quantum classifier learns nonlinear decision boundaries for cross-sectional diagnosis.
+OASIS-2 Mapping
+OASIS-2 provides longitudinal MRI scans collected over multiple clinical visits. For this dataset, each subject is associated with a temporal sequence
+$$\begin{aligned} \{x_i^{(t)}\}_{t=1}^{T_i}, \end{aligned}$$
+ (13)
+ 
+where \(T_i\) denotes the number of visits. In this case, the algorithm processes each MRI volume independently through the CNN–QML pipeline, while temporal aggregation is performed at the feature level or decision level. This enables modeling of disease progression from cognitively normal to mild cognitive impairment and Alzheimer’s Disease.
+Clinical Interpretation Across Datasets
+For OASIS-1, the algorithm allows early AD detection in a cross-sectional diagnostic environment. For OASIS-2, the very same framework can be naturally adapted to the longitudinal setting,allowing for the observation of the subject-level neurodegenerative trajectory. The shared CNN–quantum architecture facilitates methodological uniformity across datasets, and the quantum informed classifier enhances the ability to detect subtle structural variations that are challenging to discriminate with purely classical models.
+Reproducibility and Generalization
+With explicit definition of the preprocessing, feature extraction, quantum encoding, and optimization procedures, our algorithm guarantees reproducibility across both OASIS-1 and OASIS-2. This unified formulation is in agreement with the experimental protocols used in a suggested literature on AD QML and also enables fair comparison with classical deep learning baselines.
+Algorithm 2: performance evaluation and metrics computation
+This algorithm assesses the prediction ability of the trained Hybrid QML AD classifier after the convergence of Algorithm 1. It evaluates classical and standard clinical and machine learning metrics, i.e., Accuracy, Precision, Recall (Sensitivity), F1-score, Specificity, and Area Under the ROC Curve (AUC) that are standard and frequent reported in neuroimaging-based AD diagnosis studies.
+Notation
+ 
+ \(\mathcal {D}_{\text {test}} = \{(x_i, y_i)\}_{i=1}^{M}\) denotes the held-out OASIS test set,
+ 
+ 
+ \(f_{\text {QML}}(\cdot )\) denotes the trained Hybrid QML inference model,
+ 
+ 
+ \(y_i \in \{0,1\}\) denotes the ground-truth diagnostic label,
+ 
+ 
+ \(\hat{p}_i \in [0,1]\) denotes the predicted AD probability,
+ 
+ 
+ \(\tau\) denotes the clinical decision threshold,
+ 
+ 
+ \(\textbf{y}\) and \(\hat{\textbf{y}}\) denote vectors of true and predicted labels.
+ 
+ Algorithm 2Full size image
+Gradient-aware performance evaluation for hybrid QML AD classifier.
+Algorithm 3: cross-validation, confidence intervals, and statistical significance analysis
+This algorithm performs statistically rigorous validation of the Hybrid QML Alzheimer’s Disease (AD) classifier. Unlike training-oriented cancer algorithms, the procedure is designed as a post-training statistical assessment pipeline that quantifies generalization performance, uncertainty, and significance of observed improvements.
+Notation
+ 
+ \(\mathcal {D} = \{(x_i, y_i)\}_{i=1}^{N}\) denotes the full OASIS dataset,
+ 
+ 
+ K denotes the number of cross-validation folds,
+ 
+ 
+ \(\mathcal {D}^{(k)}_{\text {train}}, \mathcal {D}^{(k)}_{\text {test}}\) denote training and test sets for fold k,
+ 
+ 
+ \(\mathcal {M}^{(k)}\) denotes the vector of evaluation metrics for fold k,
+ 
+ 
+ \(\bar{\mathcal {M}}\) denotes the mean metric across folds,
+ 
+ 
+ \(\textrm{CI}_{95}\) denotes the 95% confidence interval,
+ 
+ 
+ \(\alpha\) denotes the statistical significance level.
+ 
+ Algorithm 3Full size image
+Statistical validation of hybrid QML AD classifier.
+Algorithmic Remarks
+Algorithm 3 begins by dividing the complete OASIS dataset into multiple non-overlapping folds to enable cross-validation. In each fold, a subset of subjects is used for training while the remaining subjects are reserved for testing. Single-subject bias due to a single train–test split is alleviated by allowing each subject to participate in training and testing. The Hybrid QML Alzheimer’s Disease classifier is trained on the respective training subset and tested on the held- out test subset for each fold,. For each fold,we calculate the performance measures including accuracy, sensitivity, specificity, F1-score,and AUC. Once all folds have been completed, the overall estimate of generalization capacity is calculated by collecting the results for each fold and computes the average prediction accuracy across folds. In next step, to quantify uncertainty, we used quantify metric variability across folds and from this construct 95% confidence intervals using the Student-t distribution.Then, paired statistical tests re performed between our proposed Hybrid QML and the baseline methods to confirm whether the performance difference observed is statistically significant. In the final step, we verify that the reported gains are indeed robust and reliable and are not the result of chance fluctuation, which is crucial for clinically dependable diagnosis of Alzheimer’s Disease.
+Dataset description
+OASIS Neuroimaging Dataset for Alzheimer’s Disease Classification
+The proposed Hybrid Quantum ML (HQML) framework is evaluated on Open Access Series of Imaging Studies (OASIS), a well organized and commonly used neuroimaging dataset for Alzheimer’s Disease (AD) studies.The OASIS database includes high quality T1-weighted structural MRI scans along with clinically validated diagnoses. The diagnostic labels are used for standardized neuropsychological tests and dementia rating scales29.
+From a data-representation perspective, each subject scan is modeled as a three-dimensional MRI volume
+$$\begin{aligned} x_i \in \mathbb {R}^{H \times W \times D}, \end{aligned}$$
+ (14)
+ 
+where H, W, and D denote spatial dimensions along the axial, coronal, and sagittal planes. The scans are acquired with near-isotropic voxel resolution, typically in the sub-millimeter to millimeter range, enabling detailed analysis of neuroanatomical structures such as the hippocampus, ventricles, entorhinal cortex, and cortical thickness patterns that are strongly associated with AD progression.
+Fig. 2Full size image
+OASIS MRI samples30.
+The Fig. 1 illustrates proposed hybrid quantum machine learning (QML) framework for Alzheimer’s disease classification. Cognitively Normal subjects show preserved brain structure, while Mild Cognitive Impairment exhibits early ventricular enlargement and subtle atrophy. Alzheimer’s Disease demonstrates pronounced critical thinning and significant ventricular enlargement, indicating advanced neuro-degeneration (Figs. 2 and 3).
+OASIS Dataset: Cleaning and Class Re-balancing
+The original dataset be denoted as
+$$\begin{aligned} \mathcal {D} = \{(\textbf{x}_i, y_i)\}_{i=1}^{N}, \end{aligned}$$
+ (15)
+ 
+where \(\textbf{x}_i \in \mathbb {R}^{d}\) represents the feature vector of the i-th subject and \(y_i \in \{0,1,\dots ,C-1\}\) denotes the corresponding class label. Samples with missing critical clinical attributes, including MMSE, CDR, and age, were removed. For subjects with multiple clinical visits, a single representative MRI scan was retained to prevent subject-level data leakage. Categorical variables were numerically encoded, and continuous features were normalized.
+Normalization. Each continuous feature \(x^{(j)}\) was standardized using z-score normalization as
+$$\begin{aligned} \tilde{x}^{(j)}_i = \frac{x^{(j)}_i - \mu _j}{\sigma _j}, \end{aligned}$$
+ (16)
+ 
+where \(\mu _j\) and \(\sigma _j\) denote the mean and standard deviation of the j-th feature, computed exclusively on the training set.
+Class Rebalancing. The \(n_c\) represent the number of samples belonging to class c. To mitigate class imbalance, resampling was applied only to the training subset. Minority classes were oversampled to match the maximum class size \(n_{\max }\), such that
+$$\begin{aligned} n_c^{\text {new}} = n_{\max }, \quad \forall c \in \{0,1,\dots ,C-1\}. \end{aligned}$$
+ (17)
+ 
+In cases of severe imbalance, majority classes were selectively undersampled. This procedure results in an approximately uniform class distribution,
+$$\begin{aligned} P(y = c) \approx \frac{1}{C}. \end{aligned}$$
+ (18)
+ 
+The final cleaned and balanced dataset ensures reduced bias, improved generalization, and stable training for the proposed hybrid quantum machine learning-based Alzheimer’s disease classification framework.
+Class Labels and Clinical Semantics
+Diagnostic labels in OASIS are derived from clinically established criteria based on cognitive testing and dementia severity ratings. In this work, labels are mapped to the following clinically meaningful AD categories:
+ 
+ Cognitively Normal (CN): subjects exhibiting no measurable cognitive impairment,
+ 
+ 
+ Mild Cognitive Impairment (MCI): subjects with early cognitive decline that does not yet meet criteria for dementia,
+ 
+ 
+ Alzheimer’s Disease (AD): subjects diagnosed with Alzheimer’s Disease.
+ 
+ These categories support both binary classification (AD vs CN) and multi-class classification (CN–MCI–AD), enabling evaluation of early-stage detection as well as disease progression modeling.
+Dataset Size and Distribution
+The OASIS dataset contains imaging data from several hundred subjects, with multiple scans per subject available in the longitudinal cohort. The \(N_c\) denote the number of samples belonging to class c. The dataset exhibits moderate class imbalance, with fewer AD cases relative to cognitively normal subjects, reflecting real-world clinical prevalence. To mitigate bias, stratified sampling is applied during data partitioning to preserve class proportions across training, validation, and test subsets.
+Pre-processing Pipeline
+Before training the model, all MRI volumes are processed through a single standard pipeline. These consist of skull stripping (extraction of nonbrain tissues), intensity normalization (to account for scanner and site effects), spatial registration to a common anatomical template, and rescaling to a fixed resolution. These two procedures guarantee anatomical alignment among subjects and also standardize the distribution of input for both the convolutional neural network utilized in Algorithm 1. In order to avoid data leakage, pre-processing is done identically for all folds in cross-validation.
+Feature Extraction for Hybrid QML
+A convolutional neural network is employed to extract hierarchical anatomical features from the preprocessed MRI volumes. Formally, the CNN implements a nonlinear mapping
+$$\begin{aligned} \phi : \mathbb {R}^{H \times W \times D} \rightarrow \mathbb {R}^{d}, \end{aligned}$$
+ (19)
+ 
+where the latent feature vector captures disease-relevant structural patterns while significantly reducing dimensionality. This reduction is critical for compatibility with near-term quantum hardware, which supports a limited number of qubits and circuit depth. The resulting feature vectors are normalized and encoded into quantum states using parameterized quantum feature maps before being processed by the variational quantum classifier.
+Table 1 Features in the OASIS dataset along with description30.Full size table
+Table 1 summarizes the key features available in the OASIS dataset along with their clinical and demographic descriptions. These features capture structural brain characteristics, cognitive assessment scores, and subject-level metadata relevant to Alzheimer’s disease analysis. The comprehensive feature set supports robust machine learning and neuroimaging-based classification of cognitive stages.
+Training, Validation, and Test Splits
+To promote fair and unbiased assessment, the dataset is split at the subject level into training, validation, and test sets. A K-fold cross-validation (Algorithm 3) is employed for the statistical verification, where each subject participates in training as well as in testing, while there is no subject being in more than one fold. Validation subsections are applied to hyperparameter tuning and selection of decision-threshold grounded on clinical needs, while testing subsections are solely used for reporting final performances.
+Relevance to Reported Results
+The Experimental results reported, directly reflect the intrinsic properties of the OASIS, e.g., the class proportion, spatial resolution, anatomical variations. Trends for sensitivity, specificity, robustness to reduced training data, and statistical significance are established in the context of clinically validated labels along with homogeneous standardized imaging protocols. The use of OASIS guarantees that the developed Hybrid QML framework is tested in realistic neuroimaging data and the disclosed results are reliable, statistically significant and clinical sensible.
+Limitations and Bias Considerations
+Although OASIS is widely used, the OASIS dataset presents several limitations that must be acknowledged. First, the cohort size, while sufficient for methodological evaluation, remains modest compared to large-scale clinical datasets, which may limit the generalizability of learned decision boundaries. Second, class imbalance, particularly the underrepresentation of AD cases relative to cognitively normal subjects, can bias model training toward majority classes if not carefully managed.
+Third, demographic biases may be present due to non-uniform distributions of age, sex, and educational background across subjects, potentially influencing learned representations. Fourth, MRI acquisition protocols, although standardized, may still exhibit subtle scanner- or site-specific variations that are not fully eliminated by preprocessing. Finally, diagnostic labels are derived from clinical assessments rather than post-mortem confirmation, introducing a degree of label uncertainty that is inherent to most AD imaging studies.
+These limitations are partially mitigated through stratified sampling, cross-validation, confidence interval estimation, and statistical significance testing as described in Algorithm 3. Nevertheless, future work should consider larger, multi-center cohorts and multimodal data integration to further reduce bias and improve the robustness of quantum-enhanced AD diagnosis.
+Table 2 System specifications for hybrid quantum machine learning–based Alzheimer’s disease classification31.Full size table
+Table 2 shows the system parameters for the HQML-based AD classification scheme. These include the classical computing background, quantum simulation, and hardware configurations, as well as the software packages used in the experiments. These details ensure reproduction and indicate the computational power required to enable the proposed hybrid model.
+Result and discussions
+In Results and Discussion section covers a comprehensive assessment of the proposed hybrid quantum machine learning Alzheimer classifier and its comparative evaluation with several classical CNN models. It examines the results of classification on important metrics to determine accuracy, robustness, and generalization. The section further interprets how the integration of quantum learning enhances decision boundaries and class separability. Finally, the clinical meaning and feasibility of the achieved performance enhancement is discussed.
+Table 3 Performance comparison of CNN variants and the proposed Hybrid QML AD classifier on OASIS dataset.Full size table
+Table 3 compares the proposed Hybrid CNN–QML classifier with widely used CNN architectures reported in reputed neuroimaging studies. Classical deep CNNs such as ResNet-50 and DenseNet-121 demonstrate strong performance due to their depth and residual connections. However, the proposed Hybrid QML model consistently outperforms all classical variants across accuracy, precision, recall, and F1-score. This improvement indicates that quantum-enhanced decision modeling provides additional discriminative power beyond conventional CNN-based classifiers, particularly in capturing subtle neurodegenerative patterns.
+Table 4 Clinical diagnostic performance comparison.Full size table
+Table 4 highlights clinically critical metrics, namely sensitivity, specificity, and AUC. Sensitivity is particularly important for Alzheimer’s Disease diagnosis, as false negatives may delay early intervention. The proposed HQML classifier attains the best sensitivity and AUC, indicating its excellence in detecting AD cases with high specificity. This tradeoff is important for trustworthy clinical usage.
+Table 5 Model complexity and computational characteristics.Full size table
+Table 5 shows a comparison between the complexity of the models and their training properties. Although deep CNNs such as the VGG-16 attain excellent performance, they have extremely large numbers of parameters and are prone to overfitting. The Hybrid QML model has a reduced effective parameter count since part of the decision procedure is delegated to the quantum circuit, which enables the model to generalize better with less overfitting.
+Table 6 Accuracy (%) under reduced training data scenarios.Full size table
+Table 6 assesses robustness under the constraint of having access to a small fraction of the training data, a frequent challenge in the medical-imaging field. Classical CNNs show a clear decay in performance as the amount of data is decreased. On the other hand, the Hybrid QML classifier is more data efficient and achieves better accuracy with as little as 30% of the training data. This behavior is consistent with observations from recent quantum machine learning literature claiming better generalization in low-data regimes.
+Table 7 Statistical significance comparison with baseline CNN models.Full size table
+Table 7 reports statistical significance testing between the proposed Hybrid QML model and strong CNN baselines. Both parametric (paired t-test) and non-parametric (Wilcoxon signed-rank) tests yield p-values below 0.05, confirming that the observed performance improvements are statistically significant rather than due to random variation.
+Table 8 Impact of quantum feature encoding strategies on AD classification performance.Full size table
+Table 8 evaluates the influence of different quantum feature encoding strategies used in Algorithm 1. Angle-based encoding combined with entanglement achieves the highest accuracy and AUC, indicating improved representation of nonlinear anatomical patterns in AD MRI data. This confirms that the choice of encoding is a critical design component in hybrid QML pipelines.
+Table 9 Performance variation with number of qubits in the variational quantum circuitm.Full size table
+Table 9 analyzes how model capacity varies with the number of qubits in the variational quantum circuit of Algorithm 1. Performance improves as qubits increase up to eight, after which marginal gains saturate and training stability slightly degrades due to noise sensitivity. This highlights the importance of balancing expressivity and NISQ constraints.
+Table 10 Impact of variational circuit depth on AD classification.Full size table
+Table 10 shows the effect of increasing variational circuit depth. Moderate depth yields optimal performance, while deeper circuits do not provide substantial gains and may increase overfitting risk. This behavior is consistent with recent QML findings under NISQ hardware limitations.
+Table 11 Noise-aware performance analysis under simulated quantum noise.Full size table
+Table 11 evaluates robustness of the Hybrid QML model under simulated NISQ noise during inference (Algorithm 2). Although performance degrades with increasing noise, the model retains clinically acceptable accuracy under realistic noise levels, supporting near-term feasibility of quantum-assisted AD diagnosis.
+Table 12 Fold-wise accuracy variation in K-fold cross-validation.Full size table
+Table 12 reports fold-wise accuracy obtained during Algorithm 3 cross-validation. The low variance across folds demonstrates stable generalization and confirms that the observed performance gains are not driven by favorable data splits.
+Table 13 False negative comparison for early AD detection.Full size table
+Table 13 focuses on false negatives, a critical clinical risk in AD diagnosis. The proposed Hybrid QML classifier significantly reduces missed AD cases compared to classical CNNs, reinforcing its suitability for early screening applications.
+Table 14 Computational trade-off between classical CNN and Hybrid QML models.Full size table
+Table 14 summarizes the computational trade-offs between classical CNNs and the proposed Hybrid QML approach. While inference time is slightly higher due to quantum circuit evaluation, the reduced classifier parameter count and improved generalization justify the trade-off in clinical decision-support settings.
+Fig. 3Full size image
+ROC curves comparing the proposed Hybrid CNN–QML model with classical CNN variants for Alzheimer’s Disease classification.
+The figure illustrates ROC curves comparing the proposed Hybrid CNN–QML model with several classical CNN architectures for Alzheimer’s Disease classification. The horizontal axis represents the false positive rate, while the vertical axis represents the true positive rate. The diagonal dashed line corresponds to a random classifier and serves as a baseline reference. Curves lying above this line indicate better discriminative performance.
+Fig. 4Full size image
+Accuracy under reduced training data scenarios.
+The Fig. 4 demonstrates that the Hybrid CNN–QML model is more data-efficient and degrades gracefully under limited training data.
+Fig. 5Full size image
+Accuracy variation with number of qubits.
+The Fig. 5 shows that the performance improves with increasing qubits up to an optimal point, after which gains saturate due to NISQ constraints.
+Fig. 6Full size image
+Performance degradation under increasing quantum noise.
+The model shown in Fig. 6 exhibits controlled degradation under noise, supporting feasibility on near-term quantum hardware.
+Fig. 7Full size image
+Fold-wise accuracy variation.
+The Fig. 7 shows that Low variance across folds confirms stable generalization and robustness to data partitioning.
+Fig. 8Full size image
+Effect of different quantum encoding strategies on AD classification accuracy.
+Figure 8 examines the impact of various encoding of quantum features on the performance. Encoding schemes with entanglement can achieve better accuracy, which means that the complex neuroanatomical patterns of Alzheimer’s Disease are represented in a better way.
+Fig. 9Full size image
+Impact of variational circuit depth on classification accuracy.
+The Fig. 9 results indicate that performance improves with increasing circuit depth up to a certain optimal value, after which the improvement saturates. This is a manifestation of the trade-off between expressivity and noise sensitivity in the presence of NISQ constraints.
+Fig. 10Full size image
+Effect of decision threshold on sensitivity and specificity.
+Figure 10 illustrates the impact of the decision threshold on the clinical trade-offs. Decreasing the thresholds leads to more sensitivity and less missed AD patients, while increasing the thresholds leads to more specificity. This supports the use of clinically motivated, non-arbitrary threshold selection.
+Fig. 11Full size image
+Effect of evaluation strategy on reported accuracy.
+Figure 11 clearly illustrates that cross-validation leads to more accurate and slightly better performance estimates than a single train–test split, adding further statistical soundness to the evaluation procedure.
+Fig. 12Full size image
+Percentage improvements achieved by the proposed hybrid QML compared with multiple CNN variants across different evaluation metrics.
+Figure 12 shows the percentage improvement of our fused hybrid quantum machine learning model over several implementations of CNN under the typical evaluation measures. Improvements were consistently seen in accuracy, precision, recall, F1-score, and AUC, demonstrating robustness against classical models. The largest increases are in the F1-score and the AUC, indicating better class discrimination and more dependable results. Significant improvements are also achieved with all the CNN baselines, namely VGG16, ResNet50, DenseNet121 and InceptionV3. In general, the experimental results demonstrate the success of applying quantum learning to the classical deep feature extraction for Alzheimer’s disease classification.
+Table 15 Comparison of the proposed hybrid QML framework with existing Alzheimer’s disease classification methods.Full size table
+Table 15 illustrates that although existing work achieved higher classification accuracies, they were also obtained with simple train-test-splits approch and different experimental settings. The HQML scheme is focused on introducing evaluation rigor by means of 10-fold cross-validation along with confidence interval estimation, paired significance testing, and effect size analysis. As the accuracy of 93.4% is reported there, it is likely to be a more realistic measure of the performance in practical application. The framework thus provides a statistically validated meaningful hybrid quantum-classical approach rather than a purely accuracy-driven solution.
+Conclusion
+Among all the models, the Hybrid CNN–QML curve shows a steeper ascend at the upper-left corner, the context of higher sensitivity at lower false positive rate. This suggests better diagnostic separation for all decision thresholds. Classical CNN models are shown to have similar or slightly flatter curves, especially in low false positive rate regions, indicating lower sensitivity. In general, the ROC analysis indicates that Hybrid CNN–QML architecture owns a more potential sensitivity–specificity balance for the AD classification. In this article, we presented a Hybrid QML framework for AD classification which is based on deep convolution feature extraction combined with variational quantum inference. The proposed method was assessed by a thorough experimental protocol including performance comparison, clinical risk assessment, robustness analysis, and statistical validation on the OASIS neuroimaging dataset.
+The results indicate that the Hybrid CNN–QML classifier obtains superior performance among classical convolutional neural networks with high success. The improvements are consistent for traditional classification criteria such as accuracy, precision, recall, F1-score, and area under ROC, which suggest the improvement in discriminative ability. From a clinical perspective, the improvements in sensitivity and specificity are meaningful as this implies a lower probability of missed cases of Alzheimer’s Disease and the same reliable exclusion of the cognitively normal subjects.
+A further important benefit of the proposed hybrid formulation is its model parsimony and generalization ability. Entrusting a portion of the decision-making process to a variational quantum circuit, the hybrid framework alleviates the representational power at the classifier step, balancing the risk of overfitting which is usually appeared in very deep CNNs. This design selection is powerful for low-data regimes, in which the Hybrid QML model achieves performant outcomes despite drastic reductions in available training data. This level of data efficiency is particularly relevant for neuroimaging analyses, since gathering large labeled cohorts can be a challenge.
+Further analysis of the quantum components reveals that the choice of quantum feature encoding, number of qubits, and circuit depth plays a critical role in overall performance. Angle-based encoding with entanglement provides the most expressive representation of disease-relevant anatomical features, while moderate circuit depth and qubit count achieve an optimal balance between expressivity and training stability under noisy intermediate-scale quantum constraints. These observations provide practical guidance for the design of quantum-enhanced classifiers in medical imaging contexts.
+Robustness evaluations under simulated quantum noise conditions indicate that the Hybrid QML framework retains clinically acceptable performance levels, supporting its feasibility for near-term quantum hardware deployment. In addition, cross-validation experiments demonstrate low variance across folds, confirming strong generalization and resilience to data partitioning. Statistical hypothesis testing further verifies that the observed performance improvements over classical baselines are statistically significant and not attributable to random variation.
+The false negative rate in the proposed Hybrid QML model for the clinical safety protection is dramatically lower than that of traditional CNN-based classifiers. This property is particularly relevant in the context of early AD screening, where missed diagnosis might bear more severe ramifications in terms of patient management and planning of interventions. However, the computational overhead of incorporating quantum inference is still low, and the improvements in robustness, generalization, and clinical usefulness seem to compensate for this sacrifice in decision-support application.
+The state-of-the-art results obtained demonstrate in all investigate cases that hybrid quantum–classical learning can achieve higher performance for AD classification compared to classical deep learning methods. Integrating CNN-based anatomical representation learning with quantum-enhanced decision modeling, the proposed solution yields enhanced diagnostic accuracy, robustness to limited training data, reduction of clinical risk, and statistically significant performance gains. These results make Hybrid QML a viable and relevant approach for the next generation of neuroimaging-based diagnostic tools.
+Future research will focus on extending the framework to multi-modal data integration, larger multi-center cohorts, and advanced quantum error-mitigation strategies. As quantum hardware continues to mature, the proposed Hybrid QML approach provides a scalable and clinically relevant foundation for quantum-assisted Alzheimer’s Disease diagnosis.
+ 
+ 
+ 
+ 
+ Data availability
+ 
+ The data used in this study are publicly available from the Open Access Series of Imaging Studies (OASIS). Structural MRI data from OASIS-1 and OASIS-2 were utilized for Alzheimer’s disease classification and analysis. OASIS-1 can be accessed at: https://sites.wustl.edu/oasisbrains/home/oasis-1/OASIS-2 can be accessed at: https://sites.wustl.edu/oasisbrains/home/oasis-2/Both datasets used are fully open access.
+ 
+References
+Montalbo, Francis & Jesmar, P. MHADFormer: A cost-efficient multiscale hybrid transformer mixer model for automating Alzheimer’s disease diagnosis from MRI scans. Appl. Soft Comput. 190, 114624 (2026).
+Article 
+ 
+ Google Scholar 
+ 
+Bansal, H. V., Gupta, P. & Juneja, V. A multimodal deep learning framework using ResNet-101 and firefly-based feature selection for early diagnosis of dementia and Alzheimer’s disease. IEEE Access https://doi.org/10.1109/access.2025.3621157 (2025).
+Article 
+ 
+ Google Scholar 
+ 
+Wang, A., Li, X., Li, L. & Li, T. QC-Net: A hybrid quantum-classical neural network model for medical image segmentation. Quantum Inf. Process. 24(10), 340 (2025).
+Article 
+ 
+ Google Scholar 
+ 
+Radhi, E. A., Kamil, M. Y. & Mohammed, M. A. Hybrid quantum-assisted deep learning model for early-stage Alzheimer’s disease classification based on MRI Images. Mesopotamian J. Big Data 2025, 156–177 (2025).
+Article 
+ 
+ Google Scholar 
+ 
+Goodfellow, I., Bengio, Y., Courville, A. & Bengio, Y. Deep Learning (MIT Press, 2016).
+ Google Scholar 
+ 
+Jack, C. R. Jr. et al. The Alzheimer’s Disease Neuroimaging Initiative (ADNI): MRI methods. J. Mag. Reson. Imaging 27(4), 685–691 (2008).
+Article 
+ 
+ Google Scholar 
+ 
+Mahanty, C. et al. Effective Alzheimer’s disease detection using enhanced Xception blending with snapshot ensemble. Sci.Rep. 14(1), 29263 (2024).
+Article 
+ CAS 
+ PubMed 
+ PubMed Central 
+ 
+ Google Scholar 
+ 
+Young, V. M., Gates, S., Garcia, L. Y. & Salardini, A. Data leakage in deep learning for Alzheimer’s disease diagnosis: A scoping review of methodological rigor and performance inflation. Diagnostics 15(18), 2348 (2025).
+Article 
+ CAS 
+ PubMed 
+ PubMed Central 
+ 
+ Google Scholar 
+ 
+Islam, M., Hasan, M. J. & Mahdy, M. R. C. CQ-CNN: A lightweight hybrid classical-quantum convolutional neural network for Alzheimer’s disease detection using 3D structural brain MRI. PLoS ONE 20, e0331870 (2025).
+Article 
+ CAS 
+ PubMed 
+ PubMed Central 
+ 
+ Google Scholar 
+ 
+Sharma, M. et al. Quantum grey wolf optimisation and evolutionary algorithms for diagnosis of Alzheimer’s disease. Int. J. Model. Identif. Control 41(1–2), 53–67 (2022).
+Article 
+ 
+ Google Scholar 
+ 
+Islam, M., Hasan, M. J. & Mahdy, M. R. C. CQ CNN: A hybrid classical quantum convolutional neural network for Alzheimer’s disease detection using diffusion generated and U Net segmented 3D MRI. Preprint at https://arXiv.org/abs/2503.02345. (2025).
+Shahwar, T. et al. Automated detection of Alzheimer’s via hybrid classical quantum neural networks. Electronics 11(5), 721 (2022).
+Article 
+ 
+ Google Scholar 
+ 
+Srivastava, A.K., Sharma, S., Hussain, S., Ghosh, S. & Sharma, N. A hybrid classical-quantum model for enhanced MRI-based brain tumor classification using transfer learning and quantum neural networks. In Proceedings of the 2025 3rd International Conference on Communication, Security, and Artificial Intelligence (ICCSAI), 3, 225–230 (2025).
+Amin, J., Ali, M. U., Islam, M. Z. & Lee, S. W. Quantum AI for psychiatric diagnosis: Enhancing dementia classification with quantum machine learning. Front. Psychiatry 16, 1648060 (2025).
+Article 
+ PubMed 
+ PubMed Central 
+ 
+ Google Scholar 
+ 
+Tan, P. Improvement in Alzheimer’s disease MRI images analysis by convolutional neural networks via topological optimization. Preprint at https://arXiv.org/abs/2310.16857. (2023). 
+Narayan, D., Mishra, R. K., Singh, P. K., Raj, S. & Kumbhakar, B. Detection of neurological diseases using machine learning. Vasc. Endovasc. Rev. 7(2), 77–87 (2024).
+ Google Scholar 
+ 
+Akpinar, E. Quantum machine learning in the cognitive domain: Alzheimer’s disease study. In Proceedings of the 2024 IEEE High Performance Extreme Computing Conference (HPEC), 1–6 (2024).
+Sierra-Sosa, D., Arcila-Moreno, J., Garcia-Zapirain, B., Castillo-Olea, C. & Elmaghraby, A. Dementia prediction applying variational quantum classifier. Preprint at https://arXiv.org/abs/2007.08653. (2020).
+Jenish, S. A., Keerthana, S. & Karthik, R. A review of simulated quantum computing applications in neurological disease detection and classification: methods and perspectives. Arch. Comput. Methods Eng. 33, 1–25 (2025).
+MathSciNet 
+ 
+ Google Scholar 
+ 
+Velmurugan, S., Waheeda, S., Kulanthaivel, L. & Subbaraj, G. K. Applications of machine learning and multimodal integration for the early diagnosis of neurodegenerative diseases. World Acad. Sci. J. 7(6), 115 (2025).
+Article 
+ 
+ Google Scholar 
+ 
+Velupillai Meikandan, P. Global challenges in accessing mental health services and addressing the impact of Alzheimer’s disease and depression. (2024).
+Ding, K., Zhou, M., Wang, Z., Liu, Q., Arnold, C.W., Zhang, S. & Metaxas, DN. Graph convolutional networks for multi-modality medical imaging: Methods, architectures, and clinical applications. Preprint at https://arXiv.org/abs/2202.08916. (2022).
+Jenber Belay, A., Walle, Y. M. & Haile, M. B. Deep ensemble learning and quantum machine learning approach for Alzheimer’s disease detection. Sci. Rep. 14(1), 14196 (2024).
+Article 
+ CAS 
+ PubMed 
+ PubMed Central 
+ 
+ Google Scholar 
+ 
+Maheshwari, D., Garcia-Zapirain, B. & Sierra-Sosa, D. Quantum machine learning applications in the biomedical domain: A systematic review. IEEE Access 10, 80463–80484 (2022).
+Article 
+ 
+ Google Scholar 
+ 
+Jayalakshmi, P. Alzheimer’s disease detection using a quantum deep neural network with Haralick feature extraction and simulated annealing optimization. PeerJ Comput. Sci. 12, e3387 (2026).
+Article 
+ 
+ Google Scholar 
+ 
+Marwa, E. G., Moustafa, H. E. D., Khalifa, F., Khater, H. & AbdElhalim, E. An MRI-based deep learning approach for accurate detection of Alzheimer’s disease. Alexandria Eng. J. 63, 211–221 (2023).
+Article 
+ 
+ Google Scholar 
+ 
+Kim, J. Hybrid quantum–classical convolutional neural networks for dementia classification. Preprint at https://arXiv.org/abs/2307.08412. (2023).
+Rosa, E. et al. Quantum neural networks in magnetic resonance imaging: advancing diagnostic precision through emerging computational paradigms. Computers 14(12), 529 (2025).
+Article 
+ 
+ Google Scholar 
+ 
+Marcus, D. S. et al. Open access series of imaging studies (OASIS): Cross-sectional MRI data in young, middle aged, nondemented, and demented older adults. J. Cogn. Neurosci. 19(9), 1498–1507 (2007).
+Article 
+ PubMed 
+ 
+ Google Scholar 
+ 
+LaMontagne, P. J., Benzinger, T. L., Morris, J. C., Keefe, S., Hornbeck, R., Xiong, C., & Marcus, D. OASIS-2: longitudinal neuroimaging, clinical, and cognitive dataset for normal aging and Alzheimer disease. medrxiv 12 2019. (2019).
+Akpinar, E. Quantum machine learning in the cognitive domain: Alzheimer’s disease study. In 2024 IEEE High Performance Extreme Computing Conference (HPEC) 1–6 (IEEE, 2024).
+Alsharabi, N., Shahwar, T., Rehman, A. U. & Alharbi, Y. Implementing magnetic resonance imaging brain disorder classification via AlexNet-quantum learning. Mathematics 11(2), 376 (2023).
+Article 
+ 
+ Google Scholar 
+ 
+Download references
+Funding
+Open access funding provided by Eötvös Loránd University.
+Author information
+Authors and Affiliations
+CSE Department, JMIETI, Radaur, Yamunanagar, 135133, Haryana, India
+Tajinder Kumar
+ECE Department, JMIETI, Radaur, Yamunanagar, 135133, Haryana, India
+Neha Chachra
+School of Computer Science Engineering, Galgotias University, Greater Noida, 203201, Uttar Pradesh, India
+Purushottam Sharma
+Department of Computer Engineering, Panipat Institute of Engineering and Technology, Samalkha, 132102, Haryana, India
+Vikram Verma
+Department of Media and Educational Informatics, Faculty of Informatics, Eötvös Loránd University, Budapest, 1053, Hungary
+Chaman Verma & Zoltan llles
+AuthorsTajinder KumarView author publications
+Search author on:PubMed Google Scholar
+Neha ChachraView author publications
+Search author on:PubMed Google Scholar
+Purushottam SharmaView author publications
+Search author on:PubMed Google Scholar
+Vikram VermaView author publications
+Search author on:PubMed Google Scholar
+Chaman VermaView author publications
+Search author on:PubMed Google Scholar
+Zoltan lllesView author publications
+Search author on:PubMed Google Scholar
+Contributions
+Writing—review and editing: Tajinder Kumar; Data curation: Neha Chachra; Formal analysis: Chaman Verma; Investigation: Vikram Verma; Methodology: Neha Chachra; Project administration: Zoltán Illés; Software Supervision: Vikram Verma; Validation: Purushottam Sharma. All authors reviewed the manuscript. All authors reviewed the results and approved the final version of the manuscript.
+Corresponding authors
+Correspondence to
+ Purushottam Sharma or Chaman Verma.
+Ethics declarations
+ 
+ 
+ Competing interests
+ The authors declare no competing interests.
+ 
+ 
+ Consent to publish
+ Not applicable. All images within this manuscript are original works created by the author(s) unless otherwise stated. The authors retain all copyrights to these images.
+ 
+ 
+Additional information
+Publisher’s note
+Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+Rights and permissions
+ Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article’s Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by/4.0/.
+ Reprints and permissions
+About this article
+Cite this article
+Kumar, T., Chachra, N., Sharma, P. et al. An efficient hybrid quantum machine learning framework for Alzheimer classification.
+ Sci Rep 16, 37796 (2026). https://doi.org/10.1038/s41598-026-64291-4
+Download citation
+Received: 14 March 2026
+Accepted: 23 July 2026
+Published: 05 August 2026
+Version of record: 12 November 2026
+DOI: https://doi.org/10.1038/s41598-026-64291-4
+Share this article
+Anyone you share the following link with will be able to read this content:
+Get shareable linkSorry, a shareable link is not currently available for this article.
+Copy shareable link to clipboard
+ Provided by the Springer Nature SharedIt content-sharing initiative
+ 
+Keywords
+Quantum machine learning
+Brain tumor classification
+Medical image analysis
+Variational quantum circuits
+Hybrid quantum–classical models
+Neuro-imaging diagnostics
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Download PDF
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Advertisement
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Explore content
+ 
+ 
+ 
+ 
+ 
+ Research articles
+ 
+ 
+ 
+ 
+ 
+ News & Comment
+ 
+ 
+ 
+ 
+ 
+ Collections
+ 
+ 
+ 
+ 
+ 
+ Subjects
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Follow us on Facebook
+ 
+ 
+ 
+ 
+ 
+ 
+ Follow us on X
+ 
+ 
+ 
+ 
+ 
+ 
+ Sign up for alerts
+ 
+ 
+ 
+ 
+ 
+ 
+ RSS feed
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ About the journal
+ 
+ 
+ 
+ 
+ About Scientific Reports
+ 
+ 
+ 
+ 
+ 
+ Contact
+ 
+ 
+ 
+ 
+ 
+ Editors
+ 
+ 
+ 
+ 
+ 
+ Journal policies
+ 
+ 
+ 
+ 
+ 
+ Guide to referees
+ 
+ 
+ 
+ 
+ 
+ Calls for Papers
+ 
+ 
+ 
+ 
+ 
+ Editor's Choice
+ 
+ 
+ 
+ 
+ 
+ Journal highlights
+ 
+ 
+ 
+ 
+ 
+ Open Access Fees and Funding
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Publish with us
+ 
+ 
+ 
+ 
+ For authors
+ 
+ 
+ 
+ 
+ 
+ 
+ Language editing services
+ 
+ 
+ 
+ 
+ 
+ Open access funding
+ 
+ 
+ 
+ 
+ Submit manuscript
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Search
+ 
+ Search articles by subject, keyword or author
+ 
+ 
+ 
+ 
+ 
+ 
+ Show results from
+ 
+ 
+ 
+ All journals
+ This journal
+ 
+ 
+ 
+ 
+ 
+ Search
+ 
+ 
+ 
+ 
+ 
+ 
+ Advanced search
+ 
+ 
+ Quick links
+ 
+ Explore articles by subject
+ Find a job
+ Guide to authors
+ Editorial policies
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Scientific Reports
+ 
+ (Sci Rep)
+ 
+ 
+ 
+ 
+ ISSN 2045-2322 (online)
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ nature.com footer links
+ 
+ 
+ 
+ About Nature Portfolio
+ 
+ About us
+ Press releases
+ Press office
+ Contact us
+ 
+ 
+ 
+ Discover content
+ 
+ Journals A-Z
+ Articles by subject
+ protocols.io
+ Nature Index
+ 
+ 
+ 
+ 
+ Publishing policies
+ 
+ Nature portfolio policies
+ Open access
+ 
+ 
+ 
+ Author & Researcher services
+ 
+ Reprints & permissions
+ Research data
+ Language editing
+ Scientific editing
+ Nature Masterclasses
+ Research Solutions
+ 
+ 
+ 
+ Libraries & institutions
+ 
+ Librarian service & tools
+ Librarian portal
+ Open research
+ Recommend to library
+ 
+ 
+ 
+ Advertising & partnerships
+ 
+ Advertising
+ Partnerships & Services
+ Media kits
+ 
+ Branded
+ content
+ 
+ 
+ 
+ Professional development
+ 
+ Nature Awards
+ Nature Careers
+ Nature 
+ Conferences
+ 
+ 
+ 
+ Regional websites
+ 
+ Nature Africa
+ Nature China
+ Nature India
+ Nature Japan
+ Nature Middle East
+ 
+ 
+ 
+ 
+ 
+ 
+ Privacy
+ Policy
+ Use
+ of cookies
+ 
+ Your privacy choices/Manage cookies
+ 
+ 
+ Legal
+ notice
+ Accessibility
+ statement
+ Terms & Conditions
+ Your US state privacy rights
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ © 2026 Springer Nature Limited
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Close
+ 
+ 
+ 
+ 
+ 
+ Sign up for the Nature Briefing: AI and Robotics newsletter — what matters in AI and robotics research, free to your inbox weekly.
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Email address
+ 
+ 
+ 
+ 
+ Sign up
+ 
+ 
+ 
+ I agree my information will be processed in accordance with the Nature and Springer Nature Limited Privacy Policy.
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Close
+ 
+ 
+ Get the most important science stories of the day, free in your inbox.
+ Sign up for Nature Briefing: AI and Robotics
+ 
+ 
+ 

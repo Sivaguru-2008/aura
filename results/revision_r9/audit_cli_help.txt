@@ -1,0 +1,12 @@
+usage: audit.py [-h] [--task TASK] [--jobs JOBS] [--list]
+
+AURA symmetric clinical QML audit harness
+
+options:
+  -h, --help   show this help message and exit
+  --task TASK  Task ID or 'all': ckd, glioma, stack_parkinsons, stack_pima,
+               heart_qnn, eeg_qsvm, tudisco_heart_failure, tudisco_diabetes,
+               li_pd_telemon, abdulsalam_cleveland
+  --jobs JOBS  Parallel CV workers
+  --list       List available audited tasks and exit
+

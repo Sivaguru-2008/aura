@@ -1,0 +1,470 @@
+[
+  {
+    "idx": 0,
+    "config": [
+      0.003,
+      0.0,
+      0.01
+    ],
+    "file": "C2_classical_00.npz",
+    "best_calibration_nll": 0.32989677223493064,
+    "best_epoch": 49,
+    "parameters": 18,
+    "seconds": 7.27
+  },
+  {
+    "idx": 1,
+    "config": [
+      0.003,
+      0.0,
+      0.1
+    ],
+    "file": "C2_classical_01.npz",
+    "best_calibration_nll": 0.32989880062339644,
+    "best_epoch": 49,
+    "parameters": 18,
+    "seconds": 5.0
+  },
+  {
+    "idx": 2,
+    "config": [
+      0.003,
+      1e-05,
+      1.0
+    ],
+    "file": "C2_classical_02.npz",
+    "best_calibration_nll": 0.32991488824423854,
+    "best_epoch": 49,
+    "parameters": 18,
+    "seconds": 4.85
+  },
+  {
+    "idx": 3,
+    "config": [
+      0.003,
+      0.0001,
+      0.1
+    ],
+    "file": "C2_classical_03.npz",
+    "best_calibration_nll": 0.32987849054883467,
+    "best_epoch": 59,
+    "parameters": 18,
+    "seconds": 5.59
+  },
+  {
+    "idx": 4,
+    "config": [
+      0.003,
+      0.001,
+      0.01
+    ],
+    "file": "C2_classical_04.npz",
+    "best_calibration_nll": 0.32983606378102215,
+    "best_epoch": 99,
+    "parameters": 18,
+    "seconds": 8.39
+  },
+  {
+    "idx": 5,
+    "config": [
+      0.003,
+      0.001,
+      0.1
+    ],
+    "file": "C2_classical_05.npz",
+    "best_calibration_nll": 0.3298359962787682,
+    "best_epoch": 99,
+    "parameters": 18,
+    "seconds": 8.48
+  },
+  {
+    "idx": 6,
+    "config": [
+      0.01,
+      0.0,
+      0.01
+    ],
+    "file": "C2_classical_06.npz",
+    "best_calibration_nll": 0.32990586914545206,
+    "best_epoch": 20,
+    "parameters": 18,
+    "seconds": 2.73
+  },
+  {
+    "idx": 7,
+    "config": [
+      0.01,
+      0.0,
+      0.1
+    ],
+    "file": "C2_classical_07.npz",
+    "best_calibration_nll": 0.3299099455618258,
+    "best_epoch": 20,
+    "parameters": 18,
+    "seconds": 2.94
+  },
+  {
+    "idx": 8,
+    "config": [
+      0.01,
+      1e-05,
+      0.1
+    ],
+    "file": "C2_classical_08.npz",
+    "best_calibration_nll": 0.3299068697426966,
+    "best_epoch": 20,
+    "parameters": 18,
+    "seconds": 2.84
+  },
+  {
+    "idx": 9,
+    "config": [
+      0.01,
+      0.0001,
+      0.01
+    ],
+    "file": "C2_classical_09.npz",
+    "best_calibration_nll": 0.3298798931075206,
+    "best_epoch": 20,
+    "parameters": 18,
+    "seconds": 2.79
+  },
+  {
+    "idx": 10,
+    "config": [
+      0.01,
+      0.0001,
+      0.1
+    ],
+    "file": "C2_classical_10.npz",
+    "best_calibration_nll": 0.3298813348774614,
+    "best_epoch": 30,
+    "parameters": 18,
+    "seconds": 3.34
+  },
+  {
+    "idx": 11,
+    "config": [
+      0.01,
+      0.0001,
+      1.0
+    ],
+    "file": "C2_classical_11.npz",
+    "best_calibration_nll": 0.32988095086777947,
+    "best_epoch": 55,
+    "parameters": 18,
+    "seconds": 5.03
+  },
+  {
+    "idx": 12,
+    "config": [
+      0.01,
+      0.001,
+      1.0
+    ],
+    "file": "C2_classical_12.npz",
+    "best_calibration_nll": 0.3297354500170645,
+    "best_epoch": 38,
+    "parameters": 18,
+    "seconds": 4.07
+  },
+  {
+    "idx": 13,
+    "config": [
+      0.05,
+      0.0,
+      0.1
+    ],
+    "file": "C2_classical_13.npz",
+    "best_calibration_nll": 0.3297579990729284,
+    "best_epoch": 3,
+    "parameters": 18,
+    "seconds": 1.56
+  },
+  {
+    "idx": 14,
+    "config": [
+      0.05,
+      1e-05,
+      0.01
+    ],
+    "file": "C2_classical_14.npz",
+    "best_calibration_nll": 0.3298121648212391,
+    "best_epoch": 3,
+    "parameters": 18,
+    "seconds": 1.52
+  },
+  {
+    "idx": 15,
+    "config": [
+      0.05,
+      1e-05,
+      0.1
+    ],
+    "file": "C2_classical_15.npz",
+    "best_calibration_nll": 0.32975728879084576,
+    "best_epoch": 3,
+    "parameters": 18,
+    "seconds": 1.7
+  },
+  {
+    "idx": 16,
+    "config": [
+      0.05,
+      1e-05,
+      1.0
+    ],
+    "file": "C2_classical_16.npz",
+    "best_calibration_nll": 0.329625041919868,
+    "best_epoch": 3,
+    "parameters": 18,
+    "seconds": 1.56
+  },
+  {
+    "idx": 17,
+    "config": [
+      0.05,
+      0.0001,
+      0.01
+    ],
+    "file": "C2_classical_17.npz",
+    "best_calibration_nll": 0.329808816718227,
+    "best_epoch": 3,
+    "parameters": 18,
+    "seconds": 1.56
+  },
+  {
+    "idx": 18,
+    "config": [
+      0.05,
+      0.0001,
+      0.1
+    ],
+    "file": "C2_classical_18.npz",
+    "best_calibration_nll": 0.3297525557033022,
+    "best_epoch": 3,
+    "parameters": 18,
+    "seconds": 1.6
+  },
+  {
+    "idx": 19,
+    "config": [
+      0.05,
+      0.0001,
+      1.0
+    ],
+    "file": "C2_classical_19.npz",
+    "best_calibration_nll": 0.329611967868444,
+    "best_epoch": 3,
+    "parameters": 18,
+    "seconds": 1.57
+  },
+  {
+    "idx": 20,
+    "config": [
+      0.05,
+      0.001,
+      0.01
+    ],
+    "file": "C2_classical_20.npz",
+    "best_calibration_nll": 0.32990022464636426,
+    "best_epoch": 3,
+    "parameters": 18,
+    "seconds": 1.7
+  },
+  {
+    "idx": 21,
+    "config": [
+      0.05,
+      0.001,
+      1.0
+    ],
+    "file": "C2_classical_21.npz",
+    "best_calibration_nll": 0.32966523396756664,
+    "best_epoch": 3,
+    "parameters": 18,
+    "seconds": 1.5
+  },
+  {
+    "idx": 22,
+    "config": [
+      0.1,
+      0.0,
+      0.01
+    ],
+    "file": "C2_classical_22.npz",
+    "best_calibration_nll": 0.3308574397746527,
+    "best_epoch": 6,
+    "parameters": 18,
+    "seconds": 1.83
+  },
+  {
+    "idx": 23,
+    "config": [
+      0.1,
+      1e-05,
+      1.0
+    ],
+    "file": "C2_classical_23.npz",
+    "best_calibration_nll": 0.33078495356894067,
+    "best_epoch": 6,
+    "parameters": 18,
+    "seconds": 1.75
+  },
+  {
+    "idx": 24,
+    "config": [
+      0.1,
+      0.0001,
+      0.01
+    ],
+    "file": "C2_classical_24.npz",
+    "best_calibration_nll": 0.33074596430286135,
+    "best_epoch": 6,
+    "parameters": 18,
+    "seconds": 1.95
+  },
+  {
+    "idx": 25,
+    "config": [
+      0.1,
+      0.001,
+      0.1
+    ],
+    "file": "C2_classical_25.npz",
+    "best_calibration_nll": 0.3302780307722729,
+    "best_epoch": 6,
+    "parameters": 18,
+    "seconds": 1.73
+  },
+  {
+    "idx": 26,
+    "config": [
+      0.1,
+      0.001,
+      1.0
+    ],
+    "file": "C2_classical_26.npz",
+    "best_calibration_nll": 0.3302348846629108,
+    "best_epoch": 6,
+    "parameters": 18,
+    "seconds": 1.79
+  },
+  {
+    "idx": 27,
+    "config": [
+      0.3,
+      0.0,
+      1.0
+    ],
+    "file": "C2_classical_27.npz",
+    "best_calibration_nll": 0.3308065604322757,
+    "best_epoch": 30,
+    "parameters": 18,
+    "seconds": 3.69
+  },
+  {
+    "idx": 28,
+    "config": [
+      0.3,
+      1e-05,
+      0.01
+    ],
+    "file": "C2_classical_28.npz",
+    "best_calibration_nll": 0.330796038450699,
+    "best_epoch": 30,
+    "parameters": 18,
+    "seconds": 3.69
+  },
+  {
+    "idx": 29,
+    "config": [
+      0.3,
+      1e-05,
+      0.1
+    ],
+    "file": "C2_classical_29.npz",
+    "best_calibration_nll": 0.3307960647613323,
+    "best_epoch": 30,
+    "parameters": 18,
+    "seconds": 3.96
+  },
+  {
+    "idx": 30,
+    "config": [
+      0.3,
+      0.0001,
+      0.01
+    ],
+    "file": "C2_classical_30.npz",
+    "best_calibration_nll": 0.33070389154036556,
+    "best_epoch": 30,
+    "parameters": 18,
+    "seconds": 3.5
+  },
+  {
+    "idx": 31,
+    "config": [
+      0.3,
+      0.0001,
+      0.1
+    ],
+    "file": "C2_classical_31.npz",
+    "best_calibration_nll": 0.33070393826615274,
+    "best_epoch": 30,
+    "parameters": 18,
+    "seconds": 3.49
+  },
+  {
+    "idx": 32,
+    "config": [
+      0.3,
+      0.0001,
+      1.0
+    ],
+    "file": "C2_classical_32.npz",
+    "best_calibration_nll": 0.33626062041808835,
+    "best_epoch": 3,
+    "parameters": 18,
+    "seconds": 1.6
+  },
+  {
+    "idx": 33,
+    "config": [
+      0.3,
+      0.001,
+      0.01
+    ],
+    "file": "C2_classical_33.npz",
+    "best_calibration_nll": 0.330227805232261,
+    "best_epoch": 30,
+    "parameters": 18,
+    "seconds": 3.95
+  },
+  {
+    "idx": 34,
+    "config": [
+      0.3,
+      0.001,
+      0.1
+    ],
+    "file": "C2_classical_34.npz",
+    "best_calibration_nll": 0.33552535129505606,
+    "best_epoch": 3,
+    "parameters": 18,
+    "seconds": 1.75
+  },
+  {
+    "idx": 35,
+    "config": [
+      0.3,
+      0.001,
+      1.0
+    ],
+    "file": "C2_classical_35.npz",
+    "best_calibration_nll": 0.33445691201180694,
+    "best_epoch": 3,
+    "parameters": 18,
+    "seconds": 1.72
+  }
+]

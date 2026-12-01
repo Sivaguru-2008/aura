@@ -1,0 +1,17 @@
+{
+  "n_qubits": 8,
+  "n_layers": 6,
+  "scale": 0.5,
+  "sd": 1.0,
+  "lr": 0.01,
+  "seed": 31,
+  "labels": "y_u0",
+  "entangler": "ring",
+  "file": "c2_vqc_seed31.npz",
+  "best_calibration_nll": 1.1325517540168908,
+  "best_epoch": 62,
+  "epochs_run": 82,
+  "stopped_early": true,
+  "parameters": 141,
+  "seconds": 344.0
+}

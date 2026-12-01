@@ -113,7 +113,7 @@ def run_task(task: str, n_jobs: int = 8) -> dict:
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description="AURA symmetric clinical QML audit harness")
-    ap.add_argument("--task", default="ckd", help=f"Task ID or 'all': {', '.join(ALL_TASKS)}")
+    ap.add_argument("--task", default="ckd", choices=list(ALL_TASKS) + ["all"], help=f"Task ID or 'all': {', '.join(ALL_TASKS)}")
     ap.add_argument("--jobs", type=int, default=8, help="Parallel CV workers")
     ap.add_argument("--list", action="store_true", help="List available audited tasks and exit")
     args = ap.parse_args(argv)

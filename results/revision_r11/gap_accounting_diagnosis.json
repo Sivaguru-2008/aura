@@ -1,0 +1,271 @@
+{
+  "diagnosis_summary": "R10 reported ~100% explained on 9/10 tasks (and 105.2% on Parkinson's) for two reasons: (1) R10 defined shift using the factorial's own symmetric corner rather than the headline 5x5 nested CV symmetric re-test, hiding corner mismatches up to -19.28 pp (Tudisco Heart Failure) and -10.10 pp (EEG); (2) R10's OLS model omitted interaction terms on 2^2 designs, where b1_OLS + b2_OLS == Delta_11 - Delta_00 identically by algebra because each main effect absorbs half of the two-way interaction b12.",
+  "n_tasks": 10,
+  "tasks": [
+    {
+      "task_key": "ckd",
+      "task": "CKD (Parthasarathi et al.)",
+      "published_delta": 0.029000000000000026,
+      "headline_author_delta": -0.1185,
+      "headline_symmetric_delta": -0.09649999999999999,
+      "headline_shift_S": -0.022000000000000006,
+      "r10_factorial_paper_corner": -0.1185,
+      "r10_factorial_symmetric_corner": -0.10200000000000004,
+      "symmetric_corner_mismatch": -0.0055000000000000465,
+      "r10_ols_main_effects_no_interaction": {
+        "comparator": -0.005000000000000003,
+        "prep_scope": -0.011499999999999984
+      },
+      "r10_ols_sum": -0.016499999999999987,
+      "r10_pct_explained_reported": 100.00000000000016,
+      "saturated_pure_main_effects": {
+        "comparator": -0.004999999999999963,
+        "prep_scope": -0.01149999999999994
+      },
+      "saturated_pure_main_sum": -0.016499999999999904,
+      "saturated_interactions": {
+        "comparator*prep_scope": -5.551115123125783e-17
+      },
+      "saturated_interaction_sum": -5.551115123125783e-17
+    },
+    {
+      "task_key": "stack_parkinsons",
+      "task": "Parkinson's Voice (Daga et al.)",
+      "published_delta": 0.22799999999999998,
+      "headline_author_delta": 0.282,
+      "headline_symmetric_delta": 0.003333333333333337,
+      "headline_shift_S": 0.2786666666666666,
+      "r10_factorial_paper_corner": 0.282,
+      "r10_factorial_symmetric_corner": 0.03666666666666667,
+      "symmetric_corner_mismatch": 0.03333333333333333,
+      "r10_ols_main_effects_no_interaction": {
+        "comparator": 0.14983333333333318,
+        "cv_unit": 0.1189999999999999,
+        "pca_scope": -0.01083333333333337
+      },
+      "r10_ols_sum": 0.25799999999999973,
+      "r10_pct_explained_reported": 105.16304347826078,
+      "saturated_pure_main_effects": {
+        "comparator": -0.006666666666666671,
+        "cv_unit": -0.02266666666666667,
+        "pca_scope": -0.029999999999999992
+      },
+      "saturated_pure_main_sum": -0.059333333333333335,
+      "saturated_interactions": {
+        "comparator*cv_unit": 0.29166666666666674,
+        "comparator*pca_scope": 0.046666666666666676,
+        "cv_unit*pca_scope": 0.016999999999999994,
+        "comparator*cv_unit*pca_scope": -0.05066666666666674
+      },
+      "saturated_interaction_sum": 0.30466666666666664
+    },
+    {
+      "task_key": "stack_pima",
+      "task": "Pima Diabetes (Daga et al.)",
+      "published_delta": 0.06799999999999995,
+      "headline_author_delta": 0.14840455840455843,
+      "headline_symmetric_delta": -0.05302585604472397,
+      "headline_shift_S": 0.2014304144492824,
+      "r10_factorial_paper_corner": 0.14840455840455843,
+      "r10_factorial_symmetric_corner": -0.05960113960113961,
+      "symmetric_corner_mismatch": -0.006575283556415637,
+      "r10_ols_main_effects_no_interaction": {
+        "comparator": 0.1958831908831909,
+        "pca_scope": 0.012122507122507136
+      },
+      "r10_ols_sum": 0.20800569800569804,
+      "r10_pct_explained_reported": 100.0,
+      "saturated_pure_main_effects": {
+        "comparator": 0.2018803418803419,
+        "pca_scope": 0.01811965811965812
+      },
+      "saturated_pure_main_sum": 0.22000000000000003,
+      "saturated_interactions": {
+        "comparator*pca_scope": -0.01199430199430198
+      },
+      "saturated_interaction_sum": -0.01199430199430198
+    },
+    {
+      "task_key": "eeg_qsvm",
+      "task": "Schizophrenia EEG (Aksoy & Cattan)",
+      "published_delta": 0.0,
+      "headline_author_delta": -0.036689818235554894,
+      "headline_symmetric_delta": -0.07602941176470587,
+      "headline_shift_S": 0.03933959352915098,
+      "r10_factorial_paper_corner": -0.036689818235554894,
+      "r10_factorial_symmetric_corner": -0.17705882352941177,
+      "symmetric_corner_mismatch": -0.1010294117647059,
+      "r10_ols_main_effects_no_interaction": {
+        "comparator": 0.009366479338890885,
+        "cv_unit": 0.131002525954966
+      },
+      "r10_ols_sum": 0.14036900529385687,
+      "r10_pct_explained_reported": 100.0,
+      "saturated_pure_main_effects": {
+        "comparator": 0.024264705882352938,
+        "cv_unit": 0.1459007524984281
+      },
+      "saturated_pure_main_sum": 0.17016545838078104,
+      "saturated_interactions": {
+        "comparator*cv_unit": -0.029796453086924135
+      },
+      "saturated_interaction_sum": -0.029796453086924135
+    },
+    {
+      "task_key": "glioma",
+      "task": "Glioma Grading (Akpinar & Oduncuoglu)",
+      "published_delta": -0.010000000000000009,
+      "headline_author_delta": 2.566295979469668e-05,
+      "headline_symmetric_delta": 0.0019090390647276934,
+      "headline_shift_S": -0.0018833761049329967,
+      "r10_factorial_paper_corner": 2.566295979469668e-05,
+      "r10_factorial_symmetric_corner": -0.011193327630453376,
+      "symmetric_corner_mismatch": -0.01310236669518107,
+      "r10_ols_main_effects_no_interaction": {
+        "comparator": 0.011331622469347023,
+        "prep_scope": -0.00011263187909895152
+      },
+      "r10_ols_sum": 0.01121899059024807,
+      "r10_pct_explained_reported": 99.99999999999999,
+      "saturated_pure_main_effects": {
+        "comparator": 0.011213287710293703,
+        "prep_scope": -0.0002309666381522732
+      },
+      "saturated_pure_main_sum": 0.01098232107214143,
+      "saturated_interactions": {
+        "comparator*prep_scope": 0.00023666951810664277
+      },
+      "saturated_interaction_sum": 0.00023666951810664277
+    },
+    {
+      "task_key": "heart_qnn",
+      "task": "Heart Disease 10% (Ghisoni et al.)",
+      "published_delta": 0.02210000000000001,
+      "headline_author_delta": 0.012179852696602515,
+      "headline_symmetric_delta": -0.026404133998574483,
+      "headline_shift_S": 0.038583986695177,
+      "r10_factorial_paper_corner": 0.012179852696602515,
+      "r10_factorial_symmetric_corner": -0.05492040864813493,
+      "symmetric_corner_mismatch": -0.02851627464956045,
+      "r10_ols_main_effects_no_interaction": {
+        "comparator": 0.0422630078403421,
+        "stopping": 0.024837253504395338
+      },
+      "r10_ols_sum": 0.06710026134473744,
+      "r10_pct_explained_reported": 100.0,
+      "saturated_pure_main_effects": {
+        "comparator": 0.04226300784034211,
+        "stopping": 0.02483725350439534
+      },
+      "saturated_pure_main_sum": 0.06710026134473746,
+      "saturated_interactions": {
+        "comparator*stopping": 0.0
+      },
+      "saturated_interaction_sum": 0.0
+    },
+    {
+      "task_key": "tudisco_heart_failure",
+      "task": "Heart Failure (Tudisco et al.)",
+      "published_delta": 0.019999999999999962,
+      "headline_author_delta": -0.11756519610651604,
+      "headline_symmetric_delta": -0.10761577735312873,
+      "headline_shift_S": -0.009949418753387312,
+      "r10_factorial_paper_corner": -0.11756519610651604,
+      "r10_factorial_symmetric_corner": -0.30038251979769637,
+      "symmetric_corner_mismatch": -0.19276674244456765,
+      "r10_ols_main_effects_no_interaction": {
+        "comparator": 0.17401672408225105,
+        "prep_scope": 0.008800599608929196
+      },
+      "r10_ols_sum": 0.18281732369118026,
+      "r10_pct_explained_reported": 99.99999999999997,
+      "saturated_pure_main_effects": {
+        "comparator": 0.17519528913005505,
+        "prep_scope": 0.009979164656733153
+      },
+      "saturated_pure_main_sum": 0.1851744537867882,
+      "saturated_interactions": {
+        "comparator*prep_scope": -0.0023571300956078955
+      },
+      "saturated_interaction_sum": -0.0023571300956078955
+    },
+    {
+      "task_key": "tudisco_diabetes",
+      "task": "Diabetes QSVM (Tudisco et al.)",
+      "published_delta": 0.008000000000000007,
+      "headline_author_delta": 0.000261353543585523,
+      "headline_symmetric_delta": -0.09162001333183423,
+      "headline_shift_S": 0.09188136687541976,
+      "r10_factorial_paper_corner": 0.000261353543585523,
+      "r10_factorial_symmetric_corner": -0.05795710553532974,
+      "symmetric_corner_mismatch": 0.033662907796504486,
+      "r10_ols_main_effects_no_interaction": {
+        "comparator": 0.05683420880046191,
+        "prep_scope": 0.0013842502784533555
+      },
+      "r10_ols_sum": 0.05821845907891526,
+      "r10_pct_explained_reported": 100.0,
+      "saturated_pure_main_effects": {
+        "comparator": 0.056065701869778134,
+        "prep_scope": 0.0006157433477695859
+      },
+      "saturated_pure_main_sum": 0.05668144521754772,
+      "saturated_interactions": {
+        "comparator*prep_scope": 0.0015370138613675435
+      },
+      "saturated_interaction_sum": 0.0015370138613675435
+    },
+    {
+      "task_key": "li_pd_telemon",
+      "task": "Parkinson's Telemonitoring (Li et al.)",
+      "published_delta": 0.01200000000000001,
+      "headline_author_delta": -0.08912340425531916,
+      "headline_symmetric_delta": 0.008883961000343967,
+      "headline_shift_S": -0.09800736525566313,
+      "r10_factorial_paper_corner": -0.08912340425531916,
+      "r10_factorial_symmetric_corner": 0.04214718087067938,
+      "symmetric_corner_mismatch": 0.03326321987033541,
+      "r10_ols_main_effects_no_interaction": {
+        "comparator": 0.15017273229703434,
+        "cv_unit": -0.28144331742303297
+      },
+      "r10_ols_sum": -0.13127058512599862,
+      "r10_pct_explained_reported": 100.00000000000007,
+      "saturated_pure_main_effects": {
+        "comparator": -0.05594389710805878,
+        "cv_unit": -0.4875599468281262
+      },
+      "saturated_pure_main_sum": -0.543503843936185,
+      "saturated_interactions": {
+        "comparator*cv_unit": 0.41223325881018646
+      },
+      "saturated_interaction_sum": 0.41223325881018646
+    },
+    {
+      "task_key": "abdulsalam_cleveland",
+      "task": "Cleveland Heart (Abdulsalam et al.)",
+      "published_delta": 0.04919999999999991,
+      "headline_author_delta": -0.05803278688524589,
+      "headline_symmetric_delta": -0.06137704918032789,
+      "headline_shift_S": 0.003344262295081994,
+      "r10_factorial_paper_corner": -0.05803278688524589,
+      "r10_factorial_symmetric_corner": -0.05869945355191257,
+      "symmetric_corner_mismatch": 0.0026775956284153177,
+      "r10_ols_main_effects_no_interaction": {
+        "comparator": -0.00102732240437158,
+        "prep_scope": 0.0016939890710382605
+      },
+      "r10_ols_sum": 0.0006666666666666804,
+      "r10_pct_explained_reported": 100.00000000000058,
+      "saturated_pure_main_effects": {
+        "comparator": -0.0013989071038251338,
+        "prep_scope": 0.0013224043715847067
+      },
+      "saturated_pure_main_sum": -7.650273224042714e-05,
+      "saturated_interactions": {
+        "comparator*prep_scope": 0.0007431693989071037
+      },
+      "saturated_interaction_sum": 0.0007431693989071037
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "method": "Like-for-like title/abstract regex applied identically to both executed (8 studies) and non-executed (126 S2-passed) records, alongside full-text-verified metadata for the 10 executed tasks.",
+  "reexecuted_abstract_regex_8_studies": {
+    "n_records": 11,
+    "year": {
+      "n_with_data": 3,
+      "median": 2025.0,
+      "iqr": [
+        2023.5,
+        2025.5
+      ],
+      "min": 2022.0,
+      "max": 2026.0
+    },
+    "qubits": {
+      "n_with_data": 2,
+      "median": 8.5,
+      "iqr": [
+        6.25,
+        10.75
+      ],
+      "min": 4.0,
+      "max": 13.0
+    },
+    "sample_size": {
+      "n_with_data": 0,
+      "median": null,
+      "iqr": null,
+      "min": null,
+      "max": null
+    },
+    "scirep_pct": 36.36363636363637,
+    "oa_available_pct": 100.0,
+    "code_hint_pct": 0.0
+  },
+  "non_executed_abstract_regex_126_records": {
+    "n_records": 126,
+    "year": {
+      "n_with_data": 93,
+      "median": 2025.0,
+      "iqr": [
+        2024.0,
+        2026.0
+      ],
+      "min": 2022.0,
+      "max": 2026.0
+    },
+    "qubits": {
+      "n_with_data": 13,
+      "median": 8.0,
+      "iqr": [
+        4.0,
+        13.0
+      ],
+      "min": 3.0,
+      "max": 60.0
+    },
+    "sample_size": {
+      "n_with_data": 2,
+      "median": 289.5,
+      "iqr": [
+        279.75,
+        299.25
+      ],
+      "min": 270.0,
+      "max": 309.0
+    },
+    "scirep_pct": 9.523809523809524,
+    "oa_available_pct": 79.59183673469387,
+    "code_hint_pct": 0.7936507936507936
+  },
+  "reexecuted_fulltext_10_tasks": {
+    "n_tasks": 10,
+    "year": {
+      "n_with_data": 10,
+      "median": 2025.0,
+      "iqr": [
+        2024.25,
+        2025.0
+      ],
+      "min": 2023.0,
+      "max": 2026.0
+    },
+    "qubits": {
+      "n_with_data": 10,
+      "median": 6.0,
+      "iqr": [
+        5.0,
+        9.5
+      ],
+      "min": 4.0,
+      "max": 11.0
+    },
+    "sample_size": {
+      "n_with_data": 10,
+      "median": 768.0,
+      "iqr": [
+        327.25,
+        978.5
+      ],
+      "min": 195.0,
+      "max": 5875.0
+    },
+    "claimed_margin_pp": {
+      "n_with_data": 10,
+      "median": 2.105,
+      "iqr": [
+        0.9,
+        4.415
+      ],
+      "min": -1.0,
+      "max": 22.8
+    },
+    "scirep_pct": 50.0,
+    "public_data_pct": 100.0,
+    "public_code_pct": 10.0
+  }
+}

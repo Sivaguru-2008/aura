@@ -1,0 +1,30 @@
+{
+  "selected_lr": 0.05,
+  "grid": [
+    {
+      "lr": 0.01,
+      "best_calibration_nll": 1.1298837027416568,
+      "best_epoch": 14,
+      "epochs_run": 34,
+      "stopped_early": true,
+      "seconds": 12.86
+    },
+    {
+      "lr": 0.05,
+      "best_calibration_nll": 1.1277995883886356,
+      "best_epoch": 22,
+      "epochs_run": 42,
+      "stopped_early": true,
+      "seconds": 11.07
+    },
+    {
+      "lr": 0.1,
+      "best_calibration_nll": 1.1295610476648335,
+      "best_epoch": 6,
+      "epochs_run": 26,
+      "stopped_early": true,
+      "seconds": 8.11
+    }
+  ],
+  "seconds": 32.04
+}

@@ -1,0 +1,125 @@
+{
+  "n_posthoc_tests": 24,
+  "tests": [
+    {
+      "test": "5-class C1: Default VQC vs PoE (yu0)",
+      "p_raw": 1.9571294559372954e-87,
+      "q_bh": 1.1742776735623773e-86
+    },
+    {
+      "test": "5-class C1: Default VQC vs PoE (yu1)",
+      "p_raw": 1.7836593176286926e-25,
+      "q_bh": 4.280782362308862e-25
+    },
+    {
+      "test": "5-class C1b: Ring CNOT vs No-CNOT (10 seeds)",
+      "p_raw": 0.041818750892424615,
+      "q_bh": 0.05282368533779951
+    },
+    {
+      "test": "5-class C2: Tuned VQC vs PoE TOST (yu0)",
+      "p_raw": 2.2933356728624597e-80,
+      "q_bh": 1.1008011229739807e-79
+    },
+    {
+      "test": "5-class C2: Tuned VQC vs Gated TOST (yu0)",
+      "p_raw": 1.2928470868828992e-140,
+      "q_bh": 1.551416504259479e-139
+    },
+    {
+      "test": "5-class C2: Tuned VQC vs PoE TOST (yu1)",
+      "p_raw": 1.383189885381248e-56,
+      "q_bh": 4.7423653213071365e-56
+    },
+    {
+      "test": "5-class C2 10-seed: VQC vs PoE TOST",
+      "p_raw": 1.0750205789515168e-06,
+      "q_bh": 1.6125308684272752e-06
+    },
+    {
+      "test": "5-class C2 10-seed: VQC vs Gated TOST",
+      "p_raw": 5.354702301189198e-08,
+      "q_bh": 8.567523681902717e-08
+    },
+    {
+      "test": "5-class M2: VQC vs Order-2 Fourier LR",
+      "p_raw": 2.420728927986954e-49,
+      "q_bh": 7.262186783960863e-49
+    },
+    {
+      "test": "5-class 16q PCA: VQC vs LR",
+      "p_raw": 1.229859991751387e-126,
+      "q_bh": 9.838879934011098e-126
+    },
+    {
+      "test": "Diabetes EHR (B5): VQC vs PoE TOST",
+      "p_raw": 2.000894046464416e-169,
+      "q_bh": 4.802145711514599e-168
+    },
+    {
+      "test": "Diabetes EHR (B5): VQC vs Order-1 Fourier LR",
+      "p_raw": 2.7262344476951315e-13,
+      "q_bh": 5.452468895390263e-13
+    },
+    {
+      "test": "C4 Shot noise vs PoE (NLL)",
+      "p_raw": 1.765789568332132e-14,
+      "q_bh": 3.8526317854519245e-14
+    },
+    {
+      "test": "C4 FakeMarrakesh uncal vs PoE (NLL)",
+      "p_raw": 2.4509166800718842e-67,
+      "q_bh": 9.803666720287538e-67
+    },
+    {
+      "test": "C4 FakeMarrakesh recal vs PoE (NLL)",
+      "p_raw": 1.597100211910092e-47,
+      "q_bh": 4.258933898426912e-47
+    },
+    {
+      "test": "CheXpert 5-class macro 10-seed TOST",
+      "p_raw": 0.8468160406986095,
+      "q_bh": 0.8468160406986095
+    },
+    {
+      "test": "Fairness HC3: Sex interaction",
+      "p_raw": 0.021794413765452814,
+      "q_bh": 0.030768584139462797
+    },
+    {
+      "test": "Fairness HC3: Age joint Wald",
+      "p_raw": 1.9759221292933182e-09,
+      "q_bh": 3.3872950787885457e-09
+    },
+    {
+      "test": "Fairness HC3: Age linear trend",
+      "p_raw": 8.422005904929049e-13,
+      "q_bh": 1.5548318593715167e-12
+    },
+    {
+      "test": "Checklist B3: 20 classical vs 10 QML (total)",
+      "p_raw": 0.0386262671370178,
+      "q_bh": 0.05150168951602373
+    },
+    {
+      "test": "Checklist B3: 20 classical vs 10 QML (core)",
+      "p_raw": 0.04627475258673803,
+      "q_bh": 0.05288543152770061
+    },
+    {
+      "test": "Checklist B3: 10 SciRep vs 10 QML (total)",
+      "p_raw": 0.13415336609210948,
+      "q_bh": 0.1399861211395925
+    },
+    {
+      "test": "Checklist B3: 12 SciRep vs 10 QML (total)",
+      "p_raw": 0.08657475690288191,
+      "q_bh": 0.09444518934859845
+    },
+    {
+      "test": "Checklist B3: 12 SciRep vs 10 QML (core)",
+      "p_raw": 0.04440395552340038,
+      "q_bh": 0.05288543152770061
+    }
+  ]
+}

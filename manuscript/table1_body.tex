@@ -1,21 +1,20 @@
-\begin{tabular}{p{3.4cm} l c c c c c c}
+\scriptsize
+\setlength{\tabcolsep}{3.0pt}
+\begin{tabular}{p{2.9cm} r r l r l r p{2.5cm}}
 \toprule
-\textbf{Clinical Task (Study)} & \textbf{Quantum} & \textbf{Metric} & \textbf{Published $\Delta$} & \textbf{Symmetric $\Delta$ (95\% NB CI)} & \textbf{Claim Excl.? ($p_{\text{pub}}$)} & \textbf{MDE$_{80}$} & \textbf{3-Way Verdict} \\
+\textbf{Task (Study)} & \textbf{Pub.\ $\Delta$} & \textbf{Author $\Delta$ (95\% CI)} & \textbf{Fidelity} & \textbf{Symmetric $\Delta$ (95\% CI)} & \textbf{Verdict} & \textbf{Shift $S$} & \textbf{\% $S$ by main eff.} \\
 \midrule
-CKD (Parthasarathi) & VQC (4q) & Acc. & +2.9\% & $-$9.65\% [$-$14.9, $-$4.4] & Yes ($5.13 \times 10^{-5}$) & 7.5\% & \textbf{Reversed} \\
-PD Voice (Daga, 32 subj.) & QKL Stack (10q) & Spec. & +22.8\% & +0.33\% [$-$26.1, +26.7] & No ($0.092$) & 37.4\% & Inconclusive \\
-Diabetes (Daga) & QKL Stack (8q) & Sens. & +6.8\% & $-$5.30\% [$-$11.0, +0.4] & Yes ($0.0002$) & 8.1\% & Margin excluded \\
-Schiz. EEG (Aksoy) & QSVM (10q) & Acc. & 100\% (claim) & $-$7.60\% [$-$23.4, +8.2] & Yes ($0/200$) & 22.4\% & Margin excluded \\
-Glioma TCGA (Akpinar) & VQC (5q) & Acc. & $-1.0$ (comp.)\textsuperscript{\dag} & +0.19\% [$-$1.2, +1.6] & Comp. & 2.0\% & Inconclusive \\
-Heart 10\% (Ghisoni) & QNN (11q) & Acc. & +2.2\% & $-$2.64\% [$-$24.8, +19.5] & No ($0.655$) & 31.3\% & Inconclusive \\
-Heart Fail. (Tudisco) & Reup. QNN (5q) & F1 & +2.0\% & $-$10.76\% [$-$21.3, $-$0.2] & Yes ($0.0199$) & 14.9\% & \textbf{Reversed} \\
-Diabetes (Tudisco) & QSVM (6q) & F1 & +0.8\% & $-$9.16\% [$-$14.4, $-$4.0] & Yes ($0.0006$) & 7.4\% & \textbf{Reversed} \\
-PD Telemon. (Li, 42 subj.) & VQC (6q) & Acc. & +1.2\% & +0.89\% [$-$6.4, +8.2] & No ($0.931$) & 10.4\% & Inconclusive \\
-Cleveland (Abdulsalam) & Bag-QSVC (5q) & Acc. & +4.9\% & $-$6.14\% [$-$12.0, $-$0.3] & Yes ($0.0007$) & 8.3\% & \textbf{Reversed} \\
+CKD (Parthasarathi) & +2.9\% & $-$11.85 [$-$18.4, $-$5.3] & Not reproduced & $-$9.65 [$-$14.9, $-$4.4] & \textbf{Reversed} & $-$2.20\% & n/a \\
+PD Voice (Daga) & +22.8\% & +28.98 [+12.1, +45.8] & \textbf{Reproduced} & +0.33 [$-$26.1, +26.7] & Inconclusive & +28.64\%$^\dagger$ & -44.2\% (3-way inter.) \\
+Diabetes (Daga) & +6.8\% & +14.84 [+9.8, +19.9] & Dir.\ reprod.\ (mag.) & $-$5.30 [$-$11.0, +0.4] & Margin excl. & +20.14\% & 109.2\% (Comparator) \\
+Schiz. EEG (Aksoy) & 100\% (claim) & $-$1.45 [$-$4.1, +1.2] & Not reproduced & $-$7.60 [$-$23.4, +8.2] & Margin excl. & +6.15\% & n/a \\
+Glioma TCGA (Akpinar) & $-$1.0\% & +0.40 [$-$1.1, +1.9] & Not reproduced & +0.19 [$-$1.2, +1.6] & Inconclusive & +0.21\% & n/a \\
+Heart 10\% (Ghisoni) & +2.2\% & +1.75 [$-$14.3, +17.8] & \textbf{Reproduced} & $-$2.64 [$-$24.8, +19.5] & Inconclusive & +4.39\%$^\dagger$ & 100.0\% (Stopping) \\
+Heart Fail. (Tudisco) & +2.0\% & +1.75 [$-$9.5, +13.0] & \textbf{Reproduced} & $-$10.76 [$-$21.3, $-$0.2] & \textbf{Reversed} & +12.52\%$^\dagger$ & 109.4\% (Comparator) \\
+Diabetes (Tudisco) & +0.8\% & $-$4.31 [$-$8.9, +0.3] & Not reproduced & $-$9.16 [$-$14.4, $-$4.0] & \textbf{Reversed} & +4.85\% & n/a \\
+PD Telemon. (Li) & +1.2\% & $-$3.69 [$-$6.6, $-$0.8] & Not reproduced & +0.89 [$-$6.4, +8.2] & Inconclusive & $-$4.58\% & n/a \\
+Cleveland (Abdulsalam) & +4.9\% & $-$5.80 [$-$13.0, +1.4] & Not reproduced & $-$6.14 [$-$12.0, $-$0.3] & \textbf{Reversed} & +0.33\% & n/a \\
 \midrule
-Glioma MRI (BraTS, $N=111$) & IQP QKL (10q) & AUROC & --- & $-0.0217$ [$-0.0543, +0.0109$] & --- & --- & Inconclusive \\
-\textbf{Descriptive RE ($k=10$ tasks)} & --- & mixed & --- & \textbf{$-$5.23\% [$-$9.03, $-$1.44]} & \textbf{6/10 excl.} & $I^2=73.9\%$ & \textbf{0/10 QML gain} \\
-\multicolumn{8}{l}{\small \textit{T5 pooling sensitivity:} accuracy-only ($k=6$): $-$3.83\% [$-$8.53, +0.87] ($I^2=73.3\%$); standardised $\Delta/\text{SE}$ ($k=10$): $-$1.37 [$-$2.29, $-$0.44] ($I^2=47.4\%$);} \\
-\multicolumn{8}{l}{\small drop duplicate Pima ($k=9$): $-$4.55\% [$-$8.39, $-$0.71] or $-$5.25\% [$-$9.54, $-$0.96]; LOO range [$-$6.78\%, $-$4.45\%] (10/10 excl.\ 0).} \\
+\multicolumn{8}{p{0.96\textwidth}}{\scriptsize \textit{Summary:} 3/10 Reproduced, 1/10 Direction reproduced (magnitude differs), 6/10 Not reproduced; 0/10 retained advantage under symmetric CV. $^\dagger$Descriptive decomposition (95\% CI of $S$ includes 0; see Supplementary Table~18 for $S$ and $E$ CIs). ``n/a'': published advantage did not appear under reconstructed original protocol.} \\
 \bottomrule
 \end{tabular}

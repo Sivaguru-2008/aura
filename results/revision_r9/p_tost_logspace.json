@@ -1,0 +1,33 @@
+{
+  "source": "aura/artifacts/v6/C2_probs_canonical.npz",
+  "source_sha256": "99ba7e3e1007c1239d304803a937db4c68e68a22cf666b3e40cc7e40052739bb",
+  "method": "paired Student-t TOST; tail probabilities evaluated with scipy.stats.t.logsf/logcdf",
+  "contrasts": {
+    "vqc_minus_poe": {
+      "n": 56534,
+      "mean_difference": -0.0025970172152992585,
+      "se": 0.0005072633894134567,
+      "df": 56533,
+      "margin": 0.01,
+      "t_lower": 14.59396230676283,
+      "t_upper": -24.83328676620061,
+      "log_p_lower": -109.89408219254999,
+      "log_p_upper": -310.80371371495033,
+      "log_p_tost": -109.89408219254999,
+      "p_tost": 1.8776148436311248e-48
+    },
+    "vqc_minus_gated": {
+      "n": 56534,
+      "mean_difference": -0.001164270634671253,
+      "se": 0.00038466655509288743,
+      "df": 56533,
+      "margin": 0.01,
+      "t_lower": 22.9698403678353,
+      "t_upper": -29.023242303910095,
+      "log_p_lower": -266.63372247650045,
+      "log_p_upper": -422.3481757555564,
+      "log_p_tost": -266.63372247650045,
+      "p_tost": 1.5938433660189755e-116
+    }
+  }
+}

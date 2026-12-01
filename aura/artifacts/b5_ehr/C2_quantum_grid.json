@@ -1,0 +1,506 @@
+[
+  {
+    "idx": 0,
+    "config": [
+      1,
+      0.5,
+      0.01,
+      0.01
+    ],
+    "file": "C2_quantum_00.npz",
+    "best_calibration_nll": 0.3324267067864588,
+    "best_epoch": 69,
+    "parameters": 34,
+    "seconds": 108.55
+  },
+  {
+    "idx": 1,
+    "config": [
+      1,
+      0.5,
+      0.1,
+      0.1
+    ],
+    "file": "C2_quantum_01.npz",
+    "best_calibration_nll": 0.3342155487815124,
+    "best_epoch": 6,
+    "parameters": 34,
+    "seconds": 32.51
+  },
+  {
+    "idx": 2,
+    "config": [
+      1,
+      1.0,
+      0.1,
+      0.1
+    ],
+    "file": "C2_quantum_02.npz",
+    "best_calibration_nll": 0.3356448367523743,
+    "best_epoch": 34,
+    "parameters": 34,
+    "seconds": 62.48
+  },
+  {
+    "idx": 3,
+    "config": [
+      1,
+      1.0,
+      1.0,
+      0.01
+    ],
+    "file": "C2_quantum_03.npz",
+    "best_calibration_nll": 0.3348746561876093,
+    "best_epoch": 35,
+    "parameters": 34,
+    "seconds": 63.92
+  },
+  {
+    "idx": 4,
+    "config": [
+      1,
+      2.0,
+      1.0,
+      0.01
+    ],
+    "file": "C2_quantum_04.npz",
+    "best_calibration_nll": 0.3351107477658889,
+    "best_epoch": 26,
+    "parameters": 34,
+    "seconds": 53.11
+  },
+  {
+    "idx": 5,
+    "config": [
+      2,
+      0.5,
+      0.1,
+      0.05
+    ],
+    "file": "C2_quantum_05.npz",
+    "best_calibration_nll": 0.33082394456562825,
+    "best_epoch": 13,
+    "parameters": 50,
+    "seconds": 69.29
+  },
+  {
+    "idx": 6,
+    "config": [
+      2,
+      0.5,
+      0.1,
+      0.1
+    ],
+    "file": "C2_quantum_06.npz",
+    "best_calibration_nll": 0.33187274364766206,
+    "best_epoch": 17,
+    "parameters": 50,
+    "seconds": 79.33
+  },
+  {
+    "idx": 7,
+    "config": [
+      2,
+      0.5,
+      1.0,
+      0.05
+    ],
+    "file": "C2_quantum_07.npz",
+    "best_calibration_nll": 0.33081314975973497,
+    "best_epoch": 21,
+    "parameters": 50,
+    "seconds": 86.22
+  },
+  {
+    "idx": 8,
+    "config": [
+      2,
+      1.0,
+      0.01,
+      0.01
+    ],
+    "file": "C2_quantum_08.npz",
+    "best_calibration_nll": 0.3322932453290632,
+    "best_epoch": 8,
+    "parameters": 50,
+    "seconds": 61.46
+  },
+  {
+    "idx": 9,
+    "config": [
+      2,
+      1.0,
+      0.1,
+      0.1
+    ],
+    "file": "C2_quantum_09.npz",
+    "best_calibration_nll": 0.33382968396919294,
+    "best_epoch": 21,
+    "parameters": 50,
+    "seconds": 85.81
+  },
+  {
+    "idx": 10,
+    "config": [
+      3,
+      0.5,
+      0.01,
+      0.05
+    ],
+    "file": "C2_quantum_10.npz",
+    "best_calibration_nll": 0.3298222553931948,
+    "best_epoch": 26,
+    "parameters": 66,
+    "seconds": 137.45
+  },
+  {
+    "idx": 11,
+    "config": [
+      3,
+      0.5,
+      0.01,
+      0.1
+    ],
+    "file": "C2_quantum_11.npz",
+    "best_calibration_nll": 0.33203791260659377,
+    "best_epoch": 35,
+    "parameters": 66,
+    "seconds": 169.44
+  },
+  {
+    "idx": 12,
+    "config": [
+      3,
+      0.5,
+      1.0,
+      0.01
+    ],
+    "file": "C2_quantum_12.npz",
+    "best_calibration_nll": 0.33025344755840974,
+    "best_epoch": 14,
+    "parameters": 66,
+    "seconds": 96.07
+  },
+  {
+    "idx": 13,
+    "config": [
+      3,
+      0.5,
+      1.0,
+      0.05
+    ],
+    "file": "C2_quantum_13.npz",
+    "best_calibration_nll": 0.330537460887767,
+    "best_epoch": 6,
+    "parameters": 66,
+    "seconds": 75.42
+  },
+  {
+    "idx": 14,
+    "config": [
+      3,
+      1.0,
+      0.01,
+      0.01
+    ],
+    "file": "C2_quantum_14.npz",
+    "best_calibration_nll": 0.330878939693766,
+    "best_epoch": 8,
+    "parameters": 66,
+    "seconds": 82.28
+  },
+  {
+    "idx": 15,
+    "config": [
+      3,
+      1.0,
+      0.01,
+      0.1
+    ],
+    "file": "C2_quantum_15.npz",
+    "best_calibration_nll": 0.3316199654939209,
+    "best_epoch": 18,
+    "parameters": 66,
+    "seconds": 121.65
+  },
+  {
+    "idx": 16,
+    "config": [
+      3,
+      1.0,
+      0.1,
+      0.05
+    ],
+    "file": "C2_quantum_16.npz",
+    "best_calibration_nll": 0.33150516756586784,
+    "best_epoch": 9,
+    "parameters": 66,
+    "seconds": 96.1
+  },
+  {
+    "idx": 17,
+    "config": [
+      3,
+      1.0,
+      1.0,
+      0.01
+    ],
+    "file": "C2_quantum_17.npz",
+    "best_calibration_nll": 0.33113887776123796,
+    "best_epoch": 5,
+    "parameters": 66,
+    "seconds": 84.46
+  },
+  {
+    "idx": 18,
+    "config": [
+      3,
+      2.0,
+      0.01,
+      0.01
+    ],
+    "file": "C2_quantum_18.npz",
+    "best_calibration_nll": 0.3356877118148426,
+    "best_epoch": 4,
+    "parameters": 66,
+    "seconds": 81.17
+  },
+  {
+    "idx": 19,
+    "config": [
+      3,
+      2.0,
+      0.1,
+      0.01
+    ],
+    "file": "C2_quantum_19.npz",
+    "best_calibration_nll": 0.33476493688634934,
+    "best_epoch": 38,
+    "parameters": 66,
+    "seconds": 193.48
+  },
+  {
+    "idx": 20,
+    "config": [
+      4,
+      0.5,
+      0.01,
+      0.01
+    ],
+    "file": "C2_quantum_20.npz",
+    "best_calibration_nll": 0.32989396047207875,
+    "best_epoch": 22,
+    "parameters": 82,
+    "seconds": 174.65
+  },
+  {
+    "idx": 21,
+    "config": [
+      4,
+      0.5,
+      1.0,
+      0.05
+    ],
+    "file": "C2_quantum_21.npz",
+    "best_calibration_nll": 0.3301430406059213,
+    "best_epoch": 4,
+    "parameters": 82,
+    "seconds": 104.82
+  },
+  {
+    "idx": 22,
+    "config": [
+      4,
+      0.5,
+      1.0,
+      0.1
+    ],
+    "file": "C2_quantum_22.npz",
+    "best_calibration_nll": 0.3313393852685683,
+    "best_epoch": 3,
+    "parameters": 82,
+    "seconds": 101.33
+  },
+  {
+    "idx": 23,
+    "config": [
+      4,
+      1.0,
+      0.01,
+      0.1
+    ],
+    "file": "C2_quantum_23.npz",
+    "best_calibration_nll": 0.3322169760170631,
+    "best_epoch": 3,
+    "parameters": 82,
+    "seconds": 100.9
+  },
+  {
+    "idx": 24,
+    "config": [
+      4,
+      1.0,
+      0.1,
+      0.01
+    ],
+    "file": "C2_quantum_24.npz",
+    "best_calibration_nll": 0.3319042450473503,
+    "best_epoch": 8,
+    "parameters": 82,
+    "seconds": 119.58
+  },
+  {
+    "idx": 25,
+    "config": [
+      4,
+      1.0,
+      0.1,
+      0.05
+    ],
+    "file": "C2_quantum_25.npz",
+    "best_calibration_nll": 0.3300421658294476,
+    "best_epoch": 3,
+    "parameters": 82,
+    "seconds": 87.17
+  },
+  {
+    "idx": 26,
+    "config": [
+      4,
+      1.0,
+      1.0,
+      0.01
+    ],
+    "file": "C2_quantum_26.npz",
+    "best_calibration_nll": 0.3325792892135101,
+    "best_epoch": 8,
+    "parameters": 82,
+    "seconds": 102.67
+  },
+  {
+    "idx": 27,
+    "config": [
+      4,
+      1.0,
+      1.0,
+      0.05
+    ],
+    "file": "C2_quantum_27.npz",
+    "best_calibration_nll": 0.32930082261866234,
+    "best_epoch": 21,
+    "parameters": 82,
+    "seconds": 145.53
+  },
+  {
+    "idx": 28,
+    "config": [
+      4,
+      2.0,
+      0.1,
+      0.01
+    ],
+    "file": "C2_quantum_28.npz",
+    "best_calibration_nll": 0.3347412301202346,
+    "best_epoch": 8,
+    "parameters": 82,
+    "seconds": 99.23
+  },
+  {
+    "idx": 29,
+    "config": [
+      4,
+      2.0,
+      1.0,
+      0.1
+    ],
+    "file": "C2_quantum_29.npz",
+    "best_calibration_nll": 0.33179630105240115,
+    "best_epoch": 21,
+    "parameters": 82,
+    "seconds": 145.24
+  },
+  {
+    "idx": 30,
+    "config": [
+      6,
+      0.5,
+      0.01,
+      0.01
+    ],
+    "file": "C2_quantum_30.npz",
+    "best_calibration_nll": 0.3298314338550316,
+    "best_epoch": 38,
+    "parameters": 114,
+    "seconds": 325.57
+  },
+  {
+    "idx": 31,
+    "config": [
+      6,
+      0.5,
+      1.0,
+      0.01
+    ],
+    "file": "C2_quantum_31.npz",
+    "best_calibration_nll": 0.3303269158889877,
+    "best_epoch": 16,
+    "parameters": 114,
+    "seconds": 201.74
+  },
+  {
+    "idx": 32,
+    "config": [
+      6,
+      1.0,
+      1.0,
+      0.05
+    ],
+    "file": "C2_quantum_32.npz",
+    "best_calibration_nll": 0.3322134486971385,
+    "best_epoch": 3,
+    "parameters": 114,
+    "seconds": 124.78
+  },
+  {
+    "idx": 33,
+    "config": [
+      6,
+      1.0,
+      1.0,
+      0.1
+    ],
+    "file": "C2_quantum_33.npz",
+    "best_calibration_nll": 0.33415013151497364,
+    "best_epoch": 6,
+    "parameters": 114,
+    "seconds": 150.76
+  },
+  {
+    "idx": 34,
+    "config": [
+      6,
+      2.0,
+      0.01,
+      0.01
+    ],
+    "file": "C2_quantum_34.npz",
+    "best_calibration_nll": 0.33227007390610264,
+    "best_epoch": 3,
+    "parameters": 114,
+    "seconds": 138.4
+  },
+  {
+    "idx": 35,
+    "config": [
+      6,
+      2.0,
+      1.0,
+      0.01
+    ],
+    "file": "C2_quantum_35.npz",
+    "best_calibration_nll": 0.33260261130024543,
+    "best_epoch": 2,
+    "parameters": 114,
+    "seconds": 131.3
+  }
+]

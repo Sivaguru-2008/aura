@@ -1,0 +1,38 @@
+  fold  1/25 quantum=0.825  classical=0.938  named=0.988  [277.3s]
+  fold  2/25 quantum=0.863  classical=1.000  named=1.000  [275.6s]
+  fold  3/25 quantum=0.912  classical=0.975  named=0.950  [297.3s]
+  fold  4/25 quantum=0.900  classical=0.963  named=0.950  [277.7s]
+  fold  5/25 quantum=0.863  classical=0.975  named=0.963  [293.5s]
+  fold  6/25 quantum=0.875  classical=0.975  named=0.988  [287.3s]
+  fold  7/25 quantum=0.887  classical=0.925  named=0.938  [277.6s]
+  fold  8/25 quantum=0.875  classical=0.988  named=0.975  [284.6s]
+  fold  9/25 quantum=0.925  classical=0.975  named=0.975  [338.4s]
+  fold 10/25 quantum=0.838  classical=0.975  named=0.975  [312.1s]
+  fold 11/25 quantum=0.950  classical=0.950  named=0.975  [326.1s]
+  fold 12/25 quantum=0.912  classical=0.975  named=0.963  [331.1s]
+  fold 13/25 quantum=0.800  classical=0.950  named=0.963  [316.4s]
+  fold 14/25 quantum=0.912  classical=0.988  named=0.975  [332.0s]
+  fold 15/25 quantum=0.863  classical=1.000  named=0.988  [328.6s]
+  fold 16/25 quantum=0.900  classical=0.975  named=0.988  [323.2s]
+  fold 17/25 quantum=0.900  classical=0.975  named=0.963  [323.3s]
+  fold 18/25 quantum=0.850  classical=0.988  named=0.963  [311.3s]
+  fold 19/25 quantum=0.825  classical=1.000  named=0.988  [317.6s]
+  fold 20/25 quantum=0.863  classical=0.963  named=0.938  [309.3s]
+  fold 21/25 quantum=0.900  classical=0.988  named=0.988  [321.3s]
+  fold 22/25 quantum=0.912  classical=1.000  named=0.963  [316.1s]
+  fold 23/25 quantum=0.925  classical=0.963  named=0.938  [324.0s]
+  fold 24/25 quantum=0.875  classical=0.950  named=0.938  [318.6s]
+  fold 25/25 quantum=0.775  classical=0.988  named=0.988  [290.1s]
+{
+  "task": "ckd",
+  "citation": "PeerJ Comput Sci 2025 \u2014 VQC for chronic kidney disease",
+  "primary_metric": "accuracy",
+  "mean_delta": -0.09649999999999999,
+  "ci95": [
+    -0.14917765844404313,
+    -0.043822341555956844
+  ],
+  "p_nb": 0.0009149765954233426,
+  "verdict": "REVERSED"
+}
+

@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Figure 1 · AURA System Architecture</title>
+<style>
+  :root{
+    --ink:#14213d; --body:#334155; --mute:#64748b; --rule:#d5dbe5; --paper:#ffffff;
+    --navy:#1e3a8a;  --navyL:#eef2fb;
+    --teal:#0f766e;  --tealL:#e8f5f3;
+    --plum:#6d28d9;  --plumL:#f3effd;
+    --amber:#b45309; --amberL:#fdf4e7;
+    --slate:#475569; --slateL:#f2f4f7;
+    --crim:#a51c30;  --crimL:#fbecee;
+    --green:#3f6212; --greenL:#f1f6e8;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1920px;height:1170px;background:var(--paper)}
+  body{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;color:var(--body);position:relative;
+       -webkit-font-smoothing:antialiased}
+  .page{position:absolute;inset:0;padding:30px 40px 0}
+
+  /* ---------- header ---------- */
+  header{display:flex;align-items:flex-end;justify-content:space-between;border-bottom:2px solid var(--ink);padding-bottom:10px}
+  header h1{font-family:Georgia,"Cambria","Times New Roman",serif;font-weight:700;font-size:30px;color:var(--ink);letter-spacing:.2px}
+  header h1 small{font-weight:400;font-style:italic;color:var(--crim);font-size:22px;margin-left:10px}
+  header .meta{text-align:right;font-size:12.5px;color:var(--mute);line-height:1.5}
+  header .meta b{color:var(--ink)}
+  .thin{height:1px;background:var(--ink);margin-top:3px;margin-bottom:16px}
+
+  /* ---------- grid ---------- */
+  .grid{display:grid;grid-template-columns:38px 1fr 318px;column-gap:14px;row-gap:16px}
+  .rail{writing-mode:vertical-rl;transform:rotate(180deg);display:flex;align-items:center;justify-content:center;
+        font-family:Georgia,serif;font-size:12.5px;letter-spacing:1.6px;color:var(--ink);border-left:1.5px solid var(--ink);
+        text-transform:uppercase;font-weight:700}
+  .rail i{font-style:normal;color:var(--crim);margin-bottom:6px}
+
+  .layer{border:1px solid var(--rule);border-radius:6px;background:#fbfcfe;padding:9px 10px;position:relative}
+  .lh{display:flex;align-items:baseline;gap:8px;margin-bottom:7px}
+  .lh h2{font-size:13.5px;font-weight:700;color:var(--ink);letter-spacing:.2px}
+  .lh span{font-size:11.2px;color:var(--mute);font-style:italic;font-family:Georgia,serif}
+
+  .flex{display:flex;gap:9px}
+  .flex>*{flex:1}
+
+  .b{border:1px solid var(--k,var(--slate));border-top-width:3px;border-radius:4px;background:var(--kl,var(--slateL));
+     padding:6px 8px;position:relative;min-width:0}
+  .b h3{font-size:12.4px;font-weight:700;color:var(--ink);line-height:1.2}
+  .b p{font-size:10.6px;line-height:1.35;color:var(--body);margin-top:2px}
+  .b code{font-family:Consolas,"Courier New",monospace;font-size:10px;color:var(--k);background:rgba(255,255,255,.7);
+          padding:0 3px;border-radius:2px}
+  .b .x{position:absolute;top:4px;right:6px;font-size:8.6px;font-weight:700;letter-spacing:.5px;color:var(--mute);
+        border:1px solid var(--rule);border-radius:3px;padding:0 3px;background:#fff;text-transform:uppercase}
+  .b .met{display:inline-block;margin-top:3px;font-size:10px;font-weight:700;color:#fff;background:var(--k);border-radius:3px;padding:0 5px}
+  .n{display:inline-flex;align-items:center;justify-content:center;width:15px;height:15px;border-radius:50%;
+     background:var(--ink);color:#fff;font-size:9px;font-weight:700;margin-right:4px;vertical-align:1px}
+
+  .navy{--k:var(--navy);--kl:var(--navyL)} .teal{--k:var(--teal);--kl:var(--tealL)}
+  .plum{--k:var(--plum);--kl:var(--plumL)} .amber{--k:var(--amber);--kl:var(--amberL)}
+  .slate{--k:var(--slate);--kl:var(--slateL)} .crim{--k:var(--crim);--kl:var(--crimL)}
+  .green{--k:var(--green);--kl:var(--greenL)}
+
+  /* engines */
+  .engines{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .eng{border:1.5px solid var(--k);border-radius:6px;background:#fff;padding:0 9px 9px}
+  .eng>.et{margin:0 -9px 8px;padding:5px 10px;background:var(--k);color:#fff;border-radius:4px 4px 0 0;
+           display:flex;justify-content:space-between;align-items:baseline}
+  .eng>.et b{font-size:13px;letter-spacing:.6px}
+  .eng>.et span{font-size:11px;opacity:.9;font-style:italic;font-family:Georgia,serif}
+  .pipe{display:grid;grid-template-columns:repeat(3,1fr);gap:9px 18px}
+  .pipe .b{min-height:74px}
+  .pipe .b.arrow::after{content:"";position:absolute;right:-15px;top:50%;margin-top:-5px;border:5px solid transparent;border-left:8px solid var(--k)}
+  .pipe .b.down::before{content:"";position:absolute;left:50%;bottom:-15px;margin-left:-5px;border:5px solid transparent;border-top:7px solid var(--k)}
+  .pipe .b.back::after{content:"";position:absolute;left:-15px;top:50%;margin-top:-5px;border:5px solid transparent;border-right:8px solid var(--k)}
+  .vqc{font-family:Consolas,monospace;font-size:9.6px;color:var(--plum);margin-top:3px;letter-spacing:.2px}
+
+  /* quantum column */
+  .qcol{grid-row:3 / span 4;grid-column:3;border:1.5px solid var(--plum);border-radius:6px;background:#fff;padding:0 9px 9px;
+        display:flex;flex-direction:column;gap:7px}
+  .qcol{position:relative;padding:0!important;border:none!important;background:none!important}
+  .qin{position:absolute;inset:0;border:1.5px solid var(--plum);border-radius:6px;background:#fff;padding:0 9px 9px;display:flex;flex-direction:column;gap:7px;justify-content:space-between}
+  .qin>.et{margin:0 -9px 1px;padding:5px 10px;background:var(--plum);color:#fff;border-radius:4px 4px 0 0}
+  .qin>.et b{font-size:13px;letter-spacing:.6px}
+  .qin>.et span{display:block;font-size:11px;opacity:.9;font-style:italic;font-family:Georgia,serif}
+  .circ{border:1px dashed var(--plum);border-radius:4px;padding:6px 4px 2px;background:var(--plumL)}
+  .circ svg{display:block;margin:0 auto}
+  .qs{font-size:10.4px;color:var(--mute);text-align:center;margin-top:2px;font-style:italic;font-family:Georgia,serif}
+
+  /* side cols for L1/L2 right column */
+  .side{grid-column:3}
+
+  /* footer */
+  .foot{display:grid;grid-template-columns:1fr 470px;gap:24px;margin-top:16px;border-top:1px solid var(--ink);padding-top:9px}
+  .cap{font-family:Georgia,"Cambria",serif;font-size:12.6px;line-height:1.5;color:var(--body)}
+  .cap b{color:var(--ink)}
+  .legend{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4px 12px;font-size:10.8px;color:var(--body);align-content:start}
+  .legend div{display:flex;align-items:center;gap:6px}
+  .sw{width:14px;height:10px;border:1px solid var(--k);border-top-width:3px;background:var(--kl);border-radius:2px}
+  .ln{width:26px;height:0;border-top:2px solid var(--ink)}
+  .ln.d{border-top:2px dashed var(--crim)}
+  .ln.q{border-top:2px dotted var(--plum)}
+
+  svg#wires{position:absolute;left:0;top:0;pointer-events:none;overflow:visible}
+  .wl{font:700 10.5px "Segoe UI",sans-serif;letter-spacing:.3px}
+</style>
+</head>
+<body>
+<div class="page" id="page">
+
+<header>
+  <h1>AURA: System Architecture <small>Adaptive Uncertainty-aware Reasoning Assistant</small></h1>
+  <div class="meta"><b>Figure 1.</b> End-to-end architecture of the offline clinical copilot<br>
+    Runtime layers L1–L6 · offline training &amp; MLOps layer L7 · quantum subsystem Q</div>
+</header>
+<div class="thin"></div>
+
+<div class="grid">
+
+  <!-- ============ L1 ============ -->
+  <div class="rail"><i>L1</i>Clients</div>
+  <div class="layer" id="L1">
+    <div class="lh"><h2>Presentation &amp; Integration</h2><span>where clinicians and hospital systems connect</span></div>
+    <div class="flex">
+      <div class="b navy"><h3>Clinician Web SPA</h3><p>Case intake · results dashboard · <code>/agent</code> · <code>/history</code> · <code>/quantum</code> views</p></div>
+      <div class="b navy"><h3>Imaging Upload</h3><p>DICOM series · NIfTI · NRRD · ZIP · PNG/JPG + symptoms, labs, history</p></div>
+      <div class="b navy"><h3>Clinical Copilot Chat</h3><p>Local LLM (Ollama · Llama 3), grounded in the case bundle · no cloud calls</p></div>
+      <div class="b slate"><h3>Hospital Interop</h3><p>DICOM listener · HL7 v2 · FHIR R4 export · EHR adapter</p></div>
+    </div>
+  </div>
+  <div class="side b crim" style="border-radius:6px;display:flex;flex-direction:column;justify-content:center">
+    <h3>Design Principle: calibrated doubt</h3>
+    <p>AURA reports its own uncertainty, names missing evidence, gives conformal coverage, and <b>abstains</b> when a claim would be unsafe. Runs 100% offline at the edge, so no PHI leaves the device.</p>
+  </div>
+
+  <!-- ============ L2 ============ -->
+  <div class="rail"><i>L2</i>Gateway</div>
+  <div class="layer" id="L2">
+    <div class="lh"><h2>FastAPI Gateway &amp; Security Plane</h2><span>stateless REST · <code style="font-style:normal">/v1/*</code></span></div>
+    <div class="flex">
+      <div class="b teal" style="flex:1.5"><h3>REST API</h3><p><code>POST /studies/upload</code> <code>/cases/{id}/feedback</code> <code>/report/sign</code> <code>/outcome</code> <code>/chat</code> <code>/export/fhir|hl7</code> <code>/recalibrate</code></p></div>
+      <div class="b teal"><h3><span class="n">1</span>Intake &amp; Validation</h3><p>Size/aspect rules · SHA-256 content hash · typed error taxonomy</p></div>
+      <div class="b teal"><h3>Event-Bus Pipeline</h3><p>In-process orchestration; Pydantic contracts at every engine boundary</p></div>
+      <div class="b crim"><h3>Security &amp; Governance</h3><p>RBAC · tenant isolation · authZ · secure defaults · data-governance policy</p></div>
+    </div>
+  </div>
+  <div class="side b slate" style="border-radius:6px">
+    <h3>Deployment</h3>
+    <p>Docker / docker-compose image · CPU-first inference · pinned <code>requirements.lock</code> · GitHub Actions CI · 70+ pytest modules (unit, integration, regression).</p>
+  </div>
+
+  <!-- ============ L3 ============ -->
+  <div class="rail"><i>L3</i>Route</div>
+  <div class="layer" id="L3">
+    <div class="flex" style="align-items:stretch">
+      <div class="b teal" style="flex:1.4" id="router"><h3><span class="n">2</span>Modality Router</h3><p>DICOM tags (Modality, BodyPart, SeriesDescription) + pixel-geometry signatures → <b>CXR</b> · <b>Brain MRI</b> · reject, with a routing confidence</p></div>
+      <div class="b teal"><h3>Engine Registry</h3><p>Common <code>AnalysisEngine</code> contract: <code>validate → analyse → bundle</code></p></div>
+      <div class="b teal"><h3>Dispatch</h3><p>Hands off to the matching engine · returns a typed routing envelope</p></div>
+    </div>
+  </div>
+
+  <!-- quantum column spans L3–L5 -->
+  <div class="qcol" id="Q"><div class="qin">
+    <div class="et"><b>Q · QUANTUM SUBSYSTEM</b><span>PennyLane · hardware-agnostic</span></div>
+    <div class="circ">
+      <svg width="286" height="118" viewBox="0 0 286 118" font-family="Consolas,monospace" font-size="8">
+        <g stroke="#6d28d9" stroke-width=".8">
+          <line x1="14" y1="10" x2="280" y2="10"/><line x1="14" y1="24" x2="280" y2="24"/><line x1="14" y1="38" x2="280" y2="38"/>
+          <line x1="14" y1="52" x2="280" y2="52"/><line x1="14" y1="66" x2="280" y2="66"/><line x1="14" y1="80" x2="280" y2="80"/>
+          <line x1="14" y1="94" x2="280" y2="94"/><line x1="14" y1="108" x2="280" y2="108"/>
+        </g>
+        <g fill="#6d28d9"><text x="0" y="13">q0</text><text x="0" y="27">q1</text><text x="0" y="41">q2</text><text x="0" y="55">q3</text>
+          <text x="0" y="69">q4</text><text x="0" y="83">q5</text><text x="0" y="97">q6</text><text x="0" y="111">q7</text></g>
+        <!-- encoding -->
+        <g id="enc"></g>
+        <script>
+          (function(){const g=document.getElementById('enc');const ns='http://www.w3.org/2000/svg';
+            const box=(x,y,w,t,f,s)=>{const r=document.createElementNS(ns,'rect');r.setAttribute('x',x);r.setAttribute('y',y-5);r.setAttribute('width',w);r.setAttribute('height',10);
+              r.setAttribute('rx',1.5);r.setAttribute('fill',f);r.setAttribute('stroke',s);r.setAttribute('stroke-width',.7);g.appendChild(r);
+              const tx=document.createElementNS(ns,'text');tx.setAttribute('x',x+w/2);tx.setAttribute('y',y+2.6);tx.setAttribute('text-anchor','middle');
+              tx.setAttribute('fill',s==='#6d28d9'?'#6d28d9':'#fff');tx.setAttribute('font-size','6.6');tx.textContent=t;g.appendChild(tx);};
+            for(let i=0;i<8;i++){const y=10+14*i; box(26,y,34,'RY(πx'+i+')','#6d28d9','#6d28d9');
+              box(84,y,22,'RY(θ)','#fff','#6d28d9'); box(110,y,22,'RZ(θ)','#fff','#6d28d9');
+              box(196,y,22,'RY(θ)','#fff','#6d28d9'); box(222,y,22,'RZ(θ)','#fff','#6d28d9');
+              const m=document.createElementNS(ns,'text');m.setAttribute('x',252);m.setAttribute('y',y+3);m.setAttribute('fill','#14213d');m.setAttribute('font-size','7.4');m.textContent='⟨Z⟩';g.appendChild(m);}
+            for(const [x0] of [[140],[168]]){} // placeholder
+            const cn=(x,a,b)=>{const l=document.createElementNS(ns,'line');l.setAttribute('x1',x);l.setAttribute('x2',x);l.setAttribute('y1',10+14*a);l.setAttribute('y2',10+14*b);
+              l.setAttribute('stroke','#14213d');l.setAttribute('stroke-width',.8);g.appendChild(l);
+              const d=document.createElementNS(ns,'circle');d.setAttribute('cx',x);d.setAttribute('cy',10+14*a);d.setAttribute('r',1.8);d.setAttribute('fill','#14213d');g.appendChild(d);
+              const t=document.createElementNS(ns,'circle');t.setAttribute('cx',x);t.setAttribute('cy',10+14*b);t.setAttribute('r',3.6);t.setAttribute('fill','#fff');t.setAttribute('stroke','#14213d');t.setAttribute('stroke-width',.8);g.appendChild(t);
+              const v=document.createElementNS(ns,'line');v.setAttribute('x1',x-3.6);v.setAttribute('x2',x+3.6);v.setAttribute('y1',10+14*b);v.setAttribute('y2',10+14*b);v.setAttribute('stroke','#14213d');v.setAttribute('stroke-width',.8);g.appendChild(v);
+              const h=document.createElementNS(ns,'line');h.setAttribute('x1',x);h.setAttribute('x2',x);h.setAttribute('y1',10+14*b-3.6);h.setAttribute('y2',10+14*b+3.6);h.setAttribute('stroke','#14213d');h.setAttribute('stroke-width',.8);g.appendChild(h);};
+            for(let i=0;i<7;i++) cn(140+i*7.5,i,i+1);
+            const l=document.createElementNS(ns,'line');l.setAttribute('x1',186);l.setAttribute('x2',186);l.setAttribute('y1',108);l.setAttribute('y2',10);l.setAttribute('stroke','#14213d');l.setAttribute('stroke-width',.8);g.appendChild(l);
+            const d=document.createElementNS(ns,'circle');d.setAttribute('cx',186);d.setAttribute('cy',108);d.setAttribute('r',1.8);d.setAttribute('fill','#14213d');g.appendChild(d);
+            const t=document.createElementNS(ns,'circle');t.setAttribute('cx',186);t.setAttribute('cy',10);t.setAttribute('r',3.6);t.setAttribute('fill','#fff');t.setAttribute('stroke','#14213d');t.setAttribute('stroke-width',.8);g.appendChild(t);
+          })();
+        </script>
+      </svg>
+      <div class="qs">8-qubit VQC: angle encoding → L × (RY·RZ) → CNOT ring → ⟨Zᵢ⟩ → 6 logits</div>
+    </div>
+    <div class="b plum"><h3>Quantum Serving Backend</h3><p>Analytic expectations + finite-shot variance · pure-NumPy fast path · MC shot-noise σ per class</p></div>
+    <div class="b plum"><h3>QMBA: Measurement-Budgeted Abstention</h3><p>128 → 8 192 shots, doubling until the top-2 margin separates at z ≥ 2; otherwise abstain as <i>measurement-</i> or <i>model-limited</i></p></div>
+    <div class="b plum"><h3>Q-Correlator</h3><p>Differential connected correlators C<sub>ij</sub>(x) − C<sub>ij</sub>(x<sub>ref</sub>): patient-specific evidence coupling</p></div>
+    <div class="b plum"><span class="x">exp.</span><h3>QAE · QKL · QBN · Re-uploading</h3><p>Quantum autoencoder, kernel subtype learning, Bayesian guideline net, re-uploading ansatz</p></div>
+    <div class="b slate"><h3>Provider Abstraction</h3><p><code>local</code> simulator (default) · <code>ibm</code> Quantum · <code>braket</code> (AWS) · benchmark CLI</p></div>
+  </div></div>
+
+  <!-- ============ L4 ============ -->
+  <div class="rail"><i>L4</i>Engines</div>
+  <div class="engines" id="L4">
+    <!-- NeuroMind -->
+    <div class="eng teal" id="neuro">
+      <div class="et"><b>AURA NEUROMIND</b><span>volumetric brain MRI</span></div>
+      <div class="pipe">
+        <div class="b teal arrow"><h3><span class="n">3</span>Volume Loaders</h3><p>DICOM / NIfTI / NRRD readers · series discovery · metadata · 2-D export guard</p></div>
+        <div class="b teal arrow"><h3>Sequence Detection</h3><p>Rule-based T1 · T1CE · T2 · FLAIR (+DWI, ADC, SWI, PD) · 4-D (C,H,W,D) stacking</p></div>
+        <div class="b teal down"><h3>MRI Foundation</h3><p>RAS reorient · N4 bias · Otsu brain mask · 1 mm³ resample · normalise · QC</p></div>
+        <div class="b teal"><h3>NeuroView · NeuroInsight</h3><p>WT/TC/ET overlays on the max-burden slice · volumes (mm³) · longitudinal tracking</p></div>
+        <div class="b teal back"><h3>Presence Calibration</h3><p>Platt-calibrated presence head · single-sequence Dice caveats · QKL subtype <i>(exp.)</i></p></div>
+        <div class="b teal back"><h3><span class="n">4</span>3D Residual U-Net</h3><p>Encoder–decoder, multi-task heads: segmentation, presence, size, quality, embedding</p><span class="met">Dice 0.875 · BraTS</span></div>
+      </div>
+    </div>
+    <!-- Thorax -->
+    <div class="eng navy" id="thorax">
+      <div class="et"><b>AURA THORAX</b><span>frontal chest radiograph</span></div>
+      <div class="pipe">
+        <div class="b navy arrow"><h3><span class="n">3</span>X-ray Gate</h3><p>Modality, aspect &amp; colour checks · grayscale · area-resample to 224²</p></div>
+        <div class="b navy arrow"><h3>DenseNet-121 (1-ch)</h3><p>Fine-tuned on MIMIC-CXR · 7-way multi-label head · 1024-d embedding</p><span class="met">macro-AUROC 0.821</span></div>
+        <div class="b navy down"><h3>Evidence Encoder</h3><p>7 calibrated findings + priors (age, smoker, fever, immuno.) → x ∈ [0,1]⁸</p></div>
+        <div class="b navy"><h3>Clinical Reasoner</h3><p>Guideline likelihood ratios (ACC/AHA, IDSA/ATS) on BNP, WBC, fever, symptoms → posterior</p></div>
+        <div class="b crim back"><h3>Wasserstein Conflict Guard</h3><p>W₁(p<sub>VQC</sub>, p<sub>PoE</sub>) &gt; EWMA + 3σ → fall back to PoE, flag <code>high_epistemic</code></p></div>
+        <div class="b plum back" id="fusion"><h3><span class="n">4</span>Hybrid Fusion Engine</h3><p>8-qubit VQC ∥ Product-of-Experts ∥ attention-gated learnable fusion ∥ ensemble</p></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ L5 ============ -->
+  <div class="rail"><i>L5</i>Trust</div>
+  <div class="layer" id="L5" style="background:#fffdf8">
+    <div class="lh"><h2>Shared Trust, Reasoning &amp; Reporting Layer</h2><span>modality-agnostic: every engine output passes through here</span></div>
+    <div class="flex">
+      <div class="b amber" style="flex:1.25"><h3><span class="n">5</span>Safety Engine</h3><p>Temperature/Platt calibration (ECE 0.023) · Mondrian conformal sets @ 90% · energy-OOD z-score · deep-ensemble epistemics · readiness gate</p></div>
+      <div class="b crim"><h3><span class="n">6</span>Decision Controller</h3><p>Commit · hedge · <b>abstain &amp; escalate</b> to a human when safety margins are violated</p></div>
+      <div class="b amber"><h3>Explainability</h3><p>Grad-CAM++ · Score-CAM · Integrated Gradients · SmoothGrad · occlusion · leave-one-out</p></div>
+      <div class="b amber"><h3>Recommendation</h3><p>EVOI / expected info-gain over a causal test graph → next-best diagnostic action</p></div>
+      <div class="b navy"><h3>Agents</h3><p>Active-diagnosis loop · multi-agent discussion &amp; consensus · triage planner/policy</p></div>
+      <div class="b green" id="report"><h3><span class="n">7</span>Grounded Report</h3><p>Findings · impression · differential · confidence; each sentence linked to an evidence node</p></div>
+    </div>
+  </div>
+
+  <!-- ============ L6 ============ -->
+  <div class="rail"><i>L6</i>State</div>
+  <div class="layer" id="L6">
+    <div class="flex">
+      <div class="b slate"><h3>Case Store</h3><p>SQLite (pluggable backends) · schema migrations · tenant-scoped</p></div>
+      <div class="b slate"><h3>Case Memory</h3><p>Vector store over anatomical embeddings → <code>/similar</code> cases</p></div>
+      <div class="b slate"><h3>Model Registry</h3><p>Versioned checkpoints · model cards · reasoning versioning</p></div>
+      <div class="b crim"><h3>Audit Chain</h3><p>Hash-chained inference log · evidence provenance · sign-off record</p></div>
+      <div class="b amber" id="aci"><h3><span class="n">8</span>Adaptive Conformal Inference</h3><p>Clinician feedback &amp; outcomes update thresholds under distribution shift</p></div>
+    </div>
+  </div>
+
+  <!-- ============ L7 ============ -->
+  <div class="rail"><i>L7</i>Offline</div>
+  <div class="layer" id="L7" style="background:#f8faf5;border-style:dashed">
+    <div class="lh"><h2>Offline Training, Evaluation &amp; MLOps</h2><span>never on the request path; produces the artefacts that L4–L6 serve</span></div>
+    <div class="flex">
+      <div class="b green"><h3>MIMIC-CXR Pipeline</h3><p>Report parsing · CheXpert-style labelling · patient-disjoint splits · timeline features</p></div>
+      <div class="b green"><h3>BraTS 2020/21 Pipeline</h3><p>HDF5 ingest · augmentation · synthetic degradations · curriculum sampling</p></div>
+      <div class="b green"><h3>Training</h3><p>BCE + Adam (vision) · multi-task losses (U-Net) · VQC parameter fitting</p></div>
+      <div class="b green"><h3>Calibration &amp; Recalibration</h3><p>Platt / temperature fits on held-out validation (n = 2 099) · conformal quantiles</p></div>
+      <div class="b green"><h3>Statistical Evaluation</h3><p>DeLong AUROC tests · patient bootstrap CIs · TOST equivalence · ablations</p></div>
+    </div>
+  </div>
+  <div class="side b green" style="border-radius:6px;border-style:dashed" id="art">
+    <h3>Artefacts → Registry</h3><p>Checkpoints, calibrators, conformal thresholds and model cards are published to the L6 registry and loaded at start-up.</p>
+  </div>
+
+</div>
+
+<div class="foot">
+  <div class="cap"><b>Figure 1. AURA architecture.</b> A study enters through the gateway <b>(1)</b>, is routed by modality <b>(2)</b> to the Thorax or NeuroMind engine <b>(3–4)</b>. Thorax fuses vision evidence with clinical priors via a hybrid quantum–classical engine that a Wasserstein guard protects. All outputs pass through a shared safety layer <b>(5)</b> that calibrates, bounds (conformal) and may abstain <b>(6)</b> before a grounded report is issued <b>(7)</b>. Clinician sign-off and outcomes close the loop through adaptive conformal inference <b>(8)</b>.</div>
+  <div class="legend">
+    <div><span class="sw navy"></span>Classical vision / app</div>
+    <div><span class="sw plum"></span>Quantum component</div>
+    <div><span class="sw amber"></span>Uncertainty &amp; XAI</div>
+    <div><span class="sw teal"></span>Routing / MRI pipeline</div>
+    <div><span class="sw crim"></span>Safety-critical control</div>
+    <div><span class="sw green"></span>Training / reporting</div>
+    <div><span class="ln"></span>Runtime data flow</div>
+    <div><span class="ln d"></span>Feedback loop</div>
+    <div><span class="ln q"></span>QNode execution</div>
+  </div>
+</div>
+
+<svg id="wires"></svg>
+</div>
+
+<script>
+// draw inter-layer connectors from live layout
+(function(){
+  const page=document.getElementById('page'), svg=document.getElementById('wires'), ns='http://www.w3.org/2000/svg';
+  svg.setAttribute('width',1920); svg.setAttribute('height',1170);
+  const R=id=>{const e=document.getElementById(id).getBoundingClientRect();return e};
+  const defs=document.createElementNS(ns,'defs');
+  [['k','#14213d'],['r','#a51c30'],['p','#6d28d9']].forEach(([id,c])=>{
+    const m=document.createElementNS(ns,'marker');m.setAttribute('id',id);m.setAttribute('viewBox','0 0 10 10');m.setAttribute('refX',9);m.setAttribute('refY',5);
+    m.setAttribute('markerWidth',7);m.setAttribute('markerHeight',7);m.setAttribute('orient','auto-start-reverse');
+    const p=document.createElementNS(ns,'path');p.setAttribute('d','M0,0 L10,5 L0,10 z');p.setAttribute('fill',c);m.appendChild(p);defs.appendChild(m);});
+  svg.appendChild(defs);
+  const path=(d,c,m,dash,w=1.8)=>{const p=document.createElementNS(ns,'path');p.setAttribute('d',d);p.setAttribute('fill','none');p.setAttribute('stroke',c);
+    p.setAttribute('stroke-width',w);if(dash)p.setAttribute('stroke-dasharray',dash);p.setAttribute('marker-end','url(#'+m+')');svg.appendChild(p);};
+  const label=(x,y,t,c,anchor='start')=>{const tx=document.createElementNS(ns,'text');tx.setAttribute('x',x);tx.setAttribute('y',y);tx.setAttribute('class','wl');
+    tx.setAttribute('fill',c);tx.setAttribute('text-anchor',anchor);tx.textContent=t;
+    const bb=document.createElementNS(ns,'rect');svg.appendChild(bb);svg.appendChild(tx);const b=tx.getBBox();
+    bb.setAttribute('x',b.x-3);bb.setAttribute('y',b.y-1);bb.setAttribute('width',b.width+6);bb.setAttribute('height',b.height+2);bb.setAttribute('fill','#fff');};
+
+  const v=(a,b,xFrac,c='#14213d',m='k')=>{const A=R(a),B=R(b);const x=A.left+A.width*xFrac;path(`M${x},${A.bottom} V${B.top-1}`,c,m);};
+  // main spine
+  v('L1','L2',.5); v('L2','L3',.5);
+  const r3=R('L3'), th=R('thorax'), ne=R('neuro');
+  path(`M${ne.left+ne.width*.5},${r3.bottom} V${ne.top-1}`,'#14213d','k');
+  path(`M${th.left+th.width*.5},${r3.bottom} V${th.top-1}`,'#14213d','k');
+  label(ne.left+ne.width*.5+8,r3.bottom+12,'MRI','#0f766e'); label(th.left+th.width*.5+8,r3.bottom+12,'CXR','#1e3a8a');
+  const l5=R('L5');
+  path(`M${th.left+th.width*.5},${th.bottom} V${l5.top-1}`,'#14213d','k');
+  path(`M${ne.left+ne.width*.5},${ne.bottom} V${l5.top-1}`,'#14213d','k');
+  label(th.left+th.width*.5+8,th.bottom+12,'posterior + evidence','#14213d');
+  label(ne.left+ne.width*.5+8,ne.bottom+12,'CaseBundle','#14213d');
+  v('L5','L6',.5);
+  // fusion <-> quantum
+  const f=R('fusion'), q=R('Q');
+  const y=f.top+f.height*.5;
+  path(`M${th.right},${y} H${q.left-1}`,'#6d28d9','p','2 3',1.8);
+  label((th.right+q.left)/2,y-6,'QNode','#6d28d9','middle');
+  // feedback loop: report -> ACI (down) and ACI -> safety (up) on right side
+  const rp=R('report'), ac=R('aci'), l6=R('L6');
+  const xr=rp.left+rp.width*.5;
+  path(`M${ac.left+ac.width*.75},${ac.top} V${rp.bottom+1}`,'#a51c30','r','5 3',1.8);
+  // ACI back to L5 safety (route along left gutter)
+  const l5s=R('L5'); const xg=l5s.left-6;
+  label(ac.left+ac.width*.75-8,(ac.top+rp.bottom)/2+4,'clinician sign-off · outcome','#a51c30','end');
+  // offline artefacts up into registry
+  const l7=R('L7'), art=R('art');
+  path(`M${l7.left+l7.width*.6},${l7.top} V${l6.bottom+1}`,'#3f6212','k','5 3',1.6);
+  label(l7.left+l7.width*.6+6,(l7.top+l6.bottom)/2+4,'publish artefacts','#3f6212');
+})();
+</script>
+</body>
+</html>

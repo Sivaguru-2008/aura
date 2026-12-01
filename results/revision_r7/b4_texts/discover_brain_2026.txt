@@ -1,0 +1,1779 @@
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Hybrid quantum–classical learning for MRI-based brain tumour diagnosis | Discover Computing | Springer Nature Link
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Skip to main content
+ 
+ 
+ 
+ 
+ 
+ Advertisement
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Log in
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Menu
+ 
+ 
+ 
+ 
+ 
+ Find a journal
+ 
+ 
+ 
+ Publish with us
+ 
+ 
+ 
+ Track your research
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Search
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Saved research
+ 
+ 
+ 
+ 
+ 
+ 
+ Cart
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Home
+ 
+ 
+ 
+ 
+ Discover Computing
+ 
+ 
+ 
+ 
+ Article
+ 
+ 
+ 
+ 
+ 
+ Hybrid quantum–classical learning for MRI-based brain tumour diagnosis
+ 
+ 
+ 
+ Research
+ 
+ 
+ Open access
+ 
+ 
+ 
+ 
+ Published: 14 May 2026
+ 
+ 
+ 
+ 
+ 
+ Volume 29, article number 269 (2026)
+ 
+ 
+ 
+ Cite this article
+ 
+ 
+ 
+ 
+ 
+ 
+ You have full access to this open access article
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Download PDF
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Save article
+ 
+ 
+ 
+ 
+ 
+ View saved research
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Discover Computing
+ 
+ 
+ 
+ Aims and scope
+ 
+ 
+ 
+ 
+ 
+ Submit manuscript
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Hybrid quantum–classical learning for MRI-based brain tumour diagnosis
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Download PDF
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ A. Harshavardhan1, 
+V. Chandra Shekhar Rao2, 
+Y. Madhavi Reddy3, 
+Subba Rao Polamuri4, 
+Bhavana Jamalpur5 & 
+…
+Vuyyuru Lakshma Reddy6 
+Show authors
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 2686 Accesses
+ 
+ 
+ 
+ 
+ 3 Citations
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Explore all metrics
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Abstract
+Accurate classification of glioma grades from magnetic resonance imaging (MRI) is essential for clinical decision-making in neuro-oncology. Although deep learning performance has been impressive with classical models, they struggle with high-dimensional medical imaging data and generalise poorly beyond their training data, especially in time- and resource-constrained settings. In light of the aforementioned challenges, we propose QuantumMedDx, a hybrid quantum–classical learning framework for classifying gliomas using MRI. The framework combines quantum feature encoding and variational quantum circuits with classical neural inference to improve diagnostic performance. The base model, QImageNet, uses amplitude-based quantum encoding for writing, entanglement-enabled parameterised quantum circuits (EPQCs) as feature extractors, and classical dense layers for classifying HGG and LGG from multimodal MRI slices. We demonstrate the effectiveness of the proposed approach on the BraTS 2021 benchmark dataset using a patient-aware 5-fold cross-validation protocol. Experimental results show that QuantumMedDx achieves accuracies of 94.12%, 93.30%, and 96.42%; F1-scores of 93.30% and 96.42%; and AUCs of 96.42% and 96.42%, respectively, outperforming conventional CNN, DNN, and SVM baselines. Ablation studies provide additional evidence of the performance improvements enabled by quantum Fourier transform and entanglement layers. Such results suggest that quantum–classical learning can efficiently improve feature extraction and discrimination in medical imaging, thus providing a modular and scalable route towards quantum–inspired clinical decision–support systems of the future.
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Similar content being viewed by others
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Enhanced brain tumour prediction using quantum: a hybrid deep learning approach
+ 
+ 
+ 
+ Article
+ Open access
+ 25 June 2026
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ A hybrid quantum-classical framework for MRI-based deep brain tumor segmentation and classification
+ 
+ 
+ 
+ Article
+ Open access
+ 03 July 2026
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ A Quantum-Enhanced CNN Architecture for Medical Image Classification: Application to Brain Tumor Detection
+ 
+ 
+ 
+ Chapter
+ 
+ © 2026
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Explore related subjects
+ Discover the latest articles, books and news in related subjects, suggested using machine learning.
+ 
+ 
+ 
+ Magnetic Resonance Imaging
+ 
+ 
+ 
+ Predictive medicine
+ 
+ 
+ 
+ Functional magnetic resonance imaging
+ 
+ 
+ 
+ Quantum Computing
+ 
+ 
+ 
+ Neuroradiology
+ 
+ 
+ 
+ Quantum Imaging and Sensing
+ 
+ 
+ 
+ Deep Learning Techniques for Medical Image Segmentation
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 1 Introduction
+The timely and precise diagnosis of brain tumours remains one of the most significant challenges in neuro-oncology, especially in distinguishing HGG from LGG, as this directly impacts therapeutic approach, prognosis, and patient survival. Magnetic resonance imaging (MRI) has become the predominant imaging modality for brain tumours owing to its excellent soft-tissue contrast, ability to assess multiple parameters, and non-invasive acquisition. Deep learning approaches over the past decade, particularly convolutional neural networks (CNNs), have demonstrated great success in automating tumour classification and segmentation from MRI scans [1, 2]. These approaches showed a strong representational capacity for spatial patterns and anatomical structures, enabling advances in both diagnostic human pathology and diagnostic accuracy.
+However, even with these improvements, traditional deep learning models still have many shortcomings in complex medical imaging problems. Generalisation across heterogeneous patient populations and imaging protocols can be particularly challenging for CNN-based approaches trained on limited or imbalanced datasets. Furthermore, traditional feature hierarchies struggle to capture subtle tumour features such as infiltrative margins or small, ambiguous regions. In addition, the high dimensionality of MRI data results in significant computational overhead, which impacts scalability and prevents its use in real clinical settings. This is where some alternatives or additions to the particle systems can show their potential, driven by necessary trade-offs among dense feature representation, speed, and robustness.
+However, advances in quantum computing and quantum machine learning (QML) in recent years have opened new paths towards solving some of those problems [3, 4]. Using principles like superposition and entanglement, Quantum systems can exploit a very high-dimensional space for feature representation, which, in theory, could provide a better, richer representation than their classical counterparts. Inspired by this observation, hybrid quantum–classical learning frameworks that combine variational quantum circuits (VQCs) with classical neural networks have proved to be a practical approach potentially enabling the utilisation of quantum advantage on real-world problems within the limited resources of current noisy intermediate-scale quantum (NISQ) devices. Such hybrid approaches have shown initial promise in medical imaging, improving classification performance at comparable model complexity.
+Nevertheless, despite increasing interest, current hybrid quantum–classical models for medical image analysis remain constrained in several key areas. The clinical relevance and generalisability of many studies are restricted because they depend on small-scale or synthetic datasets. Performing extensive testing on established medical imaging benchmarks, such as the BraTS dataset for brain tumour analysis, is sometimes omitted. Furthermore, most previous approaches treat the quantum parts as monolithic entities and fail to perform an inductive study of the individual contributions of many essential quantum operations, such as entanglement layers or quantum Fourier transforms. Consequently, it is not yet apparent whether the observed performance improvements were due to actual quantum effects or to architectural choices that could be matched by a classical design at the limit of classical models [5, 6].
+Moreover, the delay could be attributed to broader challenges in how quantum can and should be interacted with, as well as to subtle capabilities that could enable a more effective quantum–classical medical imaging learning paradigm. The lack of interpretable, modular hybrid architectures consistent with clinical workflows, the scarcity of patient-aware evaluation paradigms that prevent data leakage, the limited statistical validation of performance gains and the limited consideration of practical limitations surrounding NISQ-era scalability and deployment. These challenges call for a prespecified framework that not only demonstrates empirical performance gains but also ensures transparency, reproducibility, and translatability to clinical practice.
+To address these gaps, we present QuantumMedDx, a hybrid quantum–classical framework that enables MRI-based diagnosis of brain tumours. This can be achieved in a modular manner, as we have shown by combining quantum feature encoding with classical neural inference in a single architecture. The underlying model, called QImageNet, uses amplitude-based quantum encoding, parametric quantum circuits optimised over entangling and quantum Fourier transform layers, and classical dense layers for classification. Such a design allows us to extract complex spatial and intensity patterns from tumour regions while being compatible with existing deep learning pipelines and current quantum simulation environments.
+To avoid potential ambiguity in terminology, QuantumMedDx denotes the complete hybrid diagnostic framework, including the preprocessing pipeline, quantum encoding, information-extraction modules, and the evaluation workflow. Compared to QKingdom, QImageNet is the specific hybrid quantum–classical learning model implemented in this framework that performs feature inference and outputs tumour classifications. In the following sections of the paper, we refer to QuantumMedDx as the entire system architecture and to QImageNet as the hybrid inference model.
+The novel contributions of the proposed approach are threefold. First, it lays out a clinically relevant hybrid architecture that transparently connects quantum feature vectorisation and classical inference. Second, it conducts systematic ablation studies to measure the contribution of a given quantum component to the diagnostic’s performance. Third, it performs comprehensive experimental validation on the BraTS 2021 dataset using a patient-aware cross-validation protocol against classical and quantum baselines.
+This work is relevant to a wide range of researchers in quantum–based medical imaging because it demonstrates how hybrid quantum–classical learning can improve glioma classification whilst also ensuring methodological transparency and scalability, using methods similar to those in recent works. In addition, the modular architecture of QuantumMedDx should enable easy adaptation to additional medical imaging problems and future quantum hardware advancements.
+The rest of this paper is structured as follows. In Sect.  2, we review related work on quantum and hybrid learning methods for medical images. Section  3 describes the proposed framework for system architecture, quantum encoding techniques, and algorithm settings. Experiments, comparisons, and ablation studies are detailed in Sect.  4. Section  5 presents the main findings and limitations, and Sect.  6 concludes the paper and outlines directions for future research.
+2 Related work
+In this section, we summarise recent work on quantum computing in medical imaging, focusing on diagnosis, encryption, and feature extraction. Focus on hybrid quantum–classical models, quantum neural networks, image enhancement methods, and secure data transmission. The studies span multiple clinical modalities and exemplify the growing importance of quantum methods in clinical imaging tasks.
+2.1 Quantum neural networks and hybrid architectures for medical image classification
+Much research on quantum neural networks (QNNs) and hybrid quantum–classical models has been conducted to leverage QNNs’ advantages for improving medical image classification. They have achieved encouraging results in learning high-level features from modalities such as CT, MRI, and X-ray, with lower computational costs than their base CNN counterparts. QNNs [2] have been explored in several works in the context of COVID-19 diagnosis [3], quantum CNNs have been studied in the context of fracture [4], thyroid classification [5], and hybrid CNN-VQC have been studied in brain tumour [6] and cardiovascular [7] images.
+Based on this work, a QNN model was proposed for COVID-19 CT image classification in future work, but it does not integrate with QNN for real-world use [3]. Ajlouni et al. [4] evaluated a hybrid quantum–classical CNN for medical imaging, with adaptive optimisation identified as an area for future improvement. Hardware requirements are a significant constraint. Mewada et al. [6] proposed an additional QCNN to classify bone fracture X-rays. Scalability is one of its limitations, and the future of this work lies in extending its implementation to broader medical applications. Banday et al. [7] the work of is interesting; it proposed a hybrid QML model for CHD diagnosis. Future work on it will also involve integrating the proposed model more clinically. There are limitations due to hardware scalability.
+Yousif et al. [8] Although QCNNs outperformed CNNs in speed and accuracy, they have limitations, including model size. In the future, the research will make quantum computing more adaptable. Swathi et al. [9] recently proposed a quantum CNN for the classification of thyroid nodules; however, small-scale results motivate future development of such methods; they are, however, limited by dataset size. Prabhu et al. [10] A future study will address the scalability of the multi-class CVD classification model based on QML proposed. Limitations include quantum system complexity. Matic et al. [11] This study examined hybrid quantum–classical convolutional neural networks (QCCNN) for medical imaging and reported promising results in classification tests (though the posited relationship between QCCNN and convolutional neural networks remains to be established). Amin et al. [12] Importantly for COVID-19, used both QML and CML to provide excellent accuracy and performance in their study of a large dataset of COVID-19 CT images.
+Based on VGG16 and ResNet features, Kanna and Salau [13] employed a PSO-enhanced quantum-enhanced SVM to achieve 98.9% accuracy in classifying brain tumours from MRIs. Orka et al. [14] in fact, QDL outperforms traditional models only marginally, for instance, in tumour classification in the brain. Ullah et al. [15] Pretraining a quantum-enhanced convolutional neural network classifies ischemic heart disease more accurately than classical methods, Sharif et al. [16] InceptionV3-YOLOv2: A novel hybrid MRI-based brain tumour detection model with composite features proposed a hybrid MRI-based brain tumour detection method using Inception-YOLOv2, achieving an accuracy greater than 0.90; speed and generalisation may be further improved in future work. Alamri et al. [17] an efficient method based on quantum-enhanced deep learning for brain tumour classification with very high accuracy was proposed. Future work will involve validating in a broader dataset.
+2.2 Quantum image processing techniques and optimisation methods
+Recent research has proposed novel quantum-based approaches for image processing, including edge detection, segmentation, image fusion, and denoising. These techniques use quantum Fourier transformations, Sobel filters, and optimisation methods such as particle swarm optimisation and reinforcement learning to improve contrast, precision, and segmentation quality in medical images.
+Subbiyan et al. [2] Currently, the work’s technological maturity remains far from that needed for many practical applications, as proposed a QANN model to improve the compression of medical images. Larger datasets will be used in future research. Pappala et al. [5] Although the four quantum techniques discussed are promising, they have limitations, including the need for real-world validation. Future research seeks to expand this implementation. Mansor et al. [18] A quantum-based edge detection for medical imaging. Future work will involve assessing and improving, for example, the use of thresholds, as optimisation problems are a significant limitation. Avalos et al. [19] proposed CEMS-CCO, which uses chaotic optimisation and demonstrates that it outperforms classical methods in efficiency and accuracy for multi-level segmentation in medical imaging.
+Dutta et al. [20], a quantum-inspired decomposition was proposed for signals and images that has proved superior to traditional denoising methods (including the best-known classic techniques such as wavelet shrinkage and total variation) when combined with generalised image denoising functionality. Yin and Li [21] primarily presented a hybrid quantum global optimisation algorithm for medical images, combining PSO with quantum chaos and evolutionary algorithms to develop a new medical image encryption system characterised by increased efficiency, high security, and resistance to traditional attacks. Dinh et al. [22] Feature-preserving contrast-enhancement algorithms for multimodal medical image fusion have been recently proposed to improve the quality of diagnostic images. Chetia et al. [23] The quantum-enhanced Sobel edge detection technique presented in enhances circuit complexity and edge information.
+Abd-El-Latif et al. [24] proposed an efficient picture cryptosystem based on Quantum Walk and Particle Swarm Optimisation, providing both performance and security. Lin et al. [25] We present a medical image quantum encryption method based on a chaotic map, targeting scalability and scope for future enhancement. Selvi et al. [26] In this context, the ASFSCRLEC-DNL technology further integrates encryption, compression, and denoising to enhance the security of medical images and surpasses state-of-the-art methods.
+2.3 Quantum cryptography and secure medical image transmission
+Quantum encryption-based and steganographic approaches have been used to provide security for medical image transmission. Various schemes have used concepts from quantum walks, chaotic maps, and key distribution protocols to achieve resistance against quantum/classical attacks in telemedicine and cloud-based diagnostics.
+The quantum-based message-hiding method for medical images proposed by Abd-EI-Atty [27] acknowledges the need for future work to enhance security. Still, it has limitations, such as susceptibility to quantum-based attacks. Abd-El-Atty et al. [28] Last year, we proposed a double-image encryption approach based on quantum walks for medical Images, but it faces potential quantum security threats, and further improvements will be researched next. Cohort 3: Quantum Image Encryption. Ganesh Janani and S. Brindha [29] proposed a quantum image encryption method to improve the privacy and integrity of medical image transmission in telehealth. Liu et al. [30] The work has compared the three-level quantum image encryption scheme based on the Arnold transform and the logistic map with classical methods and claimed that the encryption scheme improves security and efficiency.
+Compared with existing work, the DWT-based encryption method using edge maps is superior and more resistant to attacks, thereby making medical images more secure [31, 32]. Jeevitha, Prabha. Abd-El-Latif et al. [24] propose a new picture cryptosystem based on Quantum Walk for feature extraction and Particle Swarm Optimisation, making it high-performance and secure, creating novel ideas. Mallick et al. [33] Using quantum key distribution (QKD) techniques, have achieved better encryption performance for medical image transmission security. Lin et al. [25] This paper is based on the quantum encryption method for medical images presented in and can be further scaled and optimised in future work.
+In Dhall and Gupta [34] introduce a multi-layered telemedicine security system based on steganography, watermarking, and quantum encryption to secure medical images and Electronic Patient Records (EPR). Magdy et al. [35] conducted a recent survey on the protection of medical images, indicating that watermarking, steganography, and cryptography algorithms can be evaluated using metrics such as PSNR, MSE, BER, and NC. Chen et al. [36] A symmetric encryption scheme → Harnessing Bell’s inequality and chaotic maps for AI-assisted breast tumour diagnosis in IoMTS → Secure medical image and biosignal transmission in IoMSTs → IoMTS. Zhukabayeva et al. In ref. [37], a blockchain system using post-quantum cryptographic techniques to preserve the privacy of healthcare data was presented, and privacy simulations validated the privacy improvements, inspiring readiness for practical application.
+2.4 Reviews and comparative studies on quantum computing in healthcare imaging
+Multiple reviews/surveys have evaluated the opportunities for quantum computing in medical imaging, including significant use cases, existing critical performance gaps, and limitations of current state-of-the-art quantum hardware. These reviews offer thorough investigations of QML for diagnostics, classification(s), and integration into clinical pipelines.
+Yan et al. [1], focusing on quantum technology-based medical imaging, reviewed known technological limitations and pointed out new perspectives for the development of quantum-based healthcare systems. Ullah et al. [38] QC maturity is one limitation of QML in healthcare analysis, and more studies are expected to provide foundational frameworks in this domain. Maheshwari et al. [39] As such, future research aims to optimise and scale quantum machine learning, as algorithmic capacity remains limited but can be expanded upon, which investigated quantum machine learning applications in the healthcare space.
+QOCNN is used for this purpose and increases the computational efficiency of computer vision applications compared to comparable classical CNNs [19, 40]. Liu et al. [41] The quantum-enhanced deep learning (QEDL) model achieves better generalisation and accuracy in lithology interpretation with fewer parameters than traditional models. Awan et al. Using the F-AHP method [42], identified knowledge gaps and barriers that are recognised and prioritised in the software industry on the path to quantum computing adoption.
+Amin et al. [43] An exhaustive survey outlining various innovative methods, datasets, and even quantum machine learning approaches for brain tumour detection from MRI scans was provided. To address annotation-efficient deep learning in medical imaging [44], described the challenges, recent studies, and possible avenues for future research. We specifically focus on IBM’s advancements in quantum computing industry applications and scale [45].
+2.5 Quantum advances in brain imaging and tumour diagnosis
+Recent work has explicitly addressed the use of quantum computing techniques for brain imaging tasks, such as tumour segmentation and classification. The application of quantum-enhanced SVMs, QDL frameworks, and supervised contrastive learning has been reported to yield higher accuracy in brain applications using MRI and PET data.
+Konar et al. [46] They illustrate how, with little human supervision, a quantum self-supervised neural network (QFS-Net) outperforms traditional networks in segmenting brain MR images. Twafik et al. Medical Image Fusion Techniques across Different Modalities: Robust to Clinical Applications and Quality. Monnet et al. [47] Solis et al. [47] studied various pooling strategies for hybrid quantum–classical CNNs, achieving promising results in classifying 2D medical images. Moradi et al. [48] The advantages of quantum-machine-learning error mitigation based on PET radiomics for predicting cancer clinical endpoints were demonstrated.
+Venkatesh et al. [49] Adaptive cost encoding is beneficial; they proposed and tested feasible variational quantum algorithms for unsupervised image segmentation. The authors of Q-SupCon [50] showed that this quantum supervised contrastive learning model can achieve high accuracy across different image datasets with only a limited amount of labelled data. By employing ResNet and VGG16 features and their proposed PSO-optimised quantum-enhanced SVM, Kanna and Salau [13] achieved 98.9% accuracy in brain tumour classification from MRI images. Orka et al. [14] QDL performs slightly better than classical models on brain-related tasks such as tumour classification. Aksoy et al. [51] Quantum-based machine learning methods, such as QSVM and Pauli feature maps, have been used to successfully detect schizophrenia from EEG signals with 100% accuracy.
+Yu et al. [52] QSVM has higher predictive accuracy than conventional approaches for predicting death from early-onset colorectal cancer. Swarna et al. [53] utilised quantum machine learning to predict Parkinson’s disease using details of speech sounds, achieving correct classification in an ensemble-learning fashion; robustness studies are still needed. Hu et al. [54] While focused on the future of brain-inspired intelligence in comparing hybrid systems, including the integration of data science and quantum computing with neuroscience, they investigated the dynamics of cortical networks. Juneja et al. [55] Anisotropic filtering and deep learning achieve the best results for filtering and segmentation in prostate MRI, but noise suppression still needs improvement before full implementation. Kim et al. [56], the authors also reviewed MRI and PET/CT for neuroimaging and discussed the potential for improved resolution and specificity of NIR-II optical imaging.
+2.6 Quantum hardware, optimisation, and cross-industry contributions
+In addition to medtech and more direct applications, there has been extensive work on quantum hardware, optimisation techniques, and applications spanning multiple industries, many of which directly or indirectly impact health.
+Luszczek [57] demonstrated the benefits of quantum computing for geospatial data analysis, and his proof indicated that, with further work, this technology can scale to complex, high-dimensional datasets, which are commonplace in biomedical imaging. Mirza et al. The QHSL colour model [58] provides a better representation of images via quantum encoding but has not yet been validated in clinical settings. Panda et al. For example [59], developed quantum deep learning techniques for fault diagnosis in power systems, suggesting the translation of quantum methods to genuine engineering applications, but, to our knowledge, not to medicine. Similarly, Shakya et al. However, the use of these devices may be limited by the difficulty of achieving high-precision quantum photodiodes for medical imaging applications [60].
+Optimisation methods, together with communication frameworks, also reflect a vision for further research. Kumar et al. Quantum optimisation methods were used in IoT environments in ref. [61], with potential for IoT-EHR-connected healthcare systems, enabling healthcare practitioners to perform efficient real-time data processing and analysis; however, they need to be more clinically integrated. Kumar et al. Control co-design approaches have been investigated using hybrid QML in 5G/6G communication frameworks to support telemedicine solutions [62], although significant latency and scalability challenges persist in practical systems. Liu et al. At the same time [49, 63], examined the significance of entanglement in quantum kernels and demonstrated improvements in classifying small-scale experiments, but further work is needed on clinical datasets. Kumar et al. [64] proposed an approach to classify images using a quantum Hamiltonian embedding method to discover efficient representations while keeping hardware limitations. Wu et al. Machine learning was then employed in quantum state tomography [65], and ML generalises well in quantum information processing networks. However, it still suffers from scalability issues [66], which remain a barrier to real-world applications.
+2.7 Broader quantum applications in healthcare and related domains
+Although quantum computing has been applied in many medical and cross-disciplinary settings, we describe its potential beyond brain imaging and tumour diagnosis, and we examine how such clinical translation will face considerable obstacles.
+Seth et al. To derive a practical performance, Chen et al. [67] developed a QML framework for skin lesion classification that yields high classifier performance but claimed hardware limitations for deployment in practice. Natarajan et al. Models based on quantum mechanics have been used for retinopathy detection [66] and have been shown to improve the accuracy of ophthalmic disease classification, but they also exhibit limited interpretability. Similarly, Mhatre et al. In terms of practical applications of QML [68], compared QML with more traditional deep learning methods for diabetes prediction, showing comparable accuracy but highlighting the need for validation in clinical settings. Zhang et al. Quantum kernels on electronic health records have also demonstrated promise“ [69], but similar problems persist when they come to heterogeneous datasets; an alternative line of work has successfully tackled this question using similarity measures“ [66]. Peng et al. [70] proposed applying QNNs to generalised medical predictions, demonstrating potential applicability but also indicating scalability issues.
+Li et al., as described here, further expand on ideas regarding imaging reliability and optimisation. Microscopic random fluctuations may also influence CT, and this quantum noise was studied by refs. [26, 71], who showed a significant effect on robust features and indicated the need for advanced denoising strategies. Krishna et al. Quantum iterative reconstruction methods for CT imaging with quantum annealers were presented in ref. [72], but, due to limitations of quantum hardware, these methods improved diagnostic quality while preserving the original problem structure. Singh et al. Although the results are promising, the study suffers from the same limitation as above: the authors were unable to demonstrate this with a large dataset [73]. Recently, Manju and Nigam [74, 75] introduced a quantum-inspired fibromyalgia detection method that performs even better; however, it must be applied to larger cohorts to be validated.
+Appropriate cross-domain applications further demonstrate the versatility of quantum methods. Rani et al. [76] proposed a hybrid quantum-behaved particle swarm optimisation algorithm for plant disease detection, which can readily be applied to non-medical biological datasets. Perdomo-Ortiz et al. Finally [77], revisited quantum annealing for classification problems, highlighting its strong potential but its limited maturity. Kaushik et al. Quantum-secure frameworks for transferring health data through 5G networks [78] and quantum–neuroscience paradigms in next-generation (6G/7G) communication [79] could both be applied to transfer health-related data with quantum security in limited–connectivity scenarios, again reflecting health interests. Finally, Panchal et al. [80] noted that a barrier to broader adoption is the need to raise awareness of AI and QML technologies among clinicians, particularly surgeons; they observed significant gaps in education on this topic.
+The compact, easily deployable nature of deep learning models strongly complements recent advances in classical MRI brain tumour classification, underscoring a presence firmly rooted in the future. Appasami and Savarimuthu [81] demonstrated that efficient architectures can still achieve high classification accuracy while reducing overall model complexity; they proposed a lightweight CNN with performance-driven optimisation and improved practical deployability. On the other hand, Appasami and Savarimuthu [82] studied federated learning in the context of secure medical MRI brain tumour image classification, providing a privacy-preserving cross-sectional application to collaborative construction of models in distributed medical environments. These recent studies align with the present work by highlighting aspects of efficiency, robustness, and clinical relevance that are critical for recent MRI-based tumour classification methods.
+Table 1 Summary of related work on quantum and hybrid learning in medical imagingFull size table
+Table 1 highlights that, despite promising advances in quantum and hybrid quantum–classical learning for medical imaging, existing studies remain limited by small-scale evaluations, weak clinical benchmarking, and insufficient analysis of individual quantum components. Prior work often demonstrates marginal accuracy gains without isolating the contributions of entanglement, quantum encoding, or transformation layers, and rarely adopts patient-aware validation protocols. In contrast, the proposed QuantumMedDx framework addresses these gaps by integrating a modular hybrid architecture, systematic component-level ablation, and large-scale evaluation on the BraTS 2021 benchmark. This positions the present work as a clinically grounded and methodologically transparent advancement beyond prior quantum-inspired diagnostic models.
+3 Proposed framework
+In this section, we present our proposed QuantumMedDx, a hybrid quantum–classical framework for accurate classification of brain tumours using MRI scan data leveraging quantum encoding, parameterised quantum circuits, and classical neural layers to improve diagnostic accuracy. An illustration of the network framework, the encoding scheme, and the algorithmic components will be shown here to visualise the end-to-end flow of the proposed method and the performance gains.
+3.1 Overview
+QuantumMedDx combines quantum and classical information processing to provide a novel, unified quantum–classical framework for brain tumour detection on MRI data, designed to overcome the challenges of range (from precision to accuracy) and availability (from speed to high-assurance quantisation). The system architecture, depicted in Fig. 1, includes five sequential modules: (i) MRI data acquisition and preprocessing, (ii) image encoding compatible with quantum computing, (iii) Quantum feature extraction, (iv) the hybrid inference with QImageNet, and (v) the prediction and visualisation.
+We take as input multimodal MRI data of T1, T2, T1ce, and FLAIR images from the BraTS 2021 database. For instance, in the preprocessing pipeline, classical operations such as skull stripping, ROI identification, intensity normalisation, and resizing would be implemented to standardise the input data. Amplitude or basis encoding is employed to trade off information fidelity and the number of qubits, where the preprocessed 2D slices are expressed in quantum–compatible states.
+Fig. 1Full size image
+QuantumMedDx system architecture for MRI-based brain tumour diagnosis using hybrid quantum–classical workflow
+Figure 1 PQCs act on encoded quantum states that undergo entangling and rotation operations to produce high-dimensional latent features. The features are then extracted and sequentially fed into QImageNet, a hybrid inference engine that combines a quantum variational layer with classical dense layers for final classification. The model yields the likelihood that the MRI slice is an HGG or an LGG, along with the prediction’s confidence score.
+QuantumMedDx, in contrast, understands the notion of quantum feature modelling through its quantum embedding layer and therefore addresses two fundamental constraints of traditional DL models, which may extract hidden patterns from complex breast MRI data but are limited by their classical learning paradigm. Furthermore, due to this modular architecture, we target current NISQ-era devices by integrating simulation and execution on real quantum backends, while enabling future scalability as quantum hardware matures.
+Fig. 2Full size image
+End-to-end hybrid quantum–classical workflow for MRI-based brain tumour diagnosis
+As depicted in the corresponding operational workflow in Fig. 2, our QuantumMedDx framework operates end-to-end, with a sequential flow of data and computations that visualise concepts from MRI input to final print output, illustrating diagnostic outcomes. While Fig. 1 illustrates the high-level system architecture, Fig. 2 focuses on the procedural pipeline that blends classical deep learning stages with quantum-enhanced process components. The local workflow consists of the following components: preprocessing MRI slices, extracting features, encoding features onto quantum states, and applying variational quantum–circuit transformations. The quantum-processed features are subsequently sent to classical decision layers for tumour classification. While detailing the interplay between classical and quantum modules, this figure also illustrates how quantum operations are incorporated into the diagnostic pipeline and influence the final prediction, thereby providing process-level insight into the proposed hybrid framework.
+The workflow begins with MRI data acquisition, in which multimodal brain scans (T1, T2, T1ce, FLAIR) are obtained from the BraTS 2021 dataset. These images undergo classical preprocessing steps, such as skull stripping, ROI extraction, and normalisation, to generate standard-size input slices. The preprocessed images are then fed into the quantum encoding module, where they are encoded into quantum–compatible states using either amplitude or basis encoding.
+The quantum states created by the encoding process are input to a quantum feature extraction step, where entanglement and rotation operations via parameterised quantum circuits yield a representation in a high-dimensional latent space. The output can then be measured and transformed into a classical feature vector. The feature vector is fed into the hybrid inference model QImageNet, which performs classification with quantum features and classical neural layers.
+In the end, diag and viz. close the workflow, where the model outputs a prediction of tumour type (HGG or LGG) and confidence, which can be visualised and interpreted by clinicians. Each stage is shown to improve diagnostic accuracy and speed while remaining compatible with existing near-term NISQ devices and hybrid computing platforms, as depicted in the diagram. Table 2 Notation of essential symbols, variables and parameters for the QuantumMedDx framework and its hybrid inference model.
+Table 2 Notations used in the QuantumMedDx framework for MRI-based brain tumor diagnosisFull size table
+3.2 Dataset description and preprocessing
+This study uses the BraTS 2021 dataset, a benchmark for brain tumour segmentation and classification. The dataset contains preoperative MRI scans from several institutions, providing four complementary MRI modalities per patient: T1, T2, T1c, and Fluid Attenuated Inversion Recovery (FLAIR). While the individual modalities provide specific anatomic and pathologic information, integrating them improves the ability to discriminate between tumour, peritumoral oedema, and the necrotic core. This dataset includes cases of high-grade glioma (HGG) and low-grade glioma (LGG) and serves as one of the binary classification targets in this work.
+All MRI volumes are pre-aligned and resampled to a standard 1 mm³ isotropic resolution. We choose to work with a 2D slice-based approach for the proposed QuantumMedDx framework because of well-known limits in quantum hardware scalability and encoding efficiency. Ground-truth segmentation masks are used to extract the relevant axial slices containing the tumour region from each volume. These extracted slices are cropped to have the tumor region as the only region of interest, and then resized to a constant dimension of 64 × 64 pixels as a compromise between preserving relevant features and enabling encoded quantum states. Denote \(\:{X}_{i}\in\:{\mathbb{R}}^{64\times\:64}\) the i-thpreprocessed ROI image by , and \(\:{y}_{i}\in\:\left\{\text{0,1}\right\}\) its corresponding label by ( : LGG, : HGG).
+A zero-mean, unit-variance normalization is performed slice-wise to normalize for different intensity ranges in the same imaging site and imaging modality. In particular, with respect to the original pixel intensity values \(\:x\), the normalized values are defined as in Eq. 1.
+$$\:{x}^{{\prime\:}}=\frac{x-\mu\:}{\sigma\:},$$
+ (1)
+ 
+where \(\:\mu\:\) and \(\:\sigma\:\) refer to the mean and standard deviation of the non-zero voxel intensities within each slice in each ROI.
+Histogram-based thresholding for background and low-information regions helps improve the performance of the quantum encoding and reduce noise as well. To ensure generalizability without incurring significant quantum encoding overhead, data augmentation strategies, including random rotations, flips, and contrast adjustments are used during training. This leaves us with a final dataset that we denote \(\:D={\left\{\left({X}_{i},{y}_{i}\right)\right\}}_{i=1}^{N}\) as which corresponds to all available and pre-processed ROI slices from all selected patients from BraTS 2021 cohort (total number of slices).
+The experimental design also accounted for potential bias in the dataset. One source of variability in the BraTS 2021 dataset is that MRI data were acquired from many different institutions, using imaging protocols typical of clinical practice at the time. The experiments use a patient-aware 5-fold cross-validation strategy to control the ratio, removing bias and leakage between the training and validation sets (slices from the same patient are not distributed between the two sets). Furthermore, we applied preprocessing (intensity normalisation, ROI extraction, and data augmentation (rotations and flips)) to minimise modality-specific variability and enhance generalisation across heterogeneous patient samples. These are used to ensure that the model does not learn features specific to the dataset, but only those relevant to the tumours.
+3.3 Quantum–compatible image encoding
+The filtered ROI slices are then mapped into quantum representations allowing refinement into quantum processing of medical images. Here, each ROI image \(\:{X}_{i}\in\:{\mathbb{R}}^{64\times\:64}\) needs to be encoded into a quantum state \( \:\:\left| {\psi \:_{i} } \right\rangle \) that retains spatial intensity information yet is compatible with the limitations of existing quantum circuits. Considering the limited number of qubits and the limited coherence time of presently available Noisy Intermediate-Scale Quantum (NISQ) devices, two encoding strategies (called amplitude encoding and basis encoding) are explored.
+We use amplitude encoding here, as it is a well-known encoding for representing high-dimensional classical data with a low number of qubits in logarithmic fashion. We denote \(\:x\in\:{\mathbb{R}}^{n}\) a flattened and normalized image vector as \(\:{\sum\:}_{j=1}^{n}{\left|{x}_{j}\right|}^{2}=1\). This is denoted as the corresponding quantum state as in Eq. 2.
+$$ \:\:\left| {\psi} \right\rangle =\sum_{j=1}^{n}{x}_{j}\left| j \right\rangle,$$
+ (2)
+ 
+\(\:{\text{log}}_{2}n\) is the computational basis state of qubits, where \(\left| j \right\rangle\) rangle. This gives rise to a compact representation but needs quantum circuits for state preparation, which can be complicated for large \(\:n\).
+Basis encoding, on the other hand, directly maps pixel intensity as a computational basis state using binary string of qubit values. It is more hardware-friendly approach, but needs a higher qubit count. Given a binary-encoded pixel value \(\:{p}_{j}\), the corresponding state as in Eq. 3.
+$$\left| {p}_{j} \right\rangle =\mid\:{b}_{j1}{b}_{j2}\dots\:{b}_{jk}\rangle,$$
+ (3)
+ 
+\(\:{b}_{j}\cdot\:\in\:\left\{\text{0,1}\right\}\) are the bits of the intensity value. Basis encoding is applicable in quantum simulators with lower resource overhead, with smaller ROIs (i.e., 8 × 8 or 16 × 16).
+Classical Principal Component Analysis (PCA) can optionally be applied to the training set to reduce the number of qubits, and/or improve stability of the circuit. It maintains the top \(\:k\) components to generate compressed vectors, and amplitude encodes the compressed vectors \(\:{\stackrel{\sim}{X}}_{i}\) by (2). The first step of quantum circuit construction is preparation of uniform superposition by Hadamard gates; insertion of feature by Ry rotation gates; and execution of entanglement layer using controlled-Z (CZ) operations. This quantum state \(\:\mid\:{\phi\:}_{i}\rangle\) is final and the compressed image features are encoded in it and then used for quantum feature extraction pipeline.
+It is, however, necessary to complete an encoding step that serves as the interface between classical image processing and quantum computation, one that ensures that the ROI slices from the BraTS 2021 dataset are appropriately embedded into quantum states for subsequent processing by the QImageNet model.
+3.4 Quantum features extraction
+After the image data is encoded into quantum states, the quantum feature extraction follows, in which a quantum circuit acts on the encoded input \(\:\mid\:{\phi\:}_{i}\rangle|\) to generate latent features that reflect intricate patterns present within the medical images. In this stage, it leverages the feature-extraction capabilities of quantum operations like entanglement and superposition to derive high-dimensional nonlinear features from the encoded input data.
+Before introducing the proposed framework, let us first understand two quantum operations in an intuitive way to improve interpretability for readers less familiar with quantum computing: the quantum Fourier transform (QFT) and entanglement layers. The quantum Fourier transform can be considered a quantum version of the classical Fourier transform, which transforms data from the spatial domain into the frequency domain. This transformation reveals subtle structural nuances and correlations in MRI image features that traditional feature-extraction techniques may struggle to capture.
+Likewise, entanglement layers correlate the qubits such that the quantum state of one qubit is dependent on the others. It enables the quantum circuit to capture entanglements among the various regions in the encoded image features. These operations allow the circuit to explore a richer feature space in practice, potentially learning relationships between tumour texture, intensity variations and spatial patterns that may be difficult to model with classical models.
+Feature extraction is done in a parameterized quantum circuit (PQC) consisting of a series of unitary transformations that are parameterized. The first step in every circuit is a layer of Hadamard gates on all qubits to prepare superposition. This input state \(\:\mid\:{\phi\:}_{i}\rangle\) is then passed through several layers of parameterized single-qubit rotations and entangling gates. In particular, every qubit is rotated with respect to each as in Eq. 4.
+$$\:{R}_{y}\left({\theta\:}_{j}\right)=exp(-i{\theta\:}_{j}Y/2),$$
+ (4)
+ 
+here, \(\:{\theta\:}_{j}\) is a trainable parameter and,\(\:\:Y\) is the Pauli-Y matrix. Between neighboring qubits, we apply controlled-Z (CZ) gates to create quantum correlations, and these entangling layers are interleaved with rotation layers.
+The width and depth of the circuit are tuned to find an optimal trade-off between expressive power and requirements on hardware resources, especially when the circuit is emulated or run on NISQ devices. The result of the PQC is labelled as \(\:\mid\:{\varPhi\:}_{i}\left(\theta\:\right)\rangle\), where \(\:\theta\:\) is a vector of all quantum parameters which we can train on. To extract classical features for downstream classification, we measure the state in the computational basis, and compute the expectation values of Pauli-Z operators on each qubit. The extracted feature for a qubit \(\:{q}_{j}\) is as in Eq. 5.
+$$\:{f}_{j}=\langle{\varPhi\:}_{i}\left(\theta\:\right)\mid\:{Z}_{j}\mid\:{\varPhi\:}_{i}\left(\theta\:\right)\rangle,$$
+ (5)
+ 
+where \(\:{Z}_{j}\) is the Pauli-Z operator on qubit \(\:j\).
+The last feature vector \(\:{f}_{i}=\left[{f}_{1},{f}_{2},\dots\:,{f}_{m}\right]\in\:{\mathbb{R}}^{m}\)  is compact quantum representation of input image. The outputs of these vectors are then fed into our hybrid inference model, QImageNet, for classification. These micro-biological discrepancies are captured using this quantum feature extraction pipeline, which is necessary to allow the model to detect differences in disease states or grades that are not detectable by classical differentiators.
+In the proposed architecture, the quantum Fourier transform(QFT) and entanglement layers are chosen to improve the expressiveness of quantum feature representation. Using a QFT, the encoded data can be transformed into a frequency-like domain, through which the circuit can learn global structures and correlations that are not necessarily identifiable in space in the original MRI images. These transformations help reveal small texture differences in the tumour and intensity transitions in the region of interest. The entanglement layers are composed solely of controlled two-qubit gates, enabling the circuit to model complex dependencies among qubits that encode images. The introduction of correlations among qubits enables the model to capture higher-order dependencies among spatial tumour features, leading to improved hybrid model performance in classifying high-grade versus low-grade gliomas. We therefore chose these operations to provide diverse representatives, balanced with a relatively shallow circuit depth, whilst remaining within the capabilities of existing NISQ hardware.
+3.5 QImageNet: hybrid quantum–classical inference model
+The quantum feature vectors \(\:{f}_{i}\in\:{\mathbb{R}}^{m}\) extracted from the measurements of the parametrized quantum circuit QImageNet (420, 425) can be directly input into the hybrid inference model. Our model integrates the representational power of quantum circuits and the classification power of classical neural networks, leveraging limited quantum data and high-dimensional features to achieve efficient learning by combining well-defined classical and quantum properties.
+Fig. 3Full size image
+QImageNet: a hybrid quantum–classical model for brain tumor diagnosis
+The QImageNet model illustrated in Fig. 3 is a K1D-type member-hybrid inference engine of the QuantumMedDx system, intended for quantum feature extraction in the first layer and classical classification in the second layer for accurate modelling of brain tumour diagnosis. QImageNet receives quantum-encoded MRI slices as input, passes them through a parameterised quantum circuit (PQC), and returns a latent feature vector via quantum measurement—paraquantum circuit. For learning, the PQC comprises several layers of single-qubit rotations and entanglement gates, for instance, Ry(θ) rotations and controlled-Z (CZ) gates, which change the input quantum state into a high-dimensional manifold of quantum features. This encoding maintains non-linear correlations and models entangled spatial patterns in the tumour area that classical networks may find difficult to model in isolation.
+The feature vector extracted after measurement is then fed to the classical part of the model, which consists of fully connected dense layers. These layers use ReLU activation with a sigmoid layer to output the probability that a slice is HGG or LGG. During the training phase, it uses a binary cross-entropy loss function. It uses parameter-shift rules for quantum parameters but typically employs gradient-based methods like Adam for classical weights.
+Together with its ability to use quantum circuits for more abstract, hierarchical feature representations and to leverage the rapid decision-on-classification throughput of classical neural networks in the deep layers, QImageNet constitutes a scalable and plug-and-play framework for quantum-enabled medical image classification. Splitting the architecture into layers allows the model to be effectively fine-tuned on new quantum hardware architectures and trained with classical computation tools at either training or inference time.
+As mentioned before, the latent vector \(\:{f}_{i}\) is generated via a quantum front-end to start out QImageNet. The classical back-end is a fully-connected neural network for binary classification, and these vectors get passed in as input. The classical part consists of one or more dense layers with ReLU activation function, and a final layer with a sigmoid activation which is used to predict whether the given image belongs to the HGG or LGG class. Let the classical function be called as in Eq. 6.
+$$\:{\widehat{y}}_{i}=\sigma\:\left({W}_{2}\cdot\:ReLU\left({W}_{1}{f}_{i}+{b}_{1}\right)+{b}_{2}\right),$$
+ (6)
+ 
+where \(\:{W}_{1},\:{W}_{2}\) Indicates weight matrices, \(\:{b}_{1},\:{b}_{2}\) Indicates bias vectors, and \(\:\sigma\:(\cdot\:)\) The sigmoid function. Output \(\:{\widehat{y}}_{i}\in\:\left(\text{0,1}\right)\) where represents the probability of HGG scored. We trained the model to minimize the binary cross-entropy loss between predicted labels \(\:{\widehat{y}}_{i}\) and the true labels \(\:{y}_{i}\). The loss function is given by Eq. 7.
+$$\:\mathcal{L}=-\frac{1}{N}\sum\:_{i=1}^{N}\left[{y}_{i}\text{log}\left({\widehat{y}}_{i}\right)+\left(1-{y}_{i}\right)\text{log}\left(1-{\widehat{y}}_{i}\right)\right],$$
+ (7)
+ 
+where \(\:N\) is the total number of samples in the training set. To update both the classical weights and the quantum circuit parameters \(\:\theta\:\), we use normalized gradient optimization (e.g., Adam) and hybrid backpropagation methods where the quantum gradients are computed via parameter shift rules.
+Training is performed iteratively in an end-to-end manner: the image is encoded, run through the PQC, measured to obtain features, and classified by the classical network. Quantum and classical parts are updated together such that feature extraction corresponds to classification objective. This provides a hybrid architecture which allows the model to exploit quantum strengths in feature representation but still be compatible with scaling learning frameworks.
+3.6 Model training and evaluation setup
+The QuantumMedDx framework is trained and evaluated not only on the effectiveness of QImageNet model, but also on the viability of implementing quantum computation to a medical imaging pipeline. In the supervised learning paradigm, pairs \(\:({X}_{i},{y}_{i})\) serve as labeled training data to optimize the parameterized quantum–classical model end-to-end.
+IBM’s Qiskit framework and Pennylane interface are used for quantum simulation and parameterized circuit execution, with statevector simulators and noisy hardware emulators supported. PyTroch is used for all classical parts of the model like fully connected layers and loss function. The full hybrid pipeline is composed such that both forward and backward passes flow through quantum and classical components and are jointly optimized.
+A 5-fold cross-validation is performed in order to evaluate the good performance in the training set. Will take around 80% of the data for training and 20% for validation, for each fold. The parameters of the PQC \(\:\theta\:\) and classical weights \(\:{W}_{1},{W}_{2}\) are tuned to minimize the loss during training using gradient descent. Quantum gradients (via parameter-shift rule: partial derivatives w.r.t circuit parameters can be estimated via Eq. 8.
+$$\:\frac{\partial\:f\left(\theta\:\right)}{\partial\:\theta\:j}=\frac{f({\theta\:}_{j}+\frac{\pi\:}{2})-f({\theta\:}_{j}-\frac{\pi\:}{2})}{2},$$
+ (8)
+ 
+this gradient is compatible with classical optimizers, enabling training with fewer hyper-parameters.
+We compute the following metrics on the validation set to evaluate performance: Accuracy, precision, recall, F1-score, and inference time. How to Convert probabilities to binary decisions (the classification threshold is 0.5). Two classical models a stand-alone CNN and a fully connected neural network are also trained and have identical preprocessing applied to the dataset for comparative benchmarking. Furthermore, we perform ablation experiments by omitting the QFT or entanglement layers to test the contribution of each component.
+All the experiments use a hybrid computing platform, consisting of a classical CPU/GPU backend and cloud access to quantum simulators. This training pipeline is cross-validated for all the folds and the mean performance is reported. The hypothesis of a performance increase through the quantum-enhanced feature extraction pipeline, complemented with classical inference yields quantifiable improvements in accuracy and computational efficiency will be tested with these experiments.
+3.7 Proposed algorithms
+This section presents the two core algorithms that drive the QuantumMedDx framework for brain tumor diagnosis. The first algorithm handles quantum-compatible image preprocessing and encoding, while the second performs hybrid inference using the QImageNet model. Together, these algorithms demonstrate the integration of classical MRI preprocessing with quantum-enhanced feature extraction and classification for improved diagnostic accuracy and speed.
+Algorithm 1Full size image
+Quantum-compatible image preprocessing and encoding
+Algorithm 1 summarises the method of converting raw multimodal MRI slices into quantum-friendly input states that can be processed quantumly downstream. The pipeline begins by generating region-of-interest (ROI) slices from the T1, T2, T1ce, and FLAIR modalities using the tumour segmentation masks from the BraTS 2021 dataset. Then, they are processed with standard preprocessing operations, such as skull stripping, normalisation, and resizing to a predefined size (e.g.,  64 × 64 pixels). This preprocessed image is then flattened and normalised to satisfy quantum encoding conditions.
+According to the selected scheme, they use amplitude encoding or basis encoding, but only one can be used at a given time. For instance, an image can be transformed into a normalised vector by amplitude encoding and mapped into a quantum state, thereby achieving a compact representation but necessitating complex circuit design. Basis encoding, on the other hand, naively encodes a pixel’s value directly in the binary state of that pixel, yielding a more hardware-scalable, though somewhat slower on qubit usage, encoding. The output of this algorithm is a collection of quantum-encoded states ∣ϕi⟩| that holds critical spatial and intensity structure from original medical images and is suitable for quantum computation in subsequent steps.
+Algorithm 2Full size image
+Hybrid quantum–classical inference using QImageNe
+Algorithm 2 describes the complete end-toend hybrid inference using the QImageNet model which combines quantum feature extraction with classical classification to infer brain tumor types from MRI slices. The algorithm starts by applying a parameterised quantum circuit (PQC) to each quantum-encoded image state ∣ϕi⟩. The PQC consists of rotation and entanglement gates that map the input to a latent quantum space ∣Φi(θ)⟩ where the relationships between the features of the data become non-linear and entangled.
+The expectation value of the Pauli-Z operators, obtained by measuring this quantum state, is used as the feature vector. Then, these quantum-based features are fed into the classical part of the QImageNet model (dense layers with ReLU and sigmoid activation functions) to produce a probability score of class membership (HGG or LGG).
+Training is monitored and employs binary cross-entropy loss. We close this section by noticing that while classical weights r are trained with gradient descent, quantum circuit parameters p are optimised using the parameter-shift rule to calculate quantum gradients. The hybrid optimisation scheme is designed to facilitate joint training of quantum and classical channels. Therefore, the algorithm ends with updated parameters and predicted probabilities for all samples, which will permit not only highly accurate but also time-efficient tumour classification within the QuantumMedDx context.
+3.8 Clarification of novel contributions and positioning
+Although hybrid quantum–classical models have been investigated previously in the context of brain tumour classification, the core novelty of this work lies in an integrated architecture, systematic analysis, evaluation, and clinically driven interpretation. The proposed QuantumMedDx framework includes (i)a unified and modular hybrid architecture that cleary integrates amplitude-based quantum feature encoding, entanglement-enhanced variational quantum circuits, and quantum Fourier transform layers in an end-to-end diagnostic pipeline, (ii)quantization procedure of classical images considering lossy and lossless bits absorption of quantum states to capture the non-trivial nature feature values quantization and (iii)the effect of unknown quantum noise on the quantum classifier acting on input features transformed between the classical domain and the quantum domain. This architecture enables controlled testing and extensibility, which are often lacking in previous work that uses quantum elements more haphazardly.
+Second, in contrast to previous studies that primarily report aggregate performance improvements, this work conducts a systematic component-level ablation analysis to isolate each quantum module’s contribution to performance. This distinction facilitates an unambiguous interpretation of the influence of single-qubit operations on diagnostic performance, accounting for realistic NISQ limitations. Third, unlike much of the prior literature, the scale and rigour of our evaluation of the proposed framework are substantial: we utilise patient-aware cross-validation, confidence interval estimates, and statistical significance tests on the BraTS 2021 benchmark dataset, and we additionally provide code to automate this evaluation.
+In conclusion, this study is unique not only for its reporting of diagnostic accuracy but also for its emphasis on clinical interpretability and robustness through error profiles, stability across folds, and, specifically, diagnostic relevance. In combination, these elements distinguish the present work from current hybrid quantum–classical frameworks and establish QuantumMedDx as a methodologically transparent and clinically relevant quantum-enhanced approach to medical image analysis.
+4 Experimental results
+This section presents an experimental analysis of the proposed QuantumMedDx framework on the BraTS 2021 dataset. Details about the experimental setting, dataset preprocessing, performance measures, and comparisons with other approaches are provided. We validate the diagnostic capability and computational feasibility of the hybrid quantum–classical model using ablation studies, baseline comparisons, and efficiency analysis.
+4.1 Experimental setup
+The QuantumMedDx framework was implemented and empirically evaluated in a quantum-inspired hybrid quantum–classical computing environment. Quantum circuit simulations and encoding operations were conducted with the Qiskit Aer simulator and the PennyLane interface, which supports parameterised quantum circuits (PQCs) and quantum gradients. The classical parts (preprocessing and training of dense layers) were implemented in PyTorch 2.0. The complete pipeline was run on a machine with an Intel Core i7 processor, 32 GB of RAM, and an NVIDIA RTX 3080 GPU. At the same time, quantum simulations were carried out on IBM Qiskit Aer backends restricted to 4–8 logical qubits as a proxy for Noisy Intermediate-Scale Quantum (NISQ) limitations. In Table 3, the experimental setup is summarised in terms of the frameworks, devices, quantum resources, training configuration, and methods used to evaluate the models empirically.
+Table 3 Experimental setup for QuantumMedDx frameworkFull size table
+A 5-fold cross-validation was performed during training, with an 80:20 split of the training and validation sets. Random sampling and stratified selection were applied in each fold. For this, we used Adam as the optimiser for regular weight updates, with an initial learning rate of 0.001, and applied parameter optimisation using the parameter-shift rule with finite-difference estimation. Each model was trained with a batch size of 32 for 50 epochs per fold. Each experiment was performed three times to verify consistency, and the average (mean) with standard deviation of performance values across the three runs was recorded for each metric.
+The experiments were performed at the patient level using k-fold cross-validation on the BraTS 2021 dataset. Within each fold, about 80% of patients were used for training and 20% for validation, ensuring no overlap of subjects between splits. All MRI slices corresponding to a given patient were placed in the same folder. The confusion matrices reported are for the validation data pooled across cross-validation folds. Each fold consisted of an average of Nₜrₐiₙ training images and Nvₐₗ validation images, originating from Pₜrₐiₙ and Pvₐₗ patients, respectively. A summary of counts per fold is provided in the dataset description.
+Figure 6 Schemes of the experimental configuration. This is set to ensure that classic baselines can be well benchmarked against QImageNet. All models share the same data preprocessing pipeline, cross-validation protocol, and evaluation metrics. The reliability of the results can be further improved in this case by reporting the mean ± standard deviation across repeated runs, thereby preventing anomalous performance inflation due to random initialisation or fold variance.
+Statistical validation procedures were integrated into the experimental protocol to provide an additional layer of assurance for the reliability of the reported results. Patient-aware 5-fold cross-validation was used to calculate all model performance metrics, and each experiment was repeated 3 times with different random seed initialisations. Thus, the reported results are the average and standard deviation across repeated runs, indicating variability in performance. Moreover, 95% confidence intervals were calculated for the full experiment for the main evaluation measures (accuracy and F1-score) to assess the statistical robustness of the introduced approach. Statistical Significance Statistical significance was calculated using paired comparisons across the cross-validation folds only for comparable baseline models. Classical bootstrapping methods have been widely used for performance estimation; however, the repeated cross-validation protocols used in this work provide a resampling-based validation strategy that mitigates overfitting and ensures that observed performance improvements are not due to random sampling variation.
+4.2 Exploratory data analysis
+In the following section, we perform exploratory data analysis (EDA) of the BraTS 2021 dataset to analyse the class distribution, tumour-region characteristics, and intensity patterns across various MRI modalities. Further visualisations are used to characterise the heterogeneity of the glioma data, balance experiments across HGG and LGG datasets, and inform preprocessing and encoding choices for practical model training and inference.
+Fig. 4Full size image
+Sample training image from the BraTS 2021 dataset showing an axial MRI slice with a visible brain tumour region
+An axial MRI slice from the BraTS 2021 training set is demonstrated in Fig. 4, featuring a high-grade glioma with vivid tumour hyperintensity. This figure depicts the computational complexity and significant variation in brain tumour image intensity, which are inputs to the preprocessing, quantum encoding, and classification of all image-based cases in the QuantumMedDx diagnostic system.
+Fig. 5Full size image
+Corresponding tumour segmentation mask for the axial MRI slice showing the region of interest used for ROI extraction and encoding
+The tumour segmentation mask for the axial MRI slice in Fig. 4 is presented in Fig. 5. Masking the raw image to the ROI (regions of interest) is performed using a random walker, and a white rectangle with the labelled tumour area can be observed. Such a binary mask is also essential for mining meaningful tumour features, which will then be correctly encoded for attribution in the QuantumMedDx diagnostic pipeline.
+Fig. 6Full size image
+Tumour region analysis showing a mask overlay, b intensity distribution inside and outside tumour, c tumour edge overlay, and d region properties with bounding box and centroid
+This is shown in Fig. 6, which shows a slice of an MRI from the training set and the analysis of the tumour area. A blue-coloured mask of the tumour superimposed on a high b-value image is displayed in (a). In contrast, intensity histograms for both tumour and non-tumour regions of interest are presented in (b). In (c), the tumour boundary is detected by edge detection. In (d), geometric measures of interest, such as the bounding box and centroid, are visually annotated, facilitating spatial localisation and characterisation.
+Fig. 7Full size image
+Data distribution dynamics showing a HGG vs. LGG class balance, b tumour size per slice, c slice count per patient, and d average intensity per tumour slice
+Figure 7 Dynamics of the dataset distribution for the BraTS 2021 training set. HGG and LGG slices’ class balance is shown in (a). (b) shows how tumour size varies with slice, and (c) shows the slice count distribution among patients. Tumour slices in a dataset were averaged, and the average pixel intensity per tumour slice (d), which demonstrated contrast characteristics, was shown to be helpful for classification.
+The EDA confirms that glioma ROI slices exhibit pronounced intensity heterogeneity and irregular tumour margins, which motivates ROI-focused learning over full-slice training. The mask overlays and tumour-edge visualisations indicate that boundary and local texture cues are informative for grade discrimination, supporting the design choice of extracting tumour-centric slices before encoding.
+4.3 Dataset and preprocessing summary
+We experimentally evaluated on the publicly available BraTS 2021 dataset [83], which consists of multimodal MRI scans from brain tumour patients, particularly high-grade glioma (HGG) and low-grade glioma (LGG) samples. Each patient in the dataset contains four MRI types: T1w, T2w, T1ce, and FLAIR. Segmentation masks of the tumour and tumour labels from the ground truth are available for each patient for ROI extraction and binary classification.
+For the QuantumMedDx framework, Image2Mask selected axial slices with visible tumour regions using the provided segmentation masks. Tumour boundaries were manually defined from these slices, and areas of interest (ROIs) were cropped and resized to 64 × 64 to ensure compatibility with quantum-encoding requirements. To minimise interscan variation between patients and sequences, zero-mean and unit-variance normalisation were applied to all non-zero pixels. Table 4 summarises the properties of the BraTS 2021 dataset, tumour classes, pre-processing stages, and quantum encoding parameters.
+Table 4 BraTS 2021 dataset and preprocessing summaryFull size table
+In terms of simulation setting, each ROI image was encoded after flattening it for AMPLITUDE ENCODING or BASIS ENCODING (see Methods). Most experiments have used a form of abundance encoding (the method is compact and retains whole-population intensity distributions). During training, the model was trained with data augmentation (random horizontal flips and small rotations) to improve robustness while minimising distortion of spatial patterns.
+After preprocessing, we obtained ~ 4,000 curated ROI slices across balanced HGG and LGG categories. The preprocessed dataset is used in the quantum encoding and hybrid inference stages in the QuantumMedDx pipeline. The preprocessing pipeline operationalises a clinically meaningful learning target by restricting model attention to tumour-bearing regions and enforcing standardised spatial and intensity statistics across modalities and patients. Resizing to 64 × 64 provides a controlled input dimension that preserves salient tumour morphology while remaining feasible for quantum-compatible encoding and circuit execution.
+4.4 Evaluation metrics
+To quantify the classification performance of our proposed QuantumMedDx, we established a number of quantitative metrics. These were implemented in our binary classification problem (HM vs. LM classification using MRI data). The most widely used evaluation metrics are: Accuracy, Precision, Recall, F1-score, and AUC.
+Accuracy — The overall aggregate of the correctness of the predictions (TP/(TP + TN + FP + FN)). On the other hand, such high accuracy can be misleading in the presence of class imbalance. It also accounts for precision and recall. Precision refers to the correct positive decision rate among all positive decisions. Recall (also known as Sensitivity or True Positive Rate) is the ratio of true positives to the total number of actual positives; it is a key parameter for assessing model sensitivity in detecting high-grade tumours.
+Since the F1-Score is the harmonic mean of Precision and Recall, it is a balanced metric that accounts for both false positives and false negatives. This is particularly crucial because, in biomedical applications, misclassification can be harmful. Also, the AUC is calculated to evaluate how well a model separates classes at different classification thresholds. AUC is derived from the Receiver Operating Characteristic (ROC) curve, where real positive rate and false positive rate are plotted.
+For stability, we averaged across folds in 5-fold cross-validation. The performance considerations above provide perspective on both the diagnostic capacity and generalisation properties of the QImageNet model in this hybrid quantum–classical scenario.
+4.5 Performance of QImageNet
+The performance of the QImageNet model on 5-fold cross-validation of the processed BraTS 2021 dataset is shown in Table 2. There, a hybrid quantum–classical inference pipeline was trained to distinguish HGG from LGG using MRI-derived ROI slices: accuracy, Precision, Recall, F1-score, and AUC characterised performance metrics. The performance scores are presented as the mean ± SD across 10-fold sets, into which we trained and tested.
+The results indicated that QImageNet achieved high classification accuracy and strong generalisation across folds. The newly developed hybrid model performed exceptionally well on recall and F1-score, indicating its ability to reduce false negatives and make balanced predictions. We were able to model complex spatial changes in tumour shape because our quantum-based descriptors capture this information, whereas classical baselines do not.
+Table 5 Fold-wise Performance of QImageNet on BraTS 2021 (5-Fold Cross-Validation)Full size table
+Table 5 presents fold-wise performance results of the proposed QImageNet model on the BraTS 2021 dataset using patient-level 5-fold cross-validation. Each fold represents an independent evaluation on unseen patient data, reporting accuracy, precision, recall, F1-score, and AUC. These results demonstrate consistent performance and robustness across different data splits, supporting the generalisation capability of the proposed framework.
+Table 6 QImageNet performance on BraTS 2021 Dataset (Mean ± Standard Deviation Across 5-Fold Cross-Validation)Full size table
+Table 6 Performance of the QImageNet model with (5-fold cross-validation on the BraTS 2021 dataset) (Table 4). It has an overall accuracy of 94.12%, with precision and recall in place, so the F1-score is also reasonably good. An AUC of 96.42% represents excellent class separability, implying that hybrid quantum–classical inference outperforms classical inference in identifying brain tumours. The strong F1-score, together with a high AUC, indicates that QImageNet not only achieves high overall correctness but also maintains balanced sensitivity and specificity across decision thresholds. The relatively small fold-to-fold variation suggests that the hybrid pipeline is stable under data resampling and does not rely on a single favourable split.
+Fig. 8Full size image
+QImageNet performance on the BraTS 2021 dataset showing accuracy, precision, recall, F1-score, and AUC with 5-fold cross-validation
+Results on the BraTS 2021 dataset, obtained via 5-fold cross-validation, for the QImageNet model are shown in Fig. 8. The model showed decent accuracy, AUC and balanced precision and recall. Error bars indicate standard deviations across folds and show in-corpus stability and reliability of performance. Shows the accuracy of the hybrid quantum–classical algorithm for brain tumour classification.
+Fig. 9Full size image
+Training and validation accuracy dynamics of the QImageNet model over 20 epochs on the BraTS 2021 dataset
+Figure 9 illustrates the training and validation accuracies of the QImageNet model for 20 epochs. For both, we observe consistent gains in accuracy over time: the validation accuracy curve closely tracks the training performance, indicating little overfitting. It is interesting to observe this stability, as it shows how well the model generalises and how powerful our combined quantum–classical learning method would be for brain tumour classification.
+Fig. 10Full size image
+Training and validation loss dynamics of the QImagenet model over 20 epochs on the BraTS 2021 dataset
+Figure 10 shows the loss trajectory of QImageNet during training. The training and validation losses consistently decrease throughout the 20 epochs shown here, indicating that the model is converging efficiently and stably. The curves are close together, indicating little overfitting and demonstrating the effectiveness of the hybrid learning strategy on the BraTS 2021 dataset.
+Fig. 11Full size image
+Confusion matrix showing QImageNet classification results for HGG and LGG on the BraTS 2021 validation dataset
+The confusion matrix of QImageNet predictions on the BraTS 2021 validation set is shown in Fig. 11. The model can accurately classify most HGG and LGG samples, with few false positives and false negatives. The fact that similar results hold for both tumour types further supports the stability and diagnostic confidence of the hybrid quantum–classical model in classifying brain tumour grades from MRI images.
+A mildly strong F1-score, along with a high AUC, provides additional evidence that QImageNet not only achieves high overall accuracy but also maintains balanced sensitivity and specificity across the decision threshold. The small variation across folds indicates that the hybrid pipeline is stable under data resampling and is not dependent on a particular lucky split. The close tracking between the training and validation curves indicates stable convergence with limited overfitting, suggesting that the hybrid optimisation (classical gradients + parameter-shift updates) learns generalizable decision boundaries rather than memorising fold-specific artefacts.
+4.6 Comparative analysis with baseline models
+To test the efficiency of the proposed model, we also evaluate QImageNet against classical baseline models on a preprocessed BraTS 2021 dataset identical to the one used for our proposed model. The chosen baselines are a basic ConvNet, a Support Vector Machine with an RBF kernel, and fully connected Dense Neural Networks (DNN). All models were trained on ROI slices and labels previously used for QImageNet and evaluated using the same 5-fold cross-validation and performance metrics.
+Table 7 Comparative performance of QImageNet and baseline modelsFull size table
+In contrast, QImageNet consistently outperforms all baselines across all metrics, as shown in Table 7. Notably, the hybrid quantum–classical shows improved F_1-score and AUC, demonstrating its superiority over classical methods for disambiguating sensitive class edges and complex tumour features. The classic CNN achieved reasonable accuracy, but its low recall and F1-score likely indicate a higher false-negative rate. Nevertheless, the SVM and the DNN model (computationally lightweight) exhibit inferior generalisation capacity.
+Fig. 12Full size image
+Comparative performance of QImageNet and baseline models across a Accuracy, b Precision, c Recall, d F1-Score, and (e) AUC
+Figure 12 Multi-metric comparison of proposed QImageNet model against baseline models—CNN, DNN, and SVM (RBF). In Subfigure (a), we see that QImageNet is the most accurate at 94.12%, followed by CNN (90.34%), DNN (87.52%), and SVM (85.26%), demonstrating that QImageNet has higher overall classification accuracy for brain tumour types.
+The baseline misclassification rate is reflected in the second part of Fig. 2, where the accuracy rate of QImageNet is 92.75% as indicated in subfigure (b); therefore, it has fewer misclassifications than the baseline. QImageNet attains the highest recall of 93.86 in (c), confirming that it is least likely to generate false negatives—an essential medical necessity, particularly in preventing the misdiagnosis of highly malignant tumours.
+The F1-score in (d), which combines precision and recall, is the highest for QImageNet at 93.30%, providing additional evidence that QImageNet retains both precision and recall. Finally, it appears in subfigure (e) that QImageNet achieves the highest AUC of 96.42, indicating that this model is the best at discriminating between the HGG and LGG labels at every possible classification threshold.
+Compared with classical baselines, QImageNet achieves consistently stronger discrimination (notably in F1-score and AUC), indicating that the hybrid model improves both balanced classification and threshold-robust separability. The relative gains (ΔAccuracy, ΔF1, ΔAUC) suggest that performance improvement is not limited to a single metric but reflects a more reliable decision boundary.
+The results show that the QImageNet model beats standard statistical methods and the most widely used deep learning methods across the most discriminative diagnostic metrics. Finally, the integration of the quantum-enhanced feature powers increased generalisation, tumour sensitivity, and classification confidence, suggesting that the approach is clinically translatable for MRI brain tumour diagnostics.
+It would be useful to compare the performance of the proposed hybrid model with other models based on state-of-the-art deep learning architectures, including recent Vision Transformers (ViTs) and 3D U-Net variants, that have been widely used in medical imaging tasks. 3D MRI data and patch-based ViTs are used as inputs to these architectures, yet this is usually done at either the scale of large 2D image patches (for ViTs) or the full volumetric 3D MRI data (for 3D U-net models). On the contrary, our QuantumMedDx framework is built around quantum-compatible encoding constraints, as MRI slices are converted into compact vector representations suitable for quantum circuits with a small number of qubits. As a result, we restrict our present comparison to classical baselines that can still perform well under similar input dimensionality and computational assumptions (in this case, CNN, DNN, and SVM trained on the same ROI-based slice representations).
+By contrast, prior studies suggest that transformer-based approaches and volumetric networks (with sufficient training on full 3D MRI volumes) may achieve competitive performance for brain tumour segmentation. Incorporating such architectures into a hybrid quantum–classical pipeline is a very promising avenue for future research, especially given quantum hardware’s ability to support higher-dimensional encodings and deeper circuits. We will thus explore hybrid architectures that combine transformer-based feature extractors with quantum-enhanced feature representations, enabling more accurate comparisons of quantum advantages against advanced classical medical imaging models.
+4.7 Ablation study
+We performed an ablation study to evaluate the impact of each critical component on the QImageNet architecture when modules were removed or modified. It employs amplitude encoding, the quantum Fourier transform (QFT) as an entangling layer, layers of a parameterised quantum circuit (PQC) as potential layers, and a hybrid quantum–classical inference framework. Using the same BraTS 2021 validation set, 5-fold cross-validation was performed on variants.
+Table 8 Ablation study results on QImageNet architecture (5-fold cross-validation)Full size table
+As shown in Table 8, recall and F1-score performance are particularly reduced when quantum encoding or QFT are removed across the board. Removing entanglement layers leads to decreased feature richness and reduced classification consistency. Indeed, it also diminished global performance when replacing the hybrid model with a purely classical neural network, thus proving the contribution of the quantum parts. In all variants, the complete QImageNet configuration outperformed them.
+Fig. 13Full size image
+Ablation study comparing QImageNet and its variants across a Accuracy, b Precision, c Recall, d F1-Score, and e AUC
+The complete QImageNet model and four architectural variants are compared in the ablation study results illustrated in Fig. 13. As shown in subfigure (a), the entire model achieves the highest accuracy (94.12%), while removing QFT, entanglement layers, or quantum encoding causes a significant drop in performance; the entirely classical version performs the worst (88.16%).
+Subfigure (b) shows the precision, and QImageNet achieves 92.75%, indicating fewer false positives. In contrast, the lower accuracy of classical and non-quantum-encoding variants indicated reduced confidence in tumour-class prediction. As highlighted by its absence in subfigure (c), achieving significant recall largely depends on our use of entanglement or QFT, and they are therefore essential for avoiding false negatives and ensuring tumour sensitivity.
+In Subfigure (d): the F1-score (overall model: 93.30%) of the complete model and the harmonic mean of precision and recall of all one-at-a-time ablated versions attest to its balanced behaviour. Finally, subfigure (e) indicates that QImageNet achieves the highest AUC (96.42%) with better class separations than the classical model (88.90%).
+The ablation analysis emphasises the contribution of each quantum component used in the proposed QImageNet architecture. The accuracy and F1-score drop significantly when quantum feature encoding or entanglement layers are removed, suggesting that these components are essential for capturing higher-order correlations in tumour-related features. Similarly, the absence of the quantum Fourier transform results in lower class separability and, hence, lower AUC values, following the same pattern, which indicates the usefulness of improving frequency-domain representations. Together, these findings show that the performance gains are not coincidental but due to the synergistic interaction among the quantum encoding, entanglement, and transformation layers. The linear drop in performance under component removal in these modules demonstrates their necessity and validates QuantumMedDx’s architectural design choices under practical NISQ constraints.
+One of the main questions in hybrid quantum–classical learning is whether the observed performance improvements are attributable to the quantum operation itself, or to architectural differences that classical networks could reproduce. This difference is explored in detail through ablation studies in the experimental section of the proposed framework. Removal of quantum components (e.g., the quantum Fourier transform (QFT) or entanglement layers) leads to measurable drops in classification accuracy and F1-score. This suggests that the quantum circuit adds representation power on top of that achieved with the classical dense layers in the hybrid model. In simple terms, quantum feature encoding allows mapping classical image features into a high-dimensional Hilbert space, and the entanglement it enables models complex correlations between the encoded features more compactly than shallow classical architectures [64]. Although current NISQ devices impose restrictions on circuit depth, these results indicate that quantum-enhanced feature transformations can offer complementary representational benefits when combined with classical learning blocks.
+4.8 Inference time and efficiency
+Inference time per image is a metric used to measure a model’s efficiency, so we measured it for the QImageNet model’s predictive performance and compared its values against baseline and ablation variants. All models were used to perform inference on the validation set using the same hardware setup, batch-wise. For quantum models, inference time was averaged across 100 randomly selected ROI slices simulated on quantum backends, whereas classical models were optimised for CPU and GPU execution.
+Table 9 Inference time and model complexity comparisonFull size table
+The average inference time per sample (in milliseconds) is shown next to the model’s parameter count in Table 9. Although the inference time for QImageNet is slower than that of purely classical models due to quantum circuit execution and measurement overhead, the diagnostic improvement in accuracy and F1-score warrants the trade-off. The hybrid architecture offers a tolerable trade-off between speed and performance, making it applicable to assistive diagnostic scenarios in the clinical domain.
+Fig. 14Full size image
+inference time comparison across model variants measured in milliseconds per sample on the BraTS 2021 validation dataset
+Inference time of QImageNet and its variants vs. classical models (Fig. 14). Although the complete QImageNet model incurs the highest latency due to quantum-circuit execution, the latency remains within practical bounds. In contrast, the performance-degrading effects of time can be mitigated by eliminating elements, such as QFT or entanglement. Classical models, as a result, are pretty fast and can analyse massive amounts of data in real-time; however, as they tend to be more human-engineered and constraining, they are much less accurate and lack the fine-tuned precision and the ability to perform more complex calculations that ML models offer.
+Another important consideration is the balance between potential gains in diagnostic accuracy and the latency incurred by hybridisation in clinical deployment. While QImageNet takes longer to run inference than classical baselines, the 3–4% accuracy and F1-score gains are substantial in a medical diagnostic application, where minor shifts in detection reliability are likely to alter treatment decisions and outcomes. Neuro-oncology workflows commonly analyse MRI offline or via a semi-automated decision-support system rather than through strict real-time pipelines. Therefore, the minimal increase in inference latency attributable to the hybrid quantum–classical model is favourable under realistic clinical parameters, especially when juxtaposed with the increased diagnostic reliability afforded by quantum-augmented feature extraction.
+4.9 Statistical significance and confidence interval analysis
+This subsection provides confidence intervals and significance testing to bolster the statistical rigour of the experimental evaluation in this paper, including all the major quantitative claims in the results sections above. All performance metrics are calculated using a patient-aware 5-fold cross-validation scheme and reported as mean ± standard deviation to account for fold-to-fold variability. In addition, we compute 95% confidence intervals (CIs) for the three primary diagnostic metrics: accuracy, F1-score, and AUC, indicating whether the results are stable within the interval.
+Lastly, to determine whether the observed improvements from the proposed QImageNet model are statistically significant, we perform paired, two-tailed tests comparing QImageNet with each baseline model within their respective cross-validation folds. The significance threshold is p < 0.05. This requires determining all paired comparisons within a split and ensures that the only reason an algorithm is worse than others is due to architectural differences, not to luck on the division; hence, splits do not bias the comparison.
+Table 10 Statistical significance and confidence interval analysis of QImageNet performanceFull size table
+As shown in Table 10, the gains from applying QImageNet over ImageNet are statistically significant across all primary evaluation metrics. In particular, the high F1-score and AUC which are essential for reliable tumour grade discrimination are substantiated by low p-values, which indicate that those performance improvements are not expected to arise by chance alone. The narrow confidence intervals also suggest stable and consistent model behaviour across cross-validation folds. Collectively, these results strengthen the evidence for the reliability, reproducibility, and clinical significance of the reported hybrid quantum–classical paradigm.
+Fig. 15Full size image
+Cross-validation performance distribution of QImageNet and classical CNN baseline
+Box-plot visualisation patient-aware 5-fold cross-validation in Fig. 15, Box-plot visualisations of fold-wise performance distributions for accuracy, F1-score, and AUC. We compare the proposed QImageNet model against the strongest classical CNN baseline under the same preprocessing and evaluation conditions. These results as evidenced by the narrower interquartile ranges and higher medians of QImageNet compared to the other metrics reflect the stability and reduced fold-wise variance of the proposed QImageNet. On the other hand, the classical baseline has a broader spread, indicating it is more sensitive to data splitting. These findings validate that the performance improvements attributed to QImageNet are reproducible and not coincidental, reinforcing the robustness and [1] generalisation of the proposed hybrid quantum–classical framework.
+Fig. 16Full size image
+Comparison of 95% confidence intervals for primary evaluation metrics
+Performance of QImageNet with the best classical CNN baseline in terms of accuracy, F1-score, and AUC, as shown in Fig. 16 with their associated 95% CI. Error bars are confidence intervals calculated from fold-wise cross-validation estimates. There is limited overlap between the corresponding confidence intervals for QImageNet and the baseline across all metrics, indicating a statistically meaningful performance difference. Importantly, QImageNet has higher mean values and tighter confidence intervals, indicating high reliability and less sensitivity to fold variability. This visualisation is a natural supplement to the numerical significance testing results, showing a representation of the robustness and stability of the hybrid quantum–classical learning framework.
+Fig. 17Full size image
+Heatmap of p-values from paired statistical tests across evaluation metrics
+This Fig. 17 Shows heatmap summarises the paired two-tailed statistical tests and the resulting p-values comparing QImageNet with the classical CNN strong baseline across the most critical evaluation metrics (lower values are better). The value for a given cell indicates the statistical significance of the performance difference measured across the respective CV folds. The p-values shown are all below 0.05, suggesting that these improvements are statistically significant. This heatmap provides a concise, intuitive overview of trends in statistical significance across metrics, confirming that QImageNet’s improvements are not random fluctuations but a robust, general advancement. In this way, the visualisation adds to the quantitative rigour of the evaluation and to the credibility of any improvements in diagnosis it reports.
+4.10 Quantum advantage and practical relevance under NISQ constraints
+While we observed consistent performance gains over classical baselines in the proposed hybrid quantum–classical framework, caution is warranted when interpreting the results, given the current limitations of NISQ technologies. This is not a complexity-theoretic claim of a formal or asymptotic quantum advantage. Instead, the claims of enhancement should be understood more as a quantum representation advantage, in which the quantum representation enables feature encoding, entanglement-based transformations, and circuit-induced nonlinear mappings that are difficult to replicate exactly in a shallow classical architecture with a comparable parameter budget.
+One reason for the overall performance gain in neural graph states can also be linked to architectural designs, such as constructed feature transformations and regularisation effects, which powerful classical models can potentially approximate. Nonetheless, the systematic ablation analysis we provide here shows that removing single-quantum components significantly reduces classification performance, suggesting that the benefits are not solely due to classical layers. Furthermore, the compact quantum circuit design allows for greater feature expressiveness without a significant increase in input size, which is essential in resource-constrained environments.
+The importance of the proposed framework, from a practical point of view, is that it can be readily implemented on near-term quantum hardware as a testbed for assessing quantum feature representations on real medical imaging data. Compared to purely classical approximations, the proposed architecture can be directly implemented on physical devices, given the ongoing maturity of quantum hardware. Consequently, QuantumMedDx serves as a complementary, forward-compatible strategy that connects current classical deep learning with near-term quantum-enhanced clinical decision-support systems.
+4.11 Patient-level cross-validation and data leakage prevention
+Given the slice-based nature of the proposed learning framework, care must be taken to prevent information leakage during model evaluation. Since BraTS has volumetric MRI datasets, many of those 2D slices come from the same patient and share common anatomical locations and acquisition properties. If slices are randomly split into training and validation (callout for myself, not looking at the cumulative for a future task), this can lead to subject overlap and an overinflated performance estimate.
+We resort to a patient-aware cross-validation strategy—i.e., all experiments in this study use only patient-level coarse data partitioning rather than slice-level partitioning. Each subject is allocated to a single fold, with all corresponding slices (across imaging modalities and tumour regions) for that subject remaining grouped within that fold. This means that at each cross-validation run, no slices from the same patient appear in both the training and validation sets.
+We use k-fold cross-validation with grouping by patient identifier to ensure no subject overlap between folds. Thus, all performance metrics, confidence intervals, and significance tests reported here are computed at the patient level, independent of one another. Such an evaluation protocol is consistent with best-practice recommendations for slice-based brain tumour analysis and a practical measure of generalisation in clinical settings.
+4.12 Calibration analysis for clinical reliability
+Although discrimination metrics [e.g., accuracy and AUC] quantify a model’s ability to distinguish between classes, clinical decisions also require well-calibrated probability estimates that reflect the actual likelihood of an outcome. For example, if predictions are overconfident or underconfident (poor calibration), it will be paramount, as in our paper on brain tumour diagnosis, as underestimating or overestimating the risks could influence treatment planning. We measure calibration using the Expected Calibration Error (ECE) and the Brier score (per-fold) to assess the reliability of predicted probabilities during patient-level cross-validation.
+Table 11 Calibration performance comparison across modelsFull size table
+ECE computes the average weighted difference between expected confidence and observed accuracy, while the Brier score measures the mean squared error between predicted probabilities and ground-truth labels. The lower the values of these two metrics, the better the calibration. As shown in Table 11, the ECE and Brier scores of the proposed QImageNet model are generally lower than those of the classical CNN and SVM baselines. This means that the predicted probability and the actual event outcome are better aligned; that is, overconfidence is lower and probability outputs are more trustworthy.
+This enhanced calibration performance arises from structured quantum feature transformations and the hybrid quantum–classical architecture-induced regularisation. The above results, together with the confidence intervals and associated p-values discussed earlier, further demonstrate the clinical relevance and validity of the proposed framework for real-world diagnostic applications.
+Fig. 18Full size image
+Reliability diagram comparing calibration of QImageNet and CNN baseline
+Figure 18 Reliability diagram for the calibration quality of the predicted probabilities produced by QImageNet and a classical CNN baseline. Confidence estimates (that is, predicted confidence values) are binned and plotted against the observed accuracies. Perfectly calibrated probabilities appear on the diagonal line, meaning that the predicted probability for the occurrence of a given event matches the empirical likelihood. QImageNet closely aligns with this reference line across most confidence intervals, suggesting that its probabilistic predictions are better aligned and that overconfidence is reduced. By contrast, the deviation of the CNN baseline is larger, especially in high-confidence areas. With this visualisation, we emphasise the enhanced reliability of the proposed hybrid quantum–classical model, which is crucial for reliable decision-making in clinical brain tumour diagnosis.
+Fig. 19Full size image
+Fold-wise expected calibration error under patient-level cross-validation
+Fold-wise Expected Calibration Error (ECE) values for QImageNet and the CNN baseline are reported in Fig. 19 under patient-level cross-validation. ECE measures the difference between the confidence we predicted and the actual recognition accuracy; a smaller ECE value indicates better calibration. With twofold lower ECE values and consistent variability across all folds, QImageNet reveals almost identical calibration behaviour, irrespective of data partitioning. Higher and more variable ECE in the baseline CNN than in the FPD suggests that fold composition is more sensitive to the CNN than to the FPD. These results confirm that the hybrid quantum–classical framework implemented outperforms the state of the art in discrimination performance and provides reliable probabilistic outputs across different patient splits.
+Fig. 20Full size image
+Comparison of Brier scores for probabilistic prediction accuracy
+We visualise here the Brier scores of QImageNet with classical baseline models (Fig. 20). The Brier score quantifies the mean squared error between predicted probabilities and actual outcomes and jointly measures calibration and discrimination quality. The lower it is, the better the quality and more trustworthy the probabilistic predictions. Among all the models tested, QImageNet has the lowest Brier score, indicating better performance in probability estimation. The CNN and SVM baselines score considerably worse; lower Brier scores indicate their confidence estimates are less reliable. These results support the clinical significance of the proposed framework, in which uncertainty estimation is paramount for building accurate diagnostic features.
+4.13 Computational complexity and runtime analysis
+Beyond predictive performance, clinical decision-support systems also require computational cost, latency, and model efficiency for deployment. Towards this end, we present an exhaustive class-level ablation study that compares trainable parameters, GFLOPs, training time, and inference latency for the proposed QImageNet model and representative classical baselines. For a fair comparison, all models were trained and evaluated against the same preprocessing pipelines, batch sizes, and hardware setup. To minimise variability, we averaged the measurements over runs after they had warmed.
+Table 12 Computational cost and runtime comparison across modelsFull size table
+QImageNet has a parameter budget similar to that of the most compact existing models and is competitive in terms of computational cost, as shown in Table 12. The hybrid quantum–classical architecture incurs a small amount of overhead relative to a basic CNN. However, it is still significantly more resource-efficient than deeper architectures while providing a superior predictive performance. Most importantly, inference latency remains within clinically acceptable limits, facilitating real-time or near-real-time diagnostic support. Our results show that the proposed framework provides an optimal trade-off point between accuracy and efficiency, making it more attractive as quantum hardware and hybrid execution environments continue to develop and mature.
+Fig. 21Full size image
+Trade-off between model complexity and classification performance
+The trainable parameters for various models, in terms of complexity, and their corresponding discriminative performance (AUC) for our proposed QImageNet and classical baselines are shown in Fig. 21. Although deeper networks, e.g., ResNet-18, achieve competitive AUC, they require orders of magnitude more parameters. In contrast, QImageNet performs competitively while maintaining a much smaller parameter footprint, suggesting an improved efficiency-accuracy trade-off. This trade-off analysis demonstrates that competitive diagnostic performance can be achieved through the proposed hybrid quantum–classical framework without imposing the significant overhead of high model capacity, which is particularly relevant for deployment in resource-limited clinical settings.
+Fig. 22Full size image
+Inference latency comparison for real-time clinical applicability
+Figure 22 This bar chart compares our QImageNet model and several classical baselines in terms of per-image inference latency. Just as training time is a key component of clinical decision-support systems, inference time is also critical, especially in time-sensitive diagnostic workflows. QImageNet shows inference latency on par with shallow CNNs and DNNs and is orders of magnitude faster than deeper architectures, e.g., ResNets and EfficientNet-B0. While this hybrid quantum–classical architecture incurs some small overhead compared to the simplest baselines, the latencies still fall in clinically acceptable ranges and can thus support near-real-time deployment scenarios.
+Fig. 23Full size image
+Training time per epoch and scalability characteristics
+In Fig. 23, the average training time per epoch for our proposed QImageNet model and other baselines is reported using the same experimental setup. The efficiency of training reflects the model’s complexity and the optimisation overhead. Although QImageNet includes two quantum circuit simulations per epoch, the training time per epoch is only modestly higher than for the simple CNN and DNN baselines. It is still vastly lower than the cost of a much deeper architecture, such as ResNet-18. These findings demonstrate that the input-specific retraining framework strikes a good balance between computational cost and performance gains, as would be expected in many research and clinical settings, where retraining is infrequent.
+4.14 Quantitative explainability analysis using localisation metrics
+We perform quantitative localisation-based evaluation of explainable AI (XAI) outputs to complement qualitative explainability visualisations and to strengthen interpretability assessment. Because BraTS provides pixel-level tumour segmentation masks, we may use overlap-based metrics to objectively evaluate whether explanation maps are centred on clinically relevant areas. In particular, we assess saliency maps based on Grad-CAM and SHAP using Intersection-over-Union (IoU) and Dice Similarity Coefficient (DSC).
+This normalisation is applied across all saliency maps, converting them into binary saliency masks using the same TH percentile (top-k) for each validation case in a patient-level cross-validation setting. The saliency masks are compared with the ground-truth tumour masks to compute the IoU and DSC metrics. In addition, to ensure that overly large saliency regions do not inflate localisation scores, we report the saliency area ratio, the percentage of image pixels marked as salient.
+Metrics are averaged across validation folds and reported with standard deviation. This quantitative analysis provides objective evidence that predictions from the proposed framework are informed by tumour-relevant regions, thereby further enhancing the model’s clinical interpretability beyond mere visual inspection.
+Table 13 Quantitative localisation performance of XAI methodsFull size table
+Table 13 reports the quantitative localisation performance of explainability methods by comparing saliency maps with ground-truth tumour masks using IoU, DSC, and saliency area ratio.
+Fig. 24Full size image
+Distribution of IoU and dice scores for XAI localisation performance
+Figure 24 Box plots of Intersection-over-Union (IoU) and Dice Similarity Coefficient (DSC) scores for both Grad-CAM and SHAP summarising their distributions across validation folds—more consistency and accuracy of localisation, corresponding to higher median values and smaller interquartile ranges. The overlap between the predictions and the tumour masks for Grad-CAM is higher than for SHAP, as indicated by the higher IoU and DSC values. These findings support qualitative observations and provide more objective evidence that some XAI methods are more anatomically aligned with the tumour. As such, quantitative localisation analysis complements visual explanations and increases trust in the model’s decision-making.
+Fig. 25Full size image
+Multi-modal grad-CAM visualisation across MRI sequences for brain tumour diagnosis
+Grad-CAM visualisations of a single brain MRI case across four modalities (standard modalities: FLAIR, T1, T1CE, and T2)  are shown in Fig. 25. The original slice of input, Middle: The Grad-CAM heatmap corresponding to that image, The image in which the heatmap is overlaid. It highlights the regions with the most significant regulatory impact on the model’s predictions. The uniformly elevated activation around tumour-associated structures across modalities suggests that the proposed framework indeed learns complementary anatomic and pathologic information, highlighting areas that are more clinically relevant than background tissue. Such multimodal explainability aids interpretability and robustness in diagnostic predictions.
+Fig. 26Full size image
+Grad-CAM heatmap responses across multi-modal MRI inputs
+The Grad-CAM heatmap responses generated by the proposed model for each MRI modality, comprising FLAIR, T1, T1CE, and T2, are demonstrated in Fig. 26. First row: original input MRI slices for each modality; second row: Grad-CAM heatmaps on the corresponding slices. These heatmaps emphasise the areas with the most significant impact on the classification decision (the process) and show modality-specific patterns of attention. The most striking observation is that the model consistently highlights tumour-associated regions and downplays irrelevant background structures, despite substantial differences in contrast and appearance between modalities. These outcomes demonstrate the model’s ability to utilise subjective diagnostic cues across complementary MRI sequences, thereby further enhancing the interpretability of the proposed framework.
+4.15 Comparison with the state-of-the-art methods
+In this section, the performance of QuantumMedDx for brain tumour diagnosis is compared with that of existing quantum and classical approaches. A review of selected recent literature on benchmark studies for accuracy, AUC and model design. This comparison illustrates the improved diagnostic accuracy of QImageNet, supporting quantum-enhanced learning over conventional architectures.
+ Table 14 Comparative analysis of the proposed model with existing quantum and classical methodsFull size table
+In Table 14, we compare the proposed QImageNet model with five related works: two QNNs, one hybrid quantum–classical architecture, and two classical deep learning models. The model we propose achieves a record 94.12% accuracy on the BraTS 2021 dataset, outperforming both quantum and classical baselines in terms of accuracy and architectural completeness.
+The model from Zou et al. This study focuses on multimodal fusion and hybrid inference, setting our work apart from ref. [7], which employs a standalone QNN classifier on a custom MRI dataset and reports an accuracy of 91.2%. A variational quantum circuit (VQC) comprising only dense layers is employed on PET-MRI data, achieving 89.3% accuracy but lacking ablation studies and analysis of quantum encoding [10]. In comparison, QImageNet is built with both amplitude encoding and a parameterised quantum feature-extraction stage, leading to better recall and F1 Scores.
+Zhao et al. A quantum CNN with an AUC of ~ 92% for COVID-19 and brain MRI images [11]. Although their contribution is essential for demonstrating quantum utility in biomedical fields, it relies on small-qubit simulations and synthetic datasets. In contrast, QImageNet is assessed on actual clinical MRI slices with oncological tumour annotations, establishing real-world clinical relevance and generalizability.
+Srivastava et al. They also present a CNN-VQC hybrid [14], but do not report any results or an ablation study, making a direct comparison impossible. Kumar et al. A realistic baseline obtained by simply training a conventional CNN on BraTS 2020 with 90.1% accuracy [15]. However, their model lacks the representation power of the quantum-encoded features in QImageNet, which can discriminate between different high-grade gliomas with high accuracy.
+All of the above analyses together validate that QImageNet provides consistent, superior diagnostic performance through quantum encoding, the Fourier transform, entanglement, and hybrid inference. This confirms that the proposed system can utilise the quantum-computing advantage and is scalable.
+4.16 Practical deployment considerations on NISQ hardware
+While the QuantumMedDx framework proposed here achieves good diagnostic performance in a hybrid quantum–classical simulation environment, its implementation on real Noisy Intermediate-Scale Quantum (NISQ) hardware faces several practical challenges. The performance of a quantum circuit is largely affected by various errors due to noise, for example, gate errors, readout noise, decoherence, and qubit cross-talk, which may distort the quantum state during computation and affect the reliability of the measured expectation values, thereby facilitating the feature extraction process. One factor affecting the performance of circuits on real quantum hardware is circuit depth. Due to noise, in deeper quantum circuits, sequential gate operations result in lower fidelity of the quantum state. This is an especially common problem when adding operations such as QFT layers (which consist of many controlled rotation gates), and these continue to add complexity to the entire circuit. Thus, CDD-type deep QFT-based circuits might be very noisy when run on NISQ devices, and consequently, such noise is likely to ruin the extracted quantum features.
+To alleviate these limitations, the proposed architecture intentionally incorporates shallow, parameterised quantum circuits with few qubits (4–8) and restricted entanglement layers. Moreover, various approaches can enhance the practical implementation of hybrid models on NISQ hardware, including circuit-depth reduction, noise-aware transpilation, measurement-error mitigation, and zero-noise extrapolation. The hybrid design of QuantumMedDx further enables most of the optimisation to be performed on classical hardware, while exploiting quantum circuits only for feature embeddings. With the continued developments in quantum hardware, where qubits will have higher coherence times and lower gate error rates as they migrate towards fault-tolerant architectures, the scalability of hybrid quantum–classical anatomical imaging systems will grow considerably. This would allow the implementation of deeper circuits and larger feature representations, leading to more sophisticated quantum-augmented diagnostic models in the future.
+5 Discussion
+As the volume of medical imaging data, especially MRI scans, has increased, the development of intelligent diagnostic systems has significantly improved tumour classification accuracy while reducing diagnostic time. While utilising several traditional DL approaches retains strong performance across diverse tasks, they also overlook that glioma subtypes are not only high-dimensional but also exhibit heterogeneous subtleties in their classification 29. In addition, most state-of-the-art methods rely entirely on classical convolutional models, which are incapable of adequately generalising to within-patient variation or processing large volumes of data. Recent advances in quantum computing for medical imaging have created noteworthy opportunities. Still, many are limited in scalability, provide incomplete evaluation,/or cannot be embedded in feasible clinical settings.
+To overcome these difficulties, we herein introduce a novel hybrid framework, QuantumMedDx, that synergises quantum feature encoding together with classical neural inference for accurate and efficient CBT diagnosis. The framework consists of a QImageNet model, an amplitude encoding, a parameterised quantum circuit with layers of entangling and rotation gates, and a dense classical classifier. This architecture can accommodate the extraction of more complex, high-dimensional latent features and is also back-compatible with existing clinic data, as in BraTS 2021.
+Experimental results show that the proposed model outperforms all baseline methods across accuracy, F1-score, and AUC. We present an ablation study demonstrating the need for each quantum component, particularly the Quantum Fourier Transform and entanglement operations. QuantumMedDx is a holistic, interpretable end-to-end pipeline that is well-suited to real-world clinical diagnostics applications. However, it also shows several aspects of model architectural limitations and diagnostic reliability (such as robustness checks by design under a cross-validation strategy, descriptive implementation details of the execution approach in clinical practice, and sufficient performance improvement over previous quantum–classical models). These results imply that using quantum-enhanced inference within a semi-classical architecture can yield a clear improvement in medical image classification when the classical pipeline is carefully designed. This has significant consequences for moving forward with clinical diagnostics using hybrid intelligence.
+5.1 Clinical interpretation, impact, and deployment considerations
+Though host improvements in accuracy and AUC indicate enhanced discriminative ability, their clinical significance is best gauged from diagnostic error profiles and downstream effects. False negatives of high-grade gliomas (HGG) are exceptionally detrimental in the context of brain tumour grading, as incorrectly classifying aggressive tumours as low-grade may result in delayed surgical intervention and adjuvant therapy. Compared to classical baselines, the QImageNet framework achieves higher recall and sensitivity in HGG cases, suggesting a lower rate of missed high-grade tumours—clinically, this increase in sensitivity is much more significant than improvements in overall accuracy.
+We also note enhanced calibration performance in QImageNet compared with baselines, providing more accurate probability estimates and allowing clinicians to read out model confidence alongside imaging findings. Well-calibrated predictions may help select which ambiguous cases to triage for additional diagnostic workup. More importantly, the predictive model serves as a decision-support system to be used alongside human interpretation as a second opinion, rather than a replacement for radiologists, within multidisciplinary workflows.
+However, it is essential to highlight some practical limitations to the method’s use in real-world deployment. This implementation currently runs only on quantum simulators, and on physical quantum hardware, it is limited by noise, circuit depth, and the availability of sparse qubit resources. Additionally, despite the hybrid architecture’s benefits for predictive performance, the interpretability of quantum feature transformations is limited and requires further work on explainable quantum–classical representations. Integration into the clinical workflow would ultimately require large-scale multi-institutional validation, PACS interoperability, and clinician-centric interface design. These challenges must be overcome to translate quantum-enhanced diagnostic models into clinically useful tools. As for the current work, we outline its limitations in Sect.  5.2, with special emphasis on hardware and scalability limitations.
+5.2 Limitations of the study
+We list three critical limitations of the current study. Quantum circuit execution was first simulated due to the limited availability and accessibility of real quantum hardware, which may limit scalability in future real-world use cases. Secondly, we only tested our model on BraTS 2021; its generalisation should be confirmed on other medical imaging datasets. Third, while hybrid frames offer better performance, their computational costs are higher than those of purely classical models, meaning that future advances in quantum hardware will be needed before real-time clinical integration is possible. This points to opportunities for future work on hardware optimisation, further studies of dataset diversity, and the deployment of quantum-assisted diagnostic systems.
+6 Conclusion and future work
+This study introduced QuantumMedDx, a novel hybrid quantum–classical learning framework to overcome long-standing issues in medical image classification, specifically MRI-based brain tumour diagnosis. To enhance representation and discrimination of complex tumour patterns, we propose QImageNet. This model combines amplitude-based quantum feature encoding with entanglement-enhancing and Fourier-transforming parameterised quantum circuits and classical neural inference layers. The results demonstrate that the proposed framework significantly outperformed a set of conventional baselines based on CNN, DNN, and SVM on the BraTS 2021 benchmark dataset across multiple metrics  (recall, accuracy, f1-score, and AUC). Significantly, systematic ablation experiments revealed that each quantum component contributes a meaningful proportion of the performance gains, suggesting that the performance increases result from a functional interplay between quantum and classical components rather than from an incidental by-product of the architecture. In conclusion, we not only improve existing results quantitatively but also propose a modular, extensible hybrid architecture that can be seamlessly integrated into current deep learning pipelines, making it a valuable addition to future AI-assisted clinical decision-support systems. The statistical significance and confidence interval analyses further reinforce the reliability of the reported results and demonstrate the robustness and stability of the proposed approach under patient-aware cross-validation. However, several limitations are present in this study. The experiments rely on quantum simulators, which introduce computational overhead and may not accurately reflect the behaviour of the actual quantum hardware. Furthermore, validation is limited to one benchmark dataset, and generalisation to other institutions, imaging protocols, and tumour subtypes requires further investigation. These limitations imply that care should be taken when overgeneralising the results and that further exploration is encouraged. In the future, we focus on enriching the design of quantum circuits by reducing depth and making them more hardware-efficient for eventual deployment on near-term NISQ devices. Future directions of work include generalising the framework to other imaging modalities (e.g., PET and CT), evaluating performance on multi-institutional datasets, and introducing mechanisms for explainability and uncertainty quantification. In concert, these initiatives also aim to help bridge QuantumMedDx towards reliable, scalable, and clinically deployable quantum-enhanced medical imaging solutions.
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Data availability
+ 
+ The data that support the findings of this study are publicly available from the Brain Tumor Segmentation (BraTS) 2021 dataset. The dataset can be accessed at: https://github.com/openmedlab/Awesome-Medical-Dataset/blob/main/resources/BraTS2021.md. These data were used under publicly available access conditions for research purposes.
+ 
+Materials availability
+ 
+ Materials used in this research are available with corresponding author and given on request.
+ 
+Code availability
+ 
+ The code is available from the corresponding author and can be given on request.
+ 
+References
+Fei Y, Huang H, Pedrycz W, Hirota K. Review of medical image processing using quantum-enabled algorithms. Artif Intell Rev. 2024;57(300):1–52. https://doi.org/10.1007/s10462-024-10932-x.
+Article 
+ 
+ Google Scholar 
+ 
+Subbiyan B, Neelakandan RP, Leelasankar K, Rajavel R, Malarvel M, Shankar A. A quantum-enhanced artificial neural network model for efficient medical image compression. IEEE. 2025;13:31809–28. https://doi.org/10.1109/ACCESS.2025.3542807.
+Article 
+ 
+ Google Scholar 
+ 
+Sengupta K, Srivastava PR. Quantum algorithm for quicker clinical prognostic analysis: an application and experimental study using CT scan images of COVID-19 patients. BMC Med Inf Decis Mak. 2021. https://doi.org/10.1186/s12911-021-01588-6.
+Article 
+ 
+ Google Scholar 
+ 
+Ajlouni N, Özyavaş A, Takaoğlu M, Takaoğlu F, Ajlouni F. Medical image diagnosis based on adaptive hybrid quantum CNN. BMC Med Imaging. 2023;23(126):1–23. https://doi.org/10.1186/s12880-023-01084-5.
+Article 
+ 
+ Google Scholar 
+ 
+Pappala LK, Veesam SB, Chattu K, Krishna JV, Bodapati JD, Rao BT. Design of an iterative model for incremental enhancements in quantum image processing using reinforcement learning based optimizations. IEEE. 2025;13:20491–511. https://doi.org/10.1109/ACCESS.2025.3531407.
+Article 
+ 
+ Google Scholar 
+ 
+Mewada H, Pires IM, Rahevar M, Khatri N. Quantum convolutional neural network for bone fracture classification from X-ray images. Procedia Comput Sci. 2025;256:1143–50. https://doi.org/10.1016/j.procs.2025.02.222.
+Article 
+ 
+ Google Scholar 
+ 
+Banday M, Zafar S, Agarwal P, Alam MA, Biswas SS, Hussain I, Abubeker KM. Predictive analysis of heart disease using quantum-assisted machine learning. Discov Appl Sci. 2025;7(445):1–16. https://doi.org/10.1007/s42452-025-06944-z.
+Article 
+ 
+ Google Scholar 
+ 
+Yousif M, Al-Khateeb B, Garcia-Zapirain B. A new quantum circuits of quantum convolutional neural network for x-ray images classification. IEEE. 2024;12:65660–71. . https://doi.org/10.1109/ACCESS.2024.3396411.
+Article 
+ 
+ Google Scholar 
+ 
+Swathi G, Altalbe A, Kumar RP. QuCNet: quantum-inspired convolutional neural networks for optimized thyroid nodule classification. IEEE. 2024;12:27829–42. https://doi.org/10.1109/ACCESS.2024.3367806.
+Article 
+ 
+ Google Scholar 
+ 
+Prabhu S, Gupta S, Prabhu GM, Dhanuka AV, Bhat KV. QuCardio: Application of quantum machine learning for detection of cardiovascular diseases. IEEE. 2023;11:136122–35. https://doi.org/10.1109/ACCESS.2023.3338145.
+Article 
+ 
+ Google Scholar 
+ 
+Matic A, Monnet M, Lorenz JM, Schachtner B, Messerer T. Quantum-classical convolutional neural networks in radiological image classification. IEEE. 2022. https://doi.org/10.1109/QCE53715.2022.00024.
+Article 
+ 
+ Google Scholar 
+ 
+Amin J, Sharif M, Gul N, Kadry S, Chakraborty C. Quantum machine learning architecture for COVID-19 classification based on synthetic data generation using conditional Adversarial Neural Network. Cognit Comput. 2022;14:1677–88. https://doi.org/10.1007/s12559-021-09926-6.
+Article 
+ 
+ Google Scholar 
+ 
+Kanna RK, Salau AO. New cognitive computational strategy for optimizing brain tumour classification using magnetic resonance imaging data. Intell-Based Med. 2025;11:1–18. https://doi.org/10.1016/j.ibmed.2025.100215.
+Article 
+ 
+ Google Scholar 
+ 
+Orka NA, Awal MA, Liò P, Pogrebna G, Ross AG, Moni MA. Quantum deep learning in neuroinformatics: a systematic review. Artif Intell Rev. 2025;58(134):1–24. https://doi.org/10.1007/s10462-025-11136-7.
+Article 
+ 
+ Google Scholar 
+ 
+Ullah U, Jurado AG, Gonzalez ID, Garcia-Zapirain B. A fully connected quantum convolutional neural network for classifying ischemic cardiopathy. IEEE. 2022;10:134592–605. https://doi.org/10.1109/ACCESS.2022.3232307.
+Article 
+ 
+ Google Scholar 
+ 
+Sharif MI, Li JP, Amin J, Sharif A. An improved framework for brain tumor analysis using MRI based on YOLOv2 and convolutional neural network. Complex Intell Syst. 2021. https://doi.org/10.1007/s40747-021-00310-3.
+Article 
+ 
+ Google Scholar 
+ 
+Alamri A, Abdel-Khalek S, Bahaddad AA, Alghamdi AM. Innovative deep learning and quantum entropy techniques for brain tumor MRI image edge detection and classification model. Alex Eng J. 2025;122:588–604. https://doi.org/10.1016/j.aej.2025.03.038.
+Article 
+ 
+ Google Scholar 
+ 
+Al-Mansor E, Al-Jabbar M, Ishak AB, Abdel-Khalek S. Medical image edge detection in the framework of quantum representations. Alex Engg J. 2023;81:234–42. https://doi.org/10.1016/j.aej.2023.09.008.
+Article 
+ 
+ Google Scholar 
+ 
+Avalos O, Ayala E, Wario F, Pérez-Cisneros M. An accurate Cluster chaotic optimization approach for digital medical image segmentation. Neural Comput Appl. 2021;33(16):10057–91. https://doi.org/10.1007/s00521-021-05771-8.
+Article 
+ 
+ Google Scholar 
+ 
+Dutta, Basarab A, Georgeot B, Kouame D. Quantum mechanics-based signal and image representation: application to denoising. IEEE Open J Signal Process. 2021;2:190–206. https://doi.org/10.1109/ojsp.2021.3067507.
+Article 
+ 
+ Google Scholar 
+ 
+Yin S, Li H. GSAPSO-MQC:medical image encryption based on genetic simulated annealing particle swarm optimization and modified quantum chaos system. Evol Intel. 2020. https://doi.org/10.1007/s12065-020-00440-6.
+Article 
+ 
+ Google Scholar 
+ 
+Dinh P-H. Multi-modal medical image fusion based on equilibrium optimizer algorithm and local energy functions. Appl Intell. 2021. https://doi.org/10.1007/s10489-021-02282-w.
+Article 
+ 
+ Google Scholar 
+ 
+Chetia R, Boruah SMB, Sahu PP. Quantum image edge detection using improved Sobel mask based on NEQR. Quantum Inf Process. 2021. https://doi.org/10.1007/s11128-020-02944-7.
+Article 
+ MathSciNet 
+ 
+ Google Scholar 
+ 
+Abd El-Latif AA, Abd-El-Atty B. Adaptive particle swarm optimization with quantum-inspired quantum walks for robust image security. IEEE. 2023;11:71143–53. https://doi.org/10.1109/ACCESS.2023.3286347.
+Article 
+ 
+ Google Scholar 
+ 
+Lin C-H, Wu J-X, Chen P-Y, Lai H-Y, Li C-M, Kuo C-L, Pai N-S. Intelligent symmetric cryptography with chaotic map and quantum based key generator for medical images infosecurity. IEEE Access. 2021;9:118624–39. https://doi.org/10.1109/access.2021.3107608.
+Article 
+ 
+ Google Scholar 
+ 
+Selvi CT, Amudha J, Sudhakar R. Medical image encryption and compression by adaptive sigma filterized synorr certificateless signcryptive Levenshtein entropy-coding-based deep neural learning. Multimedia Syst. 2021. https://doi.org/10.1007/s00530-021-00764-y.
+Article 
+ 
+ Google Scholar 
+ 
+Abd-El-Atty B. A robust medical image steganography approach based on particle swarm optimization algorithm and quantum walks. Neural Comput Appl. 2023;35:773–85. https://doi.org/10.1007/s00521-022-07830-0.
+Article 
+ 
+ Google Scholar 
+ 
+Abd-El-Atty B, El-Affendi MA, Chelloug SA, Abd El-Latif AA. Double medical image cryptosystem based on quantum walk. IEEE. 2023;11:69164–76. https://doi.org/10.1109/ACCESS.2023.3289932.
+Article 
+ 
+ Google Scholar 
+ 
+Janani T, Brindha M. A secure medical image transmission scheme aided by quantum representation. J Inform Secur Appl. 2021;59:102832. https://doi.org/10.1016/j.jisa.2021.102832.
+Article 
+ 
+ Google Scholar 
+ 
+Liu X, Xiao D, Liu C. Three-level quantum image encryption based on Arnold transform and logistic map. Quantum Inf Process. 2021. https://doi.org/10.1007/s11128-020-02952-7.
+Article 
+ MathSciNet 
+ 
+ Google Scholar 
+ 
+Jeevitha S, Amutha Prabha N. Novel medical image encryption using DWT block-based scrambling and edge maps. J Ambient Intell Humaniz Comput. 2020. https://doi.org/10.1007/s12652-020-02399-9.
+Article 
+ 
+ Google Scholar 
+ 
+Tawfik N, Elnemr HA, Fakhr M, Dessouky MI, Abd El-Samie FE. Survey study of multimodality medical image fusion methods. Multimedia Tools Appl. 2020;80(4):6369–96. https://doi.org/10.1007/s11042-020-08834-5.
+Article 
+ 
+ Google Scholar 
+ 
+Bandana Mallick P, Parida C, Nayak T, Khalifa MK, Panda N, Ali GU, Patil, Prasad B. Multi-channel multi-protocol quantum key distribution system for secure image transmission in healthcare. IEEE. 2025;13:62476–505. https://doi.org/10.1109/ACCESS.2025.3558294.
+Article 
+ 
+ Google Scholar 
+ 
+Dhall S, Gupta S. Multilayered highly secure authentic watermarking mechanism for medical applications. Multimedia Tools Appl. 2021;80(12):18069–105. https://doi.org/10.1007/s11042-021-10531-w.
+Article 
+ 
+ Google Scholar 
+ 
+Magdy M, Hosny KM, Ghali NI, Ghoniemy S. Security of medical images for telemedicine: a systematic review. Multimedia Tools Appl. 2022;81:25101–45. https://doi.org/10.1007/s11042-022-11956-7.
+Article 
+ 
+ Google Scholar 
+ 
+Chen P-Y, Cheng Y-C, Zhong Z-H, Zhang F-Z, Pai N-S, Li C-M, Lin C-H. Information securityartificial intelligence–assisted diagnosis in an Internet of Medical Thing system (IoMTS). IEEE. 2024;12:9757–75. https://doi.org/10.1109/ACCESS.2024.3351373.
+Article 
+ 
+ Google Scholar 
+ 
+Zhukabayeva T, Rehman AU, Tariq N, Benkhelifa E. Hyperledger fabric based post quantum cryptography healthcare application using discrete event simulation. IEEE. 2024;12:192482–93. https://doi.org/10.1109/ACCESS.2024.3513153.
+Article 
+ 
+ Google Scholar 
+ 
+Ullah U, Garcia-Zapirain B. Quantum machine learning revolution in healthcare: a systematic review of emerging perspectives and applications. IEEE. 2024;12:11423–50. https://doi.org/10.1109/ACCESS.2024.3353461.
+Article 
+ 
+ Google Scholar 
+ 
+Maheshwari D, Garcia-Zapirain B, Sierra-Sosa D. Quantum machine learning applications in the biomedical domain: A systematic review. IEEE. 2022;10:80463–84. https://doi.org/10.1109/ACCESS.2022.3195044.
+Article 
+ 
+ Google Scholar 
+ 
+Parthasarathy R, Bhowmik RT. Quantum optical convolutional neural network: a novel image recognition framework for quantum computing. IEEE Access. 2021;9:103337–46. https://doi.org/10.1109/access.2021.3098775.
+Article 
+ 
+ Google Scholar 
+ 
+Liu N, Huang T, Gao J, Xu Z, Wang D, Li F. Quantum-enhanced deep learning-based lithology interpretation from well logs. IEEE Trans Geosci Remote Sens. 2021. https://doi.org/10.1109/tgrs.2021.3085340.
+Article 
+ 
+ Google Scholar 
+ 
+Awan U, Hannola L, Tandon A, Goyal RK, Dhir A. Quantum computing challenges in the software industry: A fuzzy AHP-based approach. ‎Inf Softw Technol. 2022;147:1–19. https://doi.org/10.1016/j.infsof.2022.106896.
+Article 
+ 
+ Google Scholar 
+ 
+Amin J, Sharif M, Haldorai A, Yasmin M, Nayak RS. Brain tumor detectionclassification using machine learning: a comprehensive survey. Complex Intell Syst. 2022;83:3161–83. https://doi.org/10.1007/s40747-021-00563-y.
+Article 
+ 
+ Google Scholar 
+ 
+Tajbakhsh N, Roth H, Terzopoulos D, Liang J. Guest editorial annotation-efficient deep learning: the holy grail of medical imaging. IEEE. 2021;40(10):2526–33. https://doi.org/10.1109/TMI.2021.3089292.
+Article 
+ 
+ Google Scholar 
+ 
+AbuGhanem M. IBM quantum computers: evolution, performance, and future directions. J Supercomput. 2025;81(687):1–95. https://doi.org/10.1007/s11227-025-07047-7.
+Article 
+ 
+ Google Scholar 
+ 
+Konar D, Bhattacharyya S, Panigrahi BK, Behrman EC. Qutrit-inspired fully self-supervised shallow quantum learning network for brain tumor segmentation. IEEE Trans Neural Networks Learn Syst. 2021. https://doi.org/10.1109/tnnls.2021.3077188.
+Article 
+ 
+ Google Scholar 
+ 
+Monnet M, Gebran H, Matic-Flierl A, Kiwit F, Schachtner B, Bentellis A, Lorenz JM. Pooling techniques in hybrid quantum-classical convolutional neural networks. IEEE. 2023. https://doi.org/10.1109/QCE57702.2023.00074.
+Article 
+ 
+ Google Scholar 
+ 
+Moradi S, Spielvogel C, Krajnc D, Brandner C, Hillmich S, Wille R, Traub-Weidinger T, Li X, Hacker M, Drexler W, Papp L. Error mitigation enables PET radiomic cancer characterization on quantum computers. Eur J Nucl Med Mol Imaging. 2023;50:3826–37. https://doi.org/10.1007/s00259-023-06362-6.
+Article 
+ 
+ Google Scholar 
+ 
+Venkatesh SM, Macaluso A, Nuske M, Klusch M, Dengel A. Qubit-efficient variational quantum algorithms for image segmentation. IEEE. 2024. https://doi.org/10.1109/QCE60285.2024.00059.
+Article 
+ 
+ Google Scholar 
+ 
+Kottahachchi Kankanamge Don A, Khalil I. Q-SupCon: Quantum-enhanced supervised contrastive learning architecture within the representation learning framework. ACM Trans Quant Comput. 2025;6(1):1–24. https://doi.org/10.1145/3660647.
+Article 
+ MathSciNet 
+ 
+ Google Scholar 
+ 
+Aksoy G, Cattan G, Chakraborty S, Karabatak M. Quantum machine-based decision support system for the detection of schizophrenia from eeg records. J Med Syst. 2024;48(29):1–18. https://doi.org/10.1007/s10916-024-02048-0.
+Article 
+ 
+ Google Scholar 
+ 
+Yu JY, Sim WS, Jung JY, Park SH, Kim HS, Park YR. Evaluation of conventional and quantum computing for predicting mortality based on small early-onset colorectal cancer data. Appl Soft Comput. 2024;162:1–8. https://doi.org/10.1016/j.asoc.2024.111781.
+Article 
+ 
+ Google Scholar 
+ 
+Swarna SR, Kumar A, Dixit P, Sairam TVM. Parkinson’s disease prediction using adaptive quantum computing. In: 2021 Third International Conference on Intelligent Communication Technologies and Virtual Mobile Networks (ICICV). 2021. https://doi.org/10.1109/icicv50876.2021.9388628.
+Hu B, Guan Z-H, Chen G, Chen CLP. Neuroscience and network dynamics toward brain-inspired intelligence. IEEE Trans Cybern. 2021. https://doi.org/10.1109/tcyb.2021.3071110.
+Article 
+ 
+ Google Scholar 
+ 
+Juneja M, Saini SK, Gupta J, Garg P, Thakur N, Sharma A, Mehta M, Jindal P. Survey of denoising, segmentation and classification of magnetic resonance imaging for prostate cancer. Multimed Tools Appl. 2021;80(19):29199–249. https://doi.org/10.1007/s11042-021-11044-2.
+Article 
+ 
+ Google Scholar 
+ 
+Kim B, Kim H, Kim S, Hwang Y. A brief review of non-invasive brain imaging technologies and the near-infrared optical bioimaging. Appl Microsc. 2021. https://doi.org/10.1186/s42649-021-00058-7.
+Article 
+ 
+ Google Scholar 
+ 
+Henderson M, Gallina J, Brett M. Methods for accelerating geospatial data processing using quantum computers. Quantum Mach Intell. 2021. https://doi.org/10.1007/s42484-020-00034-6.
+Article 
+ 
+ Google Scholar 
+ 
+Yan F, Li N, Hirota K. QHSL: A quantum hue, saturation, and lightness color model. Inf Sci. 2021;577:196–213. https://doi.org/10.1016/j.ins.2021.06.077.
+Article 
+ MathSciNet 
+ 
+ Google Scholar 
+ 
+Ajagekar A, You F. Quantum computing based hybrid deep learning for fault diagnosis in electrical power systems. Appl Energy. 2021;303:117628. https://doi.org/10.1016/j.apenergy.2021.117628.
+Article 
+ 
+ Google Scholar 
+ 
+Chen Q, Wu S, Zhang L, Fan W, Tan CS. Simulation of high-efficiency resonant-cavity-enhanced GeSn single-photon avalanche photodiodes for sensing and optical quantum applications. IEEE Sens J. 2021. https://doi.org/10.1109/jsen.2021.3074407.
+Article 
+ 
+ Google Scholar 
+ 
+Abd El-Aziz RM, Taloba AI, Alghamdi FA. Quantum computing optimization technique for iot platform using modified deep residual approach. Alex Eng J. 2022;61(12):12497–509. https://doi.org/10.1016/j.aej.2022.06.029.
+Article 
+ 
+ Google Scholar 
+ 
+Suriya M. Machine learning and quantum computing for 5G/6G communication networks-A survey. Elsevier. 2022;3:197–203. https://doi.org/10.1016/j.ijin.2022.11.004.
+Article 
+ 
+ Google Scholar 
+ 
+Sharma D, Singh P, Kumar A. The role of entanglement for enhancing the efficiency of quantum kernels towards classification. Phys A: Stat Mech Appl. 2023;625:1–12. https://doi.org/10.1016/j.physa.2023.128938.
+Article 
+ MathSciNet 
+ 
+ Google Scholar 
+ 
+Peiyong Wang CR, Myers, Lloyd CL, Hollenberg, Parampalli U. Quantum Hamiltonian embedding of images for data reuploading classifiers. Quant Mach Intell. 2025;7(35):1–18. https://doi.org/10.1007/s42484-025-00247-7.
+Article 
+ 
+ Google Scholar 
+ 
+Innan N, Siddiqui OI, Arora S, Ghosh T, Koçak YP, Paragas D, Galib AA, Khan MA, Bennai M. Quantum state tomography using quantum machine learning. Quantum Mach Intell. 2023;6:28.
+Article 
+ 
+ Google Scholar 
+ 
+Sankari VR, Umapathy U, Alasmari S, Aslam SM. Automated detection of retinopathy of prematurity using quantum machine learningdeep learning techniques. IEEE. 2023;11:94306–21. https://doi.org/10.1109/ACCESS.2023.3311346.
+Article 
+ 
+ Google Scholar 
+ 
+Reka SS, Karthikeyan HL, Shakil AJ, Venugopal P, Muniraj M. Exploring quantum machine learning for enhanced skin lesion classification: A comparative study of implementation method. IEEE. 2024;12:104568–84. https://doi.org/10.1109/ACCESS.2024.3434681.
+Article 
+ 
+ Google Scholar 
+ 
+Gupta H, Varshney H, Sharma TK, Pachauri N, Verma OP. Comparative performance analysis of quantum machine learning with deep learning for diabetes prediction. Complex Intell Syst. 2022;8:3073–87. https://doi.org/10.1007/s40747-021-00398-7.
+Article 
+ 
+ Google Scholar 
+ 
+Krunic Z, Flöther FF, Seegan G, Earnest-Noble ND, Shehab O. Quantum kernels for real-world predictions based on electronic health records. IEEE. 2022;3:1–11. https://doi.org/10.1109/TQE.2022.3176806.
+Article 
+ 
+ Google Scholar 
+ 
+Kumar SA, Kumar A, Dutt V, Agrawal R. Multi model implementation on general medicine prediction with quantum neural networks. 2021 Third Int Conf Intell Communication Technol Virtual Mob Networks (ICICV). 2021. https://doi.org/10.1109/icicv50876.2021.9388575.
+Article 
+ 
+ Google Scholar 
+ 
+Tu S-J, Chen W-Y, Wu C-T. Uncertainty measurement of radiomics features against inherent quantum noise in computed tomography imaging. Eur Radiol. 2021. https://doi.org/10.1007/s00330-021-07943-5.
+Article 
+ 
+ Google Scholar 
+ 
+Graafen D, Stoehr F, Halfmann MC, Emrich T, Foerster F, Yang Y, Düber C, Müller L, Kloeckner R. Quantum iterative reconstruction on a photon-counting detector CT improves the quality of hepatocellular carcinoma imaging. Cancer Imaging. 2023;23(69):1–10. https://doi.org/10.1186/s40644-023-00592-5.
+Article 
+ 
+ Google Scholar 
+ 
+Naz I, Shah JH, Rehman MH, Rafiq M, Choi GS. Quantum mechanism-based convolution model for the classification of pathogenic bacteria. IEEE. 2023;11:137747–57. https://doi.org/10.1109/ACCESS.2023.3339127.
+Article 
+ 
+ Google Scholar 
+ 
+Dattaprasad A, Torse R, Khanai K, Pai S, Iyer S, Mavinkattimath R, Kallimani SS. Optimal feature selection for COVID-19 detection with CT images enabled by metaheuristic optimization and artificial intelligence. Multimedia Tools Appl. 2023;82:41073–103. https://doi.org/10.1007/s11042-023-15031-7.
+Article 
+ 
+ Google Scholar 
+ 
+Barua PD, Kobayashi M, Tanabe M, Baygin M, Paul JK, Iype T, Dogan S, Tuncer T, Tan RS, Acharya UR. Innovative fibromyalgia detection approach based on quantum-inspired 3LBP feature extractor using ECG signal. IEEE. 2023;11:101359–72. https://doi.org/10.1109/ACCESS.2023.3315149.
+Article 
+ 
+ Google Scholar 
+ 
+Concepcion R, Dadios E, Alejandrino J, Mendigoria CH, Aquino H, Alajas OJ. Diseased surface assessment of maize cercospora leaf spot using hybrid gaussian quantum-behaved particle swarm and recurrent neural network. 2021 IEEE Int IOT Electron Mechatronics Conf (IEMTRONICS). 2021. https://doi.org/10.1109/iemtronics52119.2021.9422515.
+Article 
+ 
+ Google Scholar 
+ 
+Nath RK, Thapliyal H, Humble TS. A review of machine learning classification using quantum annealing for real-world applications. SN Comput Sci. 2021. https://doi.org/10.1007/s42979-021-00751-0.
+Article 
+ 
+ Google Scholar 
+ 
+Lv X, Rani S, Manimurugan S, Slowik A, Feng Y. Quantum-inspired sensitive data measurement and secure transmission in 5G-enabled healthcare systems. IEEE. 2024;30(1):456–78. https://doi.org/10.26599/TST.2024.9010122.
+Article 
+ 
+ Google Scholar 
+ 
+Glisic S, Lorenzo B. Quantum computingneuroscience for 6G/7G networks: survey. Intell Syst Appl. 2024;23:1–38. https://doi.org/10.1016/j.iswa.2024.200346.
+Article 
+ 
+ Google Scholar 
+ 
+Darbari A, Kumar K, Darbari S, Patil PL. Requirement of artificial intelligence technology awareness for thoracic surgeons. Cardiothorac Surgeon. 2021. https://doi.org/10.1186/s43057-021-00053-4.
+Article 
+ 
+ Google Scholar 
+ 
+Appasami G, Savarimuthu N. A novel lightweight CNN design for MRI brain tumor image classification with performance-driven optimization. Discover Comput. 2025;28:206. https://doi.org/10.1007/s10791-025-09603-4.
+Article 
+ 
+ Google Scholar 
+ 
+Appasami G, Savarimuthu N. Federated learning for secure medical MRI brain tumor image classification. Eur Phys J Special Top. 2025;234:4813–27. https://doi.org/10.1140/epjs/s11734-025-01516-z.
+Article 
+ 
+ Google Scholar 
+ 
+Baid U, et al. RSNA-ASNR-MICCAI-BraTS-2021 dataset. Cancer Imaging Arch. 2023. https://doi.org/10.7937/jc8x-9874.
+Article 
+ 
+ Google Scholar 
+ 
+Download references
+Funding
+No financial support was received by the authors in this research.
+Author information
+Authors and Affiliations
+Department of CSE (AIML & IoT), VNR Vignana Jyothi Institute of Engineering and Technology, Hyderabad, Telangana, India
+A. Harshavardhan
+Department of Computer Science and Engineering, Kakatiya Institute of Technology and Science, Warangal, Telangana, 506015, India
+V. Chandra Shekhar Rao
+Department of H&S (Mathematics), CVR College of Engineering, Ibrahimpatnam, Hyderabad, 501510, India
+Y. Madhavi Reddy
+Associate Professor, Department of Computer Science and Engineering, Aditya University, Andhra Pradesh, Surampalem, 533437, India
+Subba Rao Polamuri
+School of CS & AI, SR University, Warangal, Telangana, India
+Bhavana Jamalpur
+Department of Computer Science & Engineering, Koneru Lakshmaiah Education Foundation, Green Fileds, Vaddeswaram, A.P, 522302, India
+Vuyyuru Lakshma Reddy
+AuthorsA. HarshavardhanView author publications
+Search author on:PubMed Google Scholar
+V. Chandra Shekhar RaoView author publications
+Search author on:PubMed Google Scholar
+Y. Madhavi ReddyView author publications
+Search author on:PubMed Google Scholar
+Subba Rao PolamuriView author publications
+Search author on:PubMed Google Scholar
+Bhavana JamalpurView author publications
+Search author on:PubMed Google Scholar
+Vuyyuru Lakshma ReddyView author publications
+Search author on:PubMed Google Scholar
+Contributions
+All authors contributed to the study’s conception and design. Material preparation, data collection, and analysis were performed by A. Harsha Vardhan, Dr V Chandra Shekhar Rao, Dr Y. Madhavi Reddy, Dr Subba Rao Polamuri, Dr. Bhavana Jamalpur, Vuyyuru Lakshma Reddy . The first draft of the manuscript was written by A. Harsha Vardhan all authors commented on previous versions of the manuscript. All authors read and approved the final manuscript.
+Corresponding author
+Correspondence to
+ A. Harshavardhan.
+Ethics declarations
+ 
+ 
+ Ethics approval and consent to participate
+ Not applicable.
+ 
+ 
+ Consent for publication
+ Not applicable.
+ 
+ 
+ Competing interests
+ The authors declare no competing interests.
+ 
+ 
+Additional information
+Publisher’s Note
+Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+Rights and permissions
+ Open Access This article is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License, which permits any non-commercial use, sharing, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if you modified the licensed material. You do not have permission under this licence to share adapted material derived from this article or parts of it. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article’s Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by-nc-nd/4.0/.
+ Reprints and permissions
+About this article
+Cite this article
+Harshavardhan, A., Rao, V.C.S., Reddy, Y.M. et al. Hybrid quantum–classical learning for MRI-based brain tumour diagnosis.
+ Discov Computing 29, 269 (2026). https://doi.org/10.1007/s10791-026-10165-2
+Download citation
+Received: 01 December 2025
+Accepted: 08 May 2026
+Published: 14 May 2026
+Version of record: 14 May 2026
+DOI: https://doi.org/10.1007/s10791-026-10165-2
+Share this article
+Anyone you share the following link with will be able to read this content:
+Get shareable linkSorry, a shareable link is not currently available for this article.
+Copy shareable link to clipboard
+ Provided by the Springer Nature SharedIt content-sharing initiative
+ 
+Keywords
+Quantum medical imaging
+Brain tumour diagnosis
+Hybrid quantum–classical model
+Variational quantum circuits
+Deep learning
+ 
+ 
+ 
+ Profiles
+ 
+ 
+ 
+ A. Harshavardhan
+ 
+ 
+ View author profile
+ 
+ 
+ 
+ 
+ 
+ Subba Rao Polamuri
+ 
+ 
+ View author profile
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Advertisement
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Search
+ 
+ 
+ 
+ Search by keyword or author
+ 
+ 
+ 
+ 
+ Search
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Navigation
+ 
+ 
+ 
+ 
+ Find a journal
+ 
+ 
+ 
+ 
+ 
+ Publish with us
+ 
+ 
+ 
+ 
+ 
+ Track your research
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Footer Navigation
+ 
+ 
+ 
+ 
+ 
+ 
+ Discover content
+ 
+ 
+ Journals A-Z
+ 
+ Books A-Z
+ 
+ Subjects A-Z
+ 
+ 
+ 
+ 
+ 
+ Publish with us
+ 
+ 
+ Journal finder
+ 
+ Publish your research
+ 
+ Language editing
+ 
+ Open access publishing
+ 
+ 
+ 
+ 
+ 
+ Products and services
+ 
+ 
+ Our products
+ 
+ Librarians
+ 
+ Societies
+ 
+ Partners and advertisers
+ 
+ 
+ 
+ 
+ 
+ Our brands
+ 
+ 
+ Springer
+ 
+ Nature Portfolio
+ 
+ BMC
+ 
+ Palgrave Macmillan
+ 
+ Apress
+ 
+ Discover
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Corporate Navigation
+ 
+ 
+ 
+ 
+ 
+ Your privacy choices/Manage cookies
+ 
+ 
+ 
+ 
+ 
+ Your US state privacy rights
+ 
+ 
+ 
+ 
+ 
+ 
+ Accessibility statement
+ 
+ 
+ 
+ 
+ 
+ 
+ Terms and conditions
+ 
+ 
+ 
+ 
+ 
+ 
+ Privacy policy
+ 
+ 
+ 
+ 
+ 
+ 
+ Help and support
+ 
+ 
+ 
+ 
+ 
+ 
+ Legal notice
+ 
+ 
+ 
+ 
+ 
+ 
+ Cancel contracts here
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 152.57.80.76
+ 
+ Not affiliated
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ © 2026 Springer Nature
+ 
+ 
+ 

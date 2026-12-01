@@ -1,0 +1,340 @@
+{
+  "original_pure_s3b": 19,
+  "original_combined_s3a_s3b": 1,
+  "expanded_fulltext_verified_s3b": 3,
+  "expanded_title_abstract_regex_s3b": 20,
+  "explicitly_verified_or_fulltext_s3b": 23,
+  "unverified_title_abstract_only_s3b": 20,
+  "total_s3b_exclusions": 43,
+  "frozen_backbone_status_recorded": false,
+  "code_availability_recorded": false,
+  "records": [
+    {
+      "source": "PubMed_original",
+      "pmid": "42414364",
+      "category": "S3(b)",
+      "reason": "S3(b): hybrid deep network on images/signals; quantum head inside a CNN (LDR-DenseNet features)"
+    },
+    {
+      "source": "PubMed_original",
+      "pmid": "39650428",
+      "category": "S3(b)",
+      "reason": "S3(b): hybrid deep network on images/signals; quantum head inside a CNN"
+    },
+    {
+      "source": "PubMed_original",
+      "pmid": "39177127",
+      "category": "S3(b)",
+      "reason": "S3(b): hybrid deep network on images/signals; quantum head inside a CNN"
+    },
+    {
+      "source": "PubMed_original",
+      "pmid": "37710188",
+      "category": "S3(b)",
+      "reason": "S3(b): hybrid deep network on images/signals; quantum head inside a CNN"
+    },
+    {
+      "source": "PubMed_original",
+      "pmid": "41492535",
+      "category": "S3(b)",
+      "reason": "S3(b): hybrid deep network on images/signals; quantum head inside a CNN"
+    },
+    {
+      "source": "PubMed_original",
+      "pmid": "39981059",
+      "category": "S3(b)",
+      "reason": "S3(b): hybrid deep network on images/signals; quantum head inside a CNN"
+    },
+    {
+      "source": "PubMed_original",
+      "pmid": "39202100",
+      "category": "S3(b)",
+      "reason": "S3(b): hybrid deep network on images/signals; quantum head inside a CNN"
+    },
+    {
+      "source": "PubMed_original",
+      "pmid": "42051325",
+      "category": "S3(b)",
+      "reason": "S3(b): hybrid deep network on images/signals; quantum head inside a CNN"
+    },
+    {
+      "source": "PubMed_original",
+      "pmid": "41794871",
+      "category": "S3(b)",
+      "reason": "S3(b): hybrid deep network on images/signals; quantum head inside a CNN"
+    },
+    {
+      "source": "PubMed_original",
+      "pmid": "37504805",
+      "category": "S3(b)",
+      "reason": "S3(b): hybrid deep network on images/signals; quantum head inside a CNN"
+    },
+    {
+      "source": "PubMed_original",
+      "pmid": "42399301",
+      "category": "S3(b)",
+      "reason": "S3(b): hybrid deep network on images/signals; quantum head inside a CNN"
+    },
+    {
+      "source": "PubMed_original",
+      "pmid": "38473030",
+      "category": "S3(b)",
+      "reason": "S3(b): hybrid deep network on images/signals; quantum head inside a CNN"
+    },
+    {
+      "source": "PubMed_original",
+      "pmid": "38902368",
+      "category": "S3(b)",
+      "reason": "S3(b): hybrid deep network on images/signals; quantum head inside a CNN"
+    },
+    {
+      "source": "PubMed_original",
+      "pmid": "39433779",
+      "category": "S3(b)",
+      "reason": "S3(b): hybrid deep network on images/signals; quantum head inside a CNN"
+    },
+    {
+      "source": "PubMed_original",
+      "pmid": "41383998",
+      "category": "S3(b)",
+      "reason": "S3(b): hybrid deep network on images/signals; quantum head inside a CNN"
+    },
+    {
+      "source": "PubMed_original",
+      "pmid": "40535694",
+      "category": "S3(b)",
+      "reason": "S3(b): hybrid deep network on images/signals; quantum head inside a CNN"
+    },
+    {
+      "source": "PubMed_original",
+      "pmid": "34394762",
+      "category": "S3(b)",
+      "reason": "S3(b): hybrid deep network on images/signals; quantum head inside a CNN"
+    },
+    {
+      "source": "PubMed_original",
+      "pmid": "42350468",
+      "category": "S3(b)",
+      "reason": "S3(b): hybrid deep network on images/signals; quantum head inside a CNN"
+    },
+    {
+      "source": "PubMed_original",
+      "pmid": "37399158",
+      "category": "S3(b)",
+      "reason": "S3(b): hybrid deep network on images/signals; quantum head inside a CNN"
+    },
+    {
+      "source": "PubMed_original",
+      "pmid": "42115706",
+      "category": "S3(a)/(b)",
+      "reason": "S3(a)/(b): Kaggle data needs an account; ~85 handcrafted image features not fully itemised; authors acknowledge patient overlap across folds"
+    },
+    {
+      "source": "OpenAlex",
+      "id": "W7172506775",
+      "doi": "10.1038/s41598-026-64291-4",
+      "title": "An efficient hybrid quantum machine learning framework for Alzheimer classification",
+      "url": "https://www.nature.com/articles/s41598-026-64291-4_reference.pdf",
+      "category": "expanded_fulltext_verified_s3b",
+      "reason": "Kumar et al. (Sci Rep 2026): Pre-trained VGG/ResNet/DenseNet CNN backbone + VQC (93% vs DenseNet 94%); hybrid imaging CNN excluded at S3(b)."
+    },
+    {
+      "source": "OpenAlex",
+      "id": "W7148575662",
+      "doi": "10.3390/a19040279",
+      "title": "Quantum-Enhanced Multimodal Fusion Networks for Integrated Cancer Diagnosis: Combining CT, Genomics, and Clinical Records",
+      "url": "https://www.mdpi.com/1999-4893/19/4/279/pdf?version=1775140811",
+      "category": "expanded_fulltext_verified_s3b",
+      "reason": "MDPI Algorithms 2026 multimodal cancer: deep multimodal neural network fusion excluded at S3(b)."
+    },
+    {
+      "source": "OpenAlex",
+      "id": "W7161133110",
+      "doi": "10.1007/s10791-026-10165-2",
+      "title": "Hybrid quantum\u2013classical learning for MRI-based brain tumour diagnosis",
+      "url": "https://link.springer.com/content/pdf/10.1007/s10791-026-10165-2.pdf",
+      "category": "expanded_fulltext_verified_s3b",
+      "reason": "Discover Computing 2026 BraTS MRI: CNN/deep hybrid brain tumour classifier excluded at S3(b)."
+    },
+    {
+      "source": "OpenAlex",
+      "id": "W4414292442",
+      "doi": "10.71097/ijsat.v16.i3.8236",
+      "title": "The Future of Breast Cancer Diagnosis: Benchmarking Quantum Machine Learning Models against Classical Techniques",
+      "url": "https://www.ijsat.org/papers/2025/3/8236.pdf",
+      "category": "expanded_title_abstract_regex_s3b",
+      "reason": "S3(b): title/abstract matched HYBRID_DEEP_RE; full-text frozen-backbone/code status not recorded."
+    },
+    {
+      "source": "OpenAlex",
+      "id": "W7163395600",
+      "doi": "10.11591/ijpeds.v17.i2.pp1522-1532",
+      "title": "An enhanced hybrid deep learning-quantum variational classifier framework for large-scale data analytics",
+      "url": "https://ijpeds.iaescore.com/index.php/IJPEDS/article/download/24680/15282",
+      "category": "expanded_title_abstract_regex_s3b",
+      "reason": "S3(b): title/abstract matched HYBRID_DEEP_RE; full-text frozen-backbone/code status not recorded."
+    },
+    {
+      "source": "OpenAlex",
+      "id": "W7119530085",
+      "doi": "10.2174/0115748936418250251104114256",
+      "title": "A Hybrid Quantum-Enhanced Sandwich Convolutional Neural Network for Medical Image Classification",
+      "url": "https://doi.org/10.2174/0115748936418250251104114256",
+      "category": "expanded_title_abstract_regex_s3b",
+      "reason": "S3(b): title/abstract matched HYBRID_DEEP_RE; full-text frozen-backbone/code status not recorded."
+    },
+    {
+      "source": "OpenAlex",
+      "id": "W7217104125",
+      "doi": "",
+      "title": "Quantum-Enhanced Heart Disease Prediction via Variational Quantum Circuits (VQC) and Machine Learning Models",
+      "url": "https://ballisticsjournal.com/index.php/journal/article/download/514/356",
+      "category": "expanded_title_abstract_regex_s3b",
+      "reason": "S3(b): title/abstract matched HYBRID_DEEP_RE; full-text frozen-backbone/code status not recorded."
+    },
+    {
+      "source": "OpenAlex",
+      "id": "W4391951331",
+      "doi": "10.1088/2632-2153/ad2aef",
+      "title": "Quantum machine learning for image classification",
+      "url": "https://doi.org/10.1088/2632-2153/ad2aef",
+      "category": "expanded_title_abstract_regex_s3b",
+      "reason": "S3(b): title/abstract matched HYBRID_DEEP_RE; full-text frozen-backbone/code status not recorded."
+    },
+    {
+      "source": "OpenAlex",
+      "id": "W7216579359",
+      "doi": "10.64252/dm2cp330",
+      "title": "Comparative Evaluation Of Classical And Quantum Machine Learning Models For Breast Cancer Diagnosis And Sustainable Healthcare",
+      "url": "https://theaspd.com/index.php/ijes/article/download/12351/8718",
+      "category": "expanded_title_abstract_regex_s3b",
+      "reason": "S3(b): title/abstract matched HYBRID_DEEP_RE; full-text frozen-backbone/code status not recorded."
+    },
+    {
+      "source": "OpenAlex",
+      "id": "W4411189289",
+      "doi": "10.32604/cmc.2025.065287",
+      "title": "QHF-CS: Quantum-Enhanced Heart Failure Prediction Using Quantum CNN with Optimized Feature Qubit Selection with Cuckoo Search in Skewed Clinical Data",
+      "url": "https://cdn.techscience.press/files/cmc/2025/TSP_CMC-84-2/TSP_CMC_65287/TSP_CMC_65287.pdf",
+      "category": "expanded_title_abstract_regex_s3b",
+      "reason": "S3(b): title/abstract matched HYBRID_DEEP_RE; full-text frozen-backbone/code status not recorded."
+    },
+    {
+      "source": "OpenAlex",
+      "id": "W7204779923",
+      "doi": "10.19101/ijatee.2026.131340108",
+      "title": "HQCNN: a hybrid quantum-classical neural network with Fourier-inspired quantum attention for medical image classification",
+      "url": "https://doi.org/10.19101/ijatee.2026.131340108",
+      "category": "expanded_title_abstract_regex_s3b",
+      "reason": "S3(b): title/abstract matched HYBRID_DEEP_RE; full-text frozen-backbone/code status not recorded."
+    },
+    {
+      "source": "OpenAlex",
+      "id": "W7216702457",
+      "doi": "",
+      "title": "Efficient Brain Tumor Segmentation and Classification Using a Hybrid Qcq-Cnn Model with Quantum Neural Networks",
+      "url": "https://propulsiontechjournal.com/index.php/journal/article/download/10930/6392",
+      "category": "expanded_title_abstract_regex_s3b",
+      "reason": "S3(b): title/abstract matched HYBRID_DEEP_RE; full-text frozen-backbone/code status not recorded."
+    },
+    {
+      "source": "arXiv",
+      "id": "2605.18540v1",
+      "doi": "",
+      "title": "Discovering Data Encoding Strategies for Quantum-Classical Neural Networks Using Monte Carlo Tree Search",
+      "url": "https://arxiv.org/abs/2605.18540v1",
+      "category": "expanded_title_abstract_regex_s3b",
+      "reason": "S3(b): title/abstract matched HYBRID_DEEP_RE; full-text frozen-backbone/code status not recorded."
+    },
+    {
+      "source": "arXiv",
+      "id": "2601.18814v1",
+      "doi": "",
+      "title": "Lightweight Quantum-Enhanced ResNet for Coronary Angiography Classification: A Hybrid Quantum-Classical Feature Enhancement Framework",
+      "url": "https://arxiv.org/abs/2601.18814v1",
+      "category": "expanded_title_abstract_regex_s3b",
+      "reason": "S3(b): title/abstract matched HYBRID_DEEP_RE; full-text frozen-backbone/code status not recorded."
+    },
+    {
+      "source": "arXiv",
+      "id": "2510.23659v1",
+      "doi": "10.1109/ncim65934.2025.11160179",
+      "title": "Quantum Machine Learning for Image Classification: A Hybrid Model of Residual Network with Quantum Support Vector Machine",
+      "url": "https://arxiv.org/abs/2510.23659v1",
+      "category": "expanded_title_abstract_regex_s3b",
+      "reason": "S3(b): title/abstract matched HYBRID_DEEP_RE; full-text frozen-backbone/code status not recorded."
+    },
+    {
+      "source": "arXiv",
+      "id": "2506.09205v1",
+      "doi": "",
+      "title": "Genetic Transformer-Assisted Quantum Neural Networks for Optimal Circuit Design",
+      "url": "https://arxiv.org/abs/2506.09205v1",
+      "category": "expanded_title_abstract_regex_s3b",
+      "reason": "S3(b): title/abstract matched HYBRID_DEEP_RE; full-text frozen-backbone/code status not recorded."
+    },
+    {
+      "source": "arXiv",
+      "id": "2503.02345v1",
+      "doi": "",
+      "title": "CQ CNN: A Hybrid Classical Quantum Convolutional Neural Network for Alzheimer's Disease Detection Using Diffusion Generated and U Net Segmented 3D MRI",
+      "url": "https://arxiv.org/abs/2503.02345v1",
+      "category": "expanded_title_abstract_regex_s3b",
+      "reason": "S3(b): title/abstract matched HYBRID_DEEP_RE; full-text frozen-backbone/code status not recorded."
+    },
+    {
+      "source": "arXiv",
+      "id": "2501.13165v2",
+      "doi": "10.1088/2058-9565/ae24a8",
+      "title": "QuFeX: Quantum feature extraction module for hybrid quantum-classical deep neural networks",
+      "url": "https://arxiv.org/abs/2501.13165v2",
+      "category": "expanded_title_abstract_regex_s3b",
+      "reason": "S3(b): title/abstract matched HYBRID_DEEP_RE; full-text frozen-backbone/code status not recorded."
+    },
+    {
+      "source": "arXiv",
+      "id": "2412.13769v2",
+      "doi": "10.5220/0013395500003890",
+      "title": "QuLTSF: Long-Term Time Series Forecasting with Quantum Machine Learning",
+      "url": "https://arxiv.org/abs/2412.13769v2",
+      "category": "expanded_title_abstract_regex_s3b",
+      "reason": "S3(b): title/abstract matched HYBRID_DEEP_RE; full-text frozen-backbone/code status not recorded."
+    },
+    {
+      "source": "arXiv",
+      "id": "2409.08584v3",
+      "doi": "",
+      "title": "CompressedMediQ: Hybrid Quantum Machine Learning Pipeline for High-Dimensional Neuroimaging Data",
+      "url": "https://arxiv.org/abs/2409.08584v3",
+      "category": "expanded_title_abstract_regex_s3b",
+      "reason": "S3(b): title/abstract matched HYBRID_DEEP_RE; full-text frozen-backbone/code status not recorded."
+    },
+    {
+      "source": "arXiv",
+      "id": "2408.12615v2",
+      "doi": "",
+      "title": "Pediatric TSC-Related Epilepsy Classification from Clinical MR Images Using Quantum Neural Network",
+      "url": "https://arxiv.org/abs/2408.12615v2",
+      "category": "expanded_title_abstract_regex_s3b",
+      "reason": "S3(b): title/abstract matched HYBRID_DEEP_RE; full-text frozen-backbone/code status not recorded."
+    },
+    {
+      "source": "arXiv",
+      "id": "2405.03027v1",
+      "doi": "",
+      "title": "Understanding the effects of data encoding on quantum-classical convolutional neural networks",
+      "url": "https://arxiv.org/abs/2405.03027v1",
+      "category": "expanded_title_abstract_regex_s3b",
+      "reason": "S3(b): title/abstract matched HYBRID_DEEP_RE; full-text frozen-backbone/code status not recorded."
+    },
+    {
+      "source": "arXiv",
+      "id": "2405.01554v1",
+      "doi": "",
+      "title": "Early-stage detection of cognitive impairment by hybrid quantum-classical algorithm using resting-state functional MRI time-series",
+      "url": "https://arxiv.org/abs/2405.01554v1",
+      "category": "expanded_title_abstract_regex_s3b",
+      "reason": "S3(b): title/abstract matched HYBRID_DEEP_RE; full-text frozen-backbone/code status not recorded."
+    }
+  ]
+}

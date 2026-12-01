@@ -1,0 +1,578 @@
+[
+  {
+    "idx": 0,
+    "config": [
+      0.003,
+      0.0,
+      0.01
+    ],
+    "file": "C2_learnable_00.npz",
+    "lr": 0.003,
+    "best_calibration_nll": 1.1386126965803323,
+    "best_epoch": 74,
+    "epochs_run": 94,
+    "stopped_early": true,
+    "parameters": 117,
+    "seconds": 15.63
+  },
+  {
+    "idx": 1,
+    "config": [
+      0.003,
+      0.0,
+      0.1
+    ],
+    "file": "C2_learnable_01.npz",
+    "lr": 0.003,
+    "best_calibration_nll": 1.138589262918279,
+    "best_epoch": 42,
+    "epochs_run": 62,
+    "stopped_early": true,
+    "parameters": 117,
+    "seconds": 8.25
+  },
+  {
+    "idx": 2,
+    "config": [
+      0.003,
+      1e-05,
+      1.0
+    ],
+    "file": "C2_learnable_02.npz",
+    "lr": 0.003,
+    "best_calibration_nll": 1.1372176315053313,
+    "best_epoch": 42,
+    "epochs_run": 62,
+    "stopped_early": true,
+    "parameters": 117,
+    "seconds": 8.13
+  },
+  {
+    "idx": 3,
+    "config": [
+      0.003,
+      0.0001,
+      0.1
+    ],
+    "file": "C2_learnable_03.npz",
+    "lr": 0.003,
+    "best_calibration_nll": 1.1343593330453996,
+    "best_epoch": 150,
+    "epochs_run": 150,
+    "stopped_early": false,
+    "parameters": 117,
+    "seconds": 20.78
+  },
+  {
+    "idx": 4,
+    "config": [
+      0.003,
+      0.001,
+      0.01
+    ],
+    "file": "C2_learnable_04.npz",
+    "lr": 0.003,
+    "best_calibration_nll": 1.145404541595404,
+    "best_epoch": 74,
+    "epochs_run": 94,
+    "stopped_early": true,
+    "parameters": 117,
+    "seconds": 12.96
+  },
+  {
+    "idx": 5,
+    "config": [
+      0.003,
+      0.001,
+      0.1
+    ],
+    "file": "C2_learnable_05.npz",
+    "lr": 0.003,
+    "best_calibration_nll": 1.145406963168927,
+    "best_epoch": 42,
+    "epochs_run": 62,
+    "stopped_early": true,
+    "parameters": 117,
+    "seconds": 8.54
+  },
+  {
+    "idx": 6,
+    "config": [
+      0.01,
+      0.0,
+      0.01
+    ],
+    "file": "C2_learnable_06.npz",
+    "lr": 0.01,
+    "best_calibration_nll": 1.1374811167690841,
+    "best_epoch": 14,
+    "epochs_run": 34,
+    "stopped_early": true,
+    "parameters": 117,
+    "seconds": 4.74
+  },
+  {
+    "idx": 7,
+    "config": [
+      0.01,
+      0.0,
+      0.1
+    ],
+    "file": "C2_learnable_07.npz",
+    "lr": 0.01,
+    "best_calibration_nll": 1.1373511770246165,
+    "best_epoch": 14,
+    "epochs_run": 34,
+    "stopped_early": true,
+    "parameters": 117,
+    "seconds": 4.51
+  },
+  {
+    "idx": 8,
+    "config": [
+      0.01,
+      1e-05,
+      0.1
+    ],
+    "file": "C2_learnable_08.npz",
+    "lr": 0.01,
+    "best_calibration_nll": 1.1333440255074805,
+    "best_epoch": 61,
+    "epochs_run": 81,
+    "stopped_early": true,
+    "parameters": 117,
+    "seconds": 11.18
+  },
+  {
+    "idx": 9,
+    "config": [
+      0.01,
+      0.0001,
+      0.01
+    ],
+    "file": "C2_learnable_09.npz",
+    "lr": 0.01,
+    "best_calibration_nll": 1.133338192062108,
+    "best_epoch": 36,
+    "epochs_run": 56,
+    "stopped_early": true,
+    "parameters": 117,
+    "seconds": 7.79
+  },
+  {
+    "idx": 10,
+    "config": [
+      0.01,
+      0.0001,
+      0.1
+    ],
+    "file": "C2_learnable_10.npz",
+    "lr": 0.01,
+    "best_calibration_nll": 1.133358532845136,
+    "best_epoch": 49,
+    "epochs_run": 69,
+    "stopped_early": true,
+    "parameters": 117,
+    "seconds": 9.3
+  },
+  {
+    "idx": 11,
+    "config": [
+      0.01,
+      0.0001,
+      1.0
+    ],
+    "file": "C2_learnable_11.npz",
+    "lr": 0.01,
+    "best_calibration_nll": 1.1334491597628122,
+    "best_epoch": 61,
+    "epochs_run": 81,
+    "stopped_early": true,
+    "parameters": 117,
+    "seconds": 11.19
+  },
+  {
+    "idx": 12,
+    "config": [
+      0.01,
+      0.001,
+      1.0
+    ],
+    "file": "C2_learnable_12.npz",
+    "lr": 0.01,
+    "best_calibration_nll": 1.1443965466809722,
+    "best_epoch": 14,
+    "epochs_run": 34,
+    "stopped_early": true,
+    "parameters": 117,
+    "seconds": 4.43
+  },
+  {
+    "idx": 13,
+    "config": [
+      0.05,
+      0.0,
+      0.1
+    ],
+    "file": "C2_learnable_13.npz",
+    "lr": 0.05,
+    "best_calibration_nll": 1.1342976695756,
+    "best_epoch": 14,
+    "epochs_run": 34,
+    "stopped_early": true,
+    "parameters": 117,
+    "seconds": 4.79
+  },
+  {
+    "idx": 14,
+    "config": [
+      0.05,
+      1e-05,
+      0.01
+    ],
+    "file": "C2_learnable_14.npz",
+    "lr": 0.05,
+    "best_calibration_nll": 1.1327745044627062,
+    "best_epoch": 15,
+    "epochs_run": 35,
+    "stopped_early": true,
+    "parameters": 117,
+    "seconds": 4.82
+  },
+  {
+    "idx": 15,
+    "config": [
+      0.05,
+      1e-05,
+      0.1
+    ],
+    "file": "C2_learnable_15.npz",
+    "lr": 0.05,
+    "best_calibration_nll": 1.13296135814266,
+    "best_epoch": 15,
+    "epochs_run": 35,
+    "stopped_early": true,
+    "parameters": 117,
+    "seconds": 4.7
+  },
+  {
+    "idx": 16,
+    "config": [
+      0.05,
+      1e-05,
+      1.0
+    ],
+    "file": "C2_learnable_16.npz",
+    "lr": 0.05,
+    "best_calibration_nll": 1.132241792824021,
+    "best_epoch": 14,
+    "epochs_run": 34,
+    "stopped_early": true,
+    "parameters": 117,
+    "seconds": 4.62
+  },
+  {
+    "idx": 17,
+    "config": [
+      0.05,
+      0.0001,
+      0.01
+    ],
+    "file": "C2_learnable_17.npz",
+    "lr": 0.05,
+    "best_calibration_nll": 1.1304152691634777,
+    "best_epoch": 14,
+    "epochs_run": 34,
+    "stopped_early": true,
+    "parameters": 117,
+    "seconds": 4.7
+  },
+  {
+    "idx": 18,
+    "config": [
+      0.05,
+      0.0001,
+      0.1
+    ],
+    "file": "C2_learnable_18.npz",
+    "lr": 0.05,
+    "best_calibration_nll": 1.130414182464889,
+    "best_epoch": 14,
+    "epochs_run": 34,
+    "stopped_early": true,
+    "parameters": 117,
+    "seconds": 4.53
+  },
+  {
+    "idx": 19,
+    "config": [
+      0.05,
+      0.0001,
+      1.0
+    ],
+    "file": "C2_learnable_19.npz",
+    "lr": 0.05,
+    "best_calibration_nll": 1.130189010756175,
+    "best_epoch": 14,
+    "epochs_run": 34,
+    "stopped_early": true,
+    "parameters": 117,
+    "seconds": 4.97
+  },
+  {
+    "idx": 20,
+    "config": [
+      0.05,
+      0.001,
+      0.01
+    ],
+    "file": "C2_learnable_20.npz",
+    "lr": 0.05,
+    "best_calibration_nll": 1.142400659005232,
+    "best_epoch": 14,
+    "epochs_run": 34,
+    "stopped_early": true,
+    "parameters": 117,
+    "seconds": 4.76
+  },
+  {
+    "idx": 21,
+    "config": [
+      0.05,
+      0.001,
+      1.0
+    ],
+    "file": "C2_learnable_21.npz",
+    "lr": 0.05,
+    "best_calibration_nll": 1.1424017805697864,
+    "best_epoch": 14,
+    "epochs_run": 34,
+    "stopped_early": true,
+    "parameters": 117,
+    "seconds": 4.74
+  },
+  {
+    "idx": 22,
+    "config": [
+      0.1,
+      0.0,
+      0.01
+    ],
+    "file": "C2_learnable_22.npz",
+    "lr": 0.1,
+    "best_calibration_nll": 1.134738202500835,
+    "best_epoch": 14,
+    "epochs_run": 34,
+    "stopped_early": true,
+    "parameters": 117,
+    "seconds": 4.72
+  },
+  {
+    "idx": 23,
+    "config": [
+      0.1,
+      1e-05,
+      1.0
+    ],
+    "file": "C2_learnable_23.npz",
+    "lr": 0.1,
+    "best_calibration_nll": 1.1364005492829852,
+    "best_epoch": 32,
+    "epochs_run": 52,
+    "stopped_early": true,
+    "parameters": 117,
+    "seconds": 8.63
+  },
+  {
+    "idx": 24,
+    "config": [
+      0.1,
+      0.0001,
+      0.01
+    ],
+    "file": "C2_learnable_24.npz",
+    "lr": 0.1,
+    "best_calibration_nll": 1.131966728617656,
+    "best_epoch": 14,
+    "epochs_run": 34,
+    "stopped_early": true,
+    "parameters": 117,
+    "seconds": 4.75
+  },
+  {
+    "idx": 25,
+    "config": [
+      0.1,
+      0.001,
+      0.1
+    ],
+    "file": "C2_learnable_25.npz",
+    "lr": 0.1,
+    "best_calibration_nll": 1.1453334254075818,
+    "best_epoch": 14,
+    "epochs_run": 34,
+    "stopped_early": true,
+    "parameters": 117,
+    "seconds": 4.6
+  },
+  {
+    "idx": 26,
+    "config": [
+      0.1,
+      0.001,
+      1.0
+    ],
+    "file": "C2_learnable_26.npz",
+    "lr": 0.1,
+    "best_calibration_nll": 1.145333607704069,
+    "best_epoch": 14,
+    "epochs_run": 34,
+    "stopped_early": true,
+    "parameters": 117,
+    "seconds": 4.68
+  },
+  {
+    "idx": 27,
+    "config": [
+      0.3,
+      0.0,
+      1.0
+    ],
+    "file": "C2_learnable_27.npz",
+    "lr": 0.3,
+    "best_calibration_nll": 1.144851071210959,
+    "best_epoch": 15,
+    "epochs_run": 35,
+    "stopped_early": true,
+    "parameters": 117,
+    "seconds": 4.36
+  },
+  {
+    "idx": 28,
+    "config": [
+      0.3,
+      1e-05,
+      0.01
+    ],
+    "file": "C2_learnable_28.npz",
+    "lr": 0.3,
+    "best_calibration_nll": 1.1401968286144002,
+    "best_epoch": 15,
+    "epochs_run": 35,
+    "stopped_early": true,
+    "parameters": 117,
+    "seconds": 4.89
+  },
+  {
+    "idx": 29,
+    "config": [
+      0.3,
+      1e-05,
+      0.1
+    ],
+    "file": "C2_learnable_29.npz",
+    "lr": 0.3,
+    "best_calibration_nll": 1.1429216736652217,
+    "best_epoch": 4,
+    "epochs_run": 24,
+    "stopped_early": true,
+    "parameters": 117,
+    "seconds": 3.24
+  },
+  {
+    "idx": 30,
+    "config": [
+      0.3,
+      0.0001,
+      0.01
+    ],
+    "file": "C2_learnable_30.npz",
+    "lr": 0.3,
+    "best_calibration_nll": 1.144203705618921,
+    "best_epoch": 4,
+    "epochs_run": 24,
+    "stopped_early": true,
+    "parameters": 117,
+    "seconds": 3.47
+  },
+  {
+    "idx": 31,
+    "config": [
+      0.3,
+      0.0001,
+      0.1
+    ],
+    "file": "C2_learnable_31.npz",
+    "lr": 0.3,
+    "best_calibration_nll": 1.144931474448518,
+    "best_epoch": 15,
+    "epochs_run": 35,
+    "stopped_early": true,
+    "parameters": 117,
+    "seconds": 5.2
+  },
+  {
+    "idx": 32,
+    "config": [
+      0.3,
+      0.0001,
+      1.0
+    ],
+    "file": "C2_learnable_32.npz",
+    "lr": 0.3,
+    "best_calibration_nll": 1.1424763986343078,
+    "best_epoch": 4,
+    "epochs_run": 24,
+    "stopped_early": true,
+    "parameters": 117,
+    "seconds": 3.51
+  },
+  {
+    "idx": 33,
+    "config": [
+      0.3,
+      0.001,
+      0.01
+    ],
+    "file": "C2_learnable_33.npz",
+    "lr": 0.3,
+    "best_calibration_nll": 1.1541690706776249,
+    "best_epoch": 16,
+    "epochs_run": 36,
+    "stopped_early": true,
+    "parameters": 117,
+    "seconds": 5.22
+  },
+  {
+    "idx": 34,
+    "config": [
+      0.3,
+      0.001,
+      0.1
+    ],
+    "file": "C2_learnable_34.npz",
+    "lr": 0.3,
+    "best_calibration_nll": 1.1541675500707036,
+    "best_epoch": 16,
+    "epochs_run": 36,
+    "stopped_early": true,
+    "parameters": 117,
+    "seconds": 5.04
+  },
+  {
+    "idx": 35,
+    "config": [
+      0.3,
+      0.001,
+      1.0
+    ],
+    "file": "C2_learnable_35.npz",
+    "lr": 0.3,
+    "best_calibration_nll": 1.1541617766992078,
+    "best_epoch": 16,
+    "epochs_run": 36,
+    "stopped_early": true,
+    "parameters": 117,
+    "seconds": 5.27
+  }
+]

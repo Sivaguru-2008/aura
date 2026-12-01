@@ -1,0 +1,24 @@
+{
+  "idx": 29,
+  "config": [
+    4,
+    2.0,
+    1.0,
+    0.1
+  ],
+  "n_qubits": 8,
+  "n_layers": 4,
+  "scale": 2.0,
+  "sd": 1.0,
+  "lr": 0.1,
+  "seed": 7,
+  "labels": "y_u0",
+  "entangler": "ring",
+  "file": "C2_quantum_29.npz",
+  "best_calibration_nll": 1.1728741701005556,
+  "best_epoch": 28,
+  "epochs_run": 48,
+  "stopped_early": true,
+  "parameters": 109,
+  "seconds": 271.9
+}

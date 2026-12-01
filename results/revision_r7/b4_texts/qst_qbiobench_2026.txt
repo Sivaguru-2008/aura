@@ -1,0 +1,312 @@
+QBioBench: benchmark of quantum machine learning for peripheral biosignals on real hardware - IOPscience
+Skip to content
+IOP Science homeAccessibility Help
+Search all IOPscience contentSearch
+Article Lookup
+JournalsJournals listBrowse more than 100 science journal titles
+Subject collectionsRead the very best research published in IOP journals
+Publishing partnersPartner organisations and publications
+Open accessIOP Publishing open access policy guide
+IOP Conference SeriesRead open access proceedings from science conferences worldwide
+Books
+Publishing Support
+LoginIOPscience login / Sign Up
+Quantum Science and Technology
+ Purpose-led Publishing is a coalition of three not-for-profit publishers in the field of physical sciences: AIP Publishing, the American Physical Society and IOP Publishing.
+ Together, as publishers that will always put purpose above profit, we have defined a set of industry standards that underpin high-quality, ethical scholarly communications.
+ We are proudly declaring that science is our only shareholder.
+ 
+Paper
+ •
+ The following article is Open access
+QBioBench: benchmark of quantum machine learning for peripheral biosignals on real hardware
+Marek Sokol*, Jan Hejda, Petr Volf and Patrik Kutílek
+Published 30 October 2026 • 
+ © 2026 The Author(s). Published by IOP Publishing Ltd
+ Quantum Science and Technology,
+ Volume 11,
+Number 4Citation Marek Sokol et al 2026 Quantum Sci. Technol. 11 0450a6DOI 10.1088/2058-9565/aeb71e
+PDF Opens in a new tab.
+Authors
+ Marek SokolROLES
+Conceptualization, Formal analysis, Investigation, Methodology, Software, Visualization, Writing – original draft, Writing – review & editing
+AFFILIATIONS
+Faculty of biomedical engineering, Czech Technical University In Prague, Kladno, Czech Republic
+EMAIL
+[email protected]
+Author notes
+* Author to whom any correspondence should be addressed.
+https://orcid.org/0000-0001-5795-7581
+Jan HejdaROLES
+Data curation, Investigation, Validation, Visualization, Writing – original draft, Writing – review & editing
+AFFILIATIONS
+Faculty of biomedical engineering, Czech Technical University In Prague, Kladno, Czech Republic
+https://orcid.org/0000-0003-2461-6283
+Petr VolfROLES
+Data curation, Resources, Validation, Writing – review & editing
+AFFILIATIONS
+Faculty of biomedical engineering, Czech Technical University In Prague, Kladno, Czech Republic
+https://orcid.org/0000-0001-7230-7421
+Patrik KutílekROLES
+Data curation, Funding acquisition, Project administration, Supervision, Writing – original draft
+AFFILIATIONS
+Faculty of biomedical engineering, Czech Technical University In Prague, Kladno, Czech Republic
+https://orcid.org/0000-0003-4160-9851
+Notes
+ 
+FiguresSkip to each figure in the article
+TablesSkip to each table in the article
+References
+Citations
+Article data
+ Skip to each data item in the article
+ 
+What
+ is article data?
+Open scienceData availability statement
+The data that support the findings of this study are openly available at the following URL/DOI: https://github.com/biomechlab-cz/QBioBench [35].Supplementary information available at https://doi.org/10.1088/2058-9565/aeb71e/data1.
+Authors
+ Marek SokolROLES
+Conceptualization, Formal analysis, Investigation, Methodology, Software, Visualization, Writing – original draft, Writing – review & editing
+AFFILIATIONS
+Faculty of biomedical engineering, Czech Technical University In Prague, Kladno, Czech Republic
+EMAIL
+[email protected]
+Author notes
+* Author to whom any correspondence should be addressed.
+https://orcid.org/0000-0001-5795-7581
+Jan HejdaROLES
+Data curation, Investigation, Validation, Visualization, Writing – original draft, Writing – review & editing
+AFFILIATIONS
+Faculty of biomedical engineering, Czech Technical University In Prague, Kladno, Czech Republic
+https://orcid.org/0000-0003-2461-6283
+Petr VolfROLES
+Data curation, Resources, Validation, Writing – review & editing
+AFFILIATIONS
+Faculty of biomedical engineering, Czech Technical University In Prague, Kladno, Czech Republic
+https://orcid.org/0000-0001-7230-7421
+Patrik KutílekROLES
+Data curation, Funding acquisition, Project administration, Supervision, Writing – original draft
+AFFILIATIONS
+Faculty of biomedical engineering, Czech Technical University In Prague, Kladno, Czech Republic
+https://orcid.org/0000-0003-4160-9851
+Notes
+ 
+Article metrics
+907 Total downloads0 Video abstract views
+Submit
+Submit to this Journal
+Share this article
+Article information
+Dates
+Received 28 June 2026 
+Revised 29 September 2026 
+Accepted 20 October 2026 
+Published 30 October 2026 
+Peer review information
+Method: Single Anonymous
+ Revisions: 1Screened for originality? Yes
+ 
+Buy this article in print
+Journal RSS
+ 
+ 
+ 
+ 
+ 
+ Sign up for new issue notifications
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+2058-9565/11/4/0450a6Abstract
+ Claims of quantum advantage in machine learning often rest on classical comparators that lack the same features, on simulation alone, and on unreported hardware cost. QBioBench is a benchmark of quantum machine learning on peripheral biosignals that holds quantum and classical models to the same features and reports calibration and hardware cost. It comprises three clinical tasks, 12-lead ECG diagnosis (PTB-XL), single-lead apnea detection (Apnea-ECG), and wearable stress detection, each reduced to six to eight shared dimensions. A factorial grid of projected and fidelity quantum kernels and variational classifiers is screened in noisy simulation, and the promoted configurations are evaluated in an exploratory study on an IBM Nighthawk r2 processor on the full test pools of 510 apnea minutes and 512 PTB-XL records. Every prediction is recovered from the device records, intervals resample recordings or patients, and classical baselines are trained on the same units and tested on the same executed inputs. No quantum model reaches its matched support vector machine in ROC-AUC on either primary task, and none is separably better in balanced accuracy. The angle-encoded fidelity and projected kernels reach ROC-AUC 0.697 and 0.693 on apnea, paired differences of and to the support vector machine, and both are classical by construction, since the entangling layer of the encoding cancels from the fidelity kernel and leaves closed-form local expectations in the projected kernel. A variational classifier comes closest, reaching 0.797 on apnea (difference , 95% interval ), and falls to chance without its two-qubit gates. Test sets of the size that circuit budgets favor are unreliable, as random 80-minute subsets of the apnea pool give the fidelity kernel a central 95% range of ROC-AUC from 0.589 to 0.797. Readout mitigation changed ROC-AUC by at most 0.015.
+ 
+Export citation and abstractBibTeXRIS
+Previous article in issue
+Next article in issue
+ 
+Original content from this work may be used under the terms of the Creative Commons Attribution 4.0 license. Any further distribution of this work must maintain attribution to the author(s) and the title of the work, journal citation and DOI.
+ 
+ Supplementary data
+ 
+1. Introduction
+Quantum machine learning (QML) is usually motivated by the prospect of an advantage over classical methods, and leading proponents have questioned whether surpassing classical models is the appropriate objective [1]. Much of the reported advantage rests on weak classical comparators, on classical models denied the same features, on noiseless simulation standing in for hardware, and on results published without the circuit depth, shot count, calibration state, or device time needed to reproduce them. When the comparison is made fair, the apparent advantage typically disappears. Controlled benchmarks find that standard classical models match or beat quantum classifiers across many tasks and that removing entanglement often leaves performance unchanged [2, 3], a large kernel study finds no clear advantage once the classical baselines are tuned [4], and access to data alone lets classical models rival quantum ones even on tasks constructed to favor quantum models [5]. Theory identifies the mechanisms by which quantum kernels concentrate exponentially and become untrainable, among them embedding expressivity, global measurements, entanglement, and noise [6]. The field therefore needs benchmarks rigorous enough that a null result carries as much weight as a positive one.
+Biomedical signals are a common application domain for such claims, and the evidence there is thinner still. Quantum work on physiological signals has remained almost entirely in simulation, and when a classical model is given the same features it tends to win [7, 8]. What is missing is a measurement on real hardware under matched features with the QPU time accounted for.
+We present QBioBench, a hardware-aware benchmark for QML on peripheral biosignals, namely electrocardiography, electrodermal activity, respiration, and EMG. Across three tasks that differ in modality and label structure, every quantum and classical model sees the same low dimensional features, sized to the available qubit budget. A factorial grid of encodings and model families is first screened in simulation under a noise model built from device calibration data, and the promoted configurations are then evaluated on an IBM Nighthawk r2 processor (IBM Phoenix) on the full test pools of the two primary tasks. Every hardware prediction is recovered from the device records, so that confidence intervals, paired comparisons with classical models on identical inputs, calibration, and the primary endpoints are all computed from hardware data, with dependent samples resampled together.
+No quantum model reaches its matched classical baseline in ROC-AUC. Both angle-encoded kernels turn out to be classical by construction, a variational classifier comes closest, and small hardware test sets prove unreliable. QBioBench releases its code, hardware records, and per-sample predictions for reanalysis.
+2. Related work
+2.1. Benchmarking QML
+How QML is evaluated, more than the models themselves, accounts for many of the advantages reported in the literature. Large controlled comparisons find that on realistic learning tasks quantum models rarely beat, and often trail, classical baselines given the same data [2]. The geometric quantities sometimes invoked to certify a quantum advantage do not by themselves translate into better generalization [5]. Deeper analyses trace putative learning advantages to contextuality and other structural properties that natural, data-driven tasks rarely possess [3], and the rigorous separations that do exist remain confined to carefully constructed problems [9]. Closest to our setting, benchmarking studies of quantum kernels show that fidelity and projected kernels are acutely sensitive to design and hyperparameter choices [4, 10], and standardized benchmark suites are beginning to probe quantum classifiers, kernels among them, against classical baselines such as convolutional networks [11]. A benchmark therefore informs only when the classical comparison sees identical features, when cost and calibration are reported in full, and when a null result counts as an outcome rather than a failure.
+2.2. Quantum kernels, variational models, and concentration
+Two model families dominate near term QML. Quantum kernel methods embed data in a Hilbert space and then learn with a classical support vector machine (SVM) [12], first through the fidelity kernel built from state overlaps with the ZZ feature map [13], and later through projected kernels that read out local observables to soften the curse of dimensionality [5]. Variational and data re-uploading classifiers train parameterized circuits directly [14–16]. Both families meet the same obstacle, exponential concentration. Expressive embeddings, global measurements, entanglement, and hardware noise can each drive kernel entries toward a constant independent of the data, leaving the kernel untrainable at scale [6], and the variational counterpart is the barren plateau, where the loss gradients vanish [17]. These barriers sit among the broader challenges of the field [18], and on real devices the choice of data encoding can decide between chance and useful accuracy [19]. Our design follows from this theory. We treat the projected kernel as the principal method, since its local readout is the standard defence against concentration, keep the fidelity kernel as a deliberately stressed comparison, and attach an entanglement-removed control to every fidelity-kernel and variational cell, so that a quantum contribution can be distinguished from the classical feature map.
+2.3. Machine learning on peripheral biosignals
+The tasks we benchmark are well understood on the classical side. PTB-XL is the standard large public corpus of 12-lead ECG [20], on which deep convolutional and residual models set strong baselines from the raw signal for diagnostic superclassification [21]. The Apnea-ECG database is the reference for apnea detection from the ECG [22], and wearable stress detection (WESAD) is a widely used wearable dataset for stress detection from chest and wrist sensors [23]. Reproducible physiological features come from open tooling such as NeuroKit2 [24], and PTB-XL and Apnea-ECG are distributed through PhysioNet [25]. Quantum approaches to these signals are considerably more limited. Representative work applies a quantum SVM to ECG features reduced by principal component analysis (PCA) and reports accuracy just below a classical SVM [7], and variational quantum classifiers (VQCs) on EEG features remain in simulation and trail a classical multilayer perceptron (MLP) [8]. QBioBench carries this clinical scope onto real hardware under a factorial design that holds the features fixed and accounts for calibration and cost.
+3. Methods
+3.1. Benchmark tasks and data
+QBioBench comprises three classification tasks on peripheral biosignals, chosen to span modalities, label structures, and difficulty while staying executable under near term hardware constraints. The first task (T1) is 12-lead ECG diagnostic superclass prediction, normal ECG (NORM), myocardial infarction (MI), ST/T change (STTC), conduction disturbance (CD), and hypertrophy (HYP), a multilabel problem evaluated one-vs-rest (OvR) on the public PTB-XL dataset [20] with the recommended stratified folds [21]. Folds 9–10 form the held-out test pool and all model fitting uses folds 1–8. The second task (T2) is per-minute apnea detection from single-lead ECG [22], split per recording, with the 35 released recordings for training and the 35 withheld recordings for testing. PTB-XL and Apnea-ECG are distributed through PhysioNet [25]. The third task (T3) is binary stress versus baseline detection from chest RespiBAN signals [23] over 15 subjects. T1 and T2 are the primary hardware tasks, and T3 is a secondary validation in simulation. Table 1 summarises the tasks. All three datasets are public and de-identified at the source. The study analyses publicly released data and needed no additional ethical approval.
+Table 1. The three benchmark tasks. The metric column gives the primary endpoint. ROC-AUC is also reported for T2 and T3 as the threshold-free secondary endpoint.
+TaskDatasetModalitiesLabel structureSplit protocolPrimary metric
+T1PTB-XL12-lead ECGmultilabel, 5 superclasses (OvR)folds 9–10 test (10-fold)macro ROC-AUC
+T2Apnea-ECGsingle-lead ECG (RR/HRV)binary, per-minute35 / 35 recordingsbalanced acc.
+T3WESADECG+EDA+RSP+EMG+TEMPbinary, stress vs baselinesubject-level holdoutbalanced acc.
+Heart rate variability (HRV), ECG-derived respiration (RSP), electrodermal (EDA), RSP, EMG, and temperature features are computed with NeuroKit2 [24], with the EDA signal decomposed by cvxEDA [26]. For T2 we extract 30 features per minute and for T3 36 features per 60 s window. For T1 we extract 64 per-lead spectral and statistical features with SciPy, eight leads by eight features. Supplementary section S1 lists every feature. Per task the features are median imputed, standardized, and reduced by PCA to a fixed qubit budget, eight dimensions for T1 and T3 and six for T2, fitted on training data only, and every model sees the same representation. The samples are not independent. Each apnea minute belongs to one of 35 recordings, each PTB-XL record to a patient, and each WESAD window to a subject, and these clusters are the resampling units of every confidence interval. Supplementary table S1 gives the size, cluster count, and class balance of every set.
+3.2. Encodings and models
+We screen a factorial grid of encodings models. The encodings are angle encoding ( on each of the qubits followed by a CZ ring), the ZZ feature map [13] with two repetitions and linear entanglement, and trainable data re-uploading [15] with four layers, used by the variational classifier only. Three model families span the standard QML design space. The projected quantum kernel (PQK) [5] measures the single-qubit expectations and forms a -dimensional classical feature vector that is standardized and fed to an SVM with a radial basis function (RBF) kernel. That projection onto local observables is what lets PQK resist the exponential concentration that afflicts global fidelity kernels [6], which is why we treat it as the principal method. The fidelity quantum kernel (FQK) uses the full state overlap as a precomputed SVM kernel, and we include it as a deliberately stressed comparison. The VQC applies an EfficientSU2 ansatz with three circular repetitions after the angle or ZZ map, or the data re-uploading circuit, and reads out . It is trained with simultaneous perturbation stochastic approximation for 200 iterations on the binary cross-entropy, with every random source seeded (Supplementary section S3). Together these give seven method cells, PQK and FQK {angle, ZZ} and VQC {angle, ZZ, re-uploading}. Inputs are min-max scaled to with the scaler fitted on the training subset of each model. This scale fixes the bandwidth of the quantum kernels, and because is -periodic up to a global phase, it maps the two ends of each feature range to the same state. Supplementary table S2 lists the hyperparameters.
+For the angle encoding both kernels have closed classical forms. The encoding is with a data-independent entangler , the CZ ring. Since , the entangler cancels in every overlap, and for any choice of . For the projected kernel the CZ ring maps to and to and leaves unchanged, so on the real product state , , and , with indices taken around the ring. Both kernels are therefore classical functions of the inputs that cost time linear in the number of features, and we evaluate each closed form directly on the inputs executed on the device as its classical counterpart. The cancellation is specific to a fixed entangler after a product encoding and does not extend to the ZZ map or to the variational circuits, which interleave data and entangling layers. For every FQK and VQC cell the screen also evaluates an entanglement-removed control in which all two-qubit gates are replaced by identity, following the benchmarking practice of separating the contribution of entanglement from that of the classical feature embedding [2, 5]. For FQK/angle this control equals the full kernel. Figures 1(b)–(d) illustrates the three encodings.
+Zoom In
+ Zoom Out
+ Reset image size
+ 
+Figure 1. Benchmark pipeline. (a) Shared features, the seven encoding model cells, the noisy-simulation screen, and promotion of the best encoding per model family to hardware, run with and without readout mitigation. (b)–(d) Angle encoding ( and a CZ ring), the ZZ feature map, and data re-uploading ( and a CNOT ring), each on three qubits with one repetition or layer.
+Download figure:
+Standard image
+ High-resolution image
+ 
+3.3. From simulation screen to hardware
+The full grid is screened in noisy simulation, and only the promoted configurations advance to hardware (figure 1). The screen runs all seven cells over three seeds on each of the three tasks under the noise model of IBM Phoenix, the processor of the hardware evaluation (section 3.4), built from a calibration snapshot of the device, without error mitigation. Each circuit is transpiled onto the device target with the hardware settings, compacted onto its active qubits, and simulated with the matching gate, relaxation, and readout errors, as an exact density matrix up to ten active qubits and with 256 noise trajectories above. A noiseless statevector screen serves as reference. Two measures keep the screen tractable. The VQC parameters are trained on the noiseless statevector and evaluated under noise, and FQK uses a landmark Nyström kernel [27] with 32 landmarks from 4096-shot overlap circuits. The sample caps are 128 training and 128 test units for apnea and WESAD and 64 and 128 for PTB-XL. The screen never reads the evaluation pools. For each seed it tests on a quarter of the apnea training recordings or on one PTB-XL development fold, which its training units and preprocessing do not use, and on five held-out WESAD subjects (Supplementary section S1). For each primary task we promote the encoding with the highest mean noisy ROC-AUC within each model family. Hardware conclusions are conditional on this selection, and apart from PQK/ZZ on PTB-XL, which is reported as an additional cell, the cells that the screen rejects are not tested on the device.
+3.4. Hardware evaluation
+The promoted cells ran through Qiskit Runtime on IBM Phoenix, a 120-qubit IBM Nighthawk r2 processor with a square qubit lattice, in September 2026. Every cell is scored on the full test pool of its task, 510 apnea minutes from 35 recordings and 512 PTB-XL records from 504 patients. The kernels are trained on 64 units with 16 Nyström landmarks (FQK) or on 256 units (PQK), sizes set by a budget of at most 2500 circuits and 12 QPU minutes per cell, which the full test pools exceed for FQK and for the PTB-XL variational cells (Supplementary section S4). Kernel entries and projected features are measured on the device for the training and test units, and each SVM is fitted on its measured training kernel or features. The variational classifiers use 512 apnea minutes or 500 PTB-XL records. Their weights are trained in simulation, once noiselessly and once under the IBM Phoenix noise model as a noise-aware control, and both weight sets are executed on the device together with a copy of the noiselessly trained classifier with every two-qubit gate removed. Every circuit is transpiled against the live device at optimization level 3 and runs 1024 shots with XY4 dynamical decoupling, and a Bell-pair population check opens each session. The FQK/angle, PQK/angle, and noiselessly trained VQC cells also run in a mitigated arm, which applies twirled readout error extinction [28] to the Estimator circuits of PQK and VQC and measurement twirling to the Sampler circuits of FQK, which admit no resilience level (Supplementary section S4). Quantum kernels and PQK features do not depend on the labels, so each is computed once per cell and reused across the five PTB-XL OvR SVMs. In total 17 cells were executed, counting the mitigated arms separately, and every one of them is reported. QPU time is the usage that the provider reports for each job.
+3.5. Metrics, diagnostics, and statistics
+All hardware metrics are computed from per-sample hardware predictions. Per cell we report ROC-AUC (macro over superclasses for T1), balanced accuracy at a decision threshold chosen on training data only, and expected calibration error with ten equal-width bins (ECE [29, 30]), averaged over labels for T1, and the released result files add F1, the area under the precision-recall curve, and the Brier score [31]. Kernel cells choose the threshold that maximizes balanced accuracy on out-of-fold training scores computed from the hardware training kernel or features, and the variational cells, trained in simulation, use . Ranking metrics and paired comparisons use the SVM decision function and calibration uses the Platt probabilities, for the quantum kernels and the classical RBF-SVM alike, because Platt scaling fitted on small training sets or on scores near chance can reverse the ranking of the decision function (section 4.6). The primary endpoints are balanced accuracy for T2 and T3 and macro ROC-AUC for T1. The hardware cells report both metrics with paired intervals, and the screen, which ranks by ROC-AUC, reports ROC-AUC for every task.
+Uncertainty is quantified by a percentile bootstrap with 2000 resamples of clusters, recordings for T2, patients for T1, and subjects for T3, so that dependent samples move together, and an i.i.d. bootstrap over samples is released for comparison. A quantum model is compared with a classical model by the paired bootstrap of the difference in ROC-AUC or balanced accuracy on identical test samples with shared cluster resamples. We report the difference, its 95% interval, and a two-sided bootstrap value, twice the smaller fraction of resamples on either side of zero, adjusted by Benjamini–Hochberg within each family of comparisons, such as all unmitigated quantum cells against their RBF-SVMs. Overlapping marginal intervals are not evidence of equivalence, so a quantum model is called not separable from a baseline when the paired interval contains zero, and never equivalent. The classical baselines are logistic regression, an RBF-SVM, and XGBoost, each tuned by threefold cross-validation on the training data, and a compact MLP with fixed settings. For each hardware cell they are trained on its training units and tested on the inputs executed on the device, recovered from the job records, and the tuned RBF-SVM, the classical kernel machine on the same features, is the reference. The hardware kernel SVMs ran with fixed default hyperparameters (Supplementary section S2). Deep baselines on the raw signal appear as context only.
+Mechanism diagnostics describe the kernel that each model actually uses. For FQK these are the exact kernel, its Nyström approximation, and the Nyström kernel assembled from device measurements. For PQK it is the RBF kernel on standardized projected features, noiseless and from hardware. We report the eigenspectrum, the effective rank (the exponential of the spectral entropy), the numerical rank, and the centered kernel-target alignment with for training units and [32, 33], averaged over labels for T1. For a positive semidefinite kernel .
+3.6. Implementation and reproducibility
+All experiments use a single pinned software environment (Python 3.12, with Qiskit, Qiskit Runtime, Qiskit Aer, and Qiskit Machine Learning [34]), and simulation and hardware share the same circuit construction, transpilation, and post-processing code. Every hardware job is archived with its circuits, parameter values, raw counts or expectation values, execution metadata, and the device properties at execution time, and a deterministic replay recomputes every hardware prediction from these records. The code, noise snapshots, job archives, per-sample predictions, and result files of the IBM Phoenix evaluation are publicly available at: https://github.com/biomechlab-cz/qbiobench, and every numerical table, in-text number, and data figure in this paper is generated from them.
+4. Results
+4.1. Classical baselines on the same features
+Quantum and classical models see the same low dimensional features. Trained on all capped training units of a task, the best classical model reaches ROC-AUC 0.83 (balanced accuracy 0.755) on apnea with an RBF-SVM, macro ROC-AUC 0.76 on PTB-XL with XGBoost, and balanced accuracy 0.90 on WESAD with logistic regression under leave-one-subject-out evaluation, and lifting the cap raises the ROC-AUC to 0.86 on apnea and 0.78 on PTB-XL. The matched baselines, which decide every comparison, are trained on exactly the training units of each hardware cell and scored on exactly its executed test inputs, and their tuned RBF-SVM reaches 0.692 to 0.824 depending on task and training set (table 3). Both references lie well below deep learning on the raw signal, around macro ROC-AUC on full resolution PTB-XL [21], as expected for a representation of six to eight PCA components.
+4.2. Simulation screen
+Table 2 reports the screen. The angle-encoded fidelity kernel (FQK/angle) leads on every task, at ROC-AUC 0.71 on apnea, 0.61 on PTB-XL, and 0.77 on WESAD under device noise. The variational classifier with angle encoding is second on apnea (0.68) and PTB-XL (0.59), PQK/angle scores 0.64, 0.56, and 0.61, and every ZZ cell stays near chance, as does the re-uploading classifier, whose highest mean is 0.55 on apnea with a large spread over seeds. For the variational classifiers, whose noisy and noiseless evaluations share the same trained weights, device noise changes ROC-AUC by at most 0.01. The entanglement-removed control costs the variational classifier 0.11 ROC-AUC on apnea, 0.08 on PTB-XL, and 0.05 on WESAD. The promotion rule selects FQK/angle, PQK/angle, and VQC/angle on both primary tasks, each ahead of the next encoding of its family by at least 0.07 ROC-AUC, and the device also executed PQK/ZZ on PTB-XL (section 3.3).
+Table 2. Simulation screen, ROC-AUC mean standard deviation over three seeds. Noisy columns use the IBM Phoenix noise model, with the entanglement-removed control in parentheses, and noiseless columns exact statevectors. The noisy FQK column uses a 32-landmark Nyström kernel and the noiseless column the exact kernel. Italic cells are promoted to hardware.
+Cellapnea (T2)PTB-XL (T1)WESAD (T3)
+noisynoiselessnoisynoiselessnoisynoiseless
+FQK/angle0.706 0.064 (0.71)0.7010.611 0.055 (0.61)0.6470.768 0.020 (0.77)0.763
+PQK/angle0.644 0.0300.5990.557 0.0450.5900.611 0.0870.623
+FQK/ZZ0.526 0.072 (0.50)0.5550.490 0.023 (0.49)0.4870.492 0.054 (0.45)0.538
+PQK/ZZ0.538 0.0430.5480.475 0.0040.4820.485 0.0260.489
+VQC/angle0.684 0.035 (0.58)0.6840.586 0.018 (0.51)0.5860.581 0.076 (0.53)0.581
+VQC/ZZ0.509 0.034 (0.56)0.5010.508 0.029 (0.50)0.5020.507 0.054 (0.53)0.509
+VQC/re-uploading0.552 0.108 (0.53)0.5480.512 0.013 (0.51)0.5080.511 0.080 (0.49)0.503
+4.3. Hardware results
+Table 3 summarises the hardware cells. On apnea the variational classifier is the strongest quantum model, at ROC-AUC 0.797 against 0.809 for the RBF-SVM trained on the same 512 minutes, a paired difference of , so the two are not separable. Logistic regression and XGBoost on the same units are slightly ahead, with paired differences of and , intervals that exclude zero before multiplicity adjustment. Both kernels fall clearly below their matched baselines, FQK/angle at 0.697 () and PQK/angle at 0.693 (). Balanced accuracy, the primary endpoint for T2, leads to the same conclusion, with the two variational classifiers ahead of both kernels and each of these four models below its RBF-SVM, at paired differences from to . The model families differ in training size as well as in architecture, since the circuit budget limited the kernels to 64 and 256 training minutes while the variational classifier, trained in simulation, used 512, and each matched baseline uses the same units as its quantum model.
+The variational classifier depends on its two-qubit gates. Without them it falls to 0.501 on apnea and 0.524 on PTB-XL, and the full circuit leads this control by and in paired ROC-AUC. Training under the IBM Phoenix noise model gives 0.770 on apnea and 0.699 on PTB-XL, a paired change relative to noiseless training of and .
+On PTB-XL every unmitigated quantum model lies separably below its matched baseline in ROC-AUC, the fidelity kernel coming closest with a paired difference of , and PQK/ZZ stays at chance (0.516). In balanced accuracy PQK/angle is not separable from its RBF-SVM (), and the other models trail theirs. Per superclass (figure 2(c)) the kernels do best on NORM, STTC, and HYP and worst on MI and CD, which reach 0.571 to 0.613, whereas the variational classifier, trained on 500 records, reaches 0.673 on MI and 0.649 on CD but only 0.590 on NORM.
+Zoom In
+ Zoom Out
+ Reset image size
+ 
+Figure 2. Kernel diagnostics and hardware results on IBM Phoenix. (a), (b) Eigenspectra of the training kernels, noiseless or measured on the device, with effective rank and centered alignment . (c) PTB-XL ROC-AUC per superclass on the full test pool. (d) Apnea ROC-AUC of random test subsets of the full pool with each trained model fixed, mean and central 95% of 4000 draws per size.
+Download figure:
+Standard image
+ High-resolution image
+ Table 3. Hardware results on IBM Phoenix on the full test pools (510 apnea minutes, 512 PTB-XL records), unmitigated arm. Brackets give 95% cluster-bootstrap intervals. is the paired difference to the RBF-SVM trained on the same units and tested on the same executed inputs, and the mitigation column gives the mitigated minus the unmitigated arm. Balanced accuracy and ECE are averaged over superclasses for PTB-XL.
+ModelQuantum modelRBF-SVMQuantum RBF-SVMMitigation
+ROC-AUCBal. acc.ECEQPU minROC-AUCROC-AUCBal. acc.ROC-AUC
+Apnea (T2)
+FQK/angle0.6970.6290.0971.930.824
+ [0.63, 0.76]    
+PQK/angle0.6930.6430.0510.570.811
+ [0.59, 0.78]    
+VQC/angle0.7970.7150.1170.180.809
+ [0.73, 0.85]    
+VQC/angle0.7700.7160.1050.180.809—
+noise-aware training[0.70, 0.83]     
+VQC/angle0.5010.4830.0310.150.809—
+without two-qubit gates[0.45, 0.55]     
+PTB-XL (T1)
+FQK/angle0.6640.6290.1451.930.692
+ [0.64, 0.69]    
+PQK/angle0.6660.6240.1390.570.712
+ [0.64, 0.70]    
+PQK/ZZ0.5160.5170.1540.630.712—
+ [0.49, 0.55]     
+VQC/angle0.6680.5390.1650.920.744
+ [0.64, 0.69]    
+VQC/angle0.6990.5390.1190.920.744—
+noise-aware training[0.67, 0.72]     
+VQC/angle0.5240.5150.2420.750.744—
+without two-qubit gates[0.50, 0.55]     
+4.4. Size of the test set
+Circuit budgets usually limit the test set more than the training set. Figure 2(d) draws random test subsets uniformly without replacement from the apnea pool with each trained model held fixed. For FQK/angle, whose pool ROC-AUC is 0.697, the central 95% of 4000 random 80-minute subsets spans 0.589 to 0.797. The mean does not change with the subset size, because resampling a fixed pool cannot shift the expected score, and only the spread does. An 80-minute test set, the size that a kernel cell with this circuit budget typically allows, can therefore place the kernel close to an RBF-SVM that the full pool places clearly above it (), and the recording structure adds dependence that only cluster resampling captures.
+4.5. Mitigation and cost
+On each of the six cells with a mitigated arm, mitigation changes ROC-AUC by at most 0.015 (table 3). One interval excludes zero, a gain of ( 0.048) for the PTB-XL fidelity kernel, whose mitigated arm applies measurement twirling alone, and with it that kernel reaches a paired difference of to its RBF-SVM. The variational classifier changes by on apnea and on PTB-XL, and mitigation changes the ECE by at most 0.025. The mitigated arm costs 2 to 18% more QPU time, or 1 to 10 s per cell. The 17 cells used 15.2 QPU minutes in total, and queue waits rather than QPU time set the wall-clock time.
+4.6. Calibration on hardware
+On the apnea pool (figure 3) the projected kernel has the lowest ECE among the models above chance, 0.051, the fidelity kernel 0.097, and the variational classifier 0.117, or 0.105 with noise-aware training. The fidelity kernel is underconfident. Its Platt probabilities are compressed toward one half, with 5th and 95th percentiles of 0.34 and 0.59, while in the bins holding at least 10 minutes the observed apnea frequency ranges from 0.34 to 0.83. The apnea training and test pools are close to class balance, so these values describe calibration at a prevalence near one half rather than at clinical prevalence. Small test sets overstate the calibration error. Over random 80 min subsets of the pool the same fidelity-kernel model has a mean ECE of 0.120, against 0.097 on the full pool, which reflects the upward bias of binned ECE at this size. Platt scaling is also fragile on small training sets and on scores near chance. It reversed the ranking of the decision function for MI in both arms of the PTB-XL fidelity kernel, trained on 64 records, for HYP in its mitigated arm, and for NORM, MI, and STTC of PQK/ZZ, whose decision function is near chance.
+Zoom In
+ Zoom Out
+ Reset image size
+ 
+Figure 3. Reliability diagram on the apnea test pool from IBM Phoenix predictions, in ten equal-width bins. Open markers show bins with fewer than 10 minutes.
+Download figure:
+Standard image
+ High-resolution image
+ 
+4.7. Mechanism diagnostics
+Both angle-encoded kernels are classical kernels executed on a quantum processor. The fidelity-kernel overlap circuits contain no two-qubit gates after transpilation, because the entangler meets its inverse, and the kernel entries measured on IBM Phoenix agree with the closed form at a correlation of 0.9962 to 0.9997 and a mean absolute error of 0.003 to 0.007. Relative to the closed form on the same 16 landmarks, the hardware kernel changes the pool ROC-AUC by on apnea and on PTB-XL. The exact closed form on all training units, free of the landmark approximation, differs from the hardware kernel by on apnea and on PTB-XL (hardware minus exact), and on apnea the exact closed form itself reaches only 0.736, below the 0.824 of the RBF-SVM. The projected features measured on IBM Phoenix correlate with their closed form at 0.993 to 0.999 for the and columns, whereas the columns, zero in theory, carry noise with a standard deviation of 0.039 to 0.042, which standardization scales to unit variance. Relative to the classical RBF-SVM on the closed-form features, the hardware PQK changes the pool ROC-AUC by on apnea and on PTB-XL, where the closed-form model reaches 0.695 and 0.680.
+Figures 2(a), (b) gives the spectra of the kernels the models use. The exact FQK/angle kernel has effective rank 44.1 of 64 on apnea and 45.2 on PTB-XL, and its 16-landmark Nyström approximation has rank 16 with effective rank 13.4 noiselessly and 13.4 on IBM Phoenix. The projected kernel is not low rank. Its RBF kernel on standardized features has full numerical rank and effective rank 45.0 (apnea) and 57.0 (PTB-XL) noiselessly and 68.9 and 80.0 on IBM Phoenix, where the noise in the columns raises the effective rank without adding signal. Only the linear Gram matrix of the raw projected features is low rank, at most (here 12 and 16) because every vanishes, and the classifier does not use it. With the target centered, every kernel-target alignment is positive. FQK/angle aligns about equally with the apnea labels ( 0.158) and the PTB-XL labels (0.138 averaged over superclasses), so alignment does not explain why the kernel works better on apnea than on PTB-XL.
+5. Discussion
+5.1. What the hardware results show
+Both kernels that the screen promoted with the angle encoding are classical models. The entangling ring cancels from the fidelity kernel and leaves the projected features as products of local sines and cosines, so either kernel can be evaluated classically in time linear in the number of features, and the device reproduces both closed forms, the fidelity kernel almost exactly and the projected features up to readout and gate noise. This is a clear instance of the caution raised in the benchmarking literature [2, 5] that a quantum model can perform while contributing nothing that a classical computer cannot evaluate directly. The statement is specific to a fixed entangler after a product encoding. It does not say that entanglement is useless for these tasks, and the ZZ map and the variational circuits, which interleave data and entangling layers, fall outside it.
+The variational classifier is the one quantum model that approaches the classical kernel machine, and it needs its two-qubit gates, since removing them from the trained circuit leaves the device at chance. This control deletes the gates without retraining and does not isolate entanglement as a resource. Without two-qubit gates each qubit sees only its own input feature and the parity readout becomes a product of single-feature functions, a far more restricted model, so the control removes the coupling of the features as well as entanglement. Training under the device noise model helped on PTB-XL and hurt on apnea, so at six to eight qubits and a few dozen two-qubit gates it is not a uniform remedy. The comparison between model families is confounded by training size, because the variational classifier learned from 512 apnea minutes and the kernels from 64 and 256, and every hardware cell used one training seed, so the evidence describes these fitted configurations. A shallow variational classifier can approach a classical kernel machine on a low dimensional task at six qubits, and nothing here suggests that it exceeds a tuned classical model.
+Every quantum model above chance does better on apnea than on PTB-XL, and the classical baselines follow the same ordering, which the kernel-target alignment does not explain. On PTB-XL the kernels are weakest on MI and CD, whereas the variational classifier trained on 500 records does better on these superclasses from the same eight components, so the weakness lies with the kernel models or their training sets of 64 or 256 records rather than with the representation, and the design cannot separate these causes. The ZZ feature map stays near chance on every task, as does the re-uploading classifier except on apnea. Concentration theory predicts this for deeper and more entangling embeddings [6], but the input scaling to also gives the ZZ map pair phases that grow with products of features, and at six to eight qubits the observation does not separate these explanations.
+5.2. Implications for hardware benchmarks
+Small test sets are the main hazard. A circuit budget that allows 80 apnea test minutes admits test sets on which a kernel that lies well below its baseline on the full pool scores close to it, and few recordings per test set make the estimate less certain still. Paired intervals on identical samples, cluster resampling, and a test set sized for the comparison rather than for the budget are therefore necessary for any hardware claim, and we recommend pricing the size of the test set, not only the training, into a hardware budget. The full pools were affordable here, since all 17 cells used 15.2 QPU minutes. Calibration measured on a small hardware test set is equally unreliable, because binned ECE is biased upward at that size. Readout mitigation changed ROC-AUC by at most 0.015 on these shallow circuits at a cost of seconds per cell, a result that need not transfer to deeper circuits. Label-independent kernels keep multilabel tasks at the cost of a single label.
+5.3. Limitations
+The hardware evaluation is exploratory, with one training seed per cell and no zero-noise extrapolation or probabilistic error cancellation arm. The kernels were trained on 64 or 256 samples to respect the circuit budget, the hardware kernel SVMs ran with default hyperparameters, and the input scale that sets the bandwidth of the quantum kernels was not tuned, whereas the bandwidth of the classical RBF-SVM was. A post hoc search over the SVM regularization and the PQK bandwidth on the stored hardware kernels found no improvement that the test pools can resolve (Supplementary section S2), a check over a finite grid that does not cover the input scale. Cross-validation inside the training data is stratified but not grouped by recording or patient and shares the preprocessing fitted on the training pool, so the inner model choices may be optimistic, although the test pools are not involved. WESAD was evaluated in simulation only. Finally, our claims are methodological. QBioBench is not a study of diagnostic deployment, and the low dimensional feature constraint is intrinsic to the question rather than a shortcoming of the datasets.
+6. Conclusion
+QBioBench evaluates QML on peripheral biosignals with matched features, calibration, and accounting of QPU time. A factorial grid of encodings and models was screened in noisy simulation, and the promoted configurations were evaluated on an IBM Nighthawk r2 processor on the full test pools, with every prediction recovered from the device records. No quantum model reaches its matched classical baseline in ROC-AUC, and none is separably better in balanced accuracy. The two angle-encoded kernels are classical by construction and fall clearly below a classical SVM, and a variational classifier comes closest on apnea while depending on its two-qubit gates. Test sets of the size that circuit budgets favor cannot separate a model from a baseline that the full pool places clearly above it, and readout mitigation changed little on these shallow circuits. The benchmark, its hardware records, and the analysis code are released so that each conclusion can be checked and extended.
+Acknowledgments
+The authors thank the Quantum Innovation Center (QIC) for providing access to quantum hardware under the IBM Quantum Premium Plan.
+Data availability statement
+The data that support the findings of this study are openly available at the following URL/DOI: https://github.com/biomechlab-cz/QBioBench [35].
+Supplementary information available at https://doi.org/10.1088/2058-9565/aeb71e/data1.
+Code availability
+The code, hardware job records, per-sample predictions, and result files of this study are openly available on GitHub at https://github.com/biomechlab-cz/qbiobench.
+Funding
+This work was supported by the Student Grant Competition of the Czech Technical University in Prague under Grant SGS26/116/OHK5/1 T/17, ‘Application of Quantum Computing for the Analysis of Biosignals in Individuals Exposed to High Physical and Mental Stress’.
+Conflicts of Interest
+The authors declare no conflicts of interest.
+Show References
+Please wait… references are loading.
+Back to top
+10.1088/2058-9565/aeb71eYou may also like
+Faculty Positions in Quantum Computing at Institute of Physics (IOP)
+Institute of Physics, Chinese Academy of Sciences
+Faculty Positions at Institute of Physics (IOP), Chinese Academy of Sciences
+Institute of Physics, Chinese Academy of Sciences
+Physics Faculty Positions at Westlake University
+Westlake University
+More jobsPost a job
+IOPscience
+Journals
+Books
+IOP Conference Series
+About IOPscience
+Contact Us
+Developing countries access
+IOP Publishing open access policy
+Accessibility
+IOP Publishing
+Copyright notice
+Terms and Conditions
+Disclaimer
+Privacy and Cookie Policy
+Text and Data mining policy
+Publishing Support
+Authors
+Reviewers
+Conference Organisers
+About IOP Publishing
+ IOP Publishing, the publishing arm of the Institute of Physics, is a purpose-led, not-for-profit, society-owned scientific publisher. We publish high-quality, trusted, peer-reviewed research in over 100 scientific journals on our IOPscience platform, providing visibility, recognition, and impact for work across the physical sciences.
+ 
+IOP Publishing Facebook page
+IOP Publishing LinkedIn page
+IOP Publishing Youtube page
+IOP Publishing WeChat QR code
+IOP Publishing Weibo page
+IOP Publishing Bluesky page
+IOP Publishing Threads page

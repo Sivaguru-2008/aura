@@ -1,0 +1,252 @@
+{
+  "source_csv": "bench/field_audit/search/s3_decisions.csv",
+  "source_prisma_summary": "results/revision_r7/r7_b4_prisma_summary.json",
+  "decision_rows": 41,
+  "explicit_s3b_rows": 19,
+  "prisma_reported_s3b_exclusions": 43,
+  "unreconciled_rows": 24,
+  "prisma_original_exact_s3b": 19,
+  "prisma_original_combined_s3a_s3b": 1,
+  "prisma_expanded_s3b_hybrid_cnn": 23,
+  "frozen_backbone_status_recorded": false,
+  "code_availability_recorded": false,
+  "count_of_frozen_backbone_and_code_available_exclusions": null,
+  "explicit_s3b_records": [
+    {
+      "pmid": "42414364",
+      "reason": "S3(b): hybrid deep network on images/signals; quantum head inside a CNN (LDR-DenseNet features)"
+    },
+    {
+      "pmid": "39650428",
+      "reason": "S3(b): hybrid deep network on images/signals; quantum head inside a CNN"
+    },
+    {
+      "pmid": "39177127",
+      "reason": "S3(b): hybrid deep network on images/signals; quantum head inside a CNN"
+    },
+    {
+      "pmid": "37710188",
+      "reason": "S3(b): hybrid deep network on images/signals; quantum head inside a CNN"
+    },
+    {
+      "pmid": "41492535",
+      "reason": "S3(b): hybrid deep network on images/signals; quantum head inside a CNN"
+    },
+    {
+      "pmid": "39981059",
+      "reason": "S3(b): hybrid deep network on images/signals; quantum head inside a CNN"
+    },
+    {
+      "pmid": "39202100",
+      "reason": "S3(b): hybrid deep network on images/signals; quantum head inside a CNN"
+    },
+    {
+      "pmid": "42051325",
+      "reason": "S3(b): hybrid deep network on images/signals; quantum head inside a CNN"
+    },
+    {
+      "pmid": "41794871",
+      "reason": "S3(b): hybrid deep network on images/signals; quantum head inside a CNN"
+    },
+    {
+      "pmid": "37504805",
+      "reason": "S3(b): hybrid deep network on images/signals; quantum head inside a CNN"
+    },
+    {
+      "pmid": "42399301",
+      "reason": "S3(b): hybrid deep network on images/signals; quantum head inside a CNN"
+    },
+    {
+      "pmid": "38473030",
+      "reason": "S3(b): hybrid deep network on images/signals; quantum head inside a CNN"
+    },
+    {
+      "pmid": "38902368",
+      "reason": "S3(b): hybrid deep network on images/signals; quantum head inside a CNN"
+    },
+    {
+      "pmid": "39433779",
+      "reason": "S3(b): hybrid deep network on images/signals; quantum head inside a CNN"
+    },
+    {
+      "pmid": "41383998",
+      "reason": "S3(b): hybrid deep network on images/signals; quantum head inside a CNN"
+    },
+    {
+      "pmid": "40535694",
+      "reason": "S3(b): hybrid deep network on images/signals; quantum head inside a CNN"
+    },
+    {
+      "pmid": "34394762",
+      "reason": "S3(b): hybrid deep network on images/signals; quantum head inside a CNN"
+    },
+    {
+      "pmid": "42350468",
+      "reason": "S3(b): hybrid deep network on images/signals; quantum head inside a CNN"
+    },
+    {
+      "pmid": "37399158",
+      "reason": "S3(b): hybrid deep network on images/signals; quantum head inside a CNN"
+    }
+  ],
+  "interpretation": "The accessible CSV does not support verifying end-to-end status or code availability for the reported 43 exclusions.",
+  "summary_excerpt": {
+    "search_freeze_date": "2026-11-28",
+    "sources": {
+      "PubMed_original": 231,
+      "OpenAlex": 200,
+      "arXiv": 100,
+      "EuropePMC": 50,
+      "total_records_identified": 581
+    },
+    "deduplication": {
+      "duplicates_removed": 63,
+      "unique_records_screened_title_abstract": 518
+    },
+    "s1_title_abstract_medical_qml": {
+      "original_s1_pass": 129,
+      "expanded_s1_pass": 180,
+      "total_s1_pass": 309,
+      "excluded_at_s1": 209
+    },
+    "s2_superiority_and_health_outcome": {
+      "original_s2_pass": 41,
+      "expanded_s2_pass": 96,
+      "total_reports_sought": 137,
+      "total_excluded_at_s2": 172,
+      "expanded_s2_exclude_reasons": {
+        "no_superiority_claimed": 64,
+        "non_clinical_or_molecular_outcome": 17,
+        "unsupervised_or_non_diagnostic_task": 3
+      }
+    },
+    "s3_full_text_eligibility": {
+      "original": {
+        "assessed": 41,
+        "not_assessable": 4,
+        "excluded": 29,
+        "excluded_subreasons": {
+          "S3(c)": 1,
+          "S3": 1,
+          "S3(d)": 1,
+          "S3(a)/(b)": 1,
+          "S3(a)": 5,
+          "S3(a)/(c)": 1,
+          "S3(b)": 19
+        },
+        "eligible_studies": 8,
+        "reexecuted_studies": 5,
+        "reexecuted_tasks": 6,
+        "deferred_studies_correspondence": 3
+      },
+      "expanded": {
+        "s2_total_screened": 180,
+        "s2_excluded": 84,
+        "s2_exclude_reasons": {
+          "no_superiority_claimed": 64,
+          "non_clinical_or_molecular_outcome": 17,
+          "unsupervised_or_non_diagnostic_task": 3
+        },
+        "s2_included_for_s3": 96,
+        "s3_total_assessed": 96,
+        "s3_dispositions": {
+          "exclude_s3a_c_private_or_unspecified": 56,
+          "exclude_s3b_hybrid_cnn": 23,
+          "include_reexec": 3,
+          "not_assessable_paywall": 9,
+          "exclude_s3d_methodological_not_clinical_superiority": 4,
+          "exclude_s3_no_advantage_or_credit": 1
+        },
+        "s3_included_studies": [
+          {
+            "source": "OpenAlex",
+            "id": "W7170056343",
+            "pmid": "",
+            "doi": "10.1038/s41598-026-62606-z",
+            "title": "Quantum-classical hybrid learning framework for Parkinson\u2019s disease prediction using acoustic and clinical features",
+            "abstract": "Parkinson\u2019s disease (PD) is a progressive neurodegenerative disorder affecting millions worldwide, where early and accurate diagnosis plays a critical role in improving patient outcomes. While classical machine learning methods have shown strong performance in PD classification using clinical and acoustic data, they remain limited in capturing complex nonlinear feature interactions in high-dimensional spaces. This study explores the application of quantum machine learning (QML) techniques for PD prediction, focusing on Variational Quantum Classifiers (VQC) and Quantum Support Vector Machines (QSVM), and compares their performance with strong classical baselines including Logistic Regression, SVM, Random Forest, Grid Search\u2013optimized models, and XGBoost. Experiments were conducted using stratified train\u2013test splits and validated through cross-validation and statistical testing. Results show that classical models achieve competitive performance, with XGBoost reaching 91.9% accuracy. However, quantum models demonstrate slightly improved performance, with the VQC using EfficientSU2 achieving the highest accuracy of 93.1%, followed by the Real Amplitudes VQC (92.6%) and QSVM (92.2%). These improvements are consistent across evaluation metrics including F1-score and recall. Statistical analysis using 10-fold cross-validation indicates that the VQC (EfficientSU2) shows a significant improvement over classical baselines ( p = 0.031), while other quantum models do not achieve statistical significance over XGBoost ( p > 0.05). McNemar\u2019s test on the independent test set confirms no significant difference in final prediction distributions between quantum and classical models. Overall, the findings suggest that quantum machine learning models are competitive with state-of-the-art classical approaches, offering marginal but consistent performance gains. This study highlights the potential of quantum-enhanced learning frameworks for biomedical classification tasks, while also emphasizing that their advantages remain incremental rather than definitive under current simulation-based implementations.",
+            "date": "2026-07-23",
+            "venue": "Scientific Reports",
+            "is_oa": true,
+            "url": "https://www.nature.com/articles/s41598-026-62606-z_reference.pdf",
+            "s1_pass": true,
+            "s2_pass": true,
+            "s2_reason": "s2_include_for_s3",
+            "s3_disposition": "include_reexec",
+            "s3_reason": "Task 7/9: Li et al. (Sci Rep 2026) UCI Parkinson's Telemonitoring (5,875 recordings, 42 subjects); 6q VQC + QSVM claims > XGBoost."
+          },
+          {
+            "source": "OpenAlex",
+            "id": "W4297509995",
+            "pmid": "",
+            "doi": "10.32604/iasc.2023.032262",
+            "title": "Explainable Heart Disease Prediction Using Ensemble-Quantum Machine Learning Approach",
+            "abstract": "Nowadays, quantum machine learning is attracting great interest in a wide range of fields due to its potential superior performance and capabilities. The massive increase in computational capacity and speed of quantum computers can lead to a quantum leap in the healthcare field. Heart disease seriously threatens human health since it is the leading cause of death worldwide. Quantum machine learning methods can propose effective solutions to predict heart disease and aid in early diagnosis. In this study, an ensemble machine learning model based on quantum machine learning classifiers is proposed to predict the risk of heart disease. The proposed model is a bagging ensemble learning model where a quantum support vector classifier was used as a base classifier. Furthermore, in order to make the model\u2019s outcomes more explainable, the importance of every single feature in the prediction is computed and visualized using SHapley Additive exPlanations (SHAP) framework. In the experimental study, other stand-alone quantum classifiers, namely, Quantum Support Vector Classifier (QSVC), Quantum Neural Network (QNN), and Variational Quantum Classifier (VQC) are applied and compared with classical machine learning classifiers such as Support Vector Machine (SVM), and Artificial Neural Network (ANN). The experimental results on the Cleveland dataset reveal the superiority of QSVC compared to the others, which explains its use in the proposed bagging model. The Bagging-QSVC model outperforms all aforementioned classifiers with an accuracy of 90.16% while showing great competitiveness compared to some state-of-the-art models using the same dataset. The results of the study indicate that quantum machine learning classifiers perform better than classical machine learning classifiers in predicting heart disease. In addition, the study reveals that the bagging ensemble learning technique is effective in improving the prediction accuracy of quantum classifiers.",
+            "date": "2022-09-28",
+            "venue": "Intelligent Automation & Soft Computing",
+            "is_oa": true,
+            "url": "https://file.techscience.com/ueditor/files/iasc/TSP_IASC-36-1/TSP_IASC_32262/TSP_IASC_32262.pdf",
+            "s1_pass": true,
+            "s2_pass": true,
+            "s2_reason": "s2_include_for_s3",
+            "s3_disposition": "include_reexec",
+            "s3_reason": "Task 10: Abdulsalam et al. (IASC 2023; doi:10.32604/iasc.2023.032262) UCI Cleveland Heart Disease (n=303); 5q QSVC (88.52%) & Bagging-QSVC (90.16%) vs SVC/ANN (85.24%)."
+          },
+          {
+            "source": "arXiv",
+            "id": "2505.20804v1",
+            "doi": "10.1109/ijcnn64981.2025.11227750",
+            "title": "Quantum Machine Learning in Healthcare: Evaluating QNN and QSVM Models",
+            "abstract": "Effective and accurate diagnosis of diseases such as cancer, diabetes, and heart failure is crucial for timely medical intervention and improving patient survival rates. Machine learning has revolutionized diagnostic methods in recent years by developing classification models that detect diseases based on selected features. However, these classification tasks are often highly imbalanced, limiting the performance of classical models. Quantum models offer a promising alternative, exploiting their ability to express complex patterns by operating in a higher-dimensional computational space through superposition and entanglement. These unique properties make quantum models potentially more effective in addressing the challenges of imbalanced datasets. This work evaluates the potential of quantum classifiers in healthcare, focusing on Quantum Neural Networks (QNNs) and Quantum Support Vector Machines (QSVMs), comparing them with popular classical models. The study is based on three well-known healthcare datasets -- Prostate Cancer, Heart Failure, and Diabetes. The results indicate that QSVMs outperform QNNs across all datasets due to their susceptibility to overfitting. Furthermore, quantum models prove the ability to overcome classical models in scenarios with high dataset imbalance. Although preliminary, these findings highlight the potential of quantum models in healthcare classification tasks and lead the way for further research in this domain.",
+            "date": "2025-05-27",
+            "venue": "cs.LG,cs.ET",
+            "url": "https://arxiv.org/abs/2505.20804v1",
+            "s1_pass": true,
+            "s2_pass": true,
+            "s2_reason": "s2_include_for_s3",
+            "s3_disposition": "include_reexec",
+            "s3_reason": "Tasks 7-8: Tudisco et al. (IEEE IJCNN 2025 / arXiv:2505.20804) UCI Heart Failure (n=299) & Pima Diabetes (n=768); QNN & ZFeatureMap QSVM."
+          }
+        ]
+      },
+      "pooled": {
+        "total_full_text_sought": 137,
+        "not_assessable": 13,
+        "total_reexecuted_studies": 8,
+        "total_reexecuted_tasks": 10
+      }
+    },
+    "newly_included_tasks": [
+      {
+        "task_id": "tudisco_heart_failure",
+        "study": "Tudisco et al. (2025)",
+        "venue": "IEEE IJCNN 2025 / arXiv:2505.20804",
+        "dataset": "UCI Heart Failure (n=299)"
+      },
+      {
+        "task_id": "tudisco_diabetes",
+        "study": "Tudisco et al. (2025)",
+        "venue": "IEEE IJCNN 2025 / arXiv:2505.20804",
+        "dataset": "Pima Indians Diabetes (n=768)"
+      },
+      {
+        "task_id": "li_pd_telemon",
+        "study": "Li et al. (2026)",
+        "venue": "Scientific Reports 16:32849",
+        "dataset": "UCI Parkinson's Telemonitoring (n=5,875, 42 subjects)"
+      },
+      {
+        "task_id": "abdulsalam_cleveland",
+        "study": "Abdulsalam et al. (2023)",
+        "venue": "Intell. Autom. Soft Comput. 36:761-779",
+        "dataset": "UCI Cleveland Heart Disease (n=303)"
+      }
+    ],
+    "corroborating_2026_no_advantage_benchmarks": [
+      "QBioBench (Quantum Sci. Technol. 2026, doi:10.1088/2058-9565/aeb71e): PTB-XL/biosignals on real IBM hardware, no advantage.",
+      "Hashmi et al. (J. Imaging Inform. Med. 2026, doi:10.1007/s10278-026-02270-x): BrainTumorMRI & BreastMNIST, all 24 matched gaps negative (-0.223 macro-F1).",
+      "Saad, Toufah & El Hafidi (arXiv:2611.32942v1, 2026): WDBC, M-SYNTH, BreastMNIST, all active QK arms negative; comparator & seed inflation quantified.",
+      "arXiv:2610.37819v1 (2026): DDI & CheXpert subgroup fairness audit, explicitly claiming no quantum advantage."
+    ]
+  }
+}

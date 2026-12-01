@@ -1,0 +1,129 @@
+{
+  "cohort": "UCI Diabetes 130-US Hospitals (1999-2008), 1 encounter per patient",
+  "features": [
+    "age_mid",
+    "time_in_hospital",
+    "num_lab_procedures",
+    "num_procedures",
+    "num_medications",
+    "number_outpatient",
+    "number_emergency",
+    "number_inpatient"
+  ],
+  "n_dev_train": 6400,
+  "n_dev_cal": 1600,
+  "n_test": 63518,
+  "test_positive_rate": 0.08692024308070154,
+  "arms": {
+    "classical": {
+      "selected_config": [
+        0.05,
+        0.0001,
+        1.0
+      ],
+      "temperature": 0.9937,
+      "nll": 0.2939033656656118,
+      "accuracy": 0.9130797569192984,
+      "auroc": 0.5849013257239067,
+      "ece": 0.02049358881634285
+    },
+    "learnable": {
+      "selected_config": [
+        0.05,
+        1e-05,
+        1.0
+      ],
+      "temperature": 1.0142,
+      "nll": 0.29404827595810856,
+      "accuracy": 0.913032526213042,
+      "auroc": 0.5852703122003791,
+      "ece": 0.02110011510466226
+    },
+    "quantum": {
+      "selected_config": [
+        4,
+        1.0,
+        1.0,
+        0.05
+      ],
+      "temperature": 1.0307,
+      "nll": 0.2946806085401263,
+      "accuracy": 0.9130797569192984,
+      "auroc": 0.5836359816211568,
+      "ece": 0.021669520280482805
+    },
+    "trig1_surrogate": {
+      "nll": 0.2927888748769813,
+      "auroc": 0.5943612364238078,
+      "ece": 0.01930215096443446,
+      "fit_seconds": 0.73
+    }
+  },
+  "compute": {
+    "classical": {
+      "total_seconds_36": 114.0,
+      "selected_seconds": 1.57,
+      "selected_config": [
+        0.05,
+        0.0001,
+        1.0
+      ]
+    },
+    "learnable": {
+      "total_seconds_36": 115.7,
+      "selected_seconds": 2.88,
+      "selected_config": [
+        0.05,
+        1e-05,
+        1.0
+      ]
+    },
+    "quantum": {
+      "total_seconds_36": 4093.9,
+      "selected_seconds": 145.53,
+      "selected_config": [
+        4,
+        1.0,
+        1.0,
+        0.05
+      ]
+    }
+  },
+  "search_ratio_vqc_over_poe": 35.9,
+  "contrasts": {
+    "vqc_vs_poe": {
+      "mean": 0.0007772428745144601,
+      "se": 0.0003317035109945665,
+      "ci95": [
+        0.00012710355052474216,
+        0.001427382198504178
+      ],
+      "p_two_sided": 0.019122939458277526,
+      "p_tost": 2.000894046464416e-169,
+      "n": 63518
+    },
+    "vqc_vs_gated": {
+      "mean": 0.0006323325820177496,
+      "se": 0.00030685874914069546,
+      "ci95": [
+        3.088902440062766e-05,
+        0.0012337761396348716
+      ],
+      "p_two_sided": 0.03933922953433751,
+      "p_tost": 1.6668346144848688e-203,
+      "n": 63518
+    },
+    "vqc_vs_trig1": {
+      "mean": 0.0018917336631450097,
+      "se": 0.00025882833542633244,
+      "ci95": [
+        0.0013844297804730646,
+        0.0023990375458169547
+      ],
+      "p_two_sided": 2.7262344476951315e-13,
+      "p_tost": 4.323052015601244e-214,
+      "n": 63518
+    }
+  },
+  "total_runtime_seconds": 1029.9
+}

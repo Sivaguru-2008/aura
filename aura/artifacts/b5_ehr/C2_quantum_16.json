@@ -1,0 +1,14 @@
+{
+  "idx": 16,
+  "config": [
+    3,
+    1.0,
+    0.1,
+    0.05
+  ],
+  "file": "C2_quantum_16.npz",
+  "best_calibration_nll": 0.33150516756586784,
+  "best_epoch": 9,
+  "parameters": 66,
+  "seconds": 96.1
+}

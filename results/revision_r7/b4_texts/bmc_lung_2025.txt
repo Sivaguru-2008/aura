@@ -1,0 +1,1351 @@
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Overcoming SVM limitations in lung cancer classification with a quantum feature map | BMC Artificial Intelligence | Springer Nature Link
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Skip to main content
+ 
+ 
+ 
+ 
+ 
+ Advertisement
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BMC journals have moved to Springer Nature Link. Learn more about website changes.
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Log in
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Menu
+ 
+ 
+ 
+ 
+ 
+ Find a journal
+ 
+ 
+ 
+ Publish with us
+ 
+ 
+ 
+ Track your research
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Search
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Saved research
+ 
+ 
+ 
+ 
+ 
+ 
+ Cart
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Home
+ 
+ 
+ 
+ 
+ BMC Artificial Intelligence
+ 
+ 
+ 
+ 
+ Article
+ 
+ 
+ 
+ 
+ 
+ Overcoming SVM limitations in lung cancer classification with a quantum feature map
+ 
+ 
+ 
+ Research
+ 
+ 
+ Open access
+ 
+ 
+ 
+ 
+ Published: 09 December 2025
+ 
+ 
+ 
+ 
+ 
+ Volume 1, article number 15 (2025)
+ 
+ 
+ 
+ Cite this article
+ 
+ 
+ 
+ 
+ 
+ 
+ You have full access to this open access article
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Download PDF
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Save article
+ 
+ 
+ 
+ 
+ 
+ View saved research
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ BMC Artificial Intelligence
+ 
+ 
+ 
+ Aims and scope
+ 
+ 
+ 
+ 
+ 
+ Submit manuscript
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Overcoming SVM limitations in lung cancer classification with a quantum feature map
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Download PDF
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ A. Toufah1, 
+M. A. Kadim1 & 
+My Y. El Hafidi1 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 1630 Accesses
+ 
+ 
+ 
+ 
+ 3 Citations
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Explore all metrics
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Abstract
+Background
+Lung cancer is a leading cause of cancer mortality, and early detection is critical for patient outcomes. Support Vector Machines (SVM) have been widely applied to diagnostic classification, but their performance can be limited in terms of sensitivity. Quantum Support Vector Machines (QSVM) offer a potential approach to improve this aspect.
+Methods
+We compared SVM and QSVM on balanced lung cancer subsets (1,000 samples each) using k-fold cross-validation. QSVM employed ZZFeatureMap and FidelityQuantumKernel for quantum feature encoding.
+Results
+QSVM achieved an average recall improvement of about 8% over classical SVM, while maintaining comparable precision and accuracy. Under a realistic 1:100 class imbalance, precision declined, highlighting challenges with highly skewed data.
+Conclusion
+QSVM shows promise for enhancing sensitivity in medical diagnostics but requires further validation on larger, heterogeneous datasets and real quantum hardware.
+Clinical trial number
+Not applicable.
+ 
+ 
+ 
+ 
+ 
+ Ask a research question
+ 
+ 
+ Get related insights from Springer Nature content.
+ 
+ 
+ 
+ 
+ 
+ Can Quantum SVM improve recall in lung cancer classification over classical SVM?
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ How does quantum machine learning perform on imbalanced, real-world medical data?
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Or ask your own question
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ View this article's peer review reports
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Similar content being viewed by others
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Breast Cancer Diagnosis Using Quantum Support Vector Machines: A Comparative Study with Classical SVM
+ 
+ 
+ 
+ Chapter
+ 
+ © 2026
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Inferring lung cancer under limited learning data through gate-based and annealing-based quantum techniques
+ 
+ 
+ 
+ Article
+ Open access
+ 09 September 2026
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Quantum SVM-based predictive analytics: transforming classification methods in healthcare and beyond
+ 
+ 
+ 
+ Article
+ 
+ 19 August 2025
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Explore related subjects
+ Discover the latest articles, books and news in related subjects, suggested using machine learning.
+ 
+ 
+ 
+ Small-cell lung cancer
+ 
+ 
+ 
+ Lung cancer
+ 
+ 
+ 
+ Predictive medicine
+ 
+ 
+ 
+ Machine Learning
+ 
+ 
+ 
+ Quantum Computing
+ 
+ 
+ 
+ Statistical Learning
+ 
+ 
+ 
+ Deep Learning Applications in Digital Pathology
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Introduction
+Lung cancer remains one of the most prevalent and deadly forms of cancer worldwide, accounting for a significant percentage of cancer-related deaths each year [1]. Early detection is crucial for improving survival rates, yet traditional diagnostic methods, such as imaging and biopsy-based assessments, often suffer from limitations related to accuracy, cost, and accessibility. In recent years, machine learning (ML) has been increasingly utilized in medical diagnostics, providing powerful tools to analyze large datasets and extract complex patterns that may not be easily detectable through conventional methods [2, 3].
+Classical ML techniques, including Support Vector Machines (SVM), decision trees, and neural networks, have demonstrated success in lung cancer classification. However, these models often struggle with high-dimensional datasets, non-linearity in medical data, and feature interactions that are difficult to capture effectively [4]. As a potential solution, Quantum Machine Learning (QML) has gained attention for its ability to leverage quantum computing principles to enhance classification and pattern recognition tasks. By encoding classical data into quantum states, QML can explore feature spaces that classical algorithms cannot efficiently process, potentially offering an advantage in complex classification problems [5, 6].
+Quantum Support Vector Machines (QSVM) extend classical SVM by utilizing quantum kernels, which transform input data into higher-dimensional Hilbert spaces, where linear separation of intricate patterns becomes more feasible. Recent studies suggest that QSVM can provide advantages in certain classification tasks due to quantum-enhanced feature spaces. While practical quantum computing is still in its developmental stages, QSVM holds promise as a novel approach for medical diagnosis, including lung cancer classification.
+This research explores the application of QSVM for lung cancer prediction using five subsets, each containing 1,000 samples, derived from a publicly available dataset and constructed to maintain a balanced distribution between positive and negative cases. While this balanced setup allows for a controlled evaluation, it departs from real-world prevalence, where positive cases are far less frequent. Addressing such class imbalance remains an important step toward clinical applicability and is further discussed later in the paper. Our analysis focuses on recall (sensitivity), a critical metric in medical diagnostics, to assess the models’ ability to correctly identify positive lung cancer cases.
+Statement of Significance Early and accurate detection of lung cancer is vital for improving patient outcomes. While classical Support Vector Machines have provided robust performance, this study demonstrates that Quantum Support Vector Machines improve sensitivity (recall) by an average of 8% on a balanced dataset of 1,000 samples. This enhancement in recall translates into more reliable identification of cancer cases, reducing the risk of missed diagnoses, a crucial factor in clinical decision-making. These findings underscore the potential of quantum-enhanced machine learning models as complementary diagnostic tools, while highlighting the need for further validation on larger and imbalanced datasets before real-world deployment.
+Related work
+Machine learning (ML) has been extensively applied in medical diagnosis tasks, including lung cancer classification, showing promising results in extracting meaningful patterns from complex biomedical data [7]. Classical ML methods such as Support Vector Machines (SVM), decision trees, and random forests have been widely employed due to their robustness and interpretability. However, these approaches often face challenges when dealing with high-dimensional, imbalanced, and nonlinear data commonly found in clinical datasets [8]. Deep learning (DL) techniques, particularly convolutional neural networks and recurrent architectures, have recently gained traction for medical image analysis and diagnostic support, providing improved accuracy in various cancer detection tasks [9]. Despite their success, DL models usually require large annotated datasets and substantial computational resources, which may not always be available in medical contexts.
+Recent studies highlight the diversity of ML and DL applications in healthcare beyond lung cancer. For instance, ResNet-based models have been employed for the early detection of mucormycosis (black fungus), achieving high accuracy on curated image datasets [10]. Similarly, advanced neural architectures such as WaveNet and CNN-BiLSTM have been utilized for dysarthria detection in cerebral palsy and ALS patients, with additional emphasis on model interpretability and real-time adaptability for clinical use [11]. In the context of cancer, ensemble deep learning frameworks combining transfer learning with grey wolf optimization have demonstrated state-of-the-art results in breast cancer diagnosis on both mammographic and tabular datasets, reporting an AUC of 0.971 [12]. These examples underscore the wide-ranging applicability of ML in healthcare, spanning rare infections, neurological conditions, and oncology, while also illustrating the reliance on large-scale data and sophisticated optimization strategies.
+Quantum machine learning (QML) has emerged as a novel paradigm that leverages quantum computing principles to enhance classical ML algorithms [13]. In particular, Quantum Support Vector Machines (QSVM) utilize quantum kernels to implicitly map classical data into high-dimensional Hilbert spaces, potentially capturing complex feature relationships more efficiently than classical kernels [14]. Early empirical studies suggest that QSVM and other quantum-enhanced classifiers can outperform classical counterparts in certain benchmark tasks, although their advantages in real-world medical datasets remain under active investigation.
+Recent research efforts have explored QML applications in biomedical domains. For instance, quantum-enhanced feature selection and classification have been tested on breast cancer and other disease datasets, showing encouraging improvements in sensitivity and specificity [15]. However, many studies rely on small or synthetic datasets, limiting generalizability and raising concerns about robustness and data leakage. Additionally, scalability and interoperability with existing clinical workflows remain important practical challenges.
+Complementing these quantum advances, classical ML and DL models continue to evolve with sophisticated feature engineering, ensemble methods, and hybrid approaches combining multiple data modalities. These studies highlight both the potential and the limitations of current methods, emphasizing the need for improved models capable of handling imbalanced classes and delivering high recall, a critical metric in cancer diagnostics to reduce false negatives.
+Our study contributes to this growing body of work by systematically comparing QSVM against classical SVM on a lung cancer dataset, focusing on sensitivity improvements across multiple balanced subsets. Unlike previous research primarily emphasizing average performance or synthetic benchmarks, our work highlights contexts where QSVM offers measurable advantages relevant to early cancer detection. Furthermore, we address concerns about dataset size and variability by employing k-fold cross-validation and detailed evaluation metrics, including ROC-AUC and confusion matrices, to provide a comprehensive performance assessment.
+This comparative analysis aims to bridge gaps in the literature by demonstrating quantum machine learning’s practical value in sensitive biomedical classification tasks, paving the way for future exploration of scalable, clinically applicable quantum-enhanced diagnostic tools.
+Methodology
+This study presents a comparative analysis of classical Support Vector Machines (SVM) and Quantum Support Vector Machines (QSVM) applied to lung cancer classification. Using multiple balanced subsets derived from a publicly available lung cancer dataset, we evaluate model performance across key classification metrics, with particular emphasis on sensitivity (recall), a critical factor in cancer diagnosis. Our methodology includes rigorous k-fold cross-validation to ensure robustness and reliability of the findings, highlighting scenarios where QSVM offers measurable improvements over classical SVM.
+Dataset and preprocessing
+This study utilizes the ‘Lung Cancer Risk in 25 Countries’ dataset, publicly available on Kaggle, comprising 220,632 records and 24 features. The dataset contains a mix of numerical, categorical, and binary attributes, with the target variable being Lung_Cancer_Diagnosis, labeled as ”Yes” or ”No”. The original data is highly imbalanced, with 8961 positive cases (Yes) and 211,671 negative cases (No).
+To enable a rigorous comparison between classical and quantum models, we extracted five unique balanced subsets from the original dataset. Each subset contains 1000 records with an equal distribution of positive and negative cases (50% each), ensuring class balance and diversity across subsets. Samples were selected without overlap between subsets to maintain independence.
+Similar to prior work, irrelevant or potentially leakage-prone features were removed:
+[‘ID’, ‘Survival_Years’, ‘Country’, ‘Population_Size’, ‘Adenocarcinoma_Type’, ‘Early_Detection’, ‘Treatment_Type’, ‘Developed_or_Developing’, ‘Lung_Cancer_Prevalence_Rate’, ‘Cancer_Stage’, ‘Annual_Lung_Cancer_Deaths’, ‘Mortality_Rate’].
+All categorical and binary variables were label encoded to numerical format, compatible with both classical and quantum algorithms.
+Numerical features [“Age”, “Years_of_Smoking”, “Cigarettes_per_Day”] were standardized using z-score normalization within each subset:
+ $$ x^{\prime} = \frac{x - \mu}{\sigma} $$
+ (1)
+ 
+where \(\mu\) and \(\sigma\) are the mean and standard deviation of the feature within the subset. This normalization supports stable model training and simulates realistic cohort variability.
+Each subset was treated independently during preprocessing and model evaluation to reflect practical scenarios of applying predictive models to distinct patient groups.
+Support vector classification (SVC)
+Support Vector Classification (SVC) is a supervised machine learning algorithm used for classification tasks, based on the concept of Support Vector Machines (SVM). The primary objective of SVC is to find the optimal hyperplane that maximally separates data points of different classes in a high-dimensional feature space. If the data is not linearly separable, SVC can map the data into a higher-dimensional space using a kernel function (such as the Radial Basis Function, RBF), where separation becomes possible [16, 17].
+The mathematical formulation of SVC is given by:
+ $$ y_i \left( \mathbf{w} \cdot \mathbf{x}_i + b \right) \geq 1 - \epsilon_i$$
+ (2)
+ 
+where \(y_i\) are the class labels, \(\mathbf{w}\) is the weight vector, \(\mathbf{x}_i\) represents the input data, \(b\) is the bias term, and \(\epsilon_i\) denotes the slack variables.
+In the case of linear separability, SVM ensures a perfect separation between the classes. However, when the data is not linearly separable, SVC introduces a penalty parameter, \(C\), to allow for some misclassification errors. The optimization problem for SVC is formulated as follows [18]:
+ $$ \min \mathcal{L} = \frac{1}{2} \langle \mathbf{w}, \mathbf{w} \rangle + C \sum_{i} \epsilon_i$$
+ (3)
+ 
+This objective is subject to the constraints derived from the classification rule. Solving this yields the optimal hyperplane that minimizes the error while balancing the margin width and classification accuracy.
+In practice, the coefficient \(C\) plays a critical role in controlling the trade-off between the margin width and the error tolerance:
+ 
+ High \(C\): Fewer errors, smaller margin, and a higher risk of overfitting.
+ 
+ 
+ Low \(C\): More errors, larger margin, and better generalization.
+ 
+ For parameter tuning, practical methods such as Grid Search with Cross-Validation and Bayesian Optimization (for advanced users) can be employed to find the optimal value of \(C\) [19].
+Dual form of support vector machines
+Support Vector Machines (SVM) aim to find the optimal hyperplane that maximizes the margin between two classes. The basic formulation of the SVM optimization problem is to minimize the following objective:
+ $$ \min_{(w,b)} \frac{1}{2} \|w\|^2 \quad \text{subject to} \quad y_i (w^T x_i + b) \geq 1, \forall i$$
+ (4)
+ 
+where \(w \in \mathbb{R}^n\) is the weight vector, \(b\) is the bias term, and \(x_i \in \mathbb{R}^n\) represents the feature vector for the \(i\)-th sample, while \(y_i \in \{-1, 1\}\) is the class label of the sample.
+If the dataset is not perfectly separable, we use the Lagrangian function to handle constraints using Lagrange multipliers \(\alpha_i\) [20]. The Lagrangian function is given by:
+ $$ L(w,b,\alpha) = \frac{1}{2} w^T w - \sum_{i=1}^n \alpha_i \left[ y_i (w^T x_i + b) - 1 \right]$$
+ (5)
+ 
+The Lagrangian allows us to maximize the objective function while enforcing the constraints. To find the optimal solution, we take the derivatives of \(L(w,b,\alpha)\) with respect to \(w\) and \(b\) and set them to zero:
+ $$ \frac{\partial L(w,b,\alpha)}{\partial w} = 0 \quad \text{and} \quad \frac{\partial L(w,b,\alpha)}{\partial b} = 0$$
+ (6)
+ 
+Solving these equations leads to the following relationships:
+ $$ w = \sum_{i=1}^n \alpha_i y_i x_i \quad \text{and} \quad \sum_{i=1}^n \alpha_i y_i = 0 $$
+ (7)
+ 
+Substituting these into the Lagrangian function, we obtain the dual form of the optimization problem:
+ $$ \max_{\alpha} \left( \sum_{i=1}^n \alpha_i - \frac{1}{2} \sum_{i,j=1}^n \alpha_i y_i \alpha_j y_j \langle x_i, x_j \rangle \right) $$
+ (8)
+ 
+subject to the constraints:
+ $$0 \leq \alpha_i \leq C, \quad \sum_{i=1}^n \alpha_i y_i = 0$$
+In this dual formulation, the optimization problem depends on the kernel function \(\langle x_i, x_j \rangle\), which is the inner product between the feature vectors in the transformed feature space. This is where the kernel trick comes into play, allowing us to implicitly compute inner products in a higher-dimensional space without explicitly transforming the data.
+Kernel trick
+Building upon the foundational concepts of Support Vector Machines (SVM), the kernel trick and dual formulation are essential for addressing the challenge of non-linear separability in high-dimensional data. The kernel trick enables SVM to operate in a transformed feature space [21, 22], allowing for the linear separation of data that is not linearly separable in the original input space. This is achieved through the application of a kernel function \(K(x_i, x_j)\), which computes the inner product of data points in the higher-dimensional feature space without the need to explicitly map the data into that space. The kernel function is defined as [23]:
+ $$ K(x_i, x_j) = \langle \Phi(x_i), \Phi(x_j) \rangle$$
+ (9)
+ 
+where \(\Phi(x)\) represents the feature mapping function that implicitly projects the input data into a higher-dimensional space.
+Commonly used kernel functions include:
+ 
+ Polynomial Kernel: 
+$$ K(x_i, x_j) = (x_i^T x_j + c)^d $$
+ (10)
+ 
+ where \(c\) is a constant, and \(d\) is the degree of the polynomial.
+ 
+ 
+ Radial Basis Function (RBF) Kernel [24]: 
+$$ K(x_i, x_j) = \exp(-\gamma \|x_i - x_j\|^2) $$
+ (11)
+ 
+ where \(\gamma\) is a parameter that controls the width of the Gaussian function.
+ 
+ These kernels enable SVM to model complex decision boundaries and perform classification in a high-dimensional feature space, all while circumventing the computational burden of directly computing the transformation.
+The optimization problem in SVM is typically expressed in its dual form, which simplifies the computational complexity by focusing on the Lagrange multipliers \(\alpha_i\) that correspond to the support vectors. The dual formulation is given by:
+ $$ \max_{\alpha} \left( \sum_{i=1}^n \alpha_i - \frac{1}{2} \sum_{i,j=1}^n \alpha_i \alpha_j y_i y_j K(x_i, x_j) \right)$$
+ (12)
+ 
+subject to:
+ $$ \sum_{i=1}^n \alpha_i y_i = 0, \quad \alpha_i \geq 0, \quad \forall i$$
+ (13)
+ 
+This form facilitates the use of kernel functions, allowing SVM to handle non-linear classification problems efficiently.
+Quantum support vector classification (QSVC)
+The Quantum Support Vector Classification (QSVC) is an extension of classical SVC, leveraging quantum computing principles to enhance the model’s ability to process and classify complex data. By using quantum kernels and quantum-enhanced feature spaces, QSVC can potentially offer improvements in classification tasks, especially for problems where classical SVM may struggle. This section discusses the foundational concepts behind QSVC and its application in various classification scenarios.
+Quantum states and feature maps
+In Quantum Support Vector Machines (QSVM), classical data points are encoded into quantum states using a feature map, which is a quantum operation that maps input data onto quantum bits (qubits) in a high-dimensional Hilbert space. The feature map facilitates the transformation of classical data into quantum states, enabling more intricate interactions in the higher-dimensional quantum space. The general form of a quantum feature map \(\Phi(x)\) is given by:
+ $$ \Phi(x) = U(x) |0\rangle$$
+ (14)
+ 
+where \(U(x)\) is a unitary operator that depends on the classical data point \(x\), and \(|0\rangle\) represents the initial quantum state (often the ground state). The unitary operator \(U(x)\) transforms the quantum state into a representation of the classical input. One of the most commonly used feature maps for QSVM is the ZZFeatureMap. This map encodes classical data by applying rotations and entangling gates to the qubits. Its key advantage is that it can efficiently encode multi-dimensional data into quantum states, making it highly effective for classification tasks.
+ZZ-Feature map
+The ZZ-Feature Map is a specific quantum feature map used to encode classical data for Quantum Support Vector Machines (QSVM) [25,26,27], playing a crucial role in the quantum classification process. It works by applying Hadamard and rotation gates to each qubit and then entangling them using ZZ interactions. The ZZ-Feature Map is particularly effective in handling high-dimensional spaces, making it well-suited for quantum classification tasks.
+To understand how the ZZ-Feature Map operates, let’s first consider its application to 2 qubits. For two classical features \(x_1\) and \(x_2\), the quantum state can be expressed as:
+ $$ |\varphi_1(x)\rangle = (R_z(x_1) H) \otimes (R_z(x_2) H) |0\rangle \otimes |0\rangle $$
+ (15)
+ 
+where \(R_z(x_i)\) denotes a rotation gate applied to the \(i\)-th qubit, and \(|0\rangle\) is the initial quantum state. After applying the ZZ coupling, the state becomes:
+ $$ |\varphi_2\rangle = \exp(i \gamma x_1 x_2 Z_1 Z_2) |\varphi_1(x)\rangle$$
+ (16)
+ 
+For \(n\) qubits, the process is generalized as follows. The initial state is encoded as:
+ $$ |\varphi_1(x)\rangle = \left( \bigotimes_{i=1}^n R_z(x_i) H \right) |0\rangle^{\otimes n}$$
+ (17)
+ 
+Then, the entangling operation is applied:
+ $$ |\varphi_2(x)\rangle = \left( \prod_{i < j} \exp(i \gamma x_i x_j Z_i Z_j) \right) |\varphi_1(x)\rangle$$
+ (18)
+ 
+The quantum kernel used in QSVM is then defined as the overlap between two quantum states encoded using the ZZ-Feature Map (Fig. 1):
+ $$ K_q(x_i, x_j) = |\langle \varphi(x_i) | \varphi(x_j) \rangle|^2$$
+ (19)
+ 
+Fig. 1Full size image
+ZZ-Feature map quantum circuit
+Evaluation metrics
+To comprehensively evaluate the performance of classical SVM and Quantum SVM (QSVM), we employed six standard evaluation metrics [28]: Accuracy, Precision, Recall (Sensitivity), Specificity, F1-Score, and Area Under the ROC Curve (AUC-ROC). These metrics are especially important in clinical settings, where the cost of false negatives can be high, and where model reliability must be assessed from multiple perspectives.
+ 
+ Accuracy: Measures the overall proportion of correct predictions among all evaluated samples. 
+$$ \text{Accuracy} = \frac{TP + TN}{TP + TN + FP + FN} $$
+ (20)
+ 
+ 
+ 
+ Precision: Evaluates the proportion of positive identifications that were actually correct. 
+$$ \text{Precision} = \frac{TP}{TP + FP} $$
+ (21)
+ 
+ 
+ 
+ Recall (Sensitivity): Indicates the model’s ability to correctly detect all actual positive cases—a critical metric in medical diagnostics. 
+$$ \text{Recall} = \frac{TP}{TP + FN} $$
+ (22)
+ 
+ 
+ 
+ Specificity: Measures the ability of the model to correctly identify negative cases. 
+$$ \text{Specificity} = \frac{TN}{TN + FP} $$
+ (23)
+ 
+ 
+ 
+ F1-Score: Represents the harmonic mean of Precision and Recall, providing a balanced evaluation when classes are imbalanced. 
+$$ \text{F1-Score} = \frac{2 \cdot \text{Precision} \cdot \text{Recall}}{\text{Precision} + \text{Recall}} $$
+ (24)
+ 
+ 
+ 
+ AUC-ROC: Reflects the model’s ability to distinguish between classes across all classification thresholds. A higher AUC indicates a better-performing classifier. 
+$$ \text{AUC-ROC} = \int_{0}^{1} TPR(FPR) \, dFPR $$
+ (25)
+ 
+ 
+ Here, \(TP\) (True Positives), \(TN\) (True Negatives), \(FP\) (False Positives), and \(FN\) (False Negatives) are the components of the confusion matrix, and the AUC-ROC is computed based on the True Positive Rate (TPR) and False Positive Rate (FPR) across various thresholds.
+Experimental results
+Dataset description and experimental setup
+To investigate the comparative performance of classical SVM and Quantum SVM (QSVM) models, we designed an experiment using five distinct binary-classification datasets. Each dataset consists of 1000 unique samples derived from the ‘Lung Cancer Risk in 25 Countries’ dataset, with an equal distribution of the target classes (500 diagnosed with lung cancer and 500 not diagnosed). These subsets were sampled without replacement to preserve sample independence and cohort diversity.
+Rather than relying on a single train-test split, we adopted a robust evaluation strategy using 5-fold stratified cross-validation within each subset. This approach ensures that each model is trained and evaluated on all data points while preserving the balance between classes in each fold. It also minimizes the variability introduced by arbitrary splits and offers a more reliable estimate of model performance.
+The classical Support Vector Machine (SVM) was implemented using a radial basis function (RBF) kernel, while the Quantum Support Vector Machine (QSVM) employed a quantum kernel based on the ZZFeatureMap using the qasm_simulator backend from Qiskit. For each fold, continuous features were standardized based on the training set statistics to ensure consistent scaling during evaluation.
+The primary goal of the experimental setup is to identify scenarios in which QSVM provides tangible advantages over its classical counterpart. In particular, we focus on recall (sensitivity) as a critical metric, given its relevance in medical diagnosis where missing positive cases may have severe consequences. F1-score, accuracy, and AUC-ROC were also computed to provide a comprehensive view of classification performance across models and subsets.
+Overall performance comparison
+To evaluate the overall effectiveness of the classical Support Vector Machine (SVM) and Quantum Support Vector Machine (QSVM) models, we computed average performance metrics across all subsets and cross-validation folds. The evaluation focused on seven key metrics: Accuracy, Precision, Precision (1:100), Recall (Sensitivity), Specificity, F1-Score, and ROC-AUC.
+Table 1 summarizes the mean values and standard deviations for each metric, providing a comprehensive view of model performance under both balanced and imbalanced prevalence assumptions.
+Table 1 Average performance metrics (\(\textrm{mean} \pm \textrm{standard deviation}\)) of classical SVM and QSVM models across all subsets and folds. Precision (1:100) reflects recalculated values under an assumed 1:100 ratio of positive to negative casesFull size table
+The results show that while the classical SVM achieves higher accuracy, precision, specificity, and ROC-AUC, the QSVM demonstrates a marked improvement in recall, increasing by approximately 8% on average. This enhancement in recall is critical in the context of lung cancer diagnosis, where correctly identifying positive cases (sensitivity) can significantly impact outcomes.
+However, when recalculating precision under a more realistic 1:100 positive-to-negative ratio, both models exhibit a sharp decline in predictive value, with precision falling to \(1.82\%\) for SVM and \(1.23\%\) for QSVM. This highlights the substantial challenge posed by extreme class imbalance: although QSVM remains advantageous in terms of recall, its low precision under realistic prevalence conditions indicates that additional strategies or model improvements are needed before applying the approach to larger, imbalanced datasets.
+Overall, the comparable F1-scores suggest that QSVM offers a balanced trade-off between recall and precision in balanced settings, making it a promising alternative for applications prioritizing sensitivity over overall accuracy. Nonetheless, the 1:100 precision results underscore the importance of evaluating models under realistic class distributions.
+Detailed performance analysis
+To gain a deeper understanding of the models’ behavior beyond overall averages, we conducted a fold-wise and subset-wise comparison of performance metrics for both SVM and QSVM across five balanced datasets. Each dataset included five folds of stratified cross-validation, resulting in 25 evaluation points per model.
+Classical SVM demonstrated relatively stable performance across folds, with accuracy ranging from 0.59 to 0.70 and recall from 0.56 to 0.72. In contrast, QSVM exhibited a wider spread in accuracy (0.50 to 0.63), but consistently achieved higher recall values, ranging from 0.62 to 0.83. This trend was observed across all five subsets, where QSVM outperformed SVM in recall in nearly every fold. Notably, the standard deviation of QSVMs recall (\(\pm\)0.06) was slightly higher than that of SVM (\(\pm\)0.05), indicating more variability but stronger sensitivity to positive cases.
+Precision and specificity, however, favored classical SVM. With average specificity of 0.65 for SVM compared to 0.41 for QSVM, and precision of 0.65 versus 0.55 respectively, classical models demonstrated better control over false positives. This trade-off is also reflected in the confusion matrices (see Figs. 2a–2e, 3a-3e), where QSVM tends to classify more samples as positive, reducing false negatives at the expense of increased false positives. When considering a more realistic 1:100 positive-to-negative ratio, both models’ precision declines sharply (SVM: 1.82%, QSVM: 1.23%), illustrating the impact of extreme class imbalance on predictive performance.
+Fig. 2Full size image
+Confusion matrices of SVM model across the five subsets
+Fig. 3Full size image
+Confusion matrices of QSVM model across the five subsets
+The F1-score, which balances precision and recall, remained relatively comparable between the two models (0.65 for SVM and 0.63 for QSVM), highlighting that while QSVM sacrifices precision, its higher recall compensates in overall performance. Furthermore, ROC-AUC scores reveal that SVM maintains slightly better discriminatory ability overall (0.66 vs. 0.58), yet the area under the curve for QSVM still reflects acceptable classifier behavior considering its strong bias toward identifying positive cases.
+Finally, visual inspection of the ROC curves for each subset (see Figs. 4a–4e, 5a-5e) reinforces these findings. QSVM curves typically demonstrate higher true positive rates at lower thresholds, albeit with steeper slopes due to higher false positive rates. These characteristics indicate that QSVM improves sensitivity to positive cases, though at the cost of precision in imbalanced scenarios.
+Fig. 4Full size image
+ROC curves for classical SVM across all folds
+Fig. 5Full size image
+Roc curves for QSVM across all folds
+In summary, this detailed analysis confirms that QSVM consistently enhances sensitivity to positive cases, albeit with a trade-off in specificity and precision. The observed performance suggests that while QSVM improves recall in balanced datasets, its precision declines sharply under extreme class imbalance, emphasizing the importance of considering realistic class distributions when interpreting model performance.
+Discussion
+This study explores the applicability of Quantum Support Vector Machines (QSVM) in the healthcare domain, specifically for lung cancer classification, by comparing its performance with classical Support Vector Machines (SVM) on multiple balanced datasets derived from real patient data. The results indicate that QSVM achieves a notable improvement in sensitivity (recall), which is a critical metric in healthcare classification tasks where correctly identifying positive cases is essential. This improvement highlights the potential of quantum-enhanced algorithms to provide advantages in scenarios where minimizing false negatives is particularly important.
+However, it is important to acknowledge the limitations introduced by the experimental design. The study employed artificially balanced datasets with a 1:1 ratio of positive to negative samples. While this controlled setup simplifies comparison and highlights differences in recall, it does not reflect the class imbalance typically observed in real-world datasets. Recalculating precision under a more realistic 1:100 positive-to-negative ratio revealed a sharp decline in predictive value, with average precision dropping to 1.82% for SVM and 1.23% for QSVM. These results emphasize that, although QSVM consistently improves recall, its predictive reliability under realistic prevalence conditions is limited, and additional strategies would be required to handle extreme imbalance.
+Another limitation concerns dataset size. Although the subsets used in this study allowed for thorough cross-validation, they remain relatively small compared to large-scale clinical datasets. Consequently, the findings may not fully capture the heterogeneity, noise, and complexity present in broader patient populations. This limitation also restricts the generalizability of the results and suggests that observed performance trends may differ when applied to larger, more diverse datasets.
+Moreover, the current study relies exclusively on tabular datasets derived from retrospective patient data rather than fully annotated clinical datasets. Without validation on independent, clinically collected data, the applicability of the findings to real diagnostic scenarios remains uncertain. Future work should aim to evaluate QSVM on large, clinically representative datasets to confirm its practical utility.
+Despite these limitations, the study contributes to the understanding of quantum machine learning in healthcare by demonstrating that QSVM can enhance sensitivity relative to classical SVM, even when controlling for dataset characteristics. The inclusion of multiple evaluation metrics (accuracy, precision, recall, specificity, F1-score, ROC-AUC), confusion matrices, and ROC curves provides a comprehensive view of performance and the trade-offs involved, particularly between recall and precision.
+Future research should address these limitations by validating QSVM on larger, heterogeneous, and imbalanced datasets, exploring alternative quantum feature maps and kernels, and integrating quantum algorithms with classical or deep learning frameworks. Additionally, efforts toward explainability, calibration, and interpretability will be essential to facilitate the adoption of quantum-enhanced models in practical healthcare settings.
+In summary, this study provides evidence that QSVM holds promise as a quantum-enhanced machine learning tool for healthcare classification tasks. While not yet ready for deployment on real clinical datasets, the observed gains in recall suggest valuable avenues for further investigation and development in the pursuit of improved diagnostic performance and more robust predictive models.
+Conclusion
+This study investigated the comparative performance of classical Support Vector Classifiers (SVC) and Quantum Support Vector Classifiers (QSVC) on a subset of 1,000 lung cancer samples derived from a publicly available dataset using k-fold cross-validation. Our results indicate that QSVC showed improved sensitivity (recall) in this balanced subset, with an average gain of approximately 8% over classical SVC. While this trend suggests that quantum-enhanced models may be valuable in scenarios where identifying positive cases is critical, it does not constitute a definitive improvement in overall diagnostic accuracy.
+The use of the ZZFeatureMap combined with the FidelityQuantumKernel facilitated encoding of classical data into quantum feature spaces, which likely contributed to the observed gains in recall. These findings highlight the potential of quantum machine learning methods to complement classical approaches, particularly in applications where sensitivity is prioritized.
+However, several limitations temper these observations. The study relied on a relatively small, artificially balanced dataset, and recalculations under a more realistic 1:100 positive-to-negative ratio revealed a marked decline in precision, emphasizing the challenges of extreme class imbalance. Further evaluation on larger, more heterogeneous, and clinically representative datasets is necessary. Additionally, the performance of QSVC on actual quantum hardware remains untested.
+In summary, QSVC demonstrated promising trends in improving recall for lung cancer classification in balanced subsets, but further research is required to assess its practical utility and generalizability to real-world healthcare scenarios.
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Data availability
+ 
+ The dataset used in this study is publicly available on Kaggle at the following link: https://www.kaggle.com/datasets/aizahzeeshan/lung-cancer-risk-in-25-countries.
+ 
+Abbreviations
+SVM:
+ Support Vector Machine
+ QSVM:
+ Quantum Support Vector Machine
+ ML:
+ Machine Learning
+ SVC:
+ Support Vector Classifier
+ QSVC:
+ Quantum Support Vector Classifier
+ BBF:
+ Radial Basis Function
+ TP:
+ True Positive
+ TN:
+ True Negative
+ FP:
+ False Positive
+ FN:
+ False Negative
+ ROC-AUC:
+ Receiver Operating Characteristic - Area Under the Curve
+ TPR:
+ True Positive Rate
+ FPR:
+ False Positive Rate
+ 
+References
+Siegel RL, Miller KD, Fuchs HE, Jemal A. Cancer statistics, 2022. CA: A Cancer J Clin. 2022;72:7–33.
+ Google Scholar 
+ 
+Summers, M R. Machine learning for lung cancer detection, diagnosis, and classification. Radiol: Artif Intel. 2021;3:e 210007.
+ Google Scholar 
+ 
+Wittek P. Quantum machine learning: what quantum computing means to data mining. Elsevier Sci. 2016.
+Podolsky MD, Barchuk AA, Kuznetcov VI, Gusarova NF, Gaidukov VS, Tarakanov, Segrey A. Evaluation of machine learning algorithm utilization for lung cancer classification based on gene expression levels. Asian Pac J Cancer Prev. 2016;17:835–38.
+Article 
+ 
+ Google Scholar 
+ 
+Abohashima Z, Elhosen M, Houssein EH, Mohamed WM. Classification with quantum machine learning: a survey. arXiv preprint arXiv:2006.12270, 2020.
+Rebentrost P, Mohseni M, Lloyd S. Quantum support vector machine for big data classification. Phys Rev E Lett. 2014;113(13):130503.
+Article 
+ 
+ Google Scholar 
+ 
+Pacurari AC, Bhattarai S, Muhammad A, Avram C, Mederle AO, Rosca O, Bratosin F, Bogdan I, Fericean RM, Biris M, Olaru F, Dumitru C, Tapalaga G, Mavrea A. Diagnostic accuracy of machine learning ai architectures in detection and classification of lung cancer: a systematic review. Diagnostics. 13(13):2023.
+Ellis RJ, Sander RM, Limon A. Twelve key challenges in medical machine learning and solutions. Internet Of Biomed Eng Inf. 2022. Under a Creative Commons license, Open access.
+Wang L. Deep learning techniques to diagnose lung cancer. In: Stadlbauer A, editor. Diagnostics. 2023.
+Hassan E, Saber A, El-Kenawy E-SM, Bhatnagar R, Shams MY. Early detection of black fungus using deep learning models for efficient medical diagnosis. Proceedings of the IEEE. IEEE; 2025.
+Hassan E, Saber A, Tarek Abd El-Hafeez TM, Mahmoud YS. Enhanced dysarthria detection in cerebral palsy and ALS patients using WaveNet and CNN-BiLSTM models: a comparative study with model interpretability. Biomed Signal Process Control. 2025, Dec;110(Part B):108128.
+Article 
+ 
+ Google Scholar 
+ 
+Hassan E, Saber A, El-Sappagh S, El-Rashidy N. Optimized ensemble deep learning approach for accurate breast cancer diagnosis using transfer learning and grey wolf optimization. Evol Syst. 2025, April;16(59).
+Maheshwari D, Garcia-Zapirain B, Sierra-Sosa D. Quantum machine learning applications in the biomedical domain: a systematic review. IEEE Access. 2023. Systematic Review.
+Schuld M, Killoran N. Quantum machine learning in feature hilbert spaces. Phys Rev E Lett. 2019;122(4):040504. Originally submitted to arXiv on 19 Mar 2018.
+Article 
+ 
+ Google Scholar 
+ 
+Banerjee A. Quantum-enhanced machine learning for precision breast cancer diagnosis. Proceedings of the 17th International Conference on [Full Conference Name]. Publisher: IEEE: IEEE; 2025.
+Jiang L, Yao R. Modelling personal thermal sensations using C-support vector classification (C-SVC) algorithm. Artif Intel Med. 2016;98–106.
+Kumar V, Xindong W. The top Ten algorithms in data mining. CRC Press; 2009.
+ Google Scholar 
+ 
+Vashisth S, Dhall I, Aggarwal G. Design and analysis of quantum powered support vector machines for malignant breast cancer diagnosis. J Educ Chang Intell Syst. 2021;30:998–1013.
+ Google Scholar 
+ 
+Awad M, Khanna R. Efficient learning machines: theories, concepts, and applications for engineers and system designers. Apress. 2015.
+Jakkula V. Tutorial on support vector machine (svm). School of electrical engineering and computer science. Washington State University; 2006.
+ Google Scholar 
+ 
+Arti Patle and Deepak Singh Chouhan. Svm kernel functions for classification. Inst Of Electr Electron Eng. 2013;1–9.
+Udaya P, Anjaneyulu. KSR. Exploration of kernel functions in support vector classification. Int J Multiling Stat And Reliab Eng. 2022;9(1):1–6.
+ Google Scholar 
+ 
+Combarro EF, Gonzalez-Castillo S, Di Meglio A. A practical Guide to quantum machine learning and quantum optimization. Packt Publishing; 2023.
+ Google Scholar 
+ 
+Huh M-H. Kernel-trick regression and classification. Commun Stat Appl Methods. 2015;22(2):201–10.
+MathSciNet 
+ 
+ Google Scholar 
+ 
+Rahman MH, Ali AH, Rehman MU, Saha S, Alsadoon A. Amiya Paul, and Mohammed Abu Yousuf. The effect of linear discriminant analysis and quantum feature maps on qsvm performance for obesity diagnosis. Healthcare. 2023;11(3):428.
+ Google Scholar 
+ 
+Simoes RDM, Huber P, Meier N, Smailov N, Füchslin RM, Stockinger K. Experimental evaluation of quantum machine learning algorithms. IEEE Access. 2023;11:1905–20.
+Article 
+ 
+ Google Scholar 
+ 
+Kumar A, Sharma N, Marriwala N, Sunita Panda MA, Kumar J. Quantum machine learning with qiskit: evaluating regression accuracy and noise impact. IET Quantum Commun. 2024;5(4):355–70.
+Article 
+ 
+ Google Scholar 
+ 
+Danjuma KJ. Performance evaluation of machine learning algorithms in post-operative life expectancy in the lung cancer patients. Int J Soc Res Methodol Comput Sci Issues. 2015;12.
+Download references
+Acknowledgements
+Not applicable.
+Funding
+This research received no specific grant from any funding agency in the public, commercial, or not-forprofit sectors.
+Author information
+Authors and Affiliations
+Quantum Physics and Spintronics Team, Condensed Matter Physics Laboratory (LPMC), Faculty of Sciences Ben M’Sik, Hassan II University of Casablanca, Casablanca, Morocco
+A. Toufah, M. A. Kadim & My Y. El Hafidi
+AuthorsA. ToufahView author publications
+Search author on:PubMed Google Scholar
+M. A. KadimView author publications
+Search author on:PubMed Google Scholar
+My Y. El HafidiView author publications
+Search author on:PubMed Google Scholar
+Contributions
+Moulay Youssef El Hafidi contributed to the conceptualization, methodology, supervision, and validation of the study. Mohamed Achraf Kadim was responsible for the theoretical modeling and formal analysis. Achraf Toufah prepared the dataset, implemented the quantum circuits, carried out the coding and simulations, and drafted the manuscript. All authors read and approved the final manuscript.
+Corresponding author
+Correspondence to
+ My Y. El Hafidi.
+Ethics declarations
+ 
+ 
+ Ethics approval and consent to participate
+ This study did not involve direct experimentation on human participants. The dataset used was obtained from a publicly available and anonymized source. As such, ethics approval and informed consent were not required, in accordance with institutional and national guidelines. No ethical committee approval was sought or deemed necessary. The study complies with the principles of the Declaration of Helsinki.
+ 
+ 
+ Consent for publication
+ Not applicable.
+ 
+ 
+ Competing interests
+ The authors declare no competing interests.
+ 
+ 
+Additional information
+Publisher’s Note
+Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+Rights and permissions
+ Open Access This article is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License, which permits any non-commercial use, sharing, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if you modified the licensed material. You do not have permission under this licence to share adapted material derived from this article or parts of it. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article’s Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by-nc-nd/4.0/.
+ Reprints and permissions
+About this article
+Cite this article
+Toufah, A., Kadim, M.A. & El Hafidi, M.Y. Overcoming SVM limitations in lung cancer classification with a quantum feature map.
+ BMC Artif. Intell. 1, 15 (2025). https://doi.org/10.1186/s44398-025-00016-3
+Download citation
+Received: 14 June 2025
+Revised: 06 November 2025
+Accepted: 07 November 2025
+Published: 09 December 2025
+Version of record: 09 December 2025
+DOI: https://doi.org/10.1186/s44398-025-00016-3
+Share this article
+Anyone you share the following link with will be able to read this content:
+Get shareable linkSorry, a shareable link is not currently available for this article.
+Copy shareable link to clipboard
+ Provided by the Springer Nature SharedIt content-sharing initiative
+ 
+Keywords
+Quantum computing
+Machine learning
+Quantum support vector machine
+Classification
+Lung cancer
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Ask a research question
+ 
+ 
+ Get related insights from Springer Nature content.
+ 
+ 
+ 
+ 
+ 
+ Can Quantum SVM improve recall in lung cancer classification over classical SVM?
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ How does quantum machine learning perform on imbalanced, real-world medical data?
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Or ask your own question
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Associated Content
+ 
+ 
+ 
+ Part of a collection:
+ 
+ 
+ AI in oncology: personalized treatment and predictive modeling
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Advertisement
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Search
+ 
+ 
+ 
+ Search by keyword or author
+ 
+ 
+ 
+ 
+ Search
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Navigation
+ 
+ 
+ 
+ 
+ Find a journal
+ 
+ 
+ 
+ 
+ 
+ Publish with us
+ 
+ 
+ 
+ 
+ 
+ Track your research
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Footer Navigation
+ 
+ 
+ 
+ 
+ 
+ 
+ Discover content
+ 
+ 
+ Journals A-Z
+ 
+ Books A-Z
+ 
+ Subjects A-Z
+ 
+ 
+ 
+ 
+ 
+ Publish with us
+ 
+ 
+ Journal finder
+ 
+ Publish your research
+ 
+ Language editing
+ 
+ Open access publishing
+ 
+ 
+ 
+ 
+ 
+ Products and services
+ 
+ 
+ Our products
+ 
+ Librarians
+ 
+ Societies
+ 
+ Partners and advertisers
+ 
+ 
+ 
+ 
+ 
+ Our brands
+ 
+ 
+ Springer
+ 
+ Nature Portfolio
+ 
+ BMC
+ 
+ Palgrave Macmillan
+ 
+ Apress
+ 
+ Discover
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Corporate Navigation
+ 
+ 
+ 
+ 
+ 
+ Your privacy choices/Manage cookies
+ 
+ 
+ 
+ 
+ 
+ Your US state privacy rights
+ 
+ 
+ 
+ 
+ 
+ 
+ Accessibility statement
+ 
+ 
+ 
+ 
+ 
+ 
+ Terms and conditions
+ 
+ 
+ 
+ 
+ 
+ 
+ Privacy policy
+ 
+ 
+ 
+ 
+ 
+ 
+ Help and support
+ 
+ 
+ 
+ 
+ 
+ 
+ Legal notice
+ 
+ 
+ 
+ 
+ 
+ 
+ Cancel contracts here
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 152.57.80.76
+ 
+ Not affiliated
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ © 2026 Springer Nature
+ 
+ 
+ 

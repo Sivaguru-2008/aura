@@ -157,6 +157,9 @@ from .enterprise import router as _enterprise_router  # noqa: E402
 
 app.include_router(_auth_router)
 app.include_router(_enterprise_router)
+from .api.agent import router as _agent_router  # noqa: E402
+
+app.include_router(_agent_router)
 
 
 @app.middleware("http")
@@ -723,7 +726,15 @@ async def recompute_case(case_id: str, payload: dict = Body(...)):
         from aura.schemas.contracts import ClinicalContext
         b.clinical_context = ClinicalContext(**context_payload)
         
-    # Update multimodal symptoms/history/labs from the priors/context payload if chest case
+    # Update multimodal symptoms/history/labs from the priors/context payload if chest case.
+    # Uploaded chest cases carry no multimodal block, which silently dropped the cough /
+    # BNP / CRP fields below. The reasoner already substitutes an empty
+    # MultimodalContext() for None, so creating one here is behaviour-identical for
+    # every field the payload does not set.
+    _brain_study = str(b.study_id).startswith("STU-MR")
+    if b.multimodal is None and not _brain_study:
+        from aura.schemas.contracts import MultimodalContext
+        b.multimodal = MultimodalContext()
     if b.multimodal:
         m = b.multimodal
         m.symptoms.fever = b.priors.fever
@@ -855,6 +866,14 @@ async def recompute_case(case_id: str, payload: dict = Body(...)):
             consensus_result=consensus_result,
         )
         b.drp = b.decision_readiness
+
+        # Decision assurance is derived from safety + readiness, both of which just
+        # changed; leaving the upload-time verdict in place reported a stale one.
+        if b.safety_controller is not None:
+            b.decision_assurance = pipeline().decision_assurance.evaluate(
+                safety=b.safety, readiness=b.decision_readiness,
+                controller=b.safety_controller,
+            )
 
         # Report
         b.report = pipeline().report.compose(b.vision, b.safety, b.recommendations,
@@ -1314,6 +1333,15 @@ def history_route():
     if idx.exists():
         return FileResponse(str(idx))
     return JSONResponse({"message": "History page not found."}, status_code=404)
+
+
+@app.get("/agent")
+def agent_route():
+    """Triage agent console: upload a study, watch the agent investigate and triage it."""
+    page = WEB_DIR / "agent.html"
+    if page.exists():
+        return FileResponse(str(page))
+    return JSONResponse({"message": "Agent page not found."}, status_code=404)
 
 
 @app.get("/quantum")

@@ -1,0 +1,185 @@
+{
+  "reexecuted_10_tasks": {
+    "n_tasks": 10,
+    "n_studies": 8,
+    "year": {
+      "n_with_data": 10,
+      "median": 2025.0,
+      "iqr": [
+        2024.25,
+        2025.0
+      ],
+      "min": 2023.0,
+      "max": 2026.0
+    },
+    "qubits": {
+      "n_with_data": 10,
+      "median": 6.0,
+      "iqr": [
+        5.0,
+        9.5
+      ],
+      "min": 4.0,
+      "max": 11.0
+    },
+    "sample_size": {
+      "n_with_data": 10,
+      "median": 768.0,
+      "iqr": [
+        327.25,
+        978.5
+      ],
+      "min": 195.0,
+      "max": 5875.0
+    },
+    "claimed_margin_pp": {
+      "n_with_data": 10,
+      "median": 2.105,
+      "iqr": [
+        0.9,
+        4.415
+      ],
+      "min": -1.0,
+      "max": 22.8
+    },
+    "scirep_pct": 50.0,
+    "public_data_pct": 100.0
+  },
+  "non_executed_s2_passed": {
+    "n_records": 126,
+    "year": {
+      "n_with_data": 93,
+      "median": 2025.0,
+      "iqr": [
+        2024.0,
+        2026.0
+      ],
+      "min": 2022.0,
+      "max": 2026.0
+    },
+    "qubits": {
+      "n_with_data": 13,
+      "median": 8.0,
+      "iqr": [
+        4.0,
+        13.0
+      ],
+      "min": 3.0,
+      "max": 60.0
+    },
+    "sample_size": {
+      "n_with_data": 2,
+      "median": 289.5,
+      "iqr": [
+        279.75,
+        299.25
+      ],
+      "min": 270.0,
+      "max": 309.0
+    },
+    "scirep_pct": 9.523809523809524,
+    "oa_available_pct": 79.59183673469387
+  },
+  "tasks_detail": [
+    {
+      "task": "ckd",
+      "study": "Parthasarathi et al.",
+      "year": 2025,
+      "venue": "Scientific Reports",
+      "qubits": 4,
+      "n": 400,
+      "claimed_margin_pp": 2.9,
+      "public_data": true
+    },
+    {
+      "task": "stack_parkinsons",
+      "study": "Daga et al. (PD)",
+      "year": 2025,
+      "venue": "Scientific Reports",
+      "qubits": 10,
+      "n": 195,
+      "claimed_margin_pp": 22.8,
+      "public_data": true
+    },
+    {
+      "task": "stack_pima",
+      "study": "Daga et al. (Pima)",
+      "year": 2025,
+      "venue": "Scientific Reports",
+      "qubits": 8,
+      "n": 768,
+      "claimed_margin_pp": 6.8,
+      "public_data": true
+    },
+    {
+      "task": "eeg_qsvm",
+      "study": "Aksoy & Cattan",
+      "year": 2024,
+      "venue": "Frontiers in Human Neuroscience",
+      "qubits": 10,
+      "n": 1044,
+      "claimed_margin_pp": 0.0,
+      "public_data": true
+    },
+    {
+      "task": "glioma",
+      "study": "Akpinar & Oduncuoglu",
+      "year": 2025,
+      "venue": "Scientific Reports",
+      "qubits": 5,
+      "n": 839,
+      "claimed_margin_pp": -1.0,
+      "public_data": true
+    },
+    {
+      "task": "heart_qnn",
+      "study": "Ghisoni et al.",
+      "year": 2024,
+      "venue": "Quantum Machine Intelligence",
+      "qubits": 11,
+      "n": 1025,
+      "claimed_margin_pp": 2.21,
+      "public_data": true
+    },
+    {
+      "task": "tudisco_heart_failure",
+      "study": "Tudisco et al. (HF)",
+      "year": 2025,
+      "venue": "IEEE IJCNN / arXiv",
+      "qubits": 5,
+      "n": 299,
+      "claimed_margin_pp": 2.0,
+      "public_data": true
+    },
+    {
+      "task": "tudisco_diabetes",
+      "study": "Tudisco et al. (Diabetes)",
+      "year": 2025,
+      "venue": "IEEE IJCNN / arXiv",
+      "qubits": 6,
+      "n": 768,
+      "claimed_margin_pp": 0.8,
+      "public_data": true
+    },
+    {
+      "task": "li_pd_telemon",
+      "study": "Li et al.",
+      "year": 2026,
+      "venue": "Scientific Reports",
+      "qubits": 6,
+      "n": 5875,
+      "claimed_margin_pp": 1.2,
+      "public_data": true
+    },
+    {
+      "task": "abdulsalam_cleveland",
+      "study": "Abdulsalam et al.",
+      "year": 2023,
+      "venue": "Intelligent Automation & Soft Computing",
+      "qubits": 5,
+      "n": 303,
+      "claimed_margin_pp": 4.92,
+      "public_data": true
+    }
+  ]
+}

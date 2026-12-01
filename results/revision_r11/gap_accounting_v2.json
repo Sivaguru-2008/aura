@@ -1,0 +1,387 @@
+{
+  "corner_matching_tolerance": 0.01,
+  "max_abs_symmetric_corner_mismatch": 0.006575283556415637,
+  "n_tasks": 10,
+  "n_qualifying_causal_attribution": 4,
+  "fidelity_counts": {
+    "Reproduced": 3,
+    "Direction reproduced, magnitude differs": 1,
+    "Not reproduced (sign differs or no gap)": 6
+  },
+  "tasks": [
+    {
+      "task_key": "ckd",
+      "task": "CKD (Parthasarathi et al.)",
+      "metric": "accuracy",
+      "factorial_source": "original_r7_within_1pp",
+      "published_delta": 0.029000000000000026,
+      "headline_author_delta": -0.1185,
+      "headline_author_ci95": [
+        -0.18367895325545863,
+        -0.05332104674454137
+      ],
+      "headline_symmetric_delta": -0.09649999999999999,
+      "headline_symmetric_ci95": [
+        -0.14917765844404313,
+        -0.043822341555956844
+      ],
+      "factorial_paper_corner": -0.1185,
+      "factorial_symmetric_corner": -0.10200000000000004,
+      "symmetric_corner_mismatch": -0.0055000000000000465,
+      "verdict_3way": "Reversed",
+      "fidelity_status": "Not reproduced (sign differs or no gap)",
+      "qualifies_for_causal_attribution": false,
+      "shift_S": -0.022000000000000006,
+      "main_effects_pure": {
+        "comparator": -0.004999999999999963,
+        "prep_scope": -0.01149999999999994
+      },
+      "explained_main_effects_E": -0.016499999999999904,
+      "interactions": {
+        "comparator*prep_scope": -5.551115123125783e-17
+      },
+      "interaction_sum_I": -5.551115123125783e-17,
+      "residual_R": -0.0055000000000000465,
+      "pct_S_explained_by_main_effects": 74.99999999999955,
+      "pct_explained_note": "computed",
+      "top_pure_factor": "prep_scope"
+    },
+    {
+      "task_key": "stack_parkinsons",
+      "task": "Parkinson's Voice (Daga et al.)",
+      "metric": "specificity",
+      "factorial_source": "r11_corner_matched_rerun",
+      "published_delta": 0.22799999999999998,
+      "headline_author_delta": 0.2897777777777778,
+      "headline_author_ci95": [
+        0.12135783060249594,
+        0.45819772495305966
+      ],
+      "headline_symmetric_delta": 0.003333333333333337,
+      "headline_symmetric_ci95": [
+        -0.2606480124112468,
+        0.2673146790779135
+      ],
+      "factorial_paper_corner": 0.2897777777777778,
+      "factorial_symmetric_corner": 0.003333333333333337,
+      "symmetric_corner_mismatch": 0.0,
+      "verdict_3way": "Inconclusive",
+      "fidelity_status": "Reproduced",
+      "qualifies_for_causal_attribution": true,
+      "shift_S": 0.28644444444444445,
+      "main_effects_pure": {
+        "comparator": 0.016666666666666656,
+        "cv_unit": -0.04333333333333334,
+        "pca_scope": -0.10000000000000002
+      },
+      "explained_main_effects_E": -0.1266666666666667,
+      "interactions": {
+        "comparator*cv_unit": 0.28866666666666674,
+        "comparator*pca_scope": 0.08333333333333336,
+        "cv_unit*pca_scope": 0.20533333333333334,
+        "comparator*cv_unit*pca_scope": -0.16422222222222224
+      },
+      "interaction_sum_I": 0.4131111111111112,
+      "residual_R": -5.551115123125783e-17,
+      "pct_S_explained_by_main_effects": -44.22032583397984,
+      "pct_explained_note": "computed",
+      "top_pure_factor": "pca_scope"
+    },
+    {
+      "task_key": "stack_pima",
+      "task": "Pima Diabetes (Daga et al.)",
+      "metric": "sensitivity",
+      "factorial_source": "original_r7_within_1pp",
+      "published_delta": 0.06799999999999995,
+      "headline_author_delta": 0.14840455840455843,
+      "headline_author_ci95": [
+        0.09823419653364271,
+        0.19857492027547416
+      ],
+      "headline_symmetric_delta": -0.05302585604472397,
+      "headline_symmetric_ci95": [
+        -0.11009884082323695,
+        0.00404712873378902
+      ],
+      "factorial_paper_corner": 0.14840455840455843,
+      "factorial_symmetric_corner": -0.05960113960113961,
+      "symmetric_corner_mismatch": -0.006575283556415637,
+      "verdict_3way": "Claimed magnitude excluded",
+      "fidelity_status": "Direction reproduced, magnitude differs",
+      "qualifies_for_causal_attribution": true,
+      "shift_S": 0.2014304144492824,
+      "main_effects_pure": {
+        "comparator": 0.2018803418803419,
+        "pca_scope": 0.01811965811965812
+      },
+      "explained_main_effects_E": 0.22000000000000003,
+      "interactions": {
+        "comparator*pca_scope": -0.01199430199430198
+      },
+      "interaction_sum_I": -0.01199430199430198,
+      "residual_R": -0.006575283556415658,
+      "pct_S_explained_by_main_effects": 109.21885883097025,
+      "pct_explained_note": "computed",
+      "top_pure_factor": "comparator"
+    },
+    {
+      "task_key": "eeg_qsvm",
+      "task": "Schizophrenia EEG (Aksoy & Cattan)",
+      "metric": "accuracy",
+      "factorial_source": "r11_corner_matched_rerun",
+      "published_delta": 0.0,
+      "headline_author_delta": -0.014485000738879874,
+      "headline_author_ci95": [
+        -0.040503320624840654,
+        0.011533319147080908
+      ],
+      "headline_symmetric_delta": -0.07602941176470587,
+      "headline_symmetric_ci95": [
+        -0.23417565773817048,
+        0.08211683420875873
+      ],
+      "factorial_paper_corner": -0.014485000738879874,
+      "factorial_symmetric_corner": -0.07602941176470587,
+      "symmetric_corner_mismatch": 0.0,
+      "verdict_3way": "Claimed magnitude excluded",
+      "fidelity_status": "Not reproduced (sign differs or no gap)",
+      "qualifies_for_causal_attribution": false,
+      "shift_S": 0.061544411025826,
+      "main_effects_pure": {
+        "comparator": 0.004705882352941157,
+        "cv_unit": 0.06908197075194787
+      },
+      "explained_main_effects_E": 0.07378785310488903,
+      "interactions": {
+        "comparator*cv_unit": -0.012243442079063027
+      },
+      "interaction_sum_I": -0.012243442079063027,
+      "residual_R": 0.0,
+      "pct_S_explained_by_main_effects": 119.89367007497283,
+      "pct_explained_note": "computed",
+      "top_pure_factor": "cv_unit"
+    },
+    {
+      "task_key": "glioma",
+      "task": "Glioma Grading (Akpinar & Oduncuoglu)",
+      "metric": "accuracy",
+      "factorial_source": "r11_corner_matched_rerun",
+      "published_delta": -0.010000000000000009,
+      "headline_author_delta": 0.0040490447676076345,
+      "headline_author_ci95": [
+        -0.010841747987631333,
+        0.0189398375228466
+      ],
+      "headline_symmetric_delta": 0.0019090390647276934,
+      "headline_symmetric_ci95": [
+        -0.012235382387971082,
+        0.01605346051742647
+      ],
+      "factorial_paper_corner": 0.0040490447676076345,
+      "factorial_symmetric_corner": 0.0019090390647276934,
+      "symmetric_corner_mismatch": 0.0,
+      "verdict_3way": "Inconclusive",
+      "fidelity_status": "Not reproduced (sign differs or no gap)",
+      "qualifies_for_causal_attribution": false,
+      "shift_S": 0.0021400057028799413,
+      "main_effects_pure": {
+        "comparator": 0.003806672369546611,
+        "prep_scope": -0.0016666666666666741
+      },
+      "explained_main_effects_E": 0.002140005702879937,
+      "interactions": {
+        "comparator*prep_scope": 4.553649124439119e-18
+      },
+      "interaction_sum_I": 4.553649124439119e-18,
+      "residual_R": -2.168404344971009e-19,
+      "pct_S_explained_by_main_effects": null,
+      "pct_explained_note": "shift too small to decompose (|S| < 2 pp)",
+      "top_pure_factor": "comparator"
+    },
+    {
+      "task_key": "heart_qnn",
+      "task": "Heart Disease 10% (Ghisoni et al.)",
+      "metric": "accuracy",
+      "factorial_source": "r11_corner_matched_rerun",
+      "published_delta": 0.02210000000000001,
+      "headline_author_delta": 0.01746495604656688,
+      "headline_author_ci95": [
+        -0.14262034809901825,
+        0.17755026019215203
+      ],
+      "headline_symmetric_delta": -0.026404133998574483,
+      "headline_symmetric_ci95": [
+        -0.24752602771458548,
+        0.19471775971743654
+      ],
+      "factorial_paper_corner": 0.01746495604656688,
+      "factorial_symmetric_corner": -0.026404133998574483,
+      "symmetric_corner_mismatch": 0.0,
+      "verdict_3way": "Inconclusive",
+      "fidelity_status": "Reproduced",
+      "qualifies_for_causal_attribution": true,
+      "shift_S": 0.04386909004514136,
+      "main_effects_pure": {
+        "comparator": 0.01986338797814208,
+        "stopping": 0.02400570206699928
+      },
+      "explained_main_effects_E": 0.04386909004514136,
+      "interactions": {
+        "comparator*stopping": 0.0
+      },
+      "interaction_sum_I": 0.0,
+      "residual_R": 0.0,
+      "pct_S_explained_by_main_effects": 99.99999999999999,
+      "pct_explained_note": "computed",
+      "top_pure_factor": "stopping"
+    },
+    {
+      "task_key": "tudisco_heart_failure",
+      "task": "Heart Failure (Tudisco et al.)",
+      "metric": "f1",
+      "factorial_source": "r11_corner_matched_rerun",
+      "published_delta": 0.019999999999999962,
+      "headline_author_delta": 0.017541204849484574,
+      "headline_author_ci95": [
+        -0.09503739771509066,
+        0.13011980741405982
+      ],
+      "headline_symmetric_delta": -0.10761577735312873,
+      "headline_symmetric_ci95": [
+        -0.2132538047459868,
+        -0.0019777499602706694
+      ],
+      "factorial_paper_corner": 0.017541204849484574,
+      "factorial_symmetric_corner": -0.10761577735312873,
+      "symmetric_corner_mismatch": 0.0,
+      "verdict_3way": "Reversed",
+      "fidelity_status": "Reproduced",
+      "qualifies_for_causal_attribution": true,
+      "shift_S": 0.12515698220261331,
+      "main_effects_pure": {
+        "comparator": 0.14788070062237849,
+        "prep_scope": -0.01096071377926712
+      },
+      "explained_main_effects_E": 0.13691998684311135,
+      "interactions": {
+        "comparator*prep_scope": -0.011763004640498065
+      },
+      "interaction_sum_I": -0.011763004640498065,
+      "residual_R": 2.7755575615628914e-17,
+      "pct_S_explained_by_main_effects": 109.39860040844962,
+      "pct_explained_note": "computed",
+      "top_pure_factor": "comparator"
+    },
+    {
+      "task_key": "tudisco_diabetes",
+      "task": "Diabetes QSVM (Tudisco et al.)",
+      "metric": "f1",
+      "factorial_source": "r11_corner_matched_rerun",
+      "published_delta": 0.008000000000000007,
+      "headline_author_delta": -0.043096369074956356,
+      "headline_author_ci95": [
+        -0.08908143833196222,
+        0.0028887001820495084
+      ],
+      "headline_symmetric_delta": -0.09162001333183423,
+      "headline_symmetric_ci95": [
+        -0.14363900115962328,
+        -0.03960102550404518
+      ],
+      "factorial_paper_corner": -0.043096369074956356,
+      "factorial_symmetric_corner": -0.09162001333183423,
+      "symmetric_corner_mismatch": 0.0,
+      "verdict_3way": "Reversed",
+      "fidelity_status": "Not reproduced (sign differs or no gap)",
+      "qualifies_for_causal_attribution": false,
+      "shift_S": 0.04852364425687787,
+      "main_effects_pure": {
+        "comparator": 0.051967035123104806,
+        "prep_scope": -0.0029194479877899526
+      },
+      "explained_main_effects_E": 0.04904758713531485,
+      "interactions": {
+        "comparator*prep_scope": -0.0005239428784369893
+      },
+      "interaction_sum_I": -0.0005239428784369893,
+      "residual_R": 6.938893903907228e-18,
+      "pct_S_explained_by_main_effects": 101.07976819643491,
+      "pct_explained_note": "computed",
+      "top_pure_factor": "comparator"
+    },
+    {
+      "task_key": "li_pd_telemon",
+      "task": "Parkinson's Telemonitoring (Li et al.)",
+      "metric": "accuracy",
+      "factorial_source": "r11_corner_matched_rerun",
+      "published_delta": 0.01200000000000001,
+      "headline_author_delta": -0.03686808510638298,
+      "headline_author_ci95": [
+        -0.06621125175687952,
+        -0.007524918455886449
+      ],
+      "headline_symmetric_delta": 0.008883961000343967,
+      "headline_symmetric_ci95": [
+        -0.06428755413898622,
+        0.08205547613967416
+      ],
+      "factorial_paper_corner": -0.03686808510638298,
+      "factorial_symmetric_corner": 0.008883961000343967,
+      "symmetric_corner_mismatch": 0.0,
+      "verdict_3way": "Inconclusive",
+      "fidelity_status": "Not reproduced (sign differs or no gap)",
+      "qualifies_for_causal_attribution": false,
+      "shift_S": -0.04575204610672695,
+      "main_effects_pure": {
+        "comparator": -0.03700817024339356,
+        "cv_unit": -0.40210949291523757
+      },
+      "explained_main_effects_E": -0.4391176631586311,
+      "interactions": {
+        "comparator*cv_unit": 0.3933656170519042
+      },
+      "interaction_sum_I": 0.3933656170519042,
+      "residual_R": -5.551115123125783e-17,
+      "pct_S_explained_by_main_effects": 959.7771040322225,
+      "pct_explained_note": "computed",
+      "top_pure_factor": "cv_unit"
+    },
+    {
+      "task_key": "abdulsalam_cleveland",
+      "task": "Cleveland Heart (Abdulsalam et al.)",
+      "metric": "accuracy",
+      "factorial_source": "original_r7_within_1pp",
+      "published_delta": 0.04919999999999991,
+      "headline_author_delta": -0.05803278688524589,
+      "headline_author_ci95": [
+        -0.13023202753150404,
+        0.014166453761012249
+      ],
+      "headline_symmetric_delta": -0.06137704918032789,
+      "headline_symmetric_ci95": [
+        -0.1197931406253752,
+        -0.0029609577352805727
+      ],
+      "factorial_paper_corner": -0.05803278688524589,
+      "factorial_symmetric_corner": -0.05869945355191257,
+      "symmetric_corner_mismatch": 0.0026775956284153177,
+      "verdict_3way": "Reversed",
+      "fidelity_status": "Not reproduced (sign differs or no gap)",
+      "qualifies_for_causal_attribution": false,
+      "shift_S": 0.003344262295081994,
+      "main_effects_pure": {
+        "comparator": -0.0013989071038251338,
+        "prep_scope": 0.0013224043715847067
+      },
+      "explained_main_effects_E": -7.650273224042714e-05,
+      "interactions": {
+        "comparator*prep_scope": 0.0007431693989071037
+      },
+      "interaction_sum_I": 0.0007431693989071037,
+      "residual_R": 0.0026775956284153177,
+      "pct_S_explained_by_main_effects": null,
+      "pct_explained_note": "shift too small to decompose (|S| < 2 pp)",
+      "top_pure_factor": "comparator"
+    }
+  ]
+}

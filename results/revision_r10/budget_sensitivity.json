@@ -1,0 +1,185 @@
+{
+  "note": "Quantum arm held at its audit grid (16-32 configs); classical arm varied across 4, 16, 64 configs on the 4 smallest tabular tasks.",
+  "results": [
+    {
+      "task": "tudisco_heart_failure",
+      "n": 299,
+      "primary_metric": "f1",
+      "quantum_budget": 32,
+      "classical_budget": 4,
+      "mean_delta": -0.10016253030043379,
+      "ci95": [
+        -0.2036158948466709,
+        0.0032908342458033146
+      ],
+      "p_nb": 0.05714178868410823,
+      "verdict": "NOT SUPPORTED",
+      "runtime_s": 656.5
+    },
+    {
+      "task": "tudisco_heart_failure",
+      "n": 299,
+      "primary_metric": "f1",
+      "quantum_budget": 32,
+      "classical_budget": 16,
+      "mean_delta": -0.10761577735312873,
+      "ci95": [
+        -0.2132538047459868,
+        -0.0019777499602706694
+      ],
+      "p_nb": 0.04617868906537755,
+      "verdict": "REVERSED",
+      "runtime_s": 656.5
+    },
+    {
+      "task": "tudisco_heart_failure",
+      "n": 299,
+      "primary_metric": "f1",
+      "quantum_budget": 32,
+      "classical_budget": 64,
+      "mean_delta": -0.1140939618559862,
+      "ci95": [
+        -0.21659799268397728,
+        -0.011589931027995118
+      ],
+      "p_nb": 0.03062949572884307,
+      "verdict": "REVERSED",
+      "runtime_s": 656.5
+    },
+    {
+      "task": "abdulsalam_cleveland",
+      "n": 303,
+      "primary_metric": "accuracy",
+      "quantum_budget": 24,
+      "classical_budget": 4,
+      "mean_delta": -0.0560546448087432,
+      "ci95": [
+        -0.11164124105276185,
+        -0.00046804856472453665
+      ],
+      "p_nb": 0.04824776657938783,
+      "verdict": "REVERSED",
+      "runtime_s": 332.5
+    },
+    {
+      "task": "abdulsalam_cleveland",
+      "n": 303,
+      "primary_metric": "accuracy",
+      "quantum_budget": 24,
+      "classical_budget": 16,
+      "mean_delta": -0.06137704918032789,
+      "ci95": [
+        -0.1197931406253752,
+        -0.0029609577352805727
+      ],
+      "p_nb": 0.040255055156041025,
+      "verdict": "REVERSED",
+      "runtime_s": 332.5
+    },
+    {
+      "task": "abdulsalam_cleveland",
+      "n": 303,
+      "primary_metric": "accuracy",
+      "quantum_budget": 24,
+      "classical_budget": 64,
+      "mean_delta": -0.07132240437158471,
+      "ci95": [
+        -0.12630396637168956,
+        -0.01634084237147987
+      ],
+      "p_nb": 0.013173719267439557,
+      "verdict": "REVERSED",
+      "runtime_s": 332.5
+    },
+    {
+      "task": "ckd",
+      "n": 400,
+      "primary_metric": "accuracy",
+      "quantum_budget": 16,
+      "classical_budget": 4,
+      "mean_delta": -0.0975,
+      "ci95": [
+        -0.14948300462519326,
+        -0.04551699537480676
+      ],
+      "p_nb": 0.0007293696421906845,
+      "verdict": "REVERSED",
+      "runtime_s": 893.5
+    },
+    {
+      "task": "ckd",
+      "n": 400,
+      "primary_metric": "accuracy",
+      "quantum_budget": 16,
+      "classical_budget": 16,
+      "mean_delta": -0.09649999999999999,
+      "ci95": [
+        -0.14917765844404313,
+        -0.043822341555956844
+      ],
+      "p_nb": 0.0009149765954233426,
+      "verdict": "REVERSED",
+      "runtime_s": 893.5
+    },
+    {
+      "task": "ckd",
+      "n": 400,
+      "primary_metric": "accuracy",
+      "quantum_budget": 16,
+      "classical_budget": 64,
+      "mean_delta": -0.09449999999999999,
+      "ci95": [
+        -0.15022824704831564,
+        -0.038771752951684335
+      ],
+      "p_nb": 0.0018432191689926535,
+      "verdict": "REVERSED",
+      "runtime_s": 893.5
+    },
+    {
+      "task": "stack_pima",
+      "n": 768,
+      "primary_metric": "sensitivity",
+      "quantum_budget": 16,
+      "classical_budget": 4,
+      "mean_delta": -0.014088050314465403,
+      "ci95": [
+        -0.08027084993574742,
+        0.05209474930681661
+      ],
+      "p_nb": 0.6643504079711261,
+      "verdict": "NOT SUPPORTED",
+      "runtime_s": 702.8
+    },
+    {
+      "task": "stack_pima",
+      "n": 768,
+      "primary_metric": "sensitivity",
+      "quantum_budget": 16,
+      "classical_budget": 16,
+      "mean_delta": -0.05302585604472397,
+      "ci95": [
+        -0.11009884082323695,
+        0.00404712873378902
+      ],
+      "p_nb": 0.06714546107556525,
+      "verdict": "NOT SUPPORTED",
+      "runtime_s": 702.8
+    },
+    {
+      "task": "stack_pima",
+      "n": 768,
+      "primary_metric": "sensitivity",
+      "quantum_budget": 16,
+      "classical_budget": 64,
+      "mean_delta": -0.04704402515723271,
+      "ci95": [
+        -0.10926612535018784,
+        0.015178075035722431
+      ],
+      "p_nb": 0.1317457162582751,
+      "verdict": "NOT SUPPORTED",
+      "runtime_s": 702.8
+    }
+  ]
+}

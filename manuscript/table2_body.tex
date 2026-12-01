@@ -1,19 +1,21 @@
-\begin{tabular}{p{3.4cm} c c c c c c c}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{p{2.7cm} l c c c c}
 \toprule
-\textbf{Task (Study)} & \textbf{Metric} & \textbf{Paper Cell} & \textbf{Symm. Cell} & \textbf{Comp.} & \textbf{Leakage} & \textbf{Prep.} & \textbf{Stop.} \\
+\textbf{Task} & \textbf{Metric} & \textbf{Comparator} & \textbf{Leakage} & \textbf{Preprocessing} & \textbf{Stopping} \\
 \midrule
-PD Voice (Daga) & Spec. & +28.2\% & +3.7\% & +15.0\% & +11.9\% & $-$1.1\% & --- \\
-Diabetes Stack (Daga) & Sens. & +14.8\% & $-$6.0\% & +19.6\% & --- & +1.2\% & --- \\
-CKD (Parthasarathi) & Acc. & $-$11.8\% & $-$10.2\% & $-$0.5\% & --- & $-$1.1\% & --- \\
-Glioma TCGA (Akpinar) & Acc. & 0.0\% & $-$1.1\% & +1.1\% & --- & 0.0\% & --- \\
-Heart 10\% (Ghisoni) & Acc. & +1.2\% & $-$5.5\% & +4.2\% & --- & --- & +2.5\% \\
-Schiz. EEG (Aksoy) & Acc. & $-$3.7\% & $-$17.7\% & +0.9\% & +13.1\% & --- & --- \\
-Heart Fail. (Tudisco) & F1 & $-$11.8\% & $-$30.0\% & +17.4\% & --- & +0.9\% & --- \\
-Diabetes QSVM (Tudisco) & F1 & 0.0\% & $-$5.8\% & +5.7\% & --- & +0.1\% & --- \\
-PD Telemon. (Li) & Acc. & $-$8.9\% & +4.2\% & +15.0\% & $-$28.1\% & --- & --- \\
-Cleveland (Abdulsalam) & Acc. & $-$5.8\% & $-$5.9\% & $-$0.1\% & --- & +0.2\% & --- \\
+PD Voice (Daga) & Spec. & +1.67\% & $-$4.33\% & $-$10.00\% & --- \\
+Diabetes Stack (Daga) & Sens. & +20.19\% & --- & +1.81\% & --- \\
+CKD (Parthasarathi) & Acc. & $-$0.50\% & --- & $-$1.15\% & --- \\
+Glioma TCGA (Akpinar) & Acc. & +0.38\% & --- & $-$0.17\% & --- \\
+Heart 10\% (Ghisoni) & Acc. & +1.99\% & --- & --- & +2.40\% \\
+Schiz. EEG (Aksoy) & Acc. & +0.47\% & +6.91\% & --- & --- \\
+Heart Fail. (Tudisco) & F1 & +14.79\% & --- & $-$1.10\% & --- \\
+Diabetes QSVM (Tudisco) & F1 & +5.20\% & --- & $-$0.29\% & --- \\
+PD Telemon. (Li) & Acc. & $-$3.70\% & $-$40.21\% & --- & --- \\
+Cleveland (Abdulsalam) & Acc. & $-$0.14\% & --- & +0.13\% & --- \\
 \midrule
-\multicolumn{4}{l}{\textbf{Random-Effects Pooled ($k \ge 2$) / Single-Task ($k=1$):}} & \textbf{+7.34\%} [+2.09, +12.60] ($k=10$, $I^2=83.1\%$) & \textbf{$-$1.38\%} [$-$32.14, +29.38] ($k=3$, $I^2=96.8\%$) & \textbf{+0.06\%} [$-$2.12, +2.24] ($k=7$, $I^2=0.0\%$) & +2.48\% [$-$10.67, +15.64] ($k=1$, single task) \\
-\multicolumn{8}{l}{\small \textit{Leakage breakdown:} primary $k=3$ pool (Voice, EEG, Li) gives $-$1.38\% ($I^2=96.8\%$) because on Li et al.\ (42 subjects), XGBoost memorised participant voiceprints by $+51.0$\,pts ($99.25\%$ vs $48.24\%$), shifting $\Delta$ by $-28.1$\,pts; homogeneous-pair sensitivity (Voice + EEG, $k=2$) gives +12.73\% [+4.80, +20.66] ($I^2=0\%$).} \\
+\multicolumn{2}{l}{\textbf{Pooled (95\% CI)}} & \textbf{+4.17\%} [$-$0.92, +9.26] ($k=10$) & \textbf{$-$13.36\%} [$-$48.67, +21.94] ($k=3$) & \textbf{$-$0.16\%} [$-$2.01, +1.69] ($k=7$) & +2.40\% ($k=1$) \\
+\multicolumn{6}{p{0.96\textwidth}}{\scriptsize \textit{95\% Prediction Intervals (DerSimonian--Laird, $t_{k-2}$, $k \ge 4$ only):} Pooled re-test [$-$16.68\%, +6.21\%]; Comparator [$-$10.71\%, +19.05\%]; Preprocessing [$-$2.59\%, +2.27\%]; Subject leakage ($k=3$) and stopping ($k=1$): PI not informative ($k < 4$).} \\
 \bottomrule
 \end{tabular}

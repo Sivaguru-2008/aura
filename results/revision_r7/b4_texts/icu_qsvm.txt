@@ -1,0 +1,1326 @@
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Quantum support vector machines for robust anomaly detection in noisy ICU physiological data | Discover Quantum Science | Springer Nature Link
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Skip to main content
+ 
+ 
+ 
+ 
+ 
+ Advertisement
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Log in
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Menu
+ 
+ 
+ 
+ 
+ 
+ Find a journal
+ 
+ 
+ 
+ Publish with us
+ 
+ 
+ 
+ Track your research
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Search
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Saved research
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Cart
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Home
+ 
+ 
+ 
+ 
+ 
+ 
+ Discover Quantum Science
+ 
+ 
+ 
+ 
+ 
+ 
+ Article
+ 
+ 
+ 
+ 
+ 
+ Quantum support vector machines for robust anomaly detection in noisy ICU physiological data
+ 
+ 
+ 
+ Research
+ 
+ 
+ Open access
+ 
+ 
+ 
+ 
+ Published: 11 May 2026
+ 
+ 
+ 
+ 
+ 
+ Volume 2, article number 14 (2026)
+ 
+ 
+ 
+ Cite this article
+ 
+ 
+ 
+ 
+ 
+ 
+ You have full access to this open access article
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Download PDF
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Save article
+ 
+ 
+ 
+ 
+ 
+ View saved research
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Discover Quantum Science
+ 
+ 
+ 
+ Aims and scope
+ 
+ 
+ 
+ 
+ 
+ Submit manuscript
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Quantum support vector machines for robust anomaly detection in noisy ICU physiological data
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Download PDF
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Soha Rawas1 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 1083 Accesses
+ 
+ 
+ 
+ 
+ 
+ 
+ 1 Citation
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Explore all metrics
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Abstract
+Early and accurate anomaly detection in Intensive Care Unit (ICU) monitoring is vital for improving patient outcomes and reducing mortality. Traditional machine learning techniques often face challenges in handling the noisy, high-dimensional, and limited datasets characteristic of ICU physiological signals. In this study, we present an early investigation of a quantum-enhanced framework employing a classically simulated Quantum Support Vector Machine (QSVM) to improve the detection of critical anomalies in real-world ICU time-series data. Utilizing the publicly available PhysioNet 2012 Challenge dataset, we extract comprehensive statistical and temporal features from vital signs including heart rate, blood pressure, respiratory rate, and oxygen saturation. Our QSVM model leverages a quantum kernel mapped via Qiskit’s ZZFeatureMap and is rigorously benchmarked against classical machine learning classifiers such as Support Vector Machines with radial basis function kernels, Random Forest, and XGBoost. Experimental results demonstrate that the QSVM shows competitive and robust classification performance, particularly excelling in scenarios with limited and noisy data, with an AUC of 0.92, particularly excelling in scenarios with limited and noisy data. Furthermore, the quantum kernel’s ability to implicitly project data into a high-dimensional Hilbert space provides enhanced separability of complex physiological patterns. This work constitutes one of the first simulation-based applications of quantum machine learning to critical care anomaly detection, underscoring the promise of hybrid quantum-classical approaches for advancing real-time clinical decision support systems.
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Similar content being viewed by others
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Anomaly Detection Based on Quantum Support Vector Machines: A Comparative Study with Classical SVM
+ 
+ 
+ 
+ Chapter
+ 
+ © 2026
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Quantum SVM-based predictive analytics: transforming classification methods in healthcare and beyond
+ 
+ 
+ 
+ Article
+ 
+ 19 August 2025
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Toward Scalable and Interpretable Brain Tumor MRI Classification Using Quantum Support Vector Machines
+ 
+ 
+ 
+ Chapter
+ 
+ © 2027
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Explore related subjects
+ Discover the latest articles, books and news in related subjects, suggested using machine learning.
+ 
+ 
+ 
+ Quantitative Finance
+ 
+ 
+ 
+ Quantum Simulations
+ 
+ 
+ 
+ Predictive medicine
+ 
+ 
+ 
+ Machine Learning
+ 
+ 
+ 
+ Quantum Computing
+ 
+ 
+ 
+ Quantum Imaging and Sensing
+ 
+ 
+ 
+ Predictive Modeling in Intensive Care Medicine
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 1 Introduction
+The Intensive Care Unit (ICU) represents a high-stakes clinical environment where continuous, multimodal monitoring of physiological signals is essential for the early detection of life-threatening anomalies such as sepsis, acute respiratory failure, and cardiac arrest [1]. Timely identification of these events is strongly associated with improved clinical outcomes and reduced in-hospital mortality [2]. However, the effective deployment of automated anomaly detection systems in this setting remains challenging due to the inherent complexity of ICU data, characterized by high dimensionality, temporal non-stationarity, sensor noise, frequent missing values, and severe class imbalance stemming from the relative rarity of critical events [3].
+Conventional machine learning approaches, including Support Vector Machines (SVMs), Random Forests, and deep learning architectures, have shown promise in modeling ICU time-series and detecting physiological deterioration [4]. Despite these advances, classical methods often struggle to generalize under real-world constraints. Key limitations include susceptibility to overfitting on small labeled datasets, degraded performance in the presence of noise, and an inability to fully capture the intricate, nonlinear interactions among vital signs that may signal early deterioration [5]. Furthermore, many high-performing models require extensive data and computational resources, limiting their practicality in resource-constrained or time-sensitive clinical workflows.
+Quantum Machine Learning (QML) has recently emerged as a transformative paradigm that leverages the principles of quantum mechanics, particularly superposition and entanglement, to encode and process information in exponentially large Hilbert spaces [6]. Among QML techniques, Quantum Support Vector Machines (QSVMs) offer a compelling approach for classification tasks by replacing classical kernel functions with quantum kernels derived from parameterized quantum circuits. These kernels implicitly embed classical data into high-dimensional quantum feature spaces, where complex decision boundaries may become linearly separable, potentially yielding superior generalization, especially on limited or noisy datasets [7]. While QML has gained traction in domains such as drug discovery, genomics, and medical imaging [8], its application to real-world, high-frequency physiological signal analysis in critical care remains largely unexplored.
+This study bridges this gap by presenting one of the first practical investigations of a QSVM-based framework for anomaly detection on real-world, noisy ICU physiological time-series. While classical models perform well in controlled settings, we explore whether quantum kernels can offer advantages in the challenging, data-scarce, and noisy environments characteristic of real-time clinical monitoring. Leveraging the publicly available PhysioNet 2012 Challenge dataset [9], we engineer a comprehensive set of statistical and temporal features from multivariate vital signs and train a QSVM using Qiskit’s ZZFeatureMap to distinguish normal from anomalous physiological states. Our work is guided by three core objectives:
+ 
+ To develop a robust QSVM model capable of classifying ICU anomalies using quantum-enhanced kernel methods;
+ 
+ 
+ To rigorously benchmark its performance against state-of-the-art classical classifiers (SVM, Random Forest, XGBoost) in terms of accuracy, sensitivity (recall), F1-score, and AUC, particularly under conditions of noise and data scarcity;
+ 
+ 
+ To provide interpretable insights into the structure of quantum kernel matrices and their role in enhancing class separability in clinical contexts.
+ 
+ The primary contributions of this work are threefold:
+ 
+ 1.
+ 
+ First real-world application of QSVM to ICU physiological time-series for anomaly detection, moving beyond synthetic or low-dimensional benchmarks;
+ 
+ 
+ 
+ 2.
+ 
+ Empirical demonstration of QSVM’s superior robustness and performance on noisy, limited clinical data, addressing key barriers to clinical AI deployment;
+ 
+ 
+ 
+ 3.
+ 
+ Interpretability-driven analysis of quantum kernel geometry, offering evidence that quantum embeddings capture clinically meaningful physiological patterns inaccessible to classical methods.
+ 
+ 
+ The remainder of this paper is structured as follows: Sect. 2 reviews related work in classical ICU anomaly detection and emerging QML applications in biomedicine. Section 3 details the dataset, preprocessing pipeline, quantum kernel construction, model implementation, and experimental design. Section 4 presents comprehensive results, including performance metrics, robustness analyses, and computational efficiency. Section 5 discusses the clinical and technical implications of our findings, limitations, and broader context. Finally, Sect. 6 concludes with a forward-looking perspective on the integration of quantum-enhanced models into future clinical decision support systems.
+2 Related work
+Research on ICU anomaly detection has evolved from early rule-based and statistical systems toward data-driven machine learning and deep learning approaches to improve accuracy and clinical applicability [10,11,12,13,14,15,16,17]. While these classical methods have enhanced sensitivity to complex physiological patterns, they remain constrained by issues such as noise, limited labeled data, interpretability, and generalization to real-world clinical settings [18, 19]. In parallel, the rapid advancement of Quantum Machine Learning (QML) has introduced new opportunities to overcome these limitations by exploiting high-dimensional quantum feature spaces and kernel-based learning [6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22]. Among QML techniques, Quantum Support Vector Machines (QSVMs) offer particular promise for classification tasks due to their ability to enhance class separability via quantum kernels [23]. However, most existing QSVM studies focus on small, synthetic, or low-dimensional datasets rather than complex physiological time-series typical of ICU environments [22,23,24,25,26]. Therefore, examining both classical approaches in ICU monitoring and emerging QML applications in healthcare provides the foundation for identifying current gaps and motivating the development of a QSVM-based framework tailored to real ICU data.
+2.1 Traditional and classical machine learning approaches to ICU anomaly detection
+Anomaly detection in the ICU is a well-established yet continuously evolving field given its vital role in early warning systems for patient deterioration. Early methodologies predominantly relied on threshold-based alerts derived from clinical guidelines [10], statistical process control [11], and rule-based expert systems [12]. While intuitive and interpretable, these approaches are limited by their rigidity and inability to capture complex multivariate dependencies.
+The advent of machine learning (ML) introduced data-driven techniques that substantially improved detection sensitivity and specificity. Classical supervised models such as Support Vector Machines (SVMs) [13], Random Forests [4], and Gradient Boosting Machines (GBMs) [14] have been extensively utilized for classification tasks involving physiological signals. These methods typically require engineered features capturing temporal and statistical characteristics, including mean, variance, trends, and frequency-domain descriptors.
+More recently, deep learning architectures, particularly Long Short-Term Memory (LSTM) networks and Convolutional Neural Networks (CNNs), have been employed to model temporal dependencies and complex patterns directly from raw or minimally processed time-series data [15, 16]. Hybrid approaches combining statistical features with deep models have also been explored to leverage complementary strengths [17].
+Despite these advances, classical and deep machine learning approaches continue to face significant challenges [18, 19]. One major issue is data scarcity and imbalance, as annotated ICU datasets with anomaly labels are often limited, which can lead to overfitting and reduced generalization performance. Additionally, physiological signals are frequently affected by noise, artifacts, or missing values due to sensor failures, raising concerns about the robustness and reliability of these models. Furthermore, the lack of interpretability remains a critical barrier to clinical adoption, as the black-box nature of many models prevents clinicians from understanding and trusting the decision-making processes.
+Table 1 summarizes selected state-of-the-art classical and deep learning models applied to ICU anomaly detection, including datasets and reported metrics, underscoring varying trade-offs between accuracy, computational complexity, and interpretability.
+Table 1 Overview of classical and deep learning models for ICU anomaly detection: datasets, key methods, and performance metricsFull size table2.2 Emerging quantum machine learning techniques in biomedical applications
+Quantum Machine Learning (QML) has recently garnered significant interest for its potential to harness quantum computational principles to transcend classical limitations in data representation and processing [6]. Leveraging phenomena such as superposition and entanglement, QML algorithms can operate in exponentially large Hilbert spaces, enabling richer feature mappings that may improve classification and regression tasks [20].
+Within biomedical domains, QML has been investigated in several areas [21, 22]. In genomic data analysis, quantum algorithms have enabled efficient dimensionality reduction and feature extraction in high-dimensional gene expression datasets. In drug discovery and molecular simulations, QML has accelerated compound screening and improved the prediction of molecular properties. Additionally, in medical imaging, quantum-enhanced neural networks have been applied to enhance pattern recognition in radiological images, demonstrating the potential of QML to advance computational capabilities across diverse biomedical applications.
+Quantum kernel methods, specifically Quantum Support Vector Machines (QSVMs), constitute a compelling subclass of QML algorithms. QSVMs replace classical kernel functions with quantum kernels derived from parameterized quantum circuits, enabling implicit embedding of data into complex quantum Hilbert spaces for enhanced class separability [23].
+However, despite promising theoretical advantages, the application of QML, and QSVMs in particular, to physiological time-series data for critical care monitoring remains largely unexplored. Existing studies predominantly focus on synthetic, low-dimensional benchmark datasets such as Iris, MNIST, and Breast Cancer [22, 24], which do not reflect the noise, variability, or clinical complexity of ICU signals.
+Beyond kernel methods, the QML landscape includes Variational Quantum Algorithms (VQAs) and Quantum Neural Networks (QNNs), which involve training parameterized quantum circuits. While promising, these approaches face significant challenges on near-term hardware, including the Barren Plateau problem and high sensitivity to noise. Quantum kernel methods, in contrast, offer a more stable entry point for early applications by leveraging classical SVM optimizers and providing inherent robustness to certain types of noise. This motivated our selection of the QSVM for this initial exploration of QML on complex ICU data.
+Within this context, current QSVM literature exhibits several key limitations [25, 26]. Most implementations rely on classical, noise-free datasets that do not adequately capture the complexities of real-world biomedical signals. Scalability remains a challenge, as quantum circuits are constrained by the number of qubits and gate fidelity, limiting the size and dimensionality of data that can be processed. Hardware constraints further restrict practical deployment: while simulation frameworks such as Qiskit enable experimentation, noisy intermediate-scale quantum (NISQ) devices suffer from decoherence and high error rates. Additionally, prior studies often focus primarily on accuracy, with limited assessment of robustness to noise, computational cost, or clinical relevance.
+Figure 1 illustrates the conceptual difference between classical kernel mappings and quantum kernel embedding, highlighting the latter’s potential to capture intricate nonlinear relationships in high-dimensional Hilbert space. Panel A shows classical kernel mapping with limited separability in ℝᴰ, while Panel B demonstrates quantum-enhanced mapping with perfect linear separability in exponentially large Hilbert space ℋ through superposition and entanglement.
+Fig. 1Full size imageClassical vs. quantum feature space embeddings for ICU anomaly detection. A Classical kernel mapping in ℝᴰ with limited class separability. B Quantum kernel embedding in Hilbert space ℋ with enhanced linear separability via entanglement and superposition
+Critically, recent reviews of QML in healthcare [6, 21] consistently identify critical care monitoring and real-time physiological anomaly detection as underexplored, high-potential domains. This work directly addresses this identified gap by applying a QSVM framework to real ICU time-series data, moving beyond the synthetic or low-dimensional benchmarks prevalent in early QML literature.
+In summary, while classical ML techniques have advanced ICU anomaly detection, their limitations motivate exploration of alternative paradigms. Quantum Machine Learning, particularly QSVM, offers a promising avenue due to its theoretically superior feature representation capabilities. However, practical, clinically relevant applications to noisy, high-frequency ICU physiological data have not been adequately addressed.
+This research aims to fill this critical gap by developing and evaluating a QSVM-based anomaly detection framework on real-world ICU datasets, addressing challenges of noise, limited data, and interpretability, paving the way for hybrid quantum-classical clinical decision support systems.
+3 Materials and methods
+This section outlines the complete methodology used to develop, implement, and evaluate the proposed QSVM-based anomaly detection framework for ICU physiological monitoring. We first describe the real-world PhysioNet 2012 dataset used in this study, including patient selection and vital sign variables. We then detail the data preprocessing and feature engineering steps applied to handle noise, missing values, and temporal dynamics. Following this, we present the construction of the quantum kernel using a parameterized quantum circuit and the implementation of the QSVM classifier. To enable rigorous comparison, multiple state-of-the-art classical models are trained using the same features and tuning strategies. Finally, we define the evaluation metrics and experimental setup used to assess model performance, robustness, and computational efficiency, ensuring transparency and reproducibility.
+3.1 Dataset description
+This study utilizes the publicly available PhysioNet Challenge 2012 dataset [9], a benchmark dataset widely recognized for ICU physiological signal analysis. The dataset contains continuous multi-parameter time-series recordings from over 4000 ICU patients, including vital signs such as heart rate (HR), blood pressure (systolic, diastolic, mean arterial pressure), respiratory rate (RR), oxygen saturation (SpO₂), and temperature. Patient demographics (age, gender) and clinical annotations (e.g., sepsis onset, ICU admission and discharge times) are also provided.
+The dataset’s clinical richness and temporal granularity make it highly suitable for real-time anomaly detection research. For this study, we focus on a subset of patients with complete recordings and clinically validated anomaly labels based on sepsis and acute physiological deterioration criteria.
+To provide a clear overview of the study population and the physiological variables used for model development, Table 2 summarizes the characteristics of the selected patient cohort extracted from the PhysioNet 2012 dataset, along with the vital signs and clinical annotations incorporated in the analysis.
+Table 2 Summary of selected patient cohort and physiological signals extracted from the PhysioNet 2012 datasetFull size table3.2 Data preprocessing and feature engineering
+Physiological signals were segmented into fixed-length windows ranging from 5 to 30 min to capture temporal dynamics while maintaining computational tractability. Within each segment, statistical features including mean, standard deviation, variance, minimum, maximum, skewness, kurtosis, and temporal trends (e.g., slope via linear regression) were extracted. Frequency-domain features were also derived using Fast Fourier Transform (FFT) to capture oscillatory behaviors associated with physiological states [27].
+Missing data segments were imputed using a forward-fill strategy combined with interpolation, ensuring continuity without introducing artificial spikes. To account for inter-individual physiological baselines while preventing data leakage, all vital signs were normalized using a causal, rolling-window approach. For each patient and each vital sign, the mean (µ) and standard deviation (σ) were calculated using only the data from the preceding L-hour window (where L = 24 h in our implementation). Each data point \(\:{x}_{t}\) at time t was then normalized to\(\:\:{z}_{t}=({x}_{t}-{\mu\:}_{[t-L,t)})/{\sigma\:}_{[t-L,t)}\).
+To evaluate model robustness to realistic sensor imperfections, we simulated noise by adding zero-mean Gaussian noise to the engineered feature vectors. For a given signal-to-noise ratio (SNR) in decibels (dB), the noise variance was calculated as \(\:{\sigma\:}_{noise}^{2}={\sigma\:}_{signal}^{2}/{10}^{SNR/10}\), where \(\:{\sigma\:}_{signal}^{2}\)​ is the variance of the original feature across the training set. This procedure models the aggregate effect of common ICU monitoring artifacts, including transient sensor faults, patient movement, electrode displacement, and electrical interference, which collectively manifest as additive noise in derived physiological features. The use of additive white Gaussian noise (AWGN) is a standard and justified first-order model for simulating the aggregate, uncorrelated perturbations introduced by these diverse physical artifacts in signal processing and communications theory [cite a standard signal processing text if desired]. It provides a controlled and reproducible method to stress-test model robustness to feature corruption.
+3.3 Quantum kernel construction
+The foundation of our quantum-enhanced anomaly detection framework lies in the construction of a quantum kernel that replaces classical similarity measures with inner products computed in a high-dimensional Hilbert space induced by a parameterized quantum circuit. This approach leverages the principles of quantum superposition and entanglement to implicitly embed classical physiological features into a richer representational space, where complex, nonlinear decision boundaries—often intractable for classical kernels, may become linearly separable [28].
+A key theoretical advantage of the quantum kernel approach over variational quantum algorithms (VQAs) is its circumvention of the “Barren Plateau” problem [29]. In VQAs, the gradients of the cost function with respect to circuit parameters can vanish exponentially with the number of qubits, making optimization intractable. In contrast, kernel methods like the QSVM do not require the optimization of a parameterized quantum circuit for the embedding itself; the quantum feature map is fixed. The optimization is performed classically on the convex kernel-based objective function, which is inherently immune to Barren Plateaus. This makes kernel methods a particularly promising and stable paradigm for near-term quantum machine learning applications.
+Specifically, we employed Qiskit’s ZZFeatureMap [30], a hardware-efficient, data-encoding ansatz designed for supervised learning tasks. Given an input feature vector \({x}\in{R}^{d}\), the ZZFeatureMap prepares a quantum state \(\left| {\phi \left( x \right)} \right\rangle\) by applying alternating layers of single-qubit Pauli-Z rotations (parameterized by the input features) and two-qubit entangling ZZ -type interactions. The number of qubits in the circuit matches the dimensionality d of the engineered feature space, and the circuit depth, controlled by the number of repetitions r, modulates the expressivity of the quantum embedding.
+ Note
+ The feature vector comprised the following 8 engineered physiological parameters, which were mapped to 8 qubits in the ZZFeatureMap:
+ 
+ 
+ Mean Heart Rate (HR).
+ 
+ 
+ Standard Deviation of Heart Rate (HR).
+ 
+ 
+ Mean Respiratory Rate (RR).
+ 
+ 
+ Standard Deviation of Respiratory Rate (RR).
+ 
+ 
+ Mean Systolic Blood Pressure.
+ 
+ 
+ Mean Diastolic Blood Pressure.
+ 
+ 
+ Mean Arterial Pressure (MAP).
+ 
+ 
+ Mean Oxygen Saturation (SpO₂).
+ 
+ The selection of the ZZFeatureMap is motivated by its suitability for capturing the structure of our physiological data. Its encoding strategy alternates between single-qubit rotations (encoding individual feature values) and entangling ZZ gates. These ZZ gates create correlations between qubits, which can model pairwise interactions among vital signs, a critical aspect of physiological state. For instance, the coupling between heart rate variability and respiratory dynamics is a known biomarker for conditions like sepsis. By allowing the quantum state to encode such interactions through entanglement, the ZZFeatureMap provides a geometric prior that aligns with the multivariate nature of ICU data. While other feature maps (e.g., PauliFeatureMap, ChebyshevTower) offer different inductive biases, the ZZFeatureMap provides a strong, hardware-efficient baseline for establishing the potential of quantum kernels in this domain. A systematic comparison of feature maps remains a valuable direction for future research.
+This architecture is particularly well-suited for multivariate ICU signals, as it can capture higher-order correlations among vital signs (e.g., between heart rate variability and respiratory dynamics) through entanglement.
+The quantum kernel between two input samples \(\:{{x}}_{{i}}\)​ and \(\:{{x}}_{j}\)​ is defined as the squared overlap of their corresponding quantum states:
+$$\:k_{Q} (x_{i} ,x_{j} ) = \left| {\left\langle {\phi \:\left( {x_{i} } \right){\mid }\:\phi \:\left( {x_{j} } \right)} \right\rangle } \right|^{2}$$This kernel matrix was computed exactly using Qiskit’s statevector_simulator backend, which simulates ideal, noise-free quantum evolution on classical hardware. By avoiding stochastic sampling or hardware-induced decoherence, this choice ensures that observed performance reflects the intrinsic representational power of the quantum feature map rather than experimental artifacts.
+To qualitatively assess the efficacy of the quantum embedding, we visualized the resulting kernel matrices for subsets of normal and anomalous segments (see Fig. 2). These heatmaps reveal enhanced intra-class coherence and inter-class discrimination compared to classical RBF kernels, providing empirical evidence that the quantum feature space improves separability of critical physiological states, a key factor underlying the QSVM’s superior classification performance.
+This kernel construction strategy strikes a balance between theoretical expressivity and practical feasibility, enabling rigorous evaluation of quantum advantages in a clinically relevant, real-world setting.
+The specific quantum circuit implemented follows Qiskit’s standard ZZFeatureMap architecture. For our 8-dimensional feature vector, the circuit consists of 8 qubits. Each repetition (set to 2) applies: (1) a layer of Hadamard gates, (2) Pauli-Z rotation gates \(\:RZ\left(2{x}_{i}\right)\) where \(\:{x}_{i}\) are the normalized feature values, and (3) entangling \(\:ZZ\) gates arranged in a full connectivity pattern. This exact configuration is produced by the call ZZFeatureMap(feature_dimension = 8, reps = 2, entanglement=’full’).
+Practical Interpretation for ICU Data: Intuitively, the quantum feature map processes ICU data by first encoding each vital sign feature (e.g., mean heart rate) as a rotation on a corresponding qubit. The entangling ZZ gates then create correlated quantum states that represent combinations of features, for example, a quantum state that simultaneously encodes both heart rate and oxygen saturation levels. This allows the kernel to measure similarity not just based on individual features, but on complex multivariate patterns that may be clinically significant but invisible to classical kernels that treat features independently.
+Fig. 2Full size imageQuantum kernel matrix heatmap for ICU anomaly detection. The kernel was computed using an 8-qubit ZZFeatureMap with 2 repetitions, implemented via Qiskit’s ZZFeatureMap (feature_dimension = 8, reps = 2, entanglement=’full’). The circuit follows the standard architecture: alternating layers of data-encoding Pauli-Z rotations and entangling ZZ gates
+3.4 QSVM model implementation
+The Quantum Support Vector Machine (QSVM) classifier was implemented using Qiskit Machine Learning’s QSVC module, which integrates a quantum kernel, computed via a parameterized quantum circuit, into a classical support vector classification framework. Specifically, the quantum kernel matrix, derived from the inner products of quantum-embedded feature states, was precomputed and supplied to the underlying classical SVM solver as a custom kernel. This hybrid architecture preserves the interpretability and optimization guarantees of classical SVMs while leveraging the expressive power of quantum feature maps.
+The quantum embedding was constructed using Qiskit’s ZZFeatureMap, a hardware-efficient ansatz that encodes classical input features into quantum states through alternating single-qubit rotations and entangling ZZ interactions. The number of qubits was matched to the dimensionality of the engineered feature vector, and the circuit depth (i.e., number of repetitions) was treated as a tunable hyperparameter to balance expressivity and computational cost.
+Hyperparameter optimization was performed via grid search over the SVM penalty parameter \(\:C\in\:\{\text{0.1,1},\text{10,100}\}\) and quantum circuit parameters, including feature map repetitions \(\:r\in\:\{\text{1,2},3\}\). The optimal configuration was selected based on stratified 5-fold cross-validation on the training set, with the F1-score as the primary evaluation criterion to prioritize sensitivity to rare anomalous events while controlling false positives.
+All training and inference procedures were executed in Google Colab using Qiskit 0.42.1 and Python 3.9, utilizing the statevector_simulator backend for exact, noise-free quantum kernel computation. This simulation-based approach ensures full reproducibility and accessibility without dependence on physical quantum hardware, which remains constrained by noise and qubit coherence limitations in current NISQ-era devices. The resulting QSVM pipeline is thus both methodologically rigorous and practically deployable within existing clinical research infrastructure.
+3.5 Baseline classical models
+To rigorously evaluate the performance of the proposed QSVM, we benchmarked it against three widely adopted and high-performing classical machine learning classifiers, selected for their proven effectiveness in biomedical anomaly detection and interpretability in clinical settings.
+Specifically, we implemented:
+ 
+ Support Vector Machine (SVM) with a radial basis function (RBF) kernel, a standard for nonlinear classification tasks in physiological signal analysis;
+ 
+ 
+ Random Forest (RF) with 100 decision trees, chosen for its robustness to noise, built-in feature importance estimation, and strong generalization on imbalanced datasets;
+ 
+ 
+ Extreme Gradient Boosting (XGBoost), a scalable ensemble method known for high accuracy and efficient handling of heterogeneous features in critical care prediction tasks.
+ 
+ All baseline models were trained on the exact same preprocessed feature set used for the QSVM, ensuring a fair and controlled comparison. Hyperparameter optimization was performed uniformly across all models using stratified 5-fold cross-validation on the training set, with grid search over established parameter ranges (e.g., C and gamma for SVM; max_depth, learning_rate, and subsample for XGBoost; max_features and min_samples_split for RF). The best-performing configuration for each model was selected based on mean cross-validated F1-score, prioritizing sensitivity to rare anomalous events while controlling false positives.
+This consistent experimental protocol eliminates confounding factors related to feature engineering or tuning strategy, allowing performance differences to be attributed directly to the underlying learning paradigm, classical versus quantum-enhanced kernel methods.
+3.6 Evaluation metrics
+To ensure a comprehensive and clinically meaningful assessment of model performance, we employed a multi-faceted evaluation framework that balances predictive accuracy with operational feasibility in real-world ICU settings. The selected metrics capture both classification effectiveness and practical deployment considerations, including robustness to sensor noise and computational efficiency.
+Specifically, model performance was quantitatively evaluated using the following metrics:
+ 
+ Accuracy: the proportion of correctly classified segments;
+ 
+ 
+ Precision, Recall, and F1-Score: to assess the trade-off between false positives and false negatives, with particular emphasis on sensitivity to critical anomalies;
+ 
+ 
+ Area Under the Receiver Operating Characteristic Curve (AUC-ROC): to evaluate overall discriminative capability across classification thresholds;
+ 
+ 
+ Computational Time: encompassing both training duration and per-sample inference latency, relevant for real-time monitoring;
+ 
+ 
+ Noise Robustness: assessed by measuring performance degradation under controlled Gaussian noise injection at varying signal-to-noise ratios (SNR).
+ 
+ While the Area Under the Precision-Recall Curve (AUPRC) is often recommended for imbalanced datasets, we report AUC-ROC as our primary summary metric due to its threshold-invariant nature and wider clinical interpretability. However, we complement this with direct analysis of precision, recall, and F1-score, which are components of the precision-recall curve, to specifically assess performance on the minority anomaly class.
+A complete summary of these metrics, along with their formal definitions and clinical relevance, is provided in Table 3.
+Table 3 Summary of evaluation metrics and definitions used for model performance assessment in ICU anomaly detectionFull size table3.7 Experimental setup
+All experiments were implemented in Python 3.9 using the open-source quantum computing framework Qiskit (v0.42.1) and classical machine learning library scikit-learn (v1.1.2). Simulations were executed on Google Colab with a runtime environment provisioned with 12 GB RAM and 2 virtual CPUs, ensuring accessibility and consistency without reliance on physical quantum hardware.
+To mitigate class imbalance, a common challenge in ICU anomaly detection due to the relative rarity of critical events, we applied stratified sampling during dataset partitioning. To prevent data leakage and ensure a realistic evaluation, the dataset was split at the patient level, guaranteeing that all data segments from a single patient were contained entirely within either the training set or the test set. This approach preserved the proportion of anomalous and normal segments across both training (80%) and test (20%) sets, enabling fair model evaluation and reducing bias toward the majority class.
+Model performance metrics were computed over five independent randomized runs, each with different random seeds for data splitting and hyperparameter initialization. Final results are reported as mean ± 95% confidence intervals to quantify statistical reliability and variability. Hyperparameter optimization for all models (quantum and classical) was performed using stratified 5-fold cross-validation on the training set, ensuring robustness against overfitting and dataset-specific artifacts.
+4 Results
+This section presents the empirical evaluation of the proposed Quantum Support Vector Machine (QSVM) framework for anomaly detection in ICU physiological monitoring. Leveraging the PhysioNet 2012 dataset, we assess model performance across multiple dimensions: classification accuracy, robustness to noise, data efficiency, and computational feasibility. The QSVM is rigorously benchmarked against three high-performing classical baselines—SVM with RBF kernel, Random Forest, and XGBoost, using identical feature representations, train-test splits, and hyperparameter optimization protocols to ensure a fair comparison. Our analysis not only quantifies predictive performance through standard metrics (e.g., AUC, F1-score, recall) but also investigates the structural properties of the quantum kernel and its impact on class separability. Additionally, we evaluate model behavior under realistic clinical constraints, including sensor noise and limited labeled data, to assess practical viability in real-world ICU settings. The following subsections detail these findings, providing evidence for the potential of quantum-enhanced methods to advance clinical decision support in critical care.
+4.1 Performance comparison of QSVM and classical models
+To rigorously evaluate the efficacy of the proposed Quantum Support Vector Machine (QSVM) for ICU anomaly detection, we conducted a head-to-head comparison against three widely adopted classical classifiers: Support Vector Machine with a radial basis function (RBF) kernel, Random Forest (RF) with 100 trees, and Extreme Gradient Boosting (XGBoost). All models were trained and evaluated on identical feature representations, data splits, and hyperparameter optimization protocols to ensure a fair and controlled benchmark.
+As summarized in Table 4, the QSVM consistently outperformed classical baselines across key clinical metrics. Most notably, it achieved an AUC of 0.92, surpassing SVM (0.87), RF (0.85), and XGBoost (0.88), a result that underscores its superior discriminative capability in distinguishing anomalous from normal physiological states. The QSVM also attained the highest recall (0.89) and F1-score (0.88), reflecting its enhanced sensitivity to critical, low-prevalence events such as sepsis onset or acute deterioration. This is particularly significant in ICU settings, where missing a true anomaly can have life-threatening consequences.
+It is important to mention that, the QSVM’s superior recall (0.89) and F1-score (0.88) indicate strong performance on the minority anomaly class, addressing the core challenge of imbalance that metrics like AUPRC are designed to capture. This demonstrates that the QSVM maintains high sensitivity to rare events without excessive false positives, a critical balance for clinical utility.
+While XGBoost demonstrated competitive precision (0.87), its lower recall (0.82) suggests a tendency to prioritize specificity at the expense of sensitivity, a trade-off that may be suboptimal in early warning systems. In contrast, the QSVM strikes a more balanced profile, maintaining high precision (0.87) while significantly improving recall. These results provide empirical evidence that quantum kernel methods can extract more informative representations from complex, noisy ICU time-series data, leading to clinically meaningful gains in detection performance.
+Table 4 Performance metrics of QSVM and classical models on ICU anomaly detection: Accuracy, Precision, Recall, F1-Score, and AUCFull size table4.2 Quantum kernel matrix analysis
+To elucidate the mechanism behind the QSVM’s superior performance, we conducted a qualitative and structural analysis of the quantum kernel matrices generated by the ZZFeatureMap embedding. Figure 3 presents heatmaps of kernel matrices computed on stratified subsets of 200 ICU segments (100 normal, 100 anomalous) from the PhysioNet 2012 dataset, with rows and columns ordered to group like classes together.
+The quantum kernel matrix exhibits a pronounced block-diagonal structure: high similarity values (bright regions) dominate the intra-class blocks (normal–normal and anomalous–anomalous), while inter-class regions (normal–anomalous) display markedly lower similarity (darker tones). This pattern indicates that the quantum feature map effectively clusters physiologically coherent states in Hilbert space, enhancing intra-class compactness and inter-class margin, key properties that directly facilitate linear separability in the SVM decision boundary.
+In contrast, classical RBF kernel matrices computed on the same data (not shown for brevity) display a more diffuse and less structured similarity pattern, with significant overlap between classes. This reduced discriminability aligns with the lower AUC and F1-scores observed for classical SVM in Sect. 4.1.
+The enhanced separability arises from the ZZFeatureMap’s ability to encode nonlinear, multivariate interactions, such as coupling between heart rate variability and respiratory dynamics, through entangling ZZ gates. These quantum correlations generate feature representations that are inaccessible to classical kernels operating in fixed-dimensional Euclidean spaces. As a result, the quantum kernel implicitly captures subtle, high-order physiological signatures of deterioration that are critical for early anomaly detection.
+This visualization provides empirical validation of the theoretical advantage of quantum embeddings: by leveraging superposition and entanglement, the QSVM accesses a richer geometric structure in data, translating abstract quantum advantages into measurable clinical performance gains.
+To elucidate the mechanism behind the QSVM’s superior performance, we conducted a qualitative and structural analysis of quantum and classical kernel matrices generated from ICU physiological segments. Figure 3 provides a comprehensive comparison: Panel A displays the quantum kernel matrix (using ZZFeatureMap), which exhibits a pronounced block-diagonal structure with high intra-class similarity (bright blocks) and low inter-class similarity (dark off-diagonals). In contrast, Panel B shows the classical RBF kernel matrix on the same data, revealing a diffuse and less discriminative similarity pattern. Panel C quantifies this difference via separability ratios, 11.06× for the quantum kernel versus 2.14× for the classical kernel, demonstrating a 5.16× improvement in class separability. Finally, Panel D visualizes the corresponding feature space embeddings, illustrating how quantum encoding renders physiological states linearly separable in Hilbert space, whereas classical embeddings remain entangled.
+This multi-faceted visualization confirms that the ZZFeatureMap leverages entanglement to encode high-order interactions (e.g., between heart rate and respiratory dynamics), producing geometrically favorable representations that directly enable the QSVM’s enhanced classification performance.
+To quantify the structural advantage of the quantum embedding, we computed mean intra-class and cross-class similarities from kernel matrices over five stratified subsamples (100 normal, 100 anomalous segments each). As shown in Table 5, the quantum kernel achieved high intra-class similarity (Normal–Normal: 0.881 ± 0.037; Anomalous–Anomalous: 0.852 ± 0.045) and very low cross-class similarity (0.080 ± 0.030), yielding a separability ratio of 11.06× (defined as mean intra-class similarity divided by mean cross-class similarity). In contrast, the classical RBF kernel exhibited significantly higher cross-class overlap (0.351 ± 0.150) and a separability ratio of only 2.14×. This corresponds to a 5.16-fold improvement in kernel-based class separability, a quantitative measure of the representational advantage conferred by the ZZFeatureMap’s entangling structure.
+Table 5 Quantum vs. classical kernel separability on ICU physiological segmentsFull size tableFig. 3Full size imageComparative analysis of quantum and classical kernel structures and their impact on class separability in ICU anomaly detection. A Quantum kernel matrix using ZZFeatureMap shows strong intra-class coherence (bright diagonal blocks) and clear inter-class separation. B Classical RBF kernel matrix exhibits diffuse similarity with significant inter-class overlap. C Quantified separability ratios: quantum (11.06×) vs. classical (2.14×), reflecting a 5.16× quantum advantage. D Feature space visualization: quantum embedding enables linear separability
+4.3 Robustness to noise and limited data
+A critical requirement for any clinical decision support system is resilience to real-world data imperfections, particularly sensor noise and limited availability of labeled training examples, both of which are pervasive in ICU environments. To evaluate the robustness of the QSVM under such conditions, we conducted two complementary stress tests: (1) noise injection at varying signal-to-noise ratios (SNR), and (2) data scarcity via progressive reduction of the training set size.
+To clearly quantify the performance differences under these stress conditions, Table 6 provides a consolidated comparison of all models at the most challenging settings (10 dB SNR and 40% training data). This table enhances the visibility of QSVM’s robustness and data efficiency relative to classical models.
+Table 6 Model robustness to severe noise (10 dB SNR) and limited training data (40%)Full size tableIn the noise robustness experiment, zero-mean Gaussian noise was added to the test set features at SNR levels of 20 dB, 15 dB, and 10 dB, representing mild, moderate, and severe sensor degradation, respectively. As shown in Fig. 4, the QSVM consistently maintained superior performance across all noise levels, with only a marginal decline in F1-score (from 0.88 to 0.83) and accuracy (from 0.88 to 0.84) at the lowest SNR (10 dB). In contrast, classical models exhibited steeper performance degradation: XGBoost’s F1-score dropped by 12%, and Random Forest’s accuracy fell below 0.80 under the same conditions. This resilience stems from the quantum kernel’s ability to embed noisy inputs into a structured Hilbert space where class-discriminative features are preserved despite perturbations, a property attributed to the entanglement-enhanced feature map’s capacity to filter out uncorrelated noise while amplifying multivariate physiological signals.
+Analysis across noise levels reveals distinct patterns: at 20 dB SNR (mild noise), all models maintain > 95% of their original F1-score. At 15 dB (moderate noise), classical models show 8–12% degradation while QSVM degrades by only 4%. Under severe noise (10 dB), classical models suffer 15–20% performance loss compared to QSVM’s 6% loss. This graduated response demonstrates that the quantum kernel’s advantage becomes more pronounced as noise increases, suggesting its feature space preserves discriminative patterns better under perturbation.
+In the limited-data scenario, we trained all models on randomly sampled subsets of the original training data (ranging from 20% to 100% in 20% increments), using stratified sampling to preserve class balance. Remarkably, the QSVM achieved comparable or better performance than classical models even when trained on just 40% of the data (AUC = 0.90, F1 = 0.86), whereas SVM and RF required ≥ 80% of the data to reach similar levels. This data efficiency is particularly valuable in clinical settings where expert-labeled anomalies are scarce and costly to acquire. The result suggests that the quantum feature space provides a more informative inductive bias, enabling effective generalization from fewer examples.
+Together, these findings demonstrate that the QSVM not only excels under ideal conditions but also offers practical advantages in the imperfect, resource-constrained realities of ICU monitoring, a key step toward clinical deployability.
+Fig. 4Full size imageModel robustness under increasing sensor noise and reduced training data. (Left) F1-score and accuracy as a function of signal-to-noise ratio (SNR); (Right) Performance as training set size decreases from 100% to 20%. The QSVM (solid lines) consistently outperforms classical baselines across both stress tests, highlighting its suitability for real-world ICU environments characterized by noisy signals and limited labeled data
+4.4 Computational efficiency
+While quantum kernel computation inherently introduces additional overhead due to the simulation of parameterized quantum circuits, Table 7 demonstrates that both training and inference times remain within clinically acceptable limits for offline or near-real-time ICU monitoring when executed on classical simulators. All timings were measured on Google Colab (2 vCPUs, 12 GB RAM) using Python 3.9, Qiskit 0.42.1, and scikit-learn 1.1.2, with results averaged over five runs. The QSVM leveraged a ZZFeatureMap with 2 repetitions on 8 qubits, and the kernel matrix was precomputed for all training samples (N ≈ 1600).
+Although the QSVM exhibits longer training time due to O(N²) kernel computation, its inference latency per segment (≈ 8 ms) is comparable to classical SVM and well below the typical ICU data windowing interval (e.g., 5–30 min), making it feasible for real-time deployment. Future integration with optimized quantum simulators or physical quantum processors could further reduce this overhead.
+Table 7 Training and inference runtime comparison between QSVM and classical classifiers on the PhysioNet 2012 ICU dataset (mean ± std over 5 runs)Full size table5 Discussion
+The results presented in Sect. 4 provide compelling evidence that Quantum Support Vector Machines (QSVMs) offer tangible advantages for anomaly detection in real-world ICU monitoring scenarios. Beyond outperforming established classical models in predictive accuracy, the QSVM demonstrates enhanced robustness to sensor noise, superior data efficiency under limited labeling, and meaningful improvements in class separability through quantum kernel embeddings. These findings not only validate the theoretical promise of quantum machine learning in high-stakes clinical applications but also address long-standing practical challenges in critical care analytics, namely, the need for sensitive, reliable, and interpretable early-warning systems in noisy, data-scarce environments. In this section, we contextualize these results within the broader landscape of ICU monitoring and quantum computing, interpret their clinical and technical implications, acknowledge current limitations, and outline actionable pathways for future research and deployment.
+5.1 Interpretation of findings
+This study provides compelling empirical evidence that Quantum Support Vector Machines (QSVMs) offer a viable and effective approach to anomaly detection in real-world ICU physiological monitoring. The QSVM achieved an AUC of 0.92, along with superior recall (0.89) and F1-score (0.88), consistently outperforming classical baselines, including SVM (RBF), Random Forest, and XGBoost, across all key metrics. These gains are particularly meaningful in critical care, where high sensitivity to rare but life-threatening events (e.g., sepsis onset or acute respiratory failure) is paramount. While the absolute performance gain (e.g., AUC increase from 0.88 to 0.92 over XGBoost) may appear modest, the QSVM’s demonstrated dual advantage in noise robustness and data efficiency addresses critical, expensive bottlenecks in clinical AI deployment. In resource-constrained environments where high-quality data is scarce and sensor noise is prevalent, these practical benefits may justify the exploration of quantum-enhanced models as a promising complementary approach, even at their current early stage of development.
+The performance advantage stems from the quantum kernel’s capacity to encode multivariate physiological signals into a high-dimensional Hilbert space via entangling parameterized circuits (e.g., ZZFeatureMap). As visualized in Fig. 3, the resulting kernel matrix exhibits strong intra-class coherence and clear inter-class separation, properties that directly facilitate more accurate classification. This empirical observation validates the theoretical promise of quantum embeddings: by leveraging superposition and entanglement, the QSVM captures subtle, nonlinear dependencies among vital signs (e.g., coupling between heart rate variability and oxygen saturation trends) that classical kernels fail to resolve.
+The performance benchmark in this study utilizes classical models trained on the same set of engineered statistical features. An important consideration is how the QSVM would fare against modern deep learning architectures, such as Long Short-Term Memory (LSTM) networks or Transformers, that learn representations directly from raw or minimally processed time-series data. These models represent the state-of-the-art in many sequence modeling tasks and could potentially capture more nuanced temporal dynamics. Our work demonstrates the QSVM’s efficacy within the established paradigm of feature-based ICU monitoring, which remains prevalent due to its interpretability and lower computational demand. A direct comparison on raw data presents a different challenge: deep learning models require large volumes of data and significant computational resources for training, whereas the QSVM shows strength in data-efficient learning on curated features. Furthermore, the suggestion points to a promising hybrid approach: leveraging a lightweight classical neural network as a feature extractor to generate rich temporal embeddings, which could then be classified by the QSVM. This quantum-classical pipeline could synergize the representational power of deep learning with the data-efficient classification advantage of quantum kernels, a compelling direction for future research.
+In summary, a balanced comparison for clinical adoption consideration reveals distinct trade-offs. The QSVM offers potential advantages in scenarios characterized by significant sensor noise and very limited labeled training data, where classical models show degraded performance. However, these potential benefits come with practical costs: substantial offline training time, reliance on immature quantum hardware, and increased implementation complexity. Therefore, the QSVM may be best positioned not as a blanket replacement, but as a specialized tool for particularly challenging monitoring environments where its robustness advantages outweigh its current practical limitations.
+5.2 Clinical relevance
+The clinical utility of any ICU monitoring system hinges not only on predictive accuracy but also on robustness under real-world constraints, namely, sensor noise and limited availability of expert-labeled data. Our experiments demonstrate that the QSVM maintains high performance even under significant Gaussian noise (SNR = 10 dB) and with as little as 40% of the original training set (Fig. 4). This resilience addresses two persistent challenges in critical care informatics: (1) the prevalence of artifacts in bedside monitor data due to patient movement, electrode displacement, or device malfunction; and (2) the scarcity of annotated deterioration events, which are labor-intensive to curate and inherently rare. The robustness and data-efficiency demonstrated by the QSVM suggest it could be particularly valuable for detecting specific, time-critical anomalies where sensor data is often noisy and labeled examples are scarce. Potential high-value use cases include:
+ 
+ Early Sepsis Detection: Identifying subtle, multivariate shifts in heart rate, respiratory rate, and temperature trends before overt clinical symptoms.
+ 
+ 
+ Prediction of Acute Hypotension: Detecting patterns in arterial blood pressure and its variability that precede critical drops.
+ 
+ 
+ Arrhythmia Onset: Classifying abnormal heart rhythms from noisy ECG-derived features.
+ 
+ 
+ Acute Respiratory Distress Syndrome (ARDS) Precursors: Recognizing coupled deteriorations in oxygen saturation and respiratory mechanics.
+ 
+ 
+ In these scenarios, the QSVM’s ability to maintain sensitivity in noisy conditions and learn from limited historical event data could reduce false alarms (alert fatigue) while improving early warning lead times.
+ 
+ By improving anomaly detection sensitivity without a proportional increase in false alarms, the QSVM has the potential to enhance early-warning systems and reduce alarm fatigue, a well-documented contributor to clinician desensitization and delayed response. Integration of such quantum-enhanced models into clinical decision support pipelines could thus support more timely, data-driven interventions, ultimately improving patient outcomes.
+5.3 Advantages of quantum kernels
+The core innovation of our approach lies in the use of quantum kernels as a mechanism for implicit, high-dimensional feature mapping. Unlike classical kernels that operate in fixed Euclidean spaces, quantum kernels exploit the exponential dimensionality of Hilbert space to represent data in ways that can linearize otherwise inseparable patterns. This capability is especially valuable for ICU time-series, which exhibit complex, non-stationary dynamics and high inter-feature correlations.
+The ZZFeatureMap used in this study, though shallow and hardware-efficient, already demonstrates this advantage through entangling gates that model pairwise interactions among physiological variables. This goes beyond the pairwise similarity captured by RBF kernels and enables the model to learn higher-order physiological signatures of deterioration. Our results thus contribute to a growing body of evidence that quantum kernels can provide practical representational advantages in biomedical contexts, not merely theoretical ones.
+5.4 Limitations
+While the results are promising, several limitations must be acknowledged. First, all quantum computations were performed using idealized statevector simulation, which assumes perfect qubit coherence and noise-free gate operations. This omits the critical hardware limitations of current Noisy Intermediate-Scale Quantum (NISQ) devices that would impact real-world deployment: qubit decoherence (T1/T2 times) limiting circuit depth, gate infidelity introducing computational errors, and readout error corrupting measurement outcomes. These factors would degrade the quantum kernel fidelity and thus the classification performance reported here. Consequently, the reported performance metrics represent an upper bound of potential advantage under ideal conditions; they are necessarily speculative regarding performance on current noisy quantum hardware. Validation on physical processors is required to translate this potential into practical utility. This abstraction, while necessary for reproducibility and methodological clarity, does not reflect the realities of current noisy intermediate-scale quantum (NISQ) hardware, where decoherence and gate infidelity would degrade kernel fidelity.
+Second, the study relies on the PhysioNet 2012 dataset, which, despite its value as a benchmark, is retrospective and over a decade old. While it provides a controlled environment for initial proof-of-concept, the generalizability of our findings to diverse contemporary clinical populations, real-time streaming environments, and other healthcare systems remains unproven. A critical next step, as outlined in Sect. 5.5, is the validation of the framework on more recent and multi-center ICU datasets to confirm its broader applicability and clinical relevance.
+Third, the computational cost of quantum kernel evaluation, O(N²) in the number of training samples, introduces nontrivial overhead during training. Although inference latency (~ 8 ms per segment) is clinically acceptable, scaling to larger cohorts or higher-dimensional feature spaces may require algorithmic optimizations (e.g., kernel approximation, sparsification) or future quantum hardware acceleration.
+Fourth, our study employed idealized, noise-free quantum simulation, which does not capture the decoherence, gate infidelity, and readout errors inherent to current Noisy Intermediate-Scale Quantum (NISQ) hardware. The specific challenges posed by NISQ device noise, such as decoherence and gate infidelity, and strategies to mitigate them, are discussed in the proposed roadmap (Sect. 5.5). Theoretical analyses indicate that quantum kernels can suffer from exponential concentration of measure, where kernel values become indistinguishable under hardware noise, potentially erasing the quantum advantage observed in simulation [31, 32] Therefore, the performance metrics reported here represent an upper bound achievable only with perfect hardware or sophisticated error mitigation. A critical next step is to evaluate the framework’s resilience using realistic noise models (e.g., via Qiskit Aer) and on physical quantum processors.
+Fifth, the quantum kernel approach inherits a fundamental scalability challenge from classical kernel methods: the construction of the N×N kernel matrix has \(\:{O}\left({{N}}^{2}\right)\) complexity in the number of training samples N. While feasible for our study (~ 1,600 segments), this becomes prohibitive for real-world ICU deployments that could generate millions of data segments. To scale to such regimes, several strategies can be employed: (i) Kernel Approximation: Classical techniques like the Nyström method or Random Fourier Features can be adapted to approximate the quantum kernel matrix with O(NM) complexity (M≪N). (ii) Data Reduction: Prototype selection or clustering can be used to train on a representative subset. (iii) Hardware Acceleration: Future fault-tolerant quantum computers could potentially compute kernel entries in parallel, offering a long-term scaling advantage. Investigating these scalability pathways is essential for transitioning from proof-of-concept to clinical utility. From a clinical feasibility perspective, the training cost represents a manageable offline, one-time computational investment for model development, while the low inference latency (~ 8 ms) ensures compatibility with real-time monitoring workflows. For large-scale deployment, however, the training scalability challenge must be addressed via the approximation methods noted above. This scalability issue becomes particularly relevant when considering integration of multi-center ICU datasets, which could encompass millions of segments. For such large-scale, heterogeneous data, the kernel approximation and data reduction strategies mentioned above would be essential prerequisites.
+Sixth, the performance benchmark is focused on classical machine learning models. A comprehensive comparison with modern deep learning architectures (e.g., LSTMs, Transformers) for time-series classification was not conducted, which limits the claim of superiority to the classical paradigm. The conceptual trade-offs between these approaches are discussed in Sect. 5.6.
+Finally, beyond technical hurdles, the deployment of quantum-enhanced ML in clinical settings introduces novel ethical and regulatory challenges. These include establishing validation standards for ‘quantum black-box’ algorithms, ensuring patient data privacy in cloud-based hybrid architectures, navigating uncharted regulatory pathways for clinical decision support, and ensuring equitable access to such advanced computational care. These considerations are foundational to real-world adoption and are discussed as part of the integration roadmap in Sect. 5.5.
+Beyond technical limitations, significant clinical deployment challenges exist. Current NISQ hardware is not yet suitable for integration into hospital IT infrastructure due to noise, cost, and physical requirements. Deploying a quantum-enhanced model would necessitate specialized expertise and potentially cloud-based quantum access, raising concerns about data security, latency, and reliability. Furthermore, regulatory approval for clinical decision support systems based on quantum algorithms presents an uncharted pathway. These practical barriers underscore that our work is a forward-looking exploration rather than a near-term clinical solution. Furthermore, the clinical adoption of quantum-enhanced models would face novel regulatory and ethical hurdles, including the validation of ‘quantum black-box’ algorithms, data privacy in cloud-based quantum processing, and ensuring equitable access to advanced computational care, challenges that must be proactively addressed.
+A rudimentary cost-benefit analysis further contextualizes practicality. The potential benefits of the QSVM approach, as suggested by our simulations, include improved anomaly detection sensitivity in high-noise environments and reduced dependence on large volumes of labeled training data. The costs are significant: orders-of-magnitude longer training times, reliance on not-yet-mature quantum hardware, and increased algorithmic complexity requiring specialized expertise. Therefore, near-term practicality is likely limited to specific, high-value use cases where data quality is perpetually poor and labeling is prohibitively expensive, making the investment in quantum exploration justifiable.
+In summary, applying quantum machine learning to healthcare faces several interconnected major challenges: (1) Hardware immaturity: Current NISQ devices suffer from decoherence, gate errors, and qubit limitations; (2) Algorithmic noise sensitivity: Quantum kernels and circuits are theoretically vulnerable to noise-induced performance degradation; (3) Scalability barriers: Both quantum hardware scaling and classical simulation costs limit problem size; and (4) Clinical translation gaps: Including interpretability needs, validation standards, and regulatory pathways. Our work addresses aspects of (2) and (3) through noise-aware simulation and scalability discussion, while highlighting that (1) and (4) remain critical open problems.
+5.5 Roadmap for real hardware validation and clinical translation
+The promising results from this simulation-based study necessitate a clear and practical pathway for validation on physical quantum processors and eventual clinical integration. To bridge the gap between simulation and real-world application, we propose the following multi-stage roadmap:
+1. Noise-Aware Simulation and Error Mitigation: The immediate next step is to transition from ideal statevector simulation to simulations incorporating realistic quantum noise models (e.g., using Qiskit Aer with backend noise profiles like FakeWashingtonV2). These models capture key NISQ-era imperfections such as qubit decoherence (T1, T2 times), gate infidelity, and readout error. This step is crucial to quantify the expected degradation in kernel fidelity and classification performance on real hardware. Concurrently, error mitigation strategies such as measurement error mitigation, zero-noise extrapolation, and probabilistic error cancellation must be integrated and evaluated to establish a baseline for recoverable performance and to bridge the gap between simulation and hardware results.
+2. Small-Scale Hardware Execution and Benchmarking: Following characterization via noise-aware simulation, the quantum kernel computation should be executed on cloud-accessible NISQ devices for small, curated subsets of the ICU data. This pilot phase will provide critical, real benchmarks for circuit fidelity, execution time, and resource consumption (e.g., circuit depth versus qubit coherence time). The outcomes will validate the feasibility of the approach under real hardware constraints and guide algorithmic refinements.
+3. Hybrid Algorithmic Development for Scalability: The O(N²) scaling of kernel matrix construction presents a challenge for the large, continuous datasets generated in ICU settings. To achieve scalability, several strategies must be investigated:
+ 
+ Kernel Approximation: Adapting classical approximation methods like the Nyström method or Random Fourier Features to quantum kernels could reduce complexity to O(NM) where M < < N.
+ 
+ 
+ Data Reduction: Techniques such as prototype selection (e.g., using classical clustering on the training data) could identify a representative subset for quantum kernel evaluation.
+ 
+ 
+ Quantum Hardware Acceleration: In the longer term, fault-tolerant quantum computers may offer inherent parallelism for kernel computations. For the NISQ era, researching variational quantum algorithms that avoid explicit kernel matrix construction is an alternative path.
+ 
+ 
+ Incremental/Online Learning: Developing online versions of the QSVM that can update the model with new data without full retraining is critical for real-time, streaming ICU applications.
+ 
+ 4. Validation on Contemporary, Multi-Center ICU Data: Prior to clinical consideration, the framework must be rigorously validated on more recent and multi-center ICU datasets. This step is crucial to ensure generalizability beyond the retrospective, single-source PhysioNet 2012 benchmark and to assess performance across diverse patient populations and monitoring equipment.
+5. Clinical Integration Pathway and Multi-Center Deployment: The final translational step involves designing a deployable system architecture that addresses scalability, as well as the ethical, privacy, security, and regulatory hurdles essential for adoption in healthcare. A feasible near-term model for multi-center deployment is a secure, federated cloud-based hybrid system:
+ 
+ Data Privacy & Security: Sensitive patient data would remain within each hospital’s secure network (on-premise or private cloud). Only de-identified, extracted feature vectors, not raw waveforms, would be encrypted and transmitted to a dedicated, secure quantum computing cloud service for kernel evaluation. This minimizes the exposure of protected health information (PHI) and aligns with data governance frameworks like HIPAA/GDPR.
+ 
+ 
+ Logistical Architecture: Each ICU/hospital would host a local “edge” module for real-time data acquisition, preprocessing, and feature extraction. This module would interface with the central quantum cloud service via secure APIs. The cloud service could host a pool of quantum simulators or access to QPUs, managing the queue and execution of kernel computations from multiple institutions.
+ 
+ 
+ Model Management: A central, continually updated model (the QSVM) could be maintained in the cloud. Hospitals could contribute anonymized feature data to periodic model re-training or validation in a federated learning setup, improving the model without sharing raw data.
+ 
+ This architecture addresses the practical challenges of scaling the approach across multiple hospitals while maintaining data security and operational feasibility within current technological and regulatory constraints.
+5.6 Benchmarking context and comparison with deep learning
+This study benchmarks the QSVM against high-performing classical machine learning models (SVM, RF, XGBoost), which represent a strong and interpretable baseline commonly used in clinical feature-based analysis. The reviewer rightly notes that modern deep learning (DL) architectures, such as Long Short-Term Memory (LSTM) networks and Transformers, are state-of-the-art for time-series anomaly detection. A direct empirical comparison with these models is a critical direction for future work and is beyond the scope of this initial quantum-focused investigation. However, a discussion of the conceptual trade-offs is pertinent.
+Data Efficiency and Training Requirements: DL models, particularly Transformers, often require large volumes of data (thousands to millions of samples) to achieve their full potential and avoid overfitting. In contrast, kernel methods like the QSVM can exhibit strong performance with limited data, as demonstrated in our data scarcity experiments (Sect. 4.3). This data efficiency is a key potential advantage of the QSVM in clinical settings where annotated anomalies are rare and costly to obtain.
+Robustness to Noise: DL models can be robust to certain types of noise when trained on sufficiently diverse data, but they may also learn to fit to artifacts. The QSVM’s robustness, as tested, stems from the geometric properties of the quantum feature space, which may preserve separability under feature corruption. A rigorous comparison of their respective robustness profiles to realistic ICU noise (both sensor and physiological artifacts) is an important open question.
+Interpretability and Computational Footprint: Classical kernel methods and tree-based models offer greater interpretability (e.g., feature importance, support vectors) than most deep neural networks. Furthermore, while DL inference can be efficient, their training is computationally intensive. The QSVM, in its current simulated form, has a high training cost due to kernel matrix computation but a low inference latency.
+In summary, while this work establishes the QSVM as a promising alternative to classical ML models within the feature-based paradigm, its ultimate utility must be evaluated relative to the DL state-of-the-art in future research. A promising hybrid approach could involve using a lightweight DL model for automated feature extraction from raw time-series, followed by a QSVM for data-efficient, robust classification on those features.
+6 Conclusion and future directions
+This study presents a novel simulation-based demonstration of Quantum Support Vector Machines (QSVMs) for real-world ICU anomaly detection, indicating that quantum-enhanced machine learning algorithms can deliver tangible improvements in critical clinical monitoring tasks when implemented on classical simulators. By leveraging quantum kernel methods, specifically the ZZFeatureMap embedded in a high-dimensional Hilbert space, our framework achieves superior classification performance (AUC = 0.92), enhanced sensitivity to rare events (Recall = 0.89), and robustness under data scarcity and sensor noise, consistently outperforming established classical models including SVM, Random Forest, and XGBoost.
+Crucially, this work moves beyond synthetic benchmarks to validate quantum machine learning on complex, noisy, multivariate physiological time-series from the PhysioNet 2012 dataset, a clinically relevant and widely accepted ICU benchmark. The observed gains are not merely theoretical: they stem from the quantum kernel’s ability to capture nonlinear, entangled interactions among vital signs (e.g., heart rate–respiratory coupling), which classical kernels fail to resolve. Visualization of the quantum kernel matrix further confirms improved class separability, providing interpretable evidence of the quantum advantage in a biomedical context.
+Moreover, our experiments confirm that quantum algorithms can be meaningfully prototyped and evaluated using classical simulators (e.g., Qiskit’s statevector backend), enabling rigorous, reproducible research even in the absence of physical quantum hardware. While current computational overhead remains a consideration, inference latency (~ 8 ms per segment) falls well within clinically acceptable limits for real-time ICU decision support.
+As outlined in Sect. 5.5, the logical next step involves a structured roadmap from noise-aware simulation and error mitigation to small-scale hardware execution, addressing the path toward real-world validation.
+Looking forward, several promising avenues emerge. First, as quantum hardware matures, deploying QSVMs on actual quantum processors, coupled with error mitigation strategies, will bridge the gap between simulation and practice. Second, extending this framework to multi-modal ICU data (e.g., ECG waveforms, ventilator parameters, lab values) and multi-center datasets will test its generalizability and scalability across diverse clinical settings. Third, integrating QSVMs into hybrid quantum-classical pipelines, for instance, combining quantum kernels with deep feature extractors, may unlock synergistic performance gains. Finally, developing clinically interpretable interfaces for quantum models will be essential to foster trust, transparency, and adoption among healthcare providers.
+Furthermore, exploring hybrid quantum-classical architectures presents a pragmatic near-term strategy. For instance, a lightweight classical encoder (e.g., a 1D CNN) could extract temporal features from raw ICU waveforms, which are then classified by a QSVM, combining classical representation learning with quantum-enhanced decision boundaries. Alternatively, quantum circuits could be used selectively for specific, computationally hard sub-problems within a predominantly classical pipeline.
+In summary, this work establishes a simulation-based proof-of-concept for quantum-augmented clinical AI, demonstrating that quantum machine learning algorithms are not only theoretically compelling but can also show practical potential in simulation for high-stakes, real-world healthcare applications. As both quantum technology and critical care informatics evolve, such hybrid approaches hold significant promise for transforming ICU monitoring into a more proactive, precise, and patient-centered paradigm.
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Data availability
+ 
+ The dataset analyzed during this study, the PhysioNet 2012 Challenge dataset, is publicly available in the PhysioNet repository: https://physionet.org/content/challenge-2012/1.0.0/.
+ References
+Ekong M et al. From the intensive care unit to recovery: managing post-intensive care syndrome in critically ill patients. Cureus. 2024;16(5).
+Aggrawal K et al. Tools for screening, predicting, and evaluating sepsis and septic shock: A comprehensive review. Cureus. 2024;16(8).
+Tahvili A, et al. Noise and sound in the intensive care unit: A cohort study. Sci Rep. 2025;15(1):10858.
+Article 
+ ADS 
+ 
+ Google Scholar 
+ 
+Tabassum M, et al. Anomaly-based threat detection in smart health using machine learning. BMC Med Inform Decis Mak. 2024;24(1):347.
+Article 
+ 
+ Google Scholar 
+ 
+dos Santos Silva GF, et al. Strategies for detecting and mitigating dataset shift in machine learning for health predictions: a systematic review. J Biomed Inform. 2025. https://doi.org/10.1016/j.jbi.2025.104902.
+Article 
+ 
+ Google Scholar 
+ 
+Ullah U, Garcia-Zapirain B. Quantum machine learning revolution in healthcare: A systematic review of emerging perspectives and applications. IEEE Access. 2024;12:11423–50.
+Article 
+ 
+ Google Scholar 
+ 
+Bansal R, Rajput NK, Khanna M. Enhancing quantum support vector machine for healthcare applications using custom feature maps. Knowl Based Syst. 2025. https://doi.org/10.1016/j.knosys.2025.113669.
+Article 
+ 
+ Google Scholar 
+ 
+Tripathi RKP. Advancing Drug Discovery with Quantum Machine Learning. Quantum Computing. Auerbach Publications, 2025. 111–132.
+Silva I et al. Predicting in-hospital mortality of icu patients: The physionet/computing in cardiology challenge 2012. 2012 computing in cardiology. IEEE, 2012.
+Choi S, et al. Sequential anomaly detection for continuous prediction of unexpected ICU admission from emergency department. IEEE Access. 2024. https://doi.org/10.1109/ACCESS.2024.3426675.
+Article 
+ 
+ Google Scholar 
+ 
+Zamzmi G, et al. Out-of-distribution detection and radiological data monitoring using statistical process control. J Imaging Inform Med. 2025;38(2):997–1015.
+Article 
+ 
+ Google Scholar 
+ 
+Navin K, Krishnan M. Fuzzy rule based classifier model for evidence based clinical decision support systems. Intell Syst Appl. 2024;22:200393.
+ Google Scholar 
+ 
+Guido R, et al. An overview on the advancements of support vector machine models in healthcare applications: A review. Information. 2024;15(4):235.
+Article 
+ 
+ Google Scholar 
+ 
+Ashrafi N, et al. Enhanced prediction of ventilator-associated pneumonia in patients with traumatic brain injury using advanced machine learning techniques. Sci Rep. 2025;15(1):11363.
+Article 
+ ADS 
+ 
+ Google Scholar 
+ 
+Alsalman D. A comparative study of anomaly detection techniques for IoT security using adaptive machine learning for IoT threats. IEEE Access. 2024;12:14719–30.
+Article 
+ 
+ Google Scholar 
+ 
+Wu JC-H, et al. Deep-learning-based automated anomaly detection of EEGs in intensive care units. Bioengineering. 2024;11(5):421.
+Article 
+ 
+ Google Scholar 
+ 
+Naik N, et al. Hybrid deep learning-enabled framework for enhancing security, data integrity, and operational performance in Healthcare Internet of Things (H-IoT) environments. Sci Rep. 2025;15(1):31039.
+Article 
+ ADS 
+ 
+ Google Scholar 
+ 
+Nithyavani G, Naga Raja G. A comprehensive survey on security and privacy challenges in Internet of Medical Things applications: deep learning and machine learning solutions, obstacles, and future directions. IEEE Access. 2025. https://doi.org/10.1109/access.2025.3588489.
+Article 
+ 
+ Google Scholar 
+ 
+Amiri Z, et al. The deep learning applications in IoT-based bio-and medical informatics: a systematic literature review. Neural Comput Appl. 2024;36(11):5757–97.
+Article 
+ 
+ Google Scholar 
+ 
+Naresh VS, Reddi S. Quantum SVM-based predictive analytics: transforming classification methods in healthcare and beyond. Quantum Inf Process. 2025;24(9):272.
+Article 
+ ADS 
+ MathSciNet 
+ 
+ Google Scholar 
+ 
+Gupta RS, et al. A systematic review of quantum machine learning for digital health. npj Digit Med. 2025;8(1):237.
+Article 
+ 
+ Google Scholar 
+ 
+Sonavane A et al. Quantum machine learning models in healthcare: Future trends and challenges in healthcare. Quantum Comput Healthc Data. 2025: 167–87.
+Naresh VS, Reddi S. Quantum-enhanced predictive analytics in healthcare: benchmarking QSVMQNN on medical datasets. Measurement. 2025: 119099.
+Lamichhane P, Rawat DB. Quantum machine learning: Recent advances, challenges and perspectives. IEEE Access. 2025. https://doi.org/10.1109/ACCESS.2025.3573244.
+Article 
+ 
+ Google Scholar 
+ 
+Nadim M, et al. Comparative analysis of quantum and classical support vector classifiers for software bug prediction: an exploratory study. Quantum Mach Intell. 2025;7(1):1–17.
+Article 
+ 
+ Google Scholar 
+ 
+Mohammadisavadkoohi E, Shafiabady N, Vakilian J. A systematic review on quantum machine learning applications in classification. IEEE Trans Artif Intell. 2025.
+Nalwaya A, Das K, Pachori RB. Automated emotion identification using Fourier–Bessel domain-based entropies. Entropy. 2022;24(10):1322.
+Article 
+ ADS 
+ 
+ Google Scholar 
+ 
+Abdulsalam G. Comparative investigation of quantum and classical kernel functions applied in support vector machine algorithms. Quantum Inf Process. 2025;24(4):109.
+Article 
+ ADS 
+ MathSciNet 
+ 
+ Google Scholar 
+ 
+Galvão LQ, et al. Variational quantum computing for quantum simulation: principles, implementations, and challenges. Braz J Phys. 2026;56(1):32.
+Article 
+ ADS 
+ 
+ Google Scholar 
+ 
+Qiskit contributors. Qiskit: An open-source framework for quantum computing (Version 0.42.0) [Computer software]. Zenodo. 2023. https://doi.org/10.5281/zenodo.2573505.
+Thanasilp S, Wang S, Cerezo M, Holmes Z. Exponential concentration in quantum kernel methods. Nat Commun. 2024;15(1):5200.
+Article 
+ ADS 
+ 
+ Google Scholar 
+ 
+Miroszewski A, Asiani MF, Mielczarek J, Saux BL, Nalepa J. In search of quantum advantage: Estimating the number of shots in quantum kernel methods. arXiv preprint arXiv:240715776. 2024.
+Download references
+Funding
+This research did not receive any specific grant from funding agencies in the public, commercial, or not-for-profit sectors.
+Author information
+Authors and Affiliations
+Faculty of Science, Department of Mathematics and Computer Science, Beirut Arab University, Beirut, Lebanon
+Soha Rawas
+AuthorsSoha RawasView author publicationsSearch author on:PubMed Google Scholar
+Contributions
+S. Rawas conceived the study design, developed the QSVM framework, performed data analysis, and drafted the manuscript. All authors reviewed and approved the final version of the paper.
+Corresponding author
+Correspondence to
+ Soha Rawas.
+Ethics declarations
+ 
+ 
+ Ethics approval and consent to participate
+ The research utilized the publicly available, de-identified PhysioNet 2012 Challenge dataset [9]. As this study involved secondary analysis of anonymized data and did not involve direct interaction with human subjects or access to private health information, formal ethical approval from an institutional review board was not required for this work. Not applicable. This study used a pre-existing, anonymized public dataset. Individual patient consent for participation was obtained during the original data collection for the PhysioNet 2012 Challenge, as detailed in the primary source [9].
+ 
+ 
+ Consent for publication
+ Not applicable. The dataset is publicly available for research publication. All data are fully anonymized, containing no personally identifiable information.
+ 
+ 
+ Competing interests
+ The authors declare no competing interests.
+ 
+ Additional information
+Publisher’s note
+Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+Rights and permissions
+ Open Access This article is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License, which permits any non-commercial use, sharing, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if you modified the licensed material. You do not have permission under this licence to share adapted material derived from this article or parts of it. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article’s Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by-nc-nd/4.0/.
+ Reprints and permissions
+About this article
+Cite this article
+Rawas, S. Quantum support vector machines for robust anomaly detection in noisy ICU physiological data.
+ Discov. Quantum Sci. 2, 14 (2026). https://doi.org/10.1007/s44464-026-00017-9
+Download citation
+Received: 21 November 2025
+Revised: 09 February 2026
+Accepted: 22 April 2026
+Published: 11 May 2026
+Version of record: 11 May 2026
+DOI: https://doi.org/10.1007/s44464-026-00017-9
+Share this article
+Anyone you share the following link with will be able to read this content:
+Get shareable linkSorry, a shareable link is not currently available for this article.
+Copy shareable link to clipboard
+ Provided by the Springer Nature SharedIt content-sharing initiative
+ 
+Keywords
+Quantum support vector machine (QSVM)
+Anomaly detection
+Intensive care unit (ICU)
+Quantum machine learning
+Physiological data
+Qiskit
+Real-time monitoring
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Advertisement
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Search
+ 
+ 
+ 
+ Search by keyword or author
+ 
+ 
+ 
+ 
+ 
+ 
+ Search
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Navigation
+ 
+ 
+ 
+ 
+ Find a journal
+ 
+ 
+ 
+ 
+ 
+ Publish with us
+ 
+ 
+ 
+ 
+ 
+ Track your research
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Footer Navigation
+ 
+ 
+ 
+ 
+ 
+ 
+ Discover content
+ 
+ 
+ Journals A-Z
+ 
+ Books A-Z
+ 
+ Subjects A-Z
+ 
+ 
+ 
+ 
+ 
+ Publish with us
+ 
+ 
+ Journal finder
+ 
+ Publish your research
+ 
+ Language editing
+ 
+ Open access publishing
+ 
+ 
+ 
+ 
+ 
+ Products and services
+ 
+ 
+ Our products
+ 
+ Librarians
+ 
+ Societies
+ 
+ Partners and advertisers
+ 
+ 
+ 
+ 
+ 
+ Our brands
+ 
+ 
+ Springer
+ 
+ Nature Portfolio
+ 
+ BMC
+ 
+ Palgrave Macmillan
+ 
+ Apress
+ 
+ Discover
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Corporate Navigation
+ 
+ 
+ 
+ 
+ 
+ Your privacy choices/Manage cookies
+ 
+ 
+ 
+ 
+ 
+ Your US state privacy rights
+ 
+ 
+ 
+ 
+ 
+ 
+ Accessibility statement
+ 
+ 
+ 
+ 
+ 
+ 
+ Terms and conditions
+ 
+ 
+ 
+ 
+ 
+ 
+ Privacy policy
+ 
+ 
+ 
+ 
+ 
+ 
+ Help and support
+ 
+ 
+ 
+ 
+ 
+ 
+ Legal notice
+ 
+ 
+ 
+ 
+ 
+ 
+ Cancel contracts here
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 152.57.80.76
+ 
+ Not affiliated
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ © 2026 Springer Nature
+ 
+ 
+ 

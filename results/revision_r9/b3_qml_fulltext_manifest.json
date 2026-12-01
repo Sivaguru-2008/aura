@@ -1,0 +1,105 @@
+{
+  "sources": [
+    {
+      "study": "Parthasarathi et al. (2025)",
+      "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC12190610/unicode",
+      "source_kind": "bioc",
+      "raw_input": "results/revision_r9/b3_qml_fulltext_inputs/parthasarathi_et_al_2025.json",
+      "normalized_full_text": "results/revision_r9/b3_qml_regex_xml/parthasarathi_et_al_2025.xml",
+      "source_sha256": "48e0fa0070e368925747d40a6c107288a20c3ee6e89c79339ed53d5cf032c335",
+      "source_bytes": 135508,
+      "full_text_characters": 62559
+    },
+    {
+      "study": "Daga et al. (2026)",
+      "source_url": "https://www.nature.com/articles/s41598-026-56928-1.pdf",
+      "source_kind": "pdf",
+      "raw_input": "results/revision_r9/b3_qml_fulltext_inputs/daga_et_al_2026.pdf",
+      "normalized_full_text": "results/revision_r9/b3_qml_regex_xml/daga_et_al_2026.xml",
+      "source_sha256": "7db7548784f3d8144d9eff8f5de0b71375e9a212a9598a0a84c9ec7459911cdb",
+      "source_bytes": 6849444,
+      "full_text_characters": 139415
+    },
+    {
+      "study": "Aksoy & Cattan (2024)",
+      "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC10914922/unicode",
+      "source_kind": "bioc",
+      "raw_input": "results/revision_r9/b3_qml_fulltext_inputs/aksoy_cattan_2024.json",
+      "normalized_full_text": "results/revision_r9/b3_qml_regex_xml/aksoy_cattan_2024.xml",
+      "source_sha256": "192f966c16b02f8a5620b380c3acaa3c0ab185dc12f52cfecbb0ea4a3bbdbf49",
+      "source_bytes": 168004,
+      "full_text_characters": 60740
+    },
+    {
+      "study": "Akpinar & Oduncuoglu (2025)",
+      "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC12271389/unicode",
+      "source_kind": "bioc",
+      "raw_input": "results/revision_r9/b3_qml_fulltext_inputs/akpinar_oduncuoglu_2025.json",
+      "normalized_full_text": "results/revision_r9/b3_qml_regex_xml/akpinar_oduncuoglu_2025.xml",
+      "source_sha256": "69afe6aa683f387ff8f02856a681adf3cdef782e135c84cee331d90077bdbea0",
+      "source_bytes": 219481,
+      "full_text_characters": 110484
+    },
+    {
+      "study": "Ghisoni et al. (2026)",
+      "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC12852685/unicode",
+      "source_kind": "bioc",
+      "raw_input": "results/revision_r9/b3_qml_fulltext_inputs/ghisoni_et_al_2026.json",
+      "normalized_full_text": "results/revision_r9/b3_qml_regex_xml/ghisoni_et_al_2026.xml",
+      "source_sha256": "185031660c0a188b8f34f4eaa01ca4c961e3e3bf055cda7f9fc1283778685af3",
+      "source_bytes": 168435,
+      "full_text_characters": 79126
+    },
+    {
+      "study": "Jahin et al. (2025)",
+      "source_url": "https://arxiv.org/html/2410.07446v4",
+      "source_kind": "html",
+      "raw_input": "results/revision_r9/b3_qml_fulltext_inputs/jahin_et_al_2025.html",
+      "normalized_full_text": "results/revision_r9/b3_qml_regex_xml/jahin_et_al_2025.xml",
+      "source_sha256": "bdd8283a5526690a41665c5eacc5ab4d628c8910a30f1091131d3d141cb2b43d",
+      "source_bytes": 573192,
+      "full_text_characters": 148327
+    },
+    {
+      "study": "Chen et al. (2026)",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13110830/?report=xml",
+      "source_kind": "html",
+      "raw_input": "results/revision_r9/b3_qml_fulltext_inputs/chen_et_al_2026.html",
+      "normalized_full_text": "results/revision_r9/b3_qml_regex_xml/chen_et_al_2026.xml",
+      "source_sha256": "d20f48b5c7b770fc2b3a2eb299272bd61ea7280ccdece37c6efe0301dad76063",
+      "source_bytes": 160229,
+      "full_text_characters": 31681
+    },
+    {
+      "study": "Tudisco et al. (2025)",
+      "source_url": "https://arxiv.org/html/2505.20804v1",
+      "source_kind": "html",
+      "raw_input": "results/revision_r9/b3_qml_fulltext_inputs/tudisco_et_al_2025.html",
+      "normalized_full_text": "results/revision_r9/b3_qml_regex_xml/tudisco_et_al_2025.xml",
+      "source_sha256": "4afeb9ed263959721701b604903f2eba8da7a13eeefbf907d7056724d7cab30b",
+      "source_bytes": 177383,
+      "full_text_characters": 34151
+    },
+    {
+      "study": "Li et al. (2026)",
+      "source_url": "https://www.nature.com/articles/s41598-026-62606-z.pdf",
+      "source_kind": "pdf",
+      "raw_input": "results/revision_r9/b3_qml_fulltext_inputs/li_et_al_2026.pdf",
+      "normalized_full_text": "results/revision_r9/b3_qml_regex_xml/li_et_al_2026.xml",
+      "source_sha256": "ab8636364c90885b6f42d969fee1e84801ac145b7aaf8f900d3ec0a40f1fb61d",
+      "source_bytes": 2912134,
+      "full_text_characters": 143670
+    },
+    {
+      "study": "Abdulsalam et al. (2023)",
+      "source_url": "https://www.techscience.com/iasc/v36n1/50016/html",
+      "source_kind": "html",
+      "raw_input": "results/revision_r9/b3_qml_fulltext_inputs/abdulsalam_et_al_2023.html",
+      "normalized_full_text": "results/revision_r9/b3_qml_regex_xml/abdulsalam_et_al_2023.xml",
+      "source_sha256": "6cfe90f74bf184c976275dea8b61a08097431b4db4489783e200a3729e57a0a6",
+      "source_bytes": 156932,
+      "full_text_characters": 53256
+    }
+  ],
+  "errors": []
+}

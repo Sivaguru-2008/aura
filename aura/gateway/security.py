@@ -79,7 +79,7 @@ _ALLOWED_CONTENT_TYPES = {
 #                 evidence only and reads /v1/quantum/evidence, which is gated.
 PUBLIC_PATHS = frozenset({"/v1/health", "/v1/auth/status", "/v1/auth/session",
                           "/v1/auth/login", "/v1/auth/logout",
-                          "/", "/app", "/history", "/quantum",
+                          "/", "/app", "/history", "/quantum", "/agent",
                           "/docs", "/redoc", "/openapi.json", "/favicon.ico"})
 PUBLIC_PREFIXES = ("/static", "/assets", "/css", "/js")
 

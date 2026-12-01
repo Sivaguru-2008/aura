@@ -5,6 +5,7 @@
 \usepackage[scaled=0.92]{helvet}
 \usepackage{amsmath,amssymb,amsfonts}
 \usepackage{graphicx}
+\usepackage{lscape}
 \graphicspath{{./}}
 \usepackage{booktabs}
 \usepackage{xcolor}
@@ -32,8 +33,8 @@
 \renewcommand{\headrulewidth}{0.4pt}
 \renewcommand{\footrulewidth}{0.4pt}
 \fancyhead[L]{\small\textsf{Supplementary Information}}
-\fancyhead[R]{\footnotesize\textsf{Manuscript submitted to \textit{npj Digital Medicine}}}
-\fancyfoot[L]{\footnotesize\textsf{Supplementary Information \textbar\ Evaluation asymmetries manufacture quantum advantage in clinical machine learning}}
+\fancyhead[R]{\footnotesize\textsf{Manuscript submitted to \textit{Scientific Reports}}}
+\fancyfoot[L]{\footnotesize\textsf{Supplementary Information \textbar\ Published clinical quantum advantages do not survive symmetric re-evaluation}}
 \fancyfoot[R]{\small\textsf{\thepage}}
 
 \makeatletter
@@ -96,7 +97,7 @@ Following PRISMA 2020 flow accounting (\textbf{Supplementary Figure~1}), study s
   \setlength{\itemsep}{2pt}
   \item \textbf{Stage S1 (Medical QML Classification/Diagnosis Relevance):} $209$ non-clinical, physics, chemistry, or narrative review records were excluded ($102$ original + $107$ expanded), retaining \textbf{$309$ human-health clinical QML records}.
   \item \textbf{Stage S2 (Empirical Clinical Superiority Claim on Health Outcomes):} Screening excluded $172$ records ($88$ original + $84$ expanded: $64$ no superiority claimed, $17$ non-clinical or molecular outcomes, $3$ unsupervised/non-diagnostic tasks in the expanded batch), leaving \textbf{$137$ reports sought for retrieval and full-text eligibility}.
-  \item \textbf{Stage S3 (Full-Text Eligibility \& Reconstructibility):} Across the $137$ S2 reports ($41$ original + $96$ expanded), $13$ were not assessable without publisher login credentials ($4$ original + $9$ expanded), and $113$ were excluded at full-text screening: $43$ under S3(b) non-tabular/hybrid image-CNN backbones ($20$ original S3(b)/S3(a)(b) + $23$ expanded), $63$ under S3(a)/S3(c) private or credential-gated cohorts or incomplete circuit specifications ($7$ original + $56$ expanded), and $7$ under S3(d)/other methodological or non-superiority disclaimers ($2$ original + $5$ expanded, including Hazmoun et al.~\cite{hazmoun2024} in Sect.~6.4). The S3(b) criterion (fixed in \path{docs/FIELD_AUDIT_PROTOCOL.md} before full-text reading) restricts the audit to tabular or reproducible feature-vector inputs so the quantum circuit itself can be simulated cleanly; hybrid deep CNN pipelines test a multi-million-parameter vision backbone with a small quantum head and require an end-to-end imaging ablation.
+  \item \textbf{Stage S3 (Full-Text Eligibility \& Reconstructibility):} Across the $137$ S2 reports ($41$ original + $96$ expanded), $13$ were not assessable without publisher login credentials ($4$ original + $9$ expanded), and $113$ were excluded at full-text screening: $43$ under S3(b) non-tabular/hybrid image-CNN backbones ($20$ original S3(b)/S3(a)(b) + $23$ expanded), $63$ under S3(a)/S3(c) private or credential-gated cohorts or incomplete circuit specifications ($7$ original + $56$ expanded), and $7$ under S3(d)/other methodological or non-superiority disclaimers ($2$ original + $5$ expanded, including Hazmoun et al.~\cite{hazmoun2024} in Sect.~6.4). The S3(b) exclusion is based on feasibility: included image studies generally train CNN and quantum layers end to end, often without code, preventing a shared feature extractor from being held fixed across arms. In the CheXpert testbed, DenseNet-121 is frozen and identical across all arms, so only the fusion head differs. The PRISMA summary reports 43 S3(b) exclusions; the accessible screening CSV contains 19 explicit S3(b) labels and does not record frozen-backbone or code status, so their per-report status remains unresolved.
   \item \textbf{Final Eligible \& Re-Executed Set:} Eleven eligible primary studies passed S3: three lacked released code or patient splits and remain deferred pending correspondence (Jahin et al.~\cite{jahin2025}, Chen et al.~\cite{chen2026}, Choi et al.~\cite{choi2026}); eight eligible studies were re-executed end-to-end across \textbf{ten clinical prediction tasks} (Parthasarathi et al.~\cite{parthasarathi2025}; Daga et al.~\cite{daga2026} Voice and Pima Diabetes; Aksoy \& Cattan~\cite{aksoy2024}; Akpinar \& Oduncuoglu~\cite{akpinar2025}; Ghisoni et al.~\cite{ghisoni2026}; Tudisco et al.~\cite{tudisco2025} Heart Failure and Pima Diabetes; Li et al.~\cite{li2026}; and Abdulsalam et al.~\cite{abdulsalam2023}). The external subject-disjoint BraTS 2020 glioma MRI generalization extension ($N=111$ held-out subjects) and four concurrent 2026 no-advantage QML benchmarks (Sokol et al.~\cite{qbiobench2026}, Hashmi et al.~\cite{hashmi2026}, Saad et al.~\cite{saad2026}, Franco et al.~\cite{fairness2026}) are reported alongside them.
 \end{enumerate}
 
@@ -107,9 +108,7 @@ Following PRISMA 2020 flow accounting (\textbf{Supplementary Figure~1}), study s
 \end{figure}
 
 \subsection{Checklist Generality, Scoring Provenance, and Venue-Matched Sensitivity}
-To test whether the 17-item symmetric evaluation checklist (\path{docs/second_rater/send_to_rater/INSTRUCTIONS.md}) reflects realistic practice in contemporary clinical-ML journals, full-text XML files of 20 consecutive open-access clinical prediction studies published in 2025--2026 from \textit{npj Digital Medicine} ($n=18$) and \textit{Scientific Reports} ($n=2$) were retrieved from Europe PMC and scored automatically via deterministic regular-expression rules (\path{bench/revision_r7/score_b3_classical_20.py}; \path{results/revision_r7/r7_b3_classical_scores.json}), alongside 10 audited clinical QML studies scored manually by the single author. Classical clinical-ML papers scored higher overall ($50.3\% \pm 11.9\%$, median $52.9\%$) than clinical QML papers ($30.9\% \pm 9.9\%$, median $27.2\%$; one-sided Mann--Whitney $U = 179.0$, $p = 2.64 \times 10^{-4}$) and across the nine core asymmetry items ($58.8\%$ vs $35.0\%$, $U = 163.5$, $p = 0.00264$), with $13/20$ ($65\%$) releasing public code repositories (\textbf{Supplementary Tables~1 and 10}).
-
-To address the venue confound ($18/20$ classical papers in \textit{npj Digital Medicine} vs QML studies predominantly in \textit{Scientific Reports}, \textit{PeerJ Comput.\ Sci.}, \textit{J.\ Med.\ Syst.}, and \textit{IASC}), a post-hoc venue-matched sensitivity analysis (\path{bench/revision_r8/run_r8_b3_venue_matched.py}, \path{results/revision_r8/b3_venue_matched.json}) scored 10 additional open-access 2026 clinical-ML papers from \textit{Scientific Reports} using the identical XML rules (\textbf{Supplementary Table~11}). Compliance remained higher than QML across all comparisons: 10 new \textit{Scientific Reports} classical papers vs 10 QML ($49.2\%$ vs $30.9\%$, $U = 88.5$, $p = 0.00188$; core $60.4\%$ vs $35.0\%$, $p = 0.00259$), all 12 \textit{Scientific Reports} classical papers vs 10 QML ($49.8\%$ vs $30.9\%$, $U = 108.5$, $p = 7.20 \times 10^{-4}$), and within-venue against the 4 \textit{Scientific Reports} QML papers ($49.8\%$ vs $34.8\%$, $U = 41.5$, $p = 0.0186$). Blinded external human second-rater packets (\path{docs/second_rater/}) and human spot-checks of the automated classical scores remain pending (`R8\_HUMAN\_TODO.md`).
+For the primary method-matched comparison, the unchanged R7 regex scorer was applied to all ten QML full texts. Mean overall checklist compliance was 50.3\% for the 20 classical papers and 39.6\% for QML ($U=140.5$, one-sided $p=3.86 \times 10^{-2}$); for the nine core items, means were 58.8\% and 45.3\% ($U=138.5$, $p=4.63 \times 10^{-2}$). In the secondary mixed-method comparison, manual QML scores were 30.9\% vs regex classical 50.3\% ($U=179.0$, $p=2.63 \times 10^{-4}$). Manual and regex QML labels agreed on 130/170 item judgments (76.5\%, Cohen's $\kappa=0.536$); this is method agreement, not inter-rater agreement. For the ten-paper venue-matched comparison, overall scores were 49.2\% vs 39.6\% ($p=1.34 \times 10^{-1}$); across all 12 \textit{Scientific Reports} papers they were 49.8\% vs 39.6\% ($p=8.66 \times 10^{-2}$). Neither venue-matched overall-score comparison was significant, so the earlier mixed-method gap is attenuated when scoring method is held constant. Human inter-rater scoring and classical-paper spot-checks remain pending.
 
 \begin{table}[!htb]
 \centering
@@ -155,12 +154,12 @@ f_\theta(x) = \sum_{\omega \in \{-1, 0, +1\}^n} c_\omega \exp\left(i \, s \, \om
 \end{equation}
 where Hamming weight $|\omega|_0$ indexes the qubit interaction order. Evaluating exact $3^8 = 6{,}561$-term tensor transforms on the CheXpert 5-class tuned VQC ($L=6, s=0.5$; numerical identity $\max|\Delta f| = 5.55 \times 10^{-16}$) revealed that $99.52\%$ of formal non-constant $L^2([-\pi,\pi]^8)$ energy occupied interaction orders $\ge 2$ (mean order $4.70$), whereas patient-weighted orthogonal functional ANOVA on the correlated CheXpert patient distribution placed only \textbf{$1.64\%$ of variance} in orders $\ge 2$ ($7.46\%$ for default C1 $L=3, s=1.0$).
 
-Fresh zero-cache execution of the M2 surrogates on the 5-class tensors (\path{bench/revision_r8/run_r8_m2_verify.py}, \path{results/revision_r8/m2_verify.json}) confirmed exact agreement with prior 6-class M2 values ($\max|\Delta\text{NLL}| = 1.8 \times 10^{-10}$, $\Delta\text{AUROC} = 0.0$): because \texttt{sklearn.linear\_model.LogisticRegression} automatically drops unobserved classes, the empty COPD logit receives zero mass in both 5-class and 6-class fits. Active (total) parameter counts are $60$ ($75$) for Order-1 Fourier LR ($s=0.5$, 14 features; NLL $1.1097$, AUROC $0.7591$), $396$ ($495$) for Order-2 Fourier LR ($98$ features; NLL $1.1083$), and $60$ ($75$) for degree-2 polynomial LR (NLL $1.1092$, AUROC $0.7594$), all outperforming the tuned VQC (paired $p = 1.61 \times 10^{-20}$ to $2.42 \times 10^{-49}$).
+Fresh zero-cache execution of the M2 surrogates on the 5-class tensors (\path{bench/revision_r8/run_r8_m2_verify.py}, \path{results/revision_r8/m2_verify.json}) showed exact agreement with prior 6-class M2 values ($\max|\Delta\text{NLL}| = 1.8 \times 10^{-10}$, $\Delta\text{AUROC} = 0.0$): because \texttt{sklearn.linear\_model.LogisticRegression} automatically drops unobserved classes, the empty COPD logit receives zero mass in both 5-class and 6-class fits. Active (total) parameter counts are $60$ ($75$) for Order-1 Fourier LR ($s=0.5$, 14 features; NLL $1.1097$, AUROC $0.7591$), $396$ ($495$) for Order-2 Fourier LR ($98$ features; NLL $1.1083$), and $60$ ($75$) for degree-2 polynomial LR (NLL $1.1092$, AUROC $0.7594$), all outperforming the tuned VQC (paired $p = 1.61 \times 10^{-20}$ to $2.42 \times 10^{-49}$).
 
 \section{Supplementary Note 4: External MRI Quantum Kernels and Recalibrated Hardware Noise (Analysis C4)}
 
 \subsection{External Glioma MRI Quantum Kernel Geometry (M3)}
-On the external subject-disjoint BraTS 2020 MRI test cohort ($N = 111$ held-out subjects, $1{,}110$ slices), 10-qubit IQP quantum kernels failed to surpass an RBF-SVM baseline on pooled patient-level discrimination (AUROC $0.9407$ vs $0.9625$, $\Delta = -0.0217$, 95\% CI $-0.0543$ to $+0.0109$, DeLong $p = 0.191$). Off-diagonal kernel variance collapsed monotonically with bandwidth from $0.0141$ ($\gamma = 0.25$) down toward concentration at high bandwidth, while geometric difference $g_{CQ}$ remained below $\sqrt{n}$ at the CV-selected bandwidth. On CheXpert 8-qubit product kernels ($N = 2{,}000$ subsample), closed-form analytical vs statevector agreement matched to $3.11 \times 10^{-15}$, and $g_{CQ} = 1.2712 \ll \sqrt{2000} = 44.72$.
+On the external subject-disjoint BraTS 2020 MRI test cohort ($N = 111$ held-out subjects, $1{,}110$ slices), 10-qubit IQP quantum kernels failed to surpass an RBF-SVM baseline on pooled patient-level discrimination (AUROC $0.9407$ vs $0.9625$, $\Delta = -0.0217$, 95\% CI $-0.0543$ to $+0.0109$, DeLong $p = 1.91 \times 10^{-1}$). Off-diagonal kernel variance collapsed monotonically with bandwidth from $0.0141$ ($\gamma = 0.25$) down toward concentration at high bandwidth, while geometric difference $g_{CQ}$ remained below $\sqrt{n}$ at the CV-selected bandwidth. On CheXpert 8-qubit product kernels ($N = 2{,}000$ subsample), closed-form analytical vs statevector agreement matched to $3.11 \times 10^{-15}$, and $g_{CQ} = 1.2712 \ll \sqrt{2000} = 44.72$.
 
 \subsection{Shot Noise and IBM \textit{FakeMarrakesh} Noise Simulation With and Without Recalibration (C4)}
 Across a stratified $N = 5{,}000$-patient test subsample using $1{,}024$ shots per circuit (\path{bench/revision_r8/run_r8_c4_recalibrated.py}, \path{results/revision_r8/c4_recalibrated.json}), exact noiseless expectation parity between Qiskit and PyTorch held to $\max|\Delta z| = 6.38 \times 10^{-16}$. Transpiled onto the linear physical qubit chain \texttt{q0..q7} of IBM \textit{FakeMarrakesh} (\texttt{depth = 391}, \texttt{153} two-qubit gates), without recalibration ($T^*=1.0361$) finite shots raised NLL from $1.1230$ to $1.1521$ ($\Delta = +0.0265$ vs PoE, $p = 1.77 \times 10^{-14}$, ECE $0.0214$), and \textit{FakeMarrakesh} noise degraded NLL to $1.2198$ ($\Delta = +0.0942$, $p = 2.45 \times 10^{-67}$, ECE $0.0656$: $3.82\times$ PoE's $0.0172$ and $6.65\times$ analytic VQC's $0.0099$). Refitting temperature on noisy calibration logits ($n=1{,}600$) recovered ECE under shot noise ($0.0119$, $T^*=1.0747$) and \textit{FakeMarrakesh} noise ($0.0202$, $1.18\times$ PoE, $2.05\times$ analytic VQC; $T^*=0.8355$), while leaving NLL ($1.2022$, $\Delta = +0.0766$, $p = 1.60 \times 10^{-47}$) and accuracy ($50.86\%$ vs PoE $53.46\%$) degraded (\textbf{Supplementary Table~9}).
@@ -178,12 +177,12 @@ All ten re-executed clinical QML tasks were evaluated under $5 \times 5$ nested 
 \begin{enumerate}
   \setlength{\itemsep}{2pt}
   \item \textbf{Chronic Kidney Disease (Parthasarathi et al., 2025; 4 qubits):} $n = 400$ UCI patients (250 CKD, 150 control). VQC $87.70\%$ vs nested classical $97.35\%$ ($\Delta = -9.65\%$, 95\% CI $[-14.92\%, -4.38\%]$, \textbf{Reversed}, excludes $+2.9\%$ at $p_{\text{pub}} = 5.13 \times 10^{-5}$).
-  \item \textbf{Parkinson's Voice (Daga et al., 2026; 10 qubits):} $n = 195$ phonations across \textbf{32 subjects} grouped strictly via \texttt{StratifiedGroupKFold}. Specificity $\Delta = +0.33\%$ ($[-26.06\%, +26.73\%]$, $p = 0.979$, $\text{MDE}_{80} = 37.4\%$, \textbf{Inconclusive}); leakage accounted for $+11.9\%$ and untuned classical baseline $+15.0\%$.
+  \item \textbf{Parkinson's Voice (Daga et al., 2026; 10 qubits):} $n = 195$ phonations across \textbf{32 subjects} grouped strictly via \texttt{StratifiedGroupKFold}. Specificity $\Delta = +0.33\%$ ($[-26.06\%, +26.73\%]$, $p = 9.79 \times 10^{-1}$, $\text{MDE}_{80} = 37.4\%$, \textbf{Inconclusive}); leakage accounted for $+11.9\%$ and untuned classical baseline $+15.0\%$.
   \item \textbf{Pima Indians Diabetes QKL Stack (Daga et al., 2026; 8 qubits):} $n = 768$ patients. Sensitivity $\Delta = -5.30\%$ ($[-11.01\%, +0.40\%]$, excludes $+6.8\%$ claim at $p_{\text{pub}} = 2.03 \times 10^{-4}$; \textbf{Claimed magnitude excluded}); untuned comparator $+19.6\%$.
   \item \textbf{Schizophrenia EEG (Aksoy \& Cattan, 2024; 10 qubits):} $n = 84$ adolescent subjects ($45$ SCZ, $39$ control). $0/200$ subject-disjoint splits matched $100\%$ accuracy; 25-fold symmetric $\Delta = -7.60\%$ ($[-23.42\%, +8.21\%]$, \textbf{Claimed magnitude excluded}); epoch leakage accounted for $+13.1\%$.
-  \item \textbf{TCGA Glioma Grading (Akpinar \& Oduncuoglu, 2025; 5 qubits):} $n = 839$ patients. $\Delta = +0.19\%$ ($[-1.22\%, +1.61\%]$, $p = 0.783$, matching the original study's XGBoost parity).
+  \item \textbf{TCGA Glioma Grading (Akpinar \& Oduncuoglu, 2025; 5 qubits):} $n = 839$ patients. $\Delta = +0.19\%$ ($[-1.22\%, +1.61\%]$, $p = 7.83 \times 10^{-1}$, matching the original study's XGBoost parity).
   \item \textbf{Heart Disease 10\% Subset (Ghisoni et al., 2026; 11 qubits):} $n = 918$ deduplicated patients ($10\%$ training subsample). $\Delta = -2.64\%$ ($[-24.75\%, +19.47\%]$, $\text{MDE}_{80} = 31.3\%$, \textbf{Inconclusive}); single-task test-set early stopping added $+2.48\%$ and untuned NN $+4.2\%$.
-  \item \textbf{Heart Failure Survival QNN (Tudisco et al., 2025; 5q re-uploading):} $n = 299$ ICU records (12 clinical features). F1 $\Delta = -10.76\%$ ($[-21.33\%, -0.20\%]$, \textbf{Reversed}, excludes $+2.0\%$ claim at $p_{\text{pub}} = 0.0199$).
+  \item \textbf{Heart Failure Survival QNN (Tudisco et al., 2025; 5q re-uploading):} $n = 299$ ICU records (12 clinical features). F1 $\Delta = -10.76\%$ ($[-21.33\%, -0.20\%]$, \textbf{Reversed}, excludes $+2.0\%$ claim at $p_{\text{pub}} = 1.99 \times 10^{-2}$).
   \item \textbf{Pima Diabetes QSVM (Tudisco et al., 2025; 6 qubits):} $n = 768$ patients. F1 $\Delta = -9.16\%$ ($[-14.36\%, -3.96\%]$, \textbf{Reversed}, excludes $+0.8\%$ claim at $p_{\text{pub}} = 6.26 \times 10^{-4}$).
   \item \textbf{Parkinson's Telemonitoring (Li et al., 2026; 6q EfficientSU2 VQC):} $n = 5{,}875$ voice recordings across \textbf{42 patients}. Under subject-grouped CV: $\Delta = +0.89\%$ ($[-6.44\%, +8.22\%]$, \textbf{Inconclusive}); under ungrouped row splits, classical XGBoost memorized participant voiceprints ($99.25\%$ vs $48.24\%$ grouped), shifting factorial leakage attribution to $-28.14\%$ while untuned comparators contributed $+15.0\%$.
   \item \textbf{Cleveland Heart Disease Ensemble (Abdulsalam et al., 2023; 5q Bagging-QSVC):} $n = 303$ patients. Symmetric $\Delta = -6.14\%$ ($[-11.98\%, -0.30\%]$, \textbf{Reversed}, excludes $+4.9\%$ claim at $p_{\text{pub}} = 6.89 \times 10^{-4}$).
@@ -199,10 +198,10 @@ All ten re-executed clinical QML tasks were evaluated under $5 \times 5$ nested 
 \section{Supplementary Note 7: Hyperparameter Grids, Compute Ratio Provenance, and Reproducibility}
 CheXpert and Diabetes EHR 36-configuration searches sampled deterministically via \path{default_rng(7)} from identical grids: 135 quantum configs ($L \in \{1,2,3,4,6\}, s \in \{0.5,1.0,2.0\}, \sigma \in \{0.01,0.1,1.0\}, \eta \in \{0.01,0.05,0.1\}$) and 60 classical configs ($\eta \in \{0.003,0.01,0.05,0.1,0.3\}, \lambda \in \{0,10^{-5},10^{-4},10^{-3}\}, \sigma \in \{0.01,0.1,1.0\}$). Selected CheXpert 5-class C2 configs were PoE $(\eta=0.05,\lambda=10^{-4},\sigma=0.01)$, Gated $(\eta=0.05,\lambda=10^{-4},\sigma=1.0)$, and VQC $(L=6,s=0.5,\sigma=1.0,\eta=0.01)$; total search times were $216.9$\,s (PoE), $237.6$\,s (Gated), and $9{,}014.8$\,s (VQC, \textbf{$41.6\times$ PoE}). In the earlier pre-registered 6-class R6 run (11 October 2026), search times were $161.4$\,s (PoE) and $14{,}969.4$\,s (VQC, \textbf{$92.7\times$ PoE}); the difference in ratio reflects replacing the non-fused per-batch \path{torch_circuit} evaluator with pre-encoded \path{\_fast\_forward\_from\_psi0} across 6 CPU worker processes on 28 November 2026 while PoE ran sequentially on a single process. Selected Diabetes B5 configs were PoE $(0.05,10^{-4},1.0)$, Gated $(0.05,10^{-5},1.0)$, and VQC $(L=4,s=1.0,\sigma=1.0,\eta=0.05)$ with $114.0$\,s vs $4{,}093.9$\,s (\textbf{$35.9\times$}).
 
-\textbf{End-to-End Reproduction:} \path{python reproduce_paper.py} verifies SHA-256 hashes in \path{results/revision_r8/manifest.json}, regenerates all R8 main/SI tables and figures, syncs both manuscript directories byte-identically, and executes \path{pytest} number-to-artifact tests. \path{python -m aura.audit --task ckd} re-runs any of the 10 literature tasks under symmetric rules.
+\textbf{End-to-End Reproduction:} \path{python reproduce_paper.py} verifies SHA-256 hashes in \path{results/revision_r9/manifest.json}, regenerates all R9 main/SI tables and figures, syncs both manuscript directories byte-identically, and executes \path{pytest} number-to-artifact tests. \path{python -m aura.audit --task ckd} re-runs any of the 10 literature tasks under symmetric rules.
 
 \section{Supplementary Note 8: Equivalence Margin Sensitivity (TOST) \& C6 Clinical Margin Anchoring}
-TOST equivalence against $\Delta_{\text{equiv}} = \pm 0.010$ nats was sensitivity-checked across margins from $\pm 0.0015$ to $\pm 0.040$ nats alongside clinical calibration-drift benchmarking (C6, \textbf{Supplementary Table~2}). Moving optimal PoE temperature scaling ($T^* = 1.050$, $\text{ECE} = 0.0101$) by $+0.010$ nats corresponds to calibration drift to $T = 1.190$ ($\text{ECE} = 0.0399$, $\Delta\text{ECE} = +0.0299$) and shifts Heart Failure triage net benefit at $p_t = 0.20$ by $0.58$ detections per $1{,}000$ patients. Global CheXpert test-set TOST held down to $\pm 0.0025$ nats ($p = 0.0267$), whereas unweighted class-balanced macro TOST succeeded on single-checkpoint C2 ($+0.0024$ nats, $p = 2.46 \times 10^{-14}$) and failed across 10 seeds ($+0.0180$ nats, $p = 0.847$), driven by rare-class seed variance on Lung lesion and Pneumothorax (\textbf{Supplementary Table~4a}).
+TOST equivalence against $\Delta_{\text{equiv}} = \pm 0.010$ nats was sensitivity-checked across margins from $\pm 0.0015$ to $\pm 0.040$ nats alongside clinical calibration-drift benchmarking (C6, \textbf{Supplementary Table~2}). Moving optimal PoE temperature scaling ($T^* = 1.050$, $\text{ECE} = 0.0101$) by $+0.010$ nats corresponds to calibration drift to $T = 1.190$ ($\text{ECE} = 0.0399$, $\Delta\text{ECE} = +0.0299$) and shifts Heart Failure triage net benefit at $p_t = 0.20$ by $0.58$ detections per $1{,}000$ patients. Global CheXpert test-set TOST held down to $\pm 0.0025$ nats ($p = 2.67 \times 10^{-2}$), whereas unweighted class-balanced macro TOST succeeded on single-checkpoint C2 ($+0.0024$ nats, $p = 2.46 \times 10^{-14}$) and failed across 10 seeds ($+0.0180$ nats, $p = 8.47 \times 10^{-1}$), driven by rare-class seed variance on Lung lesion and Pneumothorax (\textbf{Supplementary Table~4a}).
 
 \begin{table}[!htb]
 \centering
@@ -275,6 +274,69 @@ To delineate the regime where data-reuploading VQCs beat linear fusion (Analyses
 
 \clearpage
 
+\begin{landscape}
+\begin{table}[p]
+\centering
+\small
+\caption*{\textbf{Supplementary Table 12 | Archived fixed-configuration R7/R10 marginal OLS attribution (for comparison with corner-matched Table 2).} Paper and symmetric cells are shown with comparator, leakage, preprocessing, and stopping effects and their 95\% confidence intervals. Generated from \path{results/revision\_r7/r7\_b1\_b2\_merged\_10tasks.json}.}
+\input{si_table12_body.tex}
+\end{table}
+\end{landscape}
+
+\clearpage
+\section{Supplementary Note 11: Moved Main-Text Analyses, Positive Controls, Budgets, Representativeness, and Post-Hoc FDR}
+This section archives analyses moved from the main text in Revision R10: the original 10-task B1 claimed-margin ledger (\textbf{Supplementary Table~13}), clinical translation and demographic fairness (\textbf{Supplementary Table~14}; \textbf{Supplementary Figs.~2--3}), quantum-arm tuning budgets and classical budget sensitivity (\textbf{Supplementary Table~15}), representativeness of the 10 re-executed tasks against the 126 non-executed S2-passed claims (\textbf{Supplementary Table~16}), and the planted-advantage positive control and Benjamini--Hochberg FDR across all 24 post-hoc tests (\textbf{Supplementary Table~17}). Selection bias in the 10 executable tasks favours smaller tabular cohorts with public code and higher \textit{Scientific Reports} representation (50.0\% vs 9.5\%). In the post-hoc checklist comparison (\textbf{Supplementary Tables~1, 10--11}), method-matched regex scoring yielded 50.3\% vs 39.6\% ($\kappa=0.536$ manual-vs-regex; predictive validity across the ten tasks $\rho=+0.234$, underpowered), attenuating to $q_{\text{BH}} = 0.0515$ under FDR correction and non-significance under venue matching.
+
+\begin{table}[!htb]\centering\scriptsize
+\caption*{\textbf{Supplementary Table 13 \textbar\ Ten-task B1 claimed-margin tests, BraTS MRI extension, and T5 pooling sensitivity.}}
+\resizebox{\textwidth}{!}{\input{si_table13_body.tex}}
+\end{table}
+
+\begin{table}[!htb]\centering\scriptsize
+\caption*{\textbf{Supplementary Table 14 \textbar\ Clinical translation, 10-seed macro breakdown, and demographic fairness on 5-class CheXpert.}}
+\resizebox{\textwidth}{!}{\input{si_table14_body.tex}}
+\end{table}
+
+\begin{table}[!htb]\centering\scriptsize
+\caption*{\textbf{Supplementary Table 15 \textbar\ Per-task quantum tuning budgets (M4) and classical budget sensitivity (4, 16, 64 configs).}}
+\resizebox{\textwidth}{!}{\input{si_table15_body.tex}}
+\end{table}
+
+\begin{table}[!htb]\centering\scriptsize
+\caption*{\textbf{Supplementary Table 16 \textbar\ Representativeness of 10 re-executed tasks versus 126 non-executed S2-passed claims (M6).}}
+\resizebox{\textwidth}{!}{\input{si_table16_body.tex}}
+\end{table}
+
+\begin{table}[!htb]\centering\scriptsize
+\caption*{\textbf{Supplementary Table 17 \textbar\ Null-bias planted-advantage positive control (including VQC oracle and Pauli--Fourier spectrum) and Benjamini--Hochberg FDR across post-hoc tests.}}
+\resizebox{\textwidth}{!}{\input{si_table17_body.tex}}
+\end{table}
+
+\clearpage
+\begin{landscape}
+\begin{table}[!htb]\centering\scriptsize
+\setlength{\tabcolsep}{3pt}
+\caption*{\textbf{Supplementary Table 18 \textbar\ Corners-vs-headline check, R10-vs-R11 reproduction fidelity, and saturated factorial gap accounting ($S, E, I, E/S$) with 95\% CIs.} Negative $E/S$ on Parkinson's Voice reflects a three-way interaction ($I = +41.31$ pp).}
+\resizebox{\linewidth}{!}{\input{si_table18_body.tex}}
+\end{table}
+\end{landscape}
+
+\begin{table}[!htb]\centering\scriptsize
+\caption*{\textbf{Supplementary Table 19 \textbar\ Artifact-mapping table linking manuscript analyses to pinned JSON outputs.}}
+\resizebox{\textwidth}{!}{\input{si_table19_body.tex}}
+\end{table}
+
+\begin{figure}[!htb]\centering
+\includegraphics[width=\textwidth]{fig_r8_mechanisms.pdf}
+\caption*{\textbf{Supplementary Figure 2 \textbar\ C4 noise ladder and BraTS 2020 IQP kernel concentration (M3).}}
+\end{figure}
+
+\begin{figure}[!htb]\centering
+\includegraphics[width=\textwidth]{fig_r8_clinical_fairness.pdf}
+\caption*{\textbf{Supplementary Figure 3 \textbar\ Per-diagnosis cancellation, Sex/Age fairness, and decision curves.}}
+\end{figure}
+
+\clearpage
 \section{Supplementary References}
 \begin{thebibliography}{99}
   \small
@@ -306,3 +368,4 @@ To delineate the regime where data-reuploading VQCs beat linear fusion (Analyses
 \end{thebibliography}
 
 \end{document}
+

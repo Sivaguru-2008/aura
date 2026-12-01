@@ -1,0 +1,178 @@
+{
+  "spectrum": {
+    "walsh_order1_frac": 0.0059019755780490004,
+    "walsh_order2plus_frac": 0.994098024421951,
+    "walsh_energy_by_order": {
+      "0": 3.7214596471896804e-06,
+      "1": 2.860964940325529e-05,
+      "2": 0.0003367244314604336,
+      "3": 0.000639867597350434,
+      "4": 0.0015467302637364431,
+      "5": 0.000933744695674883,
+      "6": 0.0011482791929458564,
+      "7": 0.0002119589897735431,
+      "8": 1.5551538892203294e-06
+    },
+    "continuous_additive_order1_r2": 0.02485959329399734,
+    "continuous_higher_order_frac": 0.9751404067060027
+  },
+  "conditions": [
+    {
+      "n": 300,
+      "d": 8,
+      "noise": 0.0,
+      "bayes_optimal_acc": 1.0,
+      "oracle_acc_mean": 0.7953333333333333,
+      "oracle_acc_sd": 0.11750886491381547,
+      "refit_acc_mean": 0.6080000000000001,
+      "refit_acc_sd": 0.0854075198354597,
+      "classical_acc_mean": 0.5173333333333333,
+      "classical_acc_sd": 0.0626350393002842,
+      "oracle_minus_classical": 0.27799999999999997,
+      "oracle_minus_classical_ci95": [
+        0.11503742702460074,
+        0.4409625729753992
+      ],
+      "oracle_minus_classical_p": 0.0017497766275263633,
+      "refit_minus_classical": 0.09066666666666666,
+      "refit_minus_classical_ci95": [
+        -0.027108074474409022,
+        0.20844140780774234
+      ],
+      "mde_80pct_power": 0.23061869363564977,
+      "oracle_exceeds_mde80": true,
+      "interpretation": "harness_can_detect_but_vqc_training_failed"
+    },
+    {
+      "n": 300,
+      "d": 8,
+      "noise": 0.1,
+      "bayes_optimal_acc": 0.9,
+      "oracle_acc_mean": 0.7833333333333333,
+      "oracle_acc_sd": 0.1024017143953709,
+      "refit_acc_mean": 0.6240000000000001,
+      "refit_acc_sd": 0.0682248461312272,
+      "classical_acc_mean": 0.5233333333333333,
+      "classical_acc_sd": 0.049534873611463914,
+      "oracle_minus_classical": 0.26,
+      "oracle_minus_classical_ci95": [
+        0.13631348159692847,
+        0.38368651840307155
+      ],
+      "oracle_minus_classical_p": 0.00022334337886289,
+      "refit_minus_classical": 0.10066666666666667,
+      "refit_minus_classical_ci95": [
+        0.004045169025612208,
+        0.19728816430772111
+      ],
+      "mde_80pct_power": 0.17503665273353378,
+      "oracle_exceeds_mde80": true,
+      "interpretation": "harness_can_detect_but_vqc_training_failed"
+    },
+    {
+      "n": 300,
+      "d": 8,
+      "noise": 0.2,
+      "bayes_optimal_acc": 0.8,
+      "oracle_acc_mean": 0.7086666666666664,
+      "oracle_acc_sd": 0.0906662581690144,
+      "refit_acc_mean": 0.5713333333333334,
+      "refit_acc_sd": 0.05922336876105079,
+      "classical_acc_mean": 0.5273333333333334,
+      "classical_acc_sd": 0.0700330609757251,
+      "oracle_minus_classical": 0.18133333333333332,
+      "oracle_minus_classical_ci95": [
+        0.049118623521168414,
+        0.3135480431454982
+      ],
+      "oracle_minus_classical_p": 0.009245659163256745,
+      "refit_minus_classical": 0.044000000000000004,
+      "refit_minus_classical_ci95": [
+        -0.04813739824704328,
+        0.1361373982470433
+      ],
+      "mde_80pct_power": 0.1871054383812468,
+      "oracle_exceeds_mde80": false,
+      "interpretation": "classically_learnable_no_advantage_to_detect"
+    },
+    {
+      "n": 1000,
+      "d": 8,
+      "noise": 0.0,
+      "bayes_optimal_acc": 1.0,
+      "oracle_acc_mean": 0.805,
+      "oracle_acc_sd": 0.08477912478906585,
+      "refit_acc_mean": 0.639,
+      "refit_acc_sd": 0.028025286201333745,
+      "classical_acc_mean": 0.5004000000000001,
+      "classical_acc_sd": 0.03356957948301805,
+      "oracle_minus_classical": 0.3046,
+      "oracle_minus_classical_ci95": [
+        0.211624920413367,
+        0.39757507958663296
+      ],
+      "oracle_minus_classical_p": 5.405203549915069e-07,
+      "refit_minus_classical": 0.1386,
+      "refit_minus_classical_ci95": [
+        0.09019263159575476,
+        0.18700736840424526
+      ],
+      "mde_80pct_power": 0.1315749438871262,
+      "oracle_exceeds_mde80": true,
+      "interpretation": "harness_can_detect_but_vqc_training_failed"
+    },
+    {
+      "n": 1000,
+      "d": 8,
+      "noise": 0.1,
+      "bayes_optimal_acc": 0.9,
+      "oracle_acc_mean": 0.7639999999999999,
+      "oracle_acc_sd": 0.08261355820929152,
+      "refit_acc_mean": 0.6214,
+      "refit_acc_sd": 0.0263991792801721,
+      "classical_acc_mean": 0.49700000000000005,
+      "classical_acc_sd": 0.03142451272494134,
+      "oracle_minus_classical": 0.267,
+      "oracle_minus_classical_ci95": [
+        0.16859122226048778,
+        0.36540877773951225
+      ],
+      "oracle_minus_classical_p": 9.18755506940475e-06,
+      "refit_minus_classical": 0.1244,
+      "refit_minus_classical_ci95": [
+        0.08104658373996954,
+        0.16775341626003046
+      ],
+      "mde_80pct_power": 0.1392645154663417,
+      "oracle_exceeds_mde80": true,
+      "interpretation": "harness_can_detect_but_vqc_training_failed"
+    },
+    {
+      "n": 1000,
+      "d": 8,
+      "noise": 0.2,
+      "bayes_optimal_acc": 0.8,
+      "oracle_acc_mean": 0.6920000000000001,
+      "oracle_acc_sd": 0.07830229881682912,
+      "refit_acc_mean": 0.6003999999999999,
+      "refit_acc_sd": 0.05022698477910058,
+      "classical_acc_mean": 0.501,
+      "classical_acc_sd": 0.034064889059949505,
+      "oracle_minus_classical": 0.19099999999999998,
+      "oracle_minus_classical_ci95": [
+        0.09669090104673247,
+        0.2853090989532675
+      ],
+      "oracle_minus_classical_p": 0.0003340989068710342,
+      "refit_minus_classical": 0.09939999999999999,
+      "refit_minus_classical_ci95": [
+        0.03934690583234871,
+        0.15945309416765127
+      ],
+      "mde_80pct_power": 0.1334627994726192,
+      "oracle_exceeds_mde80": true,
+      "interpretation": "harness_can_detect_but_vqc_training_failed"
+    }
+  ],
+  "runtime_s": 1122.3
+}

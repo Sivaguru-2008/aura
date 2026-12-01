@@ -1,0 +1,578 @@
+[
+  {
+    "idx": 0,
+    "config": [
+      0.003,
+      0.0,
+      0.01
+    ],
+    "file": "C2_classical_00.npz",
+    "lr": 0.003,
+    "best_calibration_nll": 1.1381445912846886,
+    "best_epoch": 97,
+    "epochs_run": 117,
+    "stopped_early": true,
+    "parameters": 45,
+    "seconds": 18.48
+  },
+  {
+    "idx": 1,
+    "config": [
+      0.003,
+      0.0,
+      0.1
+    ],
+    "file": "C2_classical_01.npz",
+    "lr": 0.003,
+    "best_calibration_nll": 1.1381176852025572,
+    "best_epoch": 97,
+    "epochs_run": 117,
+    "stopped_early": true,
+    "parameters": 45,
+    "seconds": 17.52
+  },
+  {
+    "idx": 2,
+    "config": [
+      0.003,
+      1e-05,
+      1.0
+    ],
+    "file": "C2_classical_02.npz",
+    "lr": 0.003,
+    "best_calibration_nll": 1.1380173831826692,
+    "best_epoch": 42,
+    "epochs_run": 62,
+    "stopped_early": true,
+    "parameters": 45,
+    "seconds": 11.51
+  },
+  {
+    "idx": 3,
+    "config": [
+      0.003,
+      0.0001,
+      0.1
+    ],
+    "file": "C2_classical_03.npz",
+    "lr": 0.003,
+    "best_calibration_nll": 1.1376155637005427,
+    "best_epoch": 97,
+    "epochs_run": 117,
+    "stopped_early": true,
+    "parameters": 45,
+    "seconds": 21.25
+  },
+  {
+    "idx": 4,
+    "config": [
+      0.003,
+      0.001,
+      0.01
+    ],
+    "file": "C2_classical_04.npz",
+    "lr": 0.003,
+    "best_calibration_nll": 1.1416281101279753,
+    "best_epoch": 62,
+    "epochs_run": 82,
+    "stopped_early": true,
+    "parameters": 45,
+    "seconds": 14.67
+  },
+  {
+    "idx": 5,
+    "config": [
+      0.003,
+      0.001,
+      0.1
+    ],
+    "file": "C2_classical_05.npz",
+    "lr": 0.003,
+    "best_calibration_nll": 1.1416309170877772,
+    "best_epoch": 62,
+    "epochs_run": 82,
+    "stopped_early": true,
+    "parameters": 45,
+    "seconds": 13.23
+  },
+  {
+    "idx": 6,
+    "config": [
+      0.01,
+      0.0,
+      0.01
+    ],
+    "file": "C2_classical_06.npz",
+    "lr": 0.01,
+    "best_calibration_nll": 1.1372633552790958,
+    "best_epoch": 14,
+    "epochs_run": 34,
+    "stopped_early": true,
+    "parameters": 45,
+    "seconds": 4.49
+  },
+  {
+    "idx": 7,
+    "config": [
+      0.01,
+      0.0,
+      0.1
+    ],
+    "file": "C2_classical_07.npz",
+    "lr": 0.01,
+    "best_calibration_nll": 1.1371876274534556,
+    "best_epoch": 14,
+    "epochs_run": 34,
+    "stopped_early": true,
+    "parameters": 45,
+    "seconds": 3.51
+  },
+  {
+    "idx": 8,
+    "config": [
+      0.01,
+      1e-05,
+      0.1
+    ],
+    "file": "C2_classical_08.npz",
+    "lr": 0.01,
+    "best_calibration_nll": 1.1371403687408919,
+    "best_epoch": 14,
+    "epochs_run": 34,
+    "stopped_early": true,
+    "parameters": 45,
+    "seconds": 3.62
+  },
+  {
+    "idx": 9,
+    "config": [
+      0.01,
+      0.0001,
+      0.01
+    ],
+    "file": "C2_classical_09.npz",
+    "lr": 0.01,
+    "best_calibration_nll": 1.1369536888499163,
+    "best_epoch": 14,
+    "epochs_run": 34,
+    "stopped_early": true,
+    "parameters": 45,
+    "seconds": 3.69
+  },
+  {
+    "idx": 10,
+    "config": [
+      0.01,
+      0.0001,
+      0.1
+    ],
+    "file": "C2_classical_10.npz",
+    "lr": 0.01,
+    "best_calibration_nll": 1.1369242409445364,
+    "best_epoch": 14,
+    "epochs_run": 34,
+    "stopped_early": true,
+    "parameters": 45,
+    "seconds": 3.72
+  },
+  {
+    "idx": 11,
+    "config": [
+      0.01,
+      0.0001,
+      1.0
+    ],
+    "file": "C2_classical_11.npz",
+    "lr": 0.01,
+    "best_calibration_nll": 1.136903220030403,
+    "best_epoch": 14,
+    "epochs_run": 34,
+    "stopped_early": true,
+    "parameters": 45,
+    "seconds": 3.83
+  },
+  {
+    "idx": 12,
+    "config": [
+      0.01,
+      0.001,
+      1.0
+    ],
+    "file": "C2_classical_12.npz",
+    "lr": 0.01,
+    "best_calibration_nll": 1.1407191727557773,
+    "best_epoch": 14,
+    "epochs_run": 34,
+    "stopped_early": true,
+    "parameters": 45,
+    "seconds": 3.65
+  },
+  {
+    "idx": 13,
+    "config": [
+      0.05,
+      0.0,
+      0.1
+    ],
+    "file": "C2_classical_13.npz",
+    "lr": 0.05,
+    "best_calibration_nll": 1.1334993801237234,
+    "best_epoch": 14,
+    "epochs_run": 34,
+    "stopped_early": true,
+    "parameters": 45,
+    "seconds": 3.99
+  },
+  {
+    "idx": 14,
+    "config": [
+      0.05,
+      1e-05,
+      0.01
+    ],
+    "file": "C2_classical_14.npz",
+    "lr": 0.05,
+    "best_calibration_nll": 1.1333148080631164,
+    "best_epoch": 14,
+    "epochs_run": 34,
+    "stopped_early": true,
+    "parameters": 45,
+    "seconds": 3.52
+  },
+  {
+    "idx": 15,
+    "config": [
+      0.05,
+      1e-05,
+      0.1
+    ],
+    "file": "C2_classical_15.npz",
+    "lr": 0.05,
+    "best_calibration_nll": 1.1333113123425524,
+    "best_epoch": 14,
+    "epochs_run": 34,
+    "stopped_early": true,
+    "parameters": 45,
+    "seconds": 3.49
+  },
+  {
+    "idx": 16,
+    "config": [
+      0.05,
+      1e-05,
+      1.0
+    ],
+    "file": "C2_classical_16.npz",
+    "lr": 0.05,
+    "best_calibration_nll": 1.133280004699743,
+    "best_epoch": 14,
+    "epochs_run": 34,
+    "stopped_early": true,
+    "parameters": 45,
+    "seconds": 3.85
+  },
+  {
+    "idx": 17,
+    "config": [
+      0.05,
+      0.0001,
+      0.01
+    ],
+    "file": "C2_classical_17.npz",
+    "lr": 0.05,
+    "best_calibration_nll": 1.1329217420178057,
+    "best_epoch": 14,
+    "epochs_run": 34,
+    "stopped_early": true,
+    "parameters": 45,
+    "seconds": 4.31
+  },
+  {
+    "idx": 18,
+    "config": [
+      0.05,
+      0.0001,
+      0.1
+    ],
+    "file": "C2_classical_18.npz",
+    "lr": 0.05,
+    "best_calibration_nll": 1.132922867298617,
+    "best_epoch": 14,
+    "epochs_run": 34,
+    "stopped_early": true,
+    "parameters": 45,
+    "seconds": 4.24
+  },
+  {
+    "idx": 19,
+    "config": [
+      0.05,
+      0.0001,
+      1.0
+    ],
+    "file": "C2_classical_19.npz",
+    "lr": 0.05,
+    "best_calibration_nll": 1.1329419252794115,
+    "best_epoch": 14,
+    "epochs_run": 34,
+    "stopped_early": true,
+    "parameters": 45,
+    "seconds": 4.22
+  },
+  {
+    "idx": 20,
+    "config": [
+      0.05,
+      0.001,
+      0.01
+    ],
+    "file": "C2_classical_20.npz",
+    "lr": 0.05,
+    "best_calibration_nll": 1.1380570837162696,
+    "best_epoch": 14,
+    "epochs_run": 34,
+    "stopped_early": true,
+    "parameters": 45,
+    "seconds": 4.16
+  },
+  {
+    "idx": 21,
+    "config": [
+      0.05,
+      0.001,
+      1.0
+    ],
+    "file": "C2_classical_21.npz",
+    "lr": 0.05,
+    "best_calibration_nll": 1.1380641294972857,
+    "best_epoch": 14,
+    "epochs_run": 34,
+    "stopped_early": true,
+    "parameters": 45,
+    "seconds": 4.59
+  },
+  {
+    "idx": 22,
+    "config": [
+      0.1,
+      0.0,
+      0.01
+    ],
+    "file": "C2_classical_22.npz",
+    "lr": 0.1,
+    "best_calibration_nll": 1.133547515780418,
+    "best_epoch": 14,
+    "epochs_run": 34,
+    "stopped_early": true,
+    "parameters": 45,
+    "seconds": 4.2
+  },
+  {
+    "idx": 23,
+    "config": [
+      0.1,
+      1e-05,
+      1.0
+    ],
+    "file": "C2_classical_23.npz",
+    "lr": 0.1,
+    "best_calibration_nll": 1.1333346339559072,
+    "best_epoch": 14,
+    "epochs_run": 34,
+    "stopped_early": true,
+    "parameters": 45,
+    "seconds": 3.98
+  },
+  {
+    "idx": 24,
+    "config": [
+      0.1,
+      0.0001,
+      0.01
+    ],
+    "file": "C2_classical_24.npz",
+    "lr": 0.1,
+    "best_calibration_nll": 1.1331619832776196,
+    "best_epoch": 14,
+    "epochs_run": 34,
+    "stopped_early": true,
+    "parameters": 45,
+    "seconds": 4.1
+  },
+  {
+    "idx": 25,
+    "config": [
+      0.1,
+      0.001,
+      0.1
+    ],
+    "file": "C2_classical_25.npz",
+    "lr": 0.1,
+    "best_calibration_nll": 1.140176328631717,
+    "best_epoch": 14,
+    "epochs_run": 34,
+    "stopped_early": true,
+    "parameters": 45,
+    "seconds": 4.32
+  },
+  {
+    "idx": 26,
+    "config": [
+      0.1,
+      0.001,
+      1.0
+    ],
+    "file": "C2_classical_26.npz",
+    "lr": 0.1,
+    "best_calibration_nll": 1.1401750300079276,
+    "best_epoch": 14,
+    "epochs_run": 34,
+    "stopped_early": true,
+    "parameters": 45,
+    "seconds": 3.99
+  },
+  {
+    "idx": 27,
+    "config": [
+      0.3,
+      0.0,
+      1.0
+    ],
+    "file": "C2_classical_27.npz",
+    "lr": 0.3,
+    "best_calibration_nll": 1.1430410061528198,
+    "best_epoch": 15,
+    "epochs_run": 35,
+    "stopped_early": true,
+    "parameters": 45,
+    "seconds": 4.02
+  },
+  {
+    "idx": 28,
+    "config": [
+      0.3,
+      1e-05,
+      0.01
+    ],
+    "file": "C2_classical_28.npz",
+    "lr": 0.3,
+    "best_calibration_nll": 1.1429193400285866,
+    "best_epoch": 15,
+    "epochs_run": 35,
+    "stopped_early": true,
+    "parameters": 45,
+    "seconds": 4.24
+  },
+  {
+    "idx": 29,
+    "config": [
+      0.3,
+      1e-05,
+      0.1
+    ],
+    "file": "C2_classical_29.npz",
+    "lr": 0.3,
+    "best_calibration_nll": 1.1429188476113612,
+    "best_epoch": 15,
+    "epochs_run": 35,
+    "stopped_early": true,
+    "parameters": 45,
+    "seconds": 4.18
+  },
+  {
+    "idx": 30,
+    "config": [
+      0.3,
+      0.0001,
+      0.01
+    ],
+    "file": "C2_classical_30.npz",
+    "lr": 0.3,
+    "best_calibration_nll": 1.1431993436223182,
+    "best_epoch": 15,
+    "epochs_run": 35,
+    "stopped_early": true,
+    "parameters": 45,
+    "seconds": 4.18
+  },
+  {
+    "idx": 31,
+    "config": [
+      0.3,
+      0.0001,
+      0.1
+    ],
+    "file": "C2_classical_31.npz",
+    "lr": 0.3,
+    "best_calibration_nll": 1.1431986754915464,
+    "best_epoch": 15,
+    "epochs_run": 35,
+    "stopped_early": true,
+    "parameters": 45,
+    "seconds": 4.77
+  },
+  {
+    "idx": 32,
+    "config": [
+      0.3,
+      0.0001,
+      1.0
+    ],
+    "file": "C2_classical_32.npz",
+    "lr": 0.3,
+    "best_calibration_nll": 1.1432072898412151,
+    "best_epoch": 15,
+    "epochs_run": 35,
+    "stopped_early": true,
+    "parameters": 45,
+    "seconds": 4.17
+  },
+  {
+    "idx": 33,
+    "config": [
+      0.3,
+      0.001,
+      0.01
+    ],
+    "file": "C2_classical_33.npz",
+    "lr": 0.3,
+    "best_calibration_nll": 1.1520012390070866,
+    "best_epoch": 15,
+    "epochs_run": 35,
+    "stopped_early": true,
+    "parameters": 45,
+    "seconds": 4.38
+  },
+  {
+    "idx": 34,
+    "config": [
+      0.3,
+      0.001,
+      0.1
+    ],
+    "file": "C2_classical_34.npz",
+    "lr": 0.3,
+    "best_calibration_nll": 1.1520011345548296,
+    "best_epoch": 15,
+    "epochs_run": 35,
+    "stopped_early": true,
+    "parameters": 45,
+    "seconds": 3.51
+  },
+  {
+    "idx": 35,
+    "config": [
+      0.3,
+      0.001,
+      1.0
+    ],
+    "file": "C2_classical_35.npz",
+    "lr": 0.3,
+    "best_calibration_nll": 1.1520136471921412,
+    "best_epoch": 15,
+    "epochs_run": 35,
+    "stopped_early": true,
+    "parameters": 45,
+    "seconds": 3.32
+  }
+]

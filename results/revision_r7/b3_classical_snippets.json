@@ -1,0 +1,533 @@
+[
+  {
+    "pmcid": "PMC13809219",
+    "journal": "NPJ Digital Medicine",
+    "year": "2026",
+    "title": "Clinicians vs. artificial intelligence in patient outcome prediction in the intensive care unit.",
+    "cal_snip": [
+      "threshold selection optimized F1 score. Supplementary Figs. S8 , S9 report the decision curve analysis results for the classification models in the retrospective and prospective settings, respectively. In all cases except prospective",
+      "for F1 score in 5-fold cross-validation. Furthermore, the calibration plot and Brier score of each classification model were generated, and the feature importance of all models was investigated using the SHAP analysis. Decision cu"
+    ],
+    "tune_snip": [
+      "del training followed a standardized pipeline shown in Supplementary Fig. S11 . Hyperparameter tuning, using the Bayesian optimization in Optuna, and best model selection optimized median AUROC and RMSE in 5-fold cross-validation for",
+      "zed pipeline shown in Supplementary Fig. S11 . Hyperparameter tuning, using the Bayesian optimization in Optuna, and best model selection optimized median AUROC and RMSE in 5-fold cross-validation for classification and regression, respectiv"
+    ],
+    "split_snip": [
+      "e similar between the model training and retrospective cohorts, the prospective cohort had higher in-hospital mortality and delirium rates, as well as a longer mean hospital LOS. The severity of illness scores also indicate th",
+      "hospital LOS. The severity of illness scores also indicate that the prospective cohort was more ill in general. Supplementary Tables S2 , S3 compare the baseline characteristics of the patients included and excluded in acute k"
+    ],
+    "prep_snip": [],
+    "stat_snip": [
+      "fferences between clinician and AI performances were evaluated using two-sample Wilcoxon rank-sum tests, with P < 0.05 (*), P < 0.01 (**), and P < 0.001 (***) indicating increasing levels of significance; \u201cns\u201d indicates no stati",
+      "fferences between clinician and AI performances were evaluated using two-sample Wilcoxon rank-sum tests, with P < 0.05 (*), P < 0.01 (**), and P < 0.001 (***) indicating increasing levels of significance; \u201cns\u201d indicates no stati"
+    ],
+    "code_snip": [
+      "s may be shared upon reasonable request without the corresponding patient data. Code availability The source code of all data pre-processing, model training, and analyses is available on GitHub: https://github.com/data-intelligence-for-h",
+      "ta pre-processing, model training, and analyses is available on GitHub: https://github.com/data-intelligence-for-health-lab/Human_vs_AI_ICU_Patient_Outcome_Prediction . Competing interests J.L. is a co-founder and major shareholde"
+    ],
+    "abl_snip": []
+  },
+  {
+    "pmcid": "PMC13526827",
+    "journal": "NPJ Digital Medicine",
+    "year": "2026",
+    "title": "Deep learning prediction of pathological complete response in breast cancer using Mamba architecture.",
+    "cal_snip": [
+      "linical utility and probability estimation accuracy of the models, we performed decision curve analysis (DCA) to calculate the clinical net benefit across different threshold probabilities. Additionally, calibration curves were plotte"
+    ],
+    "tune_snip": [],
+    "split_snip": [
+      "6 eligible patients from five independent institutions: West China Hospital (WC cohort, n = 1023), Shengjing Hospital (SJ cohort, n = 306), Shanxi Cancer Hospital (SXC cohort, n = 187), Sichuan Provincial People\u2019s Hospital (SC",
+      "institutions: West China Hospital (WC cohort, n = 1023), Shengjing Hospital (SJ cohort, n = 306), Shanxi Cancer Hospital (SXC cohort, n = 187), Sichuan Provincial People\u2019s Hospital (SCPP cohort, n = 80), and the Affiliated Hos"
+    ],
+    "prep_snip": [
+      "ssing step under identical hyperparameters. The results demonstrated that stain normalization enhanced model stability across cross-validation folds. Consequently, the model from the fourth fold, which achieved the highest AUROC in the validation set, was selected as the final model for"
+    ],
+    "stat_snip": [
+      "xtractors, the CONCH vision\u2013language encoder achieved the highest AUROC (0.780, 95% CI 0.710\u20130.849). Notably, CONCH significantly outperformed the ViT-S/16 encoder (0.677, 95% CI 0.585\u20130.757; absolute difference 0.103, p = 0.0",
+      "\u20130.849). Notably, CONCH significantly outperformed the ViT-S/16 encoder (0.677, 95% CI 0.585\u20130.757; absolute difference 0.103, p = 0.012). Although the AUROC differences between CONCH and CTransPath or Phikon did not reach sta"
+    ],
+    "code_snip": [
+      "ercial academic purposes and will require a formal material transfer agreement. Code availability All the code was implemented in Python, utilizing PyTorch as the primary deep learning framework. The code and scripts for the MCEN model a",
+      "ipts for the MCEN model are available for academic research purposes at https://github.com/Wenchuan-Zhang/MCEN . Competing interests The authors declare no competing interests. References 1. Early Breast Cancer Trialists\u2019 Collabor"
+    ],
+    "abl_snip": [
+      "e 5 ). To validate the effectiveness of the proposed modules, we also conducted ablation studies based on the CONCH feature extractor using the internal validation cohort (WC validation cohort). Three scanning strategies were co"
+    ]
+  },
+  {
+    "pmcid": "PMC13653921",
+    "journal": "NPJ Digital Medicine",
+    "year": "2026",
+    "title": "Transformer-DAPT: AI-based dynamic assessment of ischemic and bleeding risks in patients on DAPT following PCI.",
+    "cal_snip": [
+      "Static calibration (12-month) The 12-month calibration using validation-derived isotonic regression improved the agreement between predicted and observed event probabilities on the test set. For ischemic events, the uncalibrated",
+      "om perfect calibration, particularly at mid-to-high probability ranges, with an expected calibration error (ECE) of 0.050. After calibration, this improved to an ECE of 0.016 (Fig. 2a ). Bleeding risk predictions initially exhibited more pr"
+    ],
+    "tune_snip": [
+      "e across both prediction tasks. Loss weights were determined through systematic hyperparameter tuning. Additional details about feature encoding, attention mechanism, multi-task output architecture, and loss functions are provided in",
+      "ining set only, while validation and test sets retained original distributions. Hyperparameter tuning was performed using Optuna, a Bayesian optimization framework 49 employing Tree-structured Parzen Estimators (TPE) for efficient sys"
+    ],
+    "split_snip": [
+      "bleeding events, outperforming DeepSurv and DeepHit by 2%\u201312%. In the external cohort, C td ranged from 0.74\u20130.84 and 0.75\u20130.83 for ischemic and bleeding events, respectively. Transformer-DAPT demonstrated improved discrimina",
+      "arry the greatest clinical weight. Results Baseline characteristics In the Mayo cohort ( N = 29,032; mean age [SD], 67.0 [11.9] years; 71.4% male), 10,054 patients (34.6%) experienced ischemic events, while 4077 patients (14.0"
+    ],
+    "prep_snip": [
+      "ure encoder comprising four sequential operations: linear transformation, layer normalization to stabilize training dynamics, ReLU activation, and dropout regularization. The encoded features were then processed by a multi-head attention mechanism that"
+    ],
+    "stat_snip": [
+      "e for ischemic event prediction. At 1 month, it achieved a C td -index of 0.84 (95% CI 0.81\u20130.86), outperforming DeepHit (0.80, p = 0.008) and comparable to DeepSurv (0.83, p = 0.422). From month 2 onward, Transformer-DAPT con",
+      "ig. 1a ). For bleeding events, Transformer-DAPT achieved a C td -index of 0.88 (95% CI 0.83\u20130.93) at 1 month, significantly higher than DeepSurv (0.76, p = 0.004) and with no significant difference from DeepHit (0.84, p = 0.10"
+    ],
+    "code_snip": [
+      "version of the manuscript. Data availability The dataset for this study is not publicly available due to privacy and ethical restrictions. Data supporting the findings of this study are available from the corresponding authors upon reaso",
+      "his study are available from the corresponding authors upon reasonable request. Code availability The Python code used in this study is available at the public GitHub repository ( https://github.com/Tao-AI-group/Transformer-DAPT ). Compe"
+    ],
+    "abl_snip": [
+      "yond what the survival and classification losses alone achieve, as confirmed by ablation analysis in which removal of the triplet loss component led to consistently worse discrimination performance across both prediction tasks."
+    ]
+  },
+  {
+    "pmcid": "PMC13723596",
+    "journal": "NPJ Digital Medicine",
+    "year": "2026",
+    "title": "Predicting persistent fever in patients with cancer receiving antibiotics: a machine learning approach.",
+    "cal_snip": [
+      "7\u20130.79) externally. Temperature-related variables were the dominant predictors. Decision curve analysis demonstrated positive net benefit across much of the evaluated threshold range. Retrospective assessment suggested that approximat",
+      "a na\u00efve baseline with generalized linear and machine learning approaches. b , e Decision curve analysis (DCA) demonstrating net benefit across threshold probabilities (0.20\u20130.60) relative to Treat All and Treat None strategies. c , f"
+    ],
+    "tune_snip": [
+      "of 0.69 (95% CI 0.64\u20130.73), and a specificity of 0.76 (95% CI 0.72\u20130.79) during nested cross-validation on the internal dataset\u2014values closely mirroring those obtained under the original fever definition. External validation similarly confirme",
+      "sing identical development procedures, predictor sets, and outcome definitions. Nested cross-validation was grouped by patient identifier to ensure that all admissions from the same patient remained within the same fold in both the inner and o"
+    ],
+    "split_snip": [
+      "ese models through external validation in a different hospital setting. Results Cohort building Among 36,881 hospital admissions of cancer patients at University Medicine Essen (UME) between January 2020 and March 2025, antibi",
+      "g 24\u201348 h of antibiotic treatment was observed in 1282 cases (13.6%) in the UME cohort and 7655 cases (10.6%) in the BWH cohort. Restricting to adult patients with at least one documented temperature measurement between 48 and"
+    ],
+    "prep_snip": [],
+    "stat_snip": [
+      "and temperature patterns. The best-performing model achieved an AUROC of 0.82 (95% CI 0.79\u20130.84) internally and 0.78 (95% CI 0.77\u20130.79) externally. Temperature-related variables were the dominant predictors. Decision curve an",
+      "forming model achieved an AUROC of 0.82 (95% CI 0.79\u20130.84) internally and 0.78 (95% CI 0.77\u20130.79) externally. Temperature-related variables were the dominant predictors. Decision curve analysis demonstrated positive net benefi"
+    ],
+    "code_snip": [
+      "ividual basis. For original data, please contact Christopher.Sauer@UK-Essen.de. Code availability The Python code used to perform analyses is available from the following public GitHub repository: https://github.com/gernotpuc/ml-fever-pr",
+      "form analyses is available from the following public GitHub repository: https://github.com/gernotpuc/ml-fever-prediction . Declarations Competing interests The authors declare no competing interests. References 1. Murray CJL Globa"
+    ],
+    "abl_snip": []
+  },
+  {
+    "pmcid": "PMC13714249",
+    "journal": "NPJ Digital Medicine",
+    "year": "2026",
+    "title": "Interpretable multimodal deep learning for time-resolved survival prediction after hepatocellular carcinoma resection.",
+    "cal_snip": [
+      "e, indicating good agreement between predicted and observed OS risks over time. Decision curve analysis (DCA) further demonstrated that TEMPO-HCC consistently achieved higher net benefit than the treat-all and treat-none strategies ac",
+      "2, 3, and 5 years. Overall prediction error is quantified using the integrated Brier score (IBS). For each metric, values are presented with 95% confidence intervals estimated by bootstrap resampling. TEMPO-HCC Time-resolved Expla"
+    ],
+    "tune_snip": [],
+    "split_snip": [
+      "ival risk trajectories after curative-intent resection. We curated a six-center cohort of 1475 patients and integrated multiphasic MRI, postoperative H&E whole-slide images, and perioperative predictors. A discrete-time surviv",
+      "nd 0.680 at 12, 24, 36, and 60 months, respectively, in the external validation cohort. TEMPO-HCC represents a paradigm shift from static binary classification toward clinically actionable temporal risk prediction. Its hierarc"
+    ],
+    "prep_snip": [],
+    "stat_snip": [
+      "80.25% (451/562) 74.29% (104/140) 66.49% (514/773) Median follow-up time 34.9 (95% CI, 33.0\u201336.6) 30.9 (95% CI, 26.6\u201335.0) 50.0 (95% CI, 48.0\u201351.0) Patient characteristics are summarized for the training, internal test, and e",
+      "(104/140) 66.49% (514/773) Median follow-up time 34.9 (95% CI, 33.0\u201336.6) 30.9 (95% CI, 26.6\u201335.0) 50.0 (95% CI, 48.0\u201351.0) Patient characteristics are summarized for the training, internal test, and external validation cohort"
+    ],
+    "code_snip": [
+      ".N. Data availability The imaging data used in this study are protected and not publicly available due to personal information protection, patient privacy regulations, and institutional data-sharing policies. However, the data can be made",
+      "request for scientific merit and compliance with data governance requirements. Code availability The source code is available online ( https://github.com/Fanli8807/TEMPO-HCC ). Competing interests The authors declare no competing intere"
+    ],
+    "abl_snip": [
+      "tee on Cancer, BCLC = Barcelona Clinic Liver Cancer, CNLC = China Liver Cancer. Ablation study To systematically quantify the contribution of each modality and to test the hypothesis that multimodal fusion improves prognostic mo"
+    ]
+  },
+  {
+    "pmcid": "PMC13342633",
+    "journal": "NPJ Digital Medicine",
+    "year": "2026",
+    "title": "Leveraging population-scale proteomic data with deep learning for head and neck cancer detection in saliva.",
+    "cal_snip": [],
+    "tune_snip": [
+      "consistency and comparability, we tuned the hyperparameters of each model using grid search with 10-fold cross-validation, selecting the best parameters based on accuracy. For LR-ElasticNet, we set C = 0.01 and l1 ratio = 0.5; for"
+    ],
+    "split_snip": [
+      "nce data from a pan-cancer case-control study within the large UK Biobank (UKB) cohort, which includes samples from individuals with HNC. The trained model is then evaluated on saliva samples from a smaller HNC-specific case-c",
+      "ed CNN-Synth was fine-tuned on the SensOrPass dataset using repeated stratified cross-validation. This allowed us to compare direct sample type transfer with transfer learning that incorporates target-tissue adaptation. Finally, SHapley"
+    ],
+    "prep_snip": [],
+    "stat_snip": [
+      "-Synth differ markedly from those captured by XGBoost and KNN. According to the Wilcoxon rank-sum test, CNN-Raw exhibits an extremely tight distribution centered near 1.0, indicating highly homogeneous feature rankings that sugg",
+      "engths remain significantly lower than those of CNN-Synth ( p = 1.75 \u00d7 10 \u221234 , Wilcoxon rank-sum test). Among the non-neural network models, KNN showed the most overlapping pattern of SHAP correlations with CNN-Synth, consisten"
+    ],
+    "code_snip": [
+      "and https://exetercrfnihr.org/about/exeter-10000/ . The code for this study is publicly available on GitHub: https://github.com/MRCIEU/CNN-Synth-cancer-detection-using-deep-transfer-learning-and-data-synthesis . The repository contains t",
+      "xeter-10000/ . The code for this study is publicly available on GitHub: https://github.com/MRCIEU/CNN-Synth-cancer-detection-using-deep-transfer-learning-and-data-synthesis . The repository contains the deep learning model for can"
+    ],
+    "abl_snip": []
+  },
+  {
+    "pmcid": "PMC13751622",
+    "journal": "NPJ Digital Medicine",
+    "year": "2026",
+    "title": "A multimodal evidence-driven framework for clinical decision support in cognitive impairment.",
+    "cal_snip": [
+      "d by an MLP (79 \u2192 64) and a linear classification head (64 \u2192 15) with learnable temperature scaling (initialized at 2.0) and sigmoid activation for calibrated probabilities. Training employs random modality dropout with NaN-imputation for"
+    ],
+    "tune_snip": [
+      "t external test set, ensuring it remained unseen during both model training and hyperparameter optimization. We designed a multimodal hierarchical cascade (mHC) framework composed of three specialized sub-networks, each targeting a sp"
+    ],
+    "split_snip": [
+      "ct, especially under severe sparsity. In external validation on a heterogeneous cohort with primary labels, integrating RAG-LLM with the mHC improved all evaluation metrics, increasing overall accuracy from 0.706 \u00b1 0.038 to 0.",
+      "imaging and clinical assays, which yield higher diagnostic precision and cross-cohort generalizability. At the same time, many multimodal diagnostic models rely on flat prediction structures that do not reflect the hierarchic"
+    ],
+    "prep_snip": [
+      "ed stochastic 3D channel dropout. Each convolutional layer is followed by batch normalization and ReLU activation for stable and accelerated training. The network concludes with global average pooling, yielding a 256-dimensional embedding. Tabular data, including categorical and numeri"
+    ],
+    "stat_snip": [
+      "rk showed excellent overall internal consistency, with a Cronbach\u2019s \u03b1 of 0.951 (95% CI, 0.944 \u2013 0.958). Reliability remained high across all individual domains, with Cronbach\u2019s \u03b1 values ranging from 0.803 to 0.887, indicating"
+    ],
+    "code_snip": [
+      "d the Multimodal Evidence-Driven Reasoning Framework (MEDRF) using three large, publicly available cohorts of individuals spanning the cognitive spectrum. The National Alzheimer\u2019s Coordinating Center 38 (NACC; n = 10,840) and Open Access",
+      "rent study are available from the corresponding author upon reasonable request. Code availability The code used for model training, evaluation, and statistical analysis is publicly available on GitHub at https://github.com/hu1116/A-Multi"
+    ],
+    "abl_snip": [
+      "trics are provided in Supplementary Table 1 . Fig. 2 Performance evaluation and ablation study of the hierarchical multimodal diagnostic framework. a Radar chart and accompanying table presenting the ablation study results acros"
+    ]
+  },
+  {
+    "pmcid": "PMC12800133",
+    "journal": "NPJ Digital Medicine",
+    "year": "2025",
+    "title": "Bridging clinical knowledge and AI: an interpretable transformer framework for ECG diagnosis.",
+    "cal_snip": [],
+    "tune_snip": [
+      "ilize training. For our knowledge distillation setup, we set the loss balancing hyperparameter \u03b1 to 0.7 and the distillation temperature to T = 4.0. The label smoothing factor \u03f5 in Eq ( 3 ) was set to 0.1. To ensure reproducibility of"
+    ],
+    "split_snip": [
+      "ity across studies 34 . For the Chapman-Shaoxing dataset, for which no standard split exists, we performed a patient-level random partition, assigning 70% of unique patients to the training set and holding out the remaining 3",
+      "he Chapman-Shaoxing dataset, for which no standard split exists, we performed a patient-level random partition, assigning 70% of unique patients to the training set and holding out the remaining 30% for testing. This patient-disjoint"
+    ],
+    "prep_snip": [],
+    "stat_snip": [
+      "m patch orders and intensity-matched perturbations; uncertainty is estimated by bootstrap resampling. Deletion-insertion analyses corroborate the causal character of the highlighted evidence. In the exemplar record of Panel C, th"
+    ],
+    "code_snip": [
+      "thy, and ultimately, clinically useful. Results Datasets Our study utilizes two publicly available electrocardiogram (ECG) benchmarks: the MIT-BIH Arrhythmia Database 32 and the Chapman-Shaoxing dataset 33 . A key challenge in ECG analysi",
+      "process. Ethics approval and consent to participate This study exclusively used publicly available and fully anonymized electrocardiogram datasets, namely the MIT-BIH Arrhythmia Database and the Chapman University ECG Database. All patien"
+    ],
+    "abl_snip": [
+      "so offers enhanced interpretability, which is critical in medical applications. Ablation study To isolate the contributions of each component within our proposed MDOT framework, we conducted a series of systematic ablation exper"
+    ]
+  },
+  {
+    "pmcid": "PMC13066578",
+    "journal": "NPJ Digital Medicine",
+    "year": "2026",
+    "title": "A domain-adaptive deep contrastive network for magnetic resonance imaging-driven bladder cancer classification.",
+    "cal_snip": [],
+    "tune_snip": [
+      "t )$$\\end{document} sim ( \u22c5 , \u22c5 ) denotes cosine similarity, \u03c4 is a temperature hyperparameter, and N is the number of samples in the mini-batch. To mitigate the performance degradation caused by distributional discrepancies between t",
+      ",\\cdot )$$\\end{document} sim ( \u22c5 , \u22c5 ) Cosine similarity function \u03c4 Temperature hyperparameter in the contrastive loss function \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{"
+    ],
+    "split_snip": [
+      "he multi-task deep learning model achieved the highest AUC on the external test cohort and, according to Grad-CAM visualizations, focused more precisely on lesion regions. In addition, Kurata et al. 28 proposed and validated a",
+      "onViT. All methods were trained and evaluated on the same dataset using 10-fold cross-validation, and their performance was assessed in terms of Accuracy, F1-score, and AUC. Figure 2 (a) illustrates the performance trends of DADCNet and"
+    ],
+    "prep_snip": [],
+    "stat_snip": [],
+    "code_snip": [
+      "anuscript. Data availability All data used in this study were obtained from the publicly available dataset deposited in Zenodo ( https://zenodo.org/records/10409145 ), originally published in Scientific Data 36 . The dataset is openly acc",
+      "ed in this study were obtained from the publicly available dataset deposited in Zenodo ( https://zenodo.org/records/10409145 ), originally published in Scientific Data 36 . The dataset is openly accessible, and all raw and pro"
+    ],
+    "abl_snip": [
+      "this section, we first evaluate the overall performance of DADCNet, followed by ablation studies, then examine its cross-center generalization capability, and finally conduct visualization analyses of its prediction results. Ove"
+    ]
+  },
+  {
+    "pmcid": "PMC13639039",
+    "journal": "NPJ Digital Medicine",
+    "year": "2026",
+    "title": "Deep learning based histomorphological phenotyping and prognostic stratification for combined SCLC and LCNEC.",
+    "cal_snip": [],
+    "tune_snip": [],
+    "split_snip": [
+      "cision medicine for managing these complex neuroendocrine malignancies. Results Cohort characteristics and study design The clinical characteristics of the 670 patients from the two independent centers are summarized in Table",
+      "atients from the two independent centers are summarized in Table 1 . The CHCAMS cohort comprised 532 Lu-NECs, of which 425 were pure SCLCs (79.89%), 85 were pure LCNECs (15.98%), and 22 were cSCLC-LCNECs (4.14%). The HMUCH coh"
+    ],
+    "prep_snip": [],
+    "stat_snip": [
+      "MUCH cohort (109 pure SCLCs, 22 pure LCNECs), GTBIS achieved an AUROC of 0.837 (95% CI: 0.729\u20130.945), an AUPRC of 0.955 (95% CI: 0.910\u20130.986), and an F1-score of 0.951 (Fig. 2B ; Supplementary Fig. 2 ). These results confirm t",
+      "Cs), GTBIS achieved an AUROC of 0.837 (95% CI: 0.729\u20130.945), an AUPRC of 0.955 (95% CI: 0.910\u20130.986), and an F1-score of 0.951 (Fig. 2B ; Supplementary Fig. 2 ). These results confirm the robust performance and generalizabilit"
+    ],
+    "code_snip": [
+      "e H&E images and clinical information analyzed during the current study are not publicly available for patient privacy purposes. Data access can be obtained through a reasonable request to L.Y. (yanglin@cicams.ac.cn). Access to the data w",
+      "le from OMIX ( https://ngdc.cncb.ac.cn/omix/ ) under accession code OMIX006183. Code availability The source code of this work can be downloaded from https://github.com/ZhoulabCPH/GTBIS . Competing interests The authors declare no compet"
+    ],
+    "abl_snip": []
+  },
+  {
+    "pmcid": "PMC13448108",
+    "journal": "NPJ Digital Medicine",
+    "year": "2026",
+    "title": "A contrastive reconstruction vision transformer model for intelligent diagnosis of autism spectrum disorder.",
+    "cal_snip": [],
+    "tune_snip": [
+      "impact of learning rate To determine an appropriate learning rate, we perform a grid search while keeping all other hyperparameters fixed. Specifically, the learning rate is varied across four representative values: 1 \u00d7 10 \u22125 , 1 \u00d7"
+    ],
+    "split_snip": [
+      "uated four deep learning methods and their ensemble classifier. Using five-fold cross-validation, their study tested four preprocessing pipelines on the large-scale, multi-site ABIDE brain imaging dataset and demonstrated that this appr",
+      "tiveness of the model, we applied standardized preprocessing to the dataset and split it into the training set, validation set, and test set in a specific ratio to ensure the model\u2019s generalization capability. Table 3 present"
+    ],
+    "prep_snip": [
+      "on of 224 \u00d7 224. To enhance the training effectiveness of the model, we applied standardized preprocessing to the dataset and split it into the training set, validation set, and test set in a specific ratio to ensure the model\u2019s generalization capability. Table 3 presents the data distrib"
+    ],
+    "stat_snip": [],
+    "code_snip": [
+      "in{document}$$\\widehat{y}$$\\end{document} y ^ Ethics statement The study used a publicly available dataset obtained from Kaggle. The data were released for research purposes in a de-identified form. The analysis did not involve interactio",
+      "eviewed the manuscript. Data availability The dataset analyzed in this study is publicly available from Kaggle ( Autistic Children Facial Image Dataset ). Due to the absence of explicit publication rights for identifiable facial images an"
+    ],
+    "abl_snip": [
+      "ions of the model to better understand its learning behavior. Third, we conduct ablation studies to investigate the contributions of different components within the framework. Finally, we analyze the impact of key hyperparameter"
+    ]
+  },
+  {
+    "pmcid": "PMC13542075",
+    "journal": "NPJ Digital Medicine",
+    "year": "2026",
+    "title": "A multimodal deep learning model predicting hyperprogressive disease for PD-1 blockade in advanced hepatocellular carcinoma.",
+    "cal_snip": [
+      "ated calibration and clinical utility. As shown in Supplementary Figure 1 , the calibration curve demonstrated acceptable agreement between predicted and observed probabilities, with a Brier score of 0.127, and decision curve analysis (D",
+      "rated acceptable agreement between predicted and observed probabilities, with a Brier score of 0.127, and decision curve analysis (DCA) showed that HOPE provided a positive net benefit across a clinically relevant range of threshol"
+    ],
+    "tune_snip": [],
+    "split_snip": [
+      "the receiver operating characteristic curve of 0.801 in the internal validation cohort and 0.687 in the external validation cohort, and outperformed clinical-only and imaging-only baseline models. Ablation analyses supported t",
+      "of 0.801 in the internal validation cohort and 0.687 in the external validation cohort, and outperformed clinical-only and imaging-only baseline models. Ablation analyses supported the value of multimodal integration. HOPE was"
+    ],
+    "prep_snip": [],
+    "stat_snip": [
+      "linically relevant discrimination in the external validation cohort (AUC 0.687 [95% CI, 0.610\u20130.758]). Confusion matrices (Fig. 1B ) provide clinically critical insights into HOPE\u2019s behavior. HOPE achieved very high sensitivit",
+      "eatures (ClinRad model) improved performance in the training cohort (AUC 0.711 [95% CI, 0.664\u20130.755]), though this enhancement did not generalize well to external validation (AUC 0.559 [95% CI, 0.479\u20130.637]). Among image-only"
+    ],
+    "code_snip": [
+      "ailability The datasets generated and analyzed during the current study are not publicly available due to privacy concerns, but are available from the corresponding author on reasonable request. Code availability The code for this work ca",
+      "oncerns, but are available from the corresponding author on reasonable request. Code availability The code for this work can be accessed online ( https://github.com/Liyannnnn/HOPE ). Competing interests The authors declare no competing i"
+    ],
+    "abl_snip": [
+      "dation cohort, and outperformed clinical-only and imaging-only baseline models. Ablation analyses supported the value of multimodal integration. HOPE was further supported by prespecified subgroup analyses, survival risk stratif"
+    ]
+  },
+  {
+    "pmcid": "PMC13324722",
+    "journal": "NPJ Digital Medicine",
+    "year": "2026",
+    "title": "Integrating multimodal clinical data with a large model for prostate cancer diagnosis.",
+    "cal_snip": [
+      "performance advantage in all external cohorts, achieving AUCs as high as 0.811. Decision curve analysis (DCA) further confirmed that the Prost-LM-guided strategy yields the highest net benefit in diverse clinical scenarios. Prost-LM h",
+      "udy design. AUROC area under curve-receiver operating characteristic curve, DCA decision curve analysis. The cohort was stratified for analysis as follows (Fig. 2 ): 80% of the data from SNPH, CH, FHSU, and YCFH were adopted as the tr"
+    ],
+    "tune_snip": [],
+    "split_snip": [
+      "nable deep cross-modal reasoning. Trained and validated on a large multi-center cohort of 3940 patients, Prost-LM achieved strong diagnostic performance, with an internal validation AUC of 0.954 for distinguishing PCa from ben",
+      "neered for PCa diagnosis (Fig. 1 ). Prost-LM is developed using a comprehensive cohort of 2,213 cases, each with complete clinical records. First, the model learns fundamental concepts of prostate pathology by ingesting a know"
+    ],
+    "prep_snip": [
+      "P < 0.01 for all; Fig. 3 a, e). To further assess the stability of Prost-LM for PCa diagnosis across different data stratifications, we implemented a 5-fold cross-validation scheme on the internal dataset (Supplementary Fig. 1 a, c). In each fold, the cohort was restructured into Training (60%),",
+      "Chain-of-Thought (CoT) examples that formalize diagnostic reasoning patterns in PCa assessment. The first step involves a global-local visual-language pretraining stage, where we tailor the Contrastive Language-Image Pretraining (CLIP) model to embed medical knowledge effectively into the visual en"
+    ],
+    "stat_snip": [
+      "distinguishing PCa from benign prostatic disease, it achieved an AUC of 0.954 (95% CI 0.941\u20130.966) in the internal cohort and consistently outperformed baseline models across external centers, with AUCs up to 0.800. For clini",
+      ".800. For clinically significant PCa (csPCa), Prost-LM reached an AUC of 0.955 (95% CI 0.942\u20130.968) internally and maintained performance advantage in all external cohorts, achieving AUCs as high as 0.811. Decision curve analy"
+    ],
+    "code_snip": [
+      "ability The datasets generated and/or analyzed during the current study are not publicly available due to patient privacy regulations and institutional ethical restrictions but are available from the corresponding author on reasonable req",
+      "m the corresponding author on reasonable request and ethics committee approval. Code availability The custom Python scripts used for MRI feature extraction and model training are available from the corresponding author upon reasonable re"
+    ],
+    "abl_snip": [
+      "egies of biopsying all patients (gray dashed line) or none (black dotted line). Ablation study and comparison with traditional machine learning To justify the architectural complexity of Prost-LM, we conducted comprehensive abla"
+    ]
+  },
+  {
+    "pmcid": "PMC13601581",
+    "journal": "NPJ Digital Medicine",
+    "year": "2026",
+    "title": "FIRST-ICU: forecasting interventions and risk stratification in the ICU using graph neural network autoencoders.",
+    "cal_snip": [
+      ", performance was evaluated on the MIMIC-IV test set using AUC-ROC, AUC-PR, and Brier score for each intervention across the 6-h prediction horizon (Table 4 ). Performance metrics are reported for each hour from T = 19 to T = 24, c",
+      "27\u20130.9957) 0.9928 (0.9905\u20130.9947) 0.9928 (0.9908\u20130.9945) 0.9913 (0.9889\u20130.9933) Brier Score 0.0258 (0.0238\u20130.0278) 0.0258 (0.0237\u20130.0279) 0.0260 (0.0239\u20130.0282) 0.0267 (0.0246\u20130.0288) 0.0283 (0.0262\u20130.0304) 0.0309 (0.0288\u20130.0330) P"
+    ],
+    "tune_snip": [
+      "functions, RBF width s = 1, and regularisation parameter \u03bb = 0.1, selected via grid search to maximise data log-likelihood while maintaining interpretable cluster structure. Fig. 5 GTM-based risk stratification. a Reference vector",
+      "the RBF width s s , and the regularisation factor \u03bb \u03bb . These were selected via grid search to maximise data log-likelihood on the training set while maintaining interpretable cluster structure, as described in the GTM-based risk s"
+    ],
+    "split_snip": [
+      "ish cross-continental generalisability by validating on an independent European cohort (AmsterdamUMCdb), focusing on physiological needs (respiratory failure, shock states) rather than institution-specific drug choices, demons",
+      "rates on Temporal Decoder outputs for unsupervised patient phenotyping. Results Cohort characteristics The primary development and internal evaluation cohort was derived from MIMIC-IV and comprised 23,926 ICU admissions after"
+    ],
+    "prep_snip": [],
+    "stat_snip": [
+      "acro F1 (Table 3 ). All methods were evaluated on identical test sets with 1000 bootstrap iterations for confidence interval estimation. FIRST-ICU achieved the highest Macro AP for six of seven interventions, the highest Macro F1",
+      "cision (AP), Macro AUC-PR, and Macro F1 with 95% confidence intervals from 1000 bootstrap iterations. All methods were trained using weighted cross-entropy loss with identical class weights. CNN and LSTM baselines follow Suresh e"
+    ],
+    "code_snip": [
+      "ion administrations, laboratory results, and procedural interventions at scale. Publicly available critical care databases such as MIMIC-III, MIMIC-IV, eICU and AmsterdamUMCdb have catalysed research by providing investigators access to d",
+      "s derived from the Medical Information Mart for Intensive Care IV (MIMIC-IV), a publicly available hospital database that contains detailed clinical data for over 257,000 unique patients and 524,000 hospital admissions. We used version 2."
+    ],
+    "abl_snip": [
+      "d phenylephrine improving by 28.0% and 32.8%, respectively, over CNN baselines. Ablation analysis showed that IIAM improved AUC-PR, particularly for vasopressor prediction. Cold-start analysis confirmed robust prediction from ph"
+    ]
+  },
+  {
+    "pmcid": "PMC13538575",
+    "journal": "Scientific Reports",
+    "year": "2026",
+    "title": "Enhanced lung cancer detection using BiLSTM attention and transformer models on clinical text data.",
+    "cal_snip": [
+      "e ROC curve (AUC) (Eq. ( 20 )), and calibration quality is assessed through the Brier score (Eq. ( 21 )). Finally, optimal thresholding is guided by Youden\u2019s J statistic (Eq. ( 22 )), which balances sensitivity and specificity to e",
+      "orrelation coefficient (robust single score) 19 AUC (probability definition) 20 Brier score (calibration) 21 Youden\u2019s J for threshold selection 22 Algorithm 3 Inference, Threshold Selection, and Explainability. At test time, each d"
+    ],
+    "tune_snip": [],
+    "split_snip": [
+      "racy of early detection 6 . Figure 1 shows the symptoms most often noted in our cohort\u2014persistent cough, shortness of breath, coughing up blood, repeated respiratory infections, unexplained weight loss, and pain in the shoulde",
+      "ormalizing text, then tokenize and convert tokens to embeddings. The dataset is split into training, validation, and test sets using stratification (and patient-level grouping when available) to prevent leakage. Lengths are p"
+    ],
+    "prep_snip": [
+      "the data into the model, all features were thoroughly cleaned, normalized, and standardized to ensure reliability, reduce noise, and eliminate any chances of data leakage during the training process. Table 1 presents a comprehensive view of the clinical text dataset for lung cancer prediction, emphasizing pat",
+      "te, and we applied noise filtering and de-identification to protect privacy and standardize notes. To reduce bias after SMOTE (training folds only), we used outlier detection and Tomek-link cleaning. Together, these steps harden the model against messy real-world data and improve"
+    ],
+    "stat_snip": [],
+    "code_snip": [],
+    "abl_snip": [
+      "as UMLS-based normalization, includes meaningful baseline comparisons, and runs ablation studies to prove the value of each component. Together, these advancements make the proposed framework both technically sound and highly ap"
+    ]
+  },
+  {
+    "pmcid": "PMC13443184",
+    "journal": "NPJ Digital Medicine",
+    "year": "2026",
+    "title": "A deep learning model to dynamically predict cancer-associated thromboembolism in large-scale healthcare systems.",
+    "cal_snip": [],
+    "tune_snip": [
+      "well-calibrated even in the presence of a high mortality rate (Fig. S.VII.2 ) . Hyperparameter configuration and sensitivity analyses The optimal hyperparameter configuration used 8 attention heads, 1 hidden layer with a dimension of",
+      ". S.VII.2 ) . Hyperparameter configuration and sensitivity analyses The optimal hyperparameter configuration used 8 attention heads, 1 hidden layer with a dimension of 128, and a maximum patient trajectory length of 800 tokens. The tr"
+    ],
+    "split_snip": [
+      "(AUC: 0.68\u20130.77). The model is similarly performant on the external validation cohort from the Harris Health System (HHS) with 9752 patients (AUC: 0.68\u20130.74). By improving its predictions as a patient\u2019s history evolves, this",
+      "they are most necessary. Results Patient characteristics The primary derivation cohort consisted of 80,808 cancer patients from the nationwide VA healthcare system who initiated systemic therapy between 2011 and 2020. The coho"
+    ],
+    "prep_snip": [
+      "rds by appending null (empty) entries to shorter records, allowing the model to standardize the length of patient history records for uniform input sequences during training. The full set of hyperparameters is provided in Table S.II.1 . Sensitivity analyses explored variations in trajectory length and model c"
+    ],
+    "stat_snip": [
+      "rformance as more longitudinal data became available. It achieved AUCs of 0.68 (95% CI: 0.66\u20130.70) for Q1, 0.68 (0.65\u20130.71) for Q2, 0.71 (0.67\u20130.75) for Q3, and 0.77 (0.72\u20130.81) for Q4. The model\u2019s performance was consistent o",
+      "ng inverse probability of censoring weighting (IPCW). CS-AUCs ranged from 0.70 (95% CI: 0.67\u20130.73) at the midpoint (45 days) of Q1 up to 0.81 (0.76\u20130.86) at the midpoint of Q4, attenuating to 0.76 (0.72\u20130.81) at 90 days (Fig."
+    ],
+    "code_snip": [
+      "rams ( research@harrishealth.org ). Code for the model is accessible at https://github.com/thunder001/VTERisk/ . All analyses carried out in this study were performed using Python version 3.11.7. The Python package torch version 2",
+      "rams ( research@harrishealth.org ). Code for the model is accessible at https://github.com/thunder001/VTERisk/ . All analyses carried out in this study were performed using Python version 3.11.7. The Python package torch version 2"
+    ],
+    "abl_snip": [
+      "ion performance, thereby supporting the parsimony of the selected architecture. Ablation analysis confirmed the value of each input data type. When phecodes, labs, static covariates, or anchor time embeddings were individually r"
+    ]
+  },
+  {
+    "pmcid": "PMC13696720",
+    "journal": "NPJ Digital Medicine",
+    "year": "2026",
+    "title": "Automated diagnosis of keratitis from low-quality slit-lamp images using an improved generative adversarial network.",
+    "cal_snip": [],
+    "tune_snip": [
+      "al and vertical flipping, and random rotation around the image center. Detailed hyperparameter configurations are provided in Supplementary Table 1 . After training, we further quantified trainable parameters, training time, and avera"
+    ],
+    "split_snip": [
+      "ies using 6567 annotated slit-lamp images, with validation through \u200cmulticenter cohort studies\u200c adhering to clinical AI verification protocols 8 . Recent innovations in fully convolutional networks with class-aware attention m",
+      "ge{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${X}_{1},{X}_{2}=Split(Conv1\\times 1(X))$$\\end{document} X 1 , X 2 = Split ( C o n v 1 \u00d7 1 ( X ) ) 16 \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepacka"
+    ],
+    "prep_snip": [],
+    "stat_snip": [
+      "Score method implemented in the Statsmodels package (version 0.11.1), while the 95% CI for AUC was obtained via an empirical bootstrap procedure with 1000 random resamples. In human\u2013AI comparisons, the McNemar test was perform",
+      "ackage (version 0.11.1), while the 95% CI for AUC was obtained via an empirical bootstrap procedure with 1000 random resamples. In human\u2013AI comparisons, the McNemar test was performed to evaluate differences in accuracy, sensitiv"
+    ],
+    "code_snip": [
+      "re available within the article. The original hospital-sourced datasets are not publicly available due to restrictions required to protect patient confidentiality, as mandated by the National Health Commission of China and the participati",
+      "t to the corresponding author (Zhongwen Li), subject to institutional approval. Code availability The code and example data used in this study are available on GitHub at https://github.com/jiangjiewei/AKDF-LQSI . Competing interests The"
+    ],
+    "abl_snip": [
+      "quality slit-lamp, GLQS generated low-quality slit-lamp, ES enhanced slit-lamp. Ablation experiments of AKDF-LQSI on the internal real-world LQS dataset To systematically evaluate the contribution of key components within the AK"
+    ]
+  },
+  {
+    "pmcid": "PMC13439454",
+    "journal": "NPJ Digital Medicine",
+    "year": "2026",
+    "title": "Multi-task deep learning assists detection and diagnosis of gliomas and brain metastases.",
+    "cal_snip": [],
+    "tune_snip": [],
+    "split_snip": [
+      "ficity) may not directly generalize to clinical practice, as the balanced 1:1:1 cohort does not reflect real-world prevalence. Prospective validation under natural prevalence and rigorous assessment in open-set scenarios are t",
+      "verse brain lesion cohorts reflecting real-world populations, followed by cross-cohort evaluation and prospective multicenter validation to establish the generalizability and clinical robustness of BTSC-CAD. In conclusion, the"
+    ],
+    "prep_snip": [],
+    "stat_snip": [
+      "arized in Table 2 . The internal test set achieved a Dice coefficient of 0.888 (95% CI: 0.869, 0.907) and the 95th percentile Hausdorff distance (HD95) of 20.9 mm (95% CI: 16.2 mm, 25.6 mm). The external test set showed compar",
+      "CI: 0.869, 0.907) and the 95th percentile Hausdorff distance (HD95) of 20.9 mm (95% CI: 16.2 mm, 25.6 mm). The external test set showed comparable performance, with a mean Dice coefficient of 0.872 (95% CI: 0.831, 0.913) and a"
+    ],
+    "code_snip": [
+      "ability The datasets generated and/or analyzed during the current study are not publicly available due to patient privacy and ethical restrictions, but are available from the corresponding author on reasonable request. Code availability C",
+      "ictions, but are available from the corresponding author on reasonable request. Code availability Code will be made available upon reasonable request according to the guidelines established by Huashan Hospital and Fudan University once a"
+    ],
+    "abl_snip": []
+  },
+  {
+    "pmcid": "PMC13172494",
+    "journal": "Scientific Reports",
+    "year": "2026",
+    "title": "Harnessing hybrid stacking ensemble learning for accurate pulmonary embolism diagnosis using tabular clinical data.",
+    "cal_snip": [],
+    "tune_snip": [
+      "Metaheuristic algorithms such as MPA have been developed for global search and hyperparameter optimization in ML models, improving performance by efficiently exploring complex parameter spaces 33 . Recent studies also highlight the g"
+    ],
+    "split_snip": [
+      "cal structure: StudyInstanceUID: a unique identifier for each CTPA examination (patient-level study). SeriersInstanceUID: a unique identifier assigned to each image series within the study. SOPInstanceUID: a unique identifier for eac",
+      "riesInstanceUID, and SOPInstanceUID) were retained exclusively for grouping and cross-validation purposes and excluded from the model feature space. Missing numerical values were imputed using the median according to eq 1 , while catego"
+    ],
+    "prep_snip": [],
+    "stat_snip": [
+      "the superiority of the proposed MPA-optimized-HSE model over baseline models, a Wilcoxon signed-rank test was conducted across the cross-validation folds for each performance metric. Table 8 summarizes the mean differences in pe",
+      "(SAINT + XGB + LGBM + MLP + MPA optimization) Acc = 92.3%, AUROC = 0.91 Table 8 Wilcoxon signed-rank test results comparing MPA-optimized-HSE with baseline models across different metrics. Model Comparison Metric Mean Difference"
+    ],
+    "code_snip": [
+      "ity analysis using SHAP and permutation feature importance. Benchmarking on the publicly available RSNA-STR-PE dataset to ensure reproducibility and standardized comparison with future studies. Demonstration of consistent performance impr",
+      "ion, contrastive learning, and image quality enhancement. They also report that publicly available datasets such as RSNA-STR-PE have been widely used to develop high-performance models, and that integrating multiple sources of information"
+    ],
+    "abl_snip": [
+      "within a unified search space. Comprehensive experimental evaluation including ablation studies, comparison of multiple ensemble fusion strategies, and explainability analysis using SHAP and permutation feature importance. Benc"
+    ]
+  },
+  {
+    "pmcid": "PMC13751621",
+    "journal": "NPJ Digital Medicine",
+    "year": "2026",
+    "title": "AI-driven tumor heterogeneity quantification and survival prediction in pancreatic ductal adenocarcinoma.",
+    "cal_snip": [
+      "isk groups among patients with postoperative PDAC (Fig. 4b ). Additionally, the decision curve demonstrated the clinical benefit predicted by HPSurv compared with no intervention (Supplementary Fig. 2 ). The calibration curve indicate",
+      "predicted by HPSurv compared with no intervention (Supplementary Fig. 2 ). The calibration curve indicated the alignment of the predicted probabilities with the true event probabilities (Supplementary Fig. 3 ). Overall, the model mainta"
+    ],
+    "tune_snip": [],
+    "split_snip": [
+      "and validation, a pancreatic tumor histopathology image dataset and multicenter cohort of PDAC were constructed, comprising 840,000 samples labeled by pathologists and real-world data from 1020 patients (Fig. 1b ). This system",
+      "China and one international public dataset, and were designated as the primary cohort (PC), validation cohort (VC), and external testing cohorts (ExTC1-4), respectively. The clinical characteristics of the enrolled patients a"
+    ],
+    "prep_snip": [],
+    "stat_snip": [
+      "sure the robustness of these findings, multiple testing correction was applied (Benjamini\u2013Hochberg [BH] adjusted P < 0.05). Functional enrichment analysis revealed that high-risk predictions were significantly associated with dys",
+      "rv were evaluated in both the PUMCH ( n = 82) and TCGA-PAAD ( n = 127) cohorts. Wilcoxon rank-sum tests were employed to assess the associations between genetic mutations and histopathomic features. Heatmaps illustrated distinct"
+    ],
+    "code_snip": [
+      "ity The TCGA dataset, including whole-slide images and survival information, is publicly available through the NIH Genomic Data Commons ( https://portal.gdc.cancer.gov/ ). Whole-slide images from PUMCH, FHHMU, PLAGH, and NHGH are not publ",
+      "dc.cancer.gov/ ). Whole-slide images from PUMCH, FHHMU, PLAGH, and NHGH are not publicly available due to ongoing institutional ethical and legal considerations. De-identified data, including whole-slide images and associated clinical inf"
+    ],
+    "abl_snip": []
+  }
+]

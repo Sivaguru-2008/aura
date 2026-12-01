@@ -1,0 +1,202 @@
+{
+  "rule": "Reproduced: same sign as published AND published_delta in reproduced 95% CI; Direction reproduced, magnitude differs: same sign AND published_delta outside 95% CI; Not reproduced (sign differs or no gap): sign differs or published 0 excluded by CI.",
+  "n_tasks": 10,
+  "counts": {
+    "Reproduced": 3,
+    "Direction reproduced, magnitude differs": 1,
+    "Not reproduced (sign differs or no gap)": 6
+  },
+  "changes_from_r10": [
+    {
+      "task_key": "ckd",
+      "task": "CKD (Parthasarathi et al.)",
+      "old_rule": "Not reproduced as published",
+      "new_rule": "Not reproduced (sign differs or no gap)",
+      "reason": "sign_differs"
+    },
+    {
+      "task_key": "stack_pima",
+      "task": "Pima Diabetes (Daga et al.)",
+      "old_rule": "Not reproduced as published",
+      "new_rule": "Direction reproduced, magnitude differs",
+      "reason": "same_sign_outside_ci"
+    },
+    {
+      "task_key": "eeg_qsvm",
+      "task": "Schizophrenia EEG (Aksoy & Cattan)",
+      "old_rule": "Not reproduced as published",
+      "new_rule": "Not reproduced (sign differs or no gap)",
+      "reason": "published_zero_gap_excluded_by_ci"
+    },
+    {
+      "task_key": "glioma",
+      "task": "Glioma Grading (Akpinar & Oduncuoglu)",
+      "old_rule": "Reproduced",
+      "new_rule": "Not reproduced (sign differs or no gap)",
+      "reason": "sign_differs"
+    },
+    {
+      "task_key": "tudisco_diabetes",
+      "task": "Diabetes QSVM (Tudisco et al.)",
+      "old_rule": "Reproduced",
+      "new_rule": "Not reproduced (sign differs or no gap)",
+      "reason": "sign_differs"
+    },
+    {
+      "task_key": "li_pd_telemon",
+      "task": "Parkinson's Telemonitoring (Li et al.)",
+      "old_rule": "Not reproduced as published",
+      "new_rule": "Not reproduced (sign differs or no gap)",
+      "reason": "sign_differs"
+    },
+    {
+      "task_key": "abdulsalam_cleveland",
+      "task": "Cleveland Heart (Abdulsalam et al.)",
+      "old_rule": "Not reproduced as published",
+      "new_rule": "Not reproduced (sign differs or no gap)",
+      "reason": "sign_differs"
+    }
+  ],
+  "tasks": [
+    {
+      "task_key": "ckd",
+      "task": "CKD (Parthasarathi et al.)",
+      "metric": "accuracy",
+      "published_delta": 0.029000000000000026,
+      "reproduced_author_delta": -0.1185,
+      "reproduced_author_ci95": [
+        -0.18367895325545863,
+        -0.05332104674454137
+      ],
+      "old_rule_status": "Not reproduced as published",
+      "new_rule_status": "Not reproduced (sign differs or no gap)",
+      "classification_reason": "sign_differs"
+    },
+    {
+      "task_key": "stack_parkinsons",
+      "task": "Parkinson's Voice (Daga et al.)",
+      "metric": "specificity",
+      "published_delta": 0.22799999999999998,
+      "reproduced_author_delta": 0.2897777777777778,
+      "reproduced_author_ci95": [
+        0.12135783060249594,
+        0.45819772495305966
+      ],
+      "old_rule_status": "Reproduced",
+      "new_rule_status": "Reproduced",
+      "classification_reason": "same_sign_and_in_ci"
+    },
+    {
+      "task_key": "stack_pima",
+      "task": "Pima Diabetes (Daga et al.)",
+      "metric": "sensitivity",
+      "published_delta": 0.06799999999999995,
+      "reproduced_author_delta": 0.14840455840455843,
+      "reproduced_author_ci95": [
+        0.09823419653364271,
+        0.19857492027547416
+      ],
+      "old_rule_status": "Not reproduced as published",
+      "new_rule_status": "Direction reproduced, magnitude differs",
+      "classification_reason": "same_sign_outside_ci"
+    },
+    {
+      "task_key": "eeg_qsvm",
+      "task": "Schizophrenia EEG (Aksoy & Cattan)",
+      "metric": "accuracy",
+      "published_delta": 0.0,
+      "reproduced_author_delta": -0.014485000738879874,
+      "reproduced_author_ci95": [
+        -0.040503320624840654,
+        0.011533319147080908
+      ],
+      "old_rule_status": "Not reproduced as published",
+      "new_rule_status": "Not reproduced (sign differs or no gap)",
+      "classification_reason": "published_zero_gap_excluded_by_ci"
+    },
+    {
+      "task_key": "glioma",
+      "task": "Glioma Grading (Akpinar & Oduncuoglu)",
+      "metric": "accuracy",
+      "published_delta": -0.010000000000000009,
+      "reproduced_author_delta": 0.0040490447676076345,
+      "reproduced_author_ci95": [
+        -0.010841747987631333,
+        0.0189398375228466
+      ],
+      "old_rule_status": "Reproduced",
+      "new_rule_status": "Not reproduced (sign differs or no gap)",
+      "classification_reason": "sign_differs"
+    },
+    {
+      "task_key": "heart_qnn",
+      "task": "Heart Disease 10% (Ghisoni et al.)",
+      "metric": "accuracy",
+      "published_delta": 0.02210000000000001,
+      "reproduced_author_delta": 0.01746495604656688,
+      "reproduced_author_ci95": [
+        -0.14262034809901825,
+        0.17755026019215203
+      ],
+      "old_rule_status": "Reproduced",
+      "new_rule_status": "Reproduced",
+      "classification_reason": "same_sign_and_in_ci"
+    },
+    {
+      "task_key": "tudisco_heart_failure",
+      "task": "Heart Failure (Tudisco et al.)",
+      "metric": "f1",
+      "published_delta": 0.019999999999999962,
+      "reproduced_author_delta": 0.017541204849484574,
+      "reproduced_author_ci95": [
+        -0.09503739771509066,
+        0.13011980741405982
+      ],
+      "old_rule_status": "Reproduced",
+      "new_rule_status": "Reproduced",
+      "classification_reason": "same_sign_and_in_ci"
+    },
+    {
+      "task_key": "tudisco_diabetes",
+      "task": "Diabetes QSVM (Tudisco et al.)",
+      "metric": "f1",
+      "published_delta": 0.008000000000000007,
+      "reproduced_author_delta": -0.043096369074956356,
+      "reproduced_author_ci95": [
+        -0.08908143833196222,
+        0.0028887001820495084
+      ],
+      "old_rule_status": "Reproduced",
+      "new_rule_status": "Not reproduced (sign differs or no gap)",
+      "classification_reason": "sign_differs"
+    },
+    {
+      "task_key": "li_pd_telemon",
+      "task": "Parkinson's Telemonitoring (Li et al.)",
+      "metric": "accuracy",
+      "published_delta": 0.01200000000000001,
+      "reproduced_author_delta": -0.03686808510638298,
+      "reproduced_author_ci95": [
+        -0.06621125175687952,
+        -0.007524918455886449
+      ],
+      "old_rule_status": "Not reproduced as published",
+      "new_rule_status": "Not reproduced (sign differs or no gap)",
+      "classification_reason": "sign_differs"
+    },
+    {
+      "task_key": "abdulsalam_cleveland",
+      "task": "Cleveland Heart (Abdulsalam et al.)",
+      "metric": "accuracy",
+      "published_delta": 0.04919999999999991,
+      "reproduced_author_delta": -0.05803278688524589,
+      "reproduced_author_ci95": [
+        -0.13023202753150404,
+        0.014166453761012249
+      ],
+      "old_rule_status": "Not reproduced as published",
+      "new_rule_status": "Not reproduced (sign differs or no gap)",
+      "classification_reason": "sign_differs"
+    }
+  ]
+}

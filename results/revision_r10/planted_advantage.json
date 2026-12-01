@@ -1,0 +1,292 @@
+{
+  "conditions": [
+    {
+      "kind": "planted_pqk",
+      "n": 300,
+      "d": 8,
+      "noise": 0.0,
+      "quantum_acc_mean": 0.7653333333333332,
+      "classical_acc_mean": 0.5913333333333334,
+      "mean_delta": 0.174,
+      "ci95": [
+        0.051116001656951265,
+        0.2968839983430487
+      ],
+      "p_nb": 0.007456252094148732,
+      "verdict": "SURVIVES",
+      "runtime_s": 99.3
+    },
+    {
+      "kind": "planted_pqk",
+      "n": 300,
+      "d": 8,
+      "noise": 0.1,
+      "quantum_acc_mean": 0.7,
+      "classical_acc_mean": 0.496,
+      "mean_delta": 0.20399999999999996,
+      "ci95": [
+        0.1188967936893809,
+        0.28910320631061903
+      ],
+      "p_nb": 4.7504690950341584e-05,
+      "verdict": "SURVIVES",
+      "runtime_s": 86.3
+    },
+    {
+      "kind": "planted_pqk",
+      "n": 300,
+      "d": 8,
+      "noise": 0.2,
+      "quantum_acc_mean": 0.6673333333333333,
+      "classical_acc_mean": 0.4913333333333334,
+      "mean_delta": 0.17599999999999993,
+      "ci95": [
+        0.09685074342004638,
+        0.25514925657995347
+      ],
+      "p_nb": 0.00011798184920571854,
+      "verdict": "SURVIVES",
+      "runtime_s": 89.1
+    },
+    {
+      "kind": "planted_pqk",
+      "n": 1000,
+      "d": 8,
+      "noise": 0.0,
+      "quantum_acc_mean": 0.8645999999999999,
+      "classical_acc_mean": 0.5986,
+      "mean_delta": 0.26599999999999996,
+      "ci95": [
+        0.22361673203722865,
+        0.30838326796277127
+      ],
+      "p_nb": 2.5279209661423502e-12,
+      "verdict": "SURVIVES",
+      "runtime_s": 268.3
+    },
+    {
+      "kind": "planted_pqk",
+      "n": 1000,
+      "d": 8,
+      "noise": 0.1,
+      "quantum_acc_mean": 0.7668,
+      "classical_acc_mean": 0.6024,
+      "mean_delta": 0.16440000000000005,
+      "ci95": [
+        0.1251924001767577,
+        0.2036075998232424
+      ],
+      "p_nb": 7.63881545797871e-09,
+      "verdict": "SURVIVES",
+      "runtime_s": 3068.0
+    },
+    {
+      "kind": "planted_pqk",
+      "n": 1000,
+      "d": 8,
+      "noise": 0.2,
+      "quantum_acc_mean": 0.6878,
+      "classical_acc_mean": 0.57,
+      "mean_delta": 0.11779999999999999,
+      "ci95": [
+        0.07532332460440978,
+        0.1602766753955902
+      ],
+      "p_nb": 6.745259288434901e-06,
+      "verdict": "SURVIVES",
+      "runtime_s": 323.8
+    },
+    {
+      "kind": "planted_vqc",
+      "n": 300,
+      "d": 8,
+      "noise": 0.0,
+      "quantum_acc_mean": 0.514,
+      "classical_acc_mean": 0.5173333333333333,
+      "mean_delta": -0.003333333333333339,
+      "ci95": [
+        -0.10605419575942356,
+        0.09938752909275687
+      ],
+      "p_nb": 0.9471569563793761,
+      "verdict": "NOT SUPPORTED",
+      "runtime_s": 642.8
+    },
+    {
+      "kind": "planted_vqc",
+      "n": 300,
+      "d": 8,
+      "noise": 0.1,
+      "quantum_acc_mean": 0.48733333333333334,
+      "classical_acc_mean": 0.5233333333333333,
+      "mean_delta": -0.036,
+      "ci95": [
+        -0.13613847490316255,
+        0.06413847490316255
+      ],
+      "p_nb": 0.46530172787007484,
+      "verdict": "NOT SUPPORTED",
+      "runtime_s": 660.4
+    },
+    {
+      "kind": "planted_vqc",
+      "n": 300,
+      "d": 8,
+      "noise": 0.2,
+      "quantum_acc_mean": 0.5193333333333333,
+      "classical_acc_mean": 0.5273333333333334,
+      "mean_delta": -0.007999999999999993,
+      "ci95": [
+        -0.1303055418702534,
+        0.11430554187025341
+      ],
+      "p_nb": 0.8937380965454573,
+      "verdict": "NOT SUPPORTED",
+      "runtime_s": 380.5
+    },
+    {
+      "kind": "planted_vqc",
+      "n": 1000,
+      "d": 8,
+      "noise": 0.0,
+      "quantum_acc_mean": 0.5364,
+      "classical_acc_mean": 0.5004000000000001,
+      "mean_delta": 0.03600000000000001,
+      "ci95": [
+        -0.015285214529464401,
+        0.08728521452946442
+      ],
+      "p_nb": 0.16034314999773747,
+      "verdict": "NOT SUPPORTED",
+      "runtime_s": 537.1
+    },
+    {
+      "kind": "planted_vqc",
+      "n": 1000,
+      "d": 8,
+      "noise": 0.1,
+      "quantum_acc_mean": 0.5068,
+      "classical_acc_mean": 0.49700000000000005,
+      "mean_delta": 0.009800000000000001,
+      "ci95": [
+        -0.04555129428405741,
+        0.06515129428405741
+      ],
+      "p_nb": 0.7180023036659129,
+      "verdict": "NOT SUPPORTED",
+      "runtime_s": 359.3
+    },
+    {
+      "kind": "planted_vqc",
+      "n": 1000,
+      "d": 8,
+      "noise": 0.2,
+      "quantum_acc_mean": 0.5064,
+      "classical_acc_mean": 0.501,
+      "mean_delta": 0.005399999999999993,
+      "ci95": [
+        -0.05248404573134501,
+        0.063284045731345
+      ],
+      "p_nb": 0.8489384283587897,
+      "verdict": "NOT SUPPORTED",
+      "runtime_s": 20804.0
+    },
+    {
+      "kind": "planted_gbm",
+      "n": 300,
+      "d": 8,
+      "noise": 0.0,
+      "quantum_acc_mean": 0.5820000000000001,
+      "classical_acc_mean": 0.8853333333333333,
+      "mean_delta": -0.3033333333333333,
+      "ci95": [
+        -0.3606781797718811,
+        -0.2459884868947855
+      ],
+      "p_nb": 8.620694981323769e-11,
+      "verdict": "REVERSED",
+      "runtime_s": 72.9
+    },
+    {
+      "kind": "planted_gbm",
+      "n": 300,
+      "d": 8,
+      "noise": 0.1,
+      "quantum_acc_mean": 0.5573333333333333,
+      "classical_acc_mean": 0.7780000000000001,
+      "mean_delta": -0.22066666666666668,
+      "ci95": [
+        -0.3097106842238595,
+        -0.13162264910947385
+      ],
+      "p_nb": 3.109247727472496e-05,
+      "verdict": "REVERSED",
+      "runtime_s": 73.1
+    },
+    {
+      "kind": "planted_gbm",
+      "n": 300,
+      "d": 8,
+      "noise": 0.2,
+      "quantum_acc_mean": 0.5713333333333334,
+      "classical_acc_mean": 0.6433333333333333,
+      "mean_delta": -0.07199999999999998,
+      "ci95": [
+        -0.14794863164709415,
+        0.003948631647094206
+      ],
+      "p_nb": 0.06212755229713032,
+      "verdict": "NOT SUPPORTED",
+      "runtime_s": 74.5
+    },
+    {
+      "kind": "planted_gbm",
+      "n": 1000,
+      "d": 8,
+      "noise": 0.0,
+      "quantum_acc_mean": 0.6132,
+      "classical_acc_mean": 0.943,
+      "mean_delta": -0.32980000000000004,
+      "ci95": [
+        -0.3501857220734199,
+        -0.30941427792658016
+      ],
+      "p_nb": 1.2485458214771427e-21,
+      "verdict": "REVERSED",
+      "runtime_s": 1732.8
+    },
+    {
+      "kind": "planted_gbm",
+      "n": 1000,
+      "d": 8,
+      "noise": 0.1,
+      "quantum_acc_mean": 0.5871999999999999,
+      "classical_acc_mean": 0.8251999999999999,
+      "mean_delta": -0.23800000000000002,
+      "ci95": [
+        -0.27016471852208007,
+        -0.20583528147791996
+      ],
+      "p_nb": 7.340029234155921e-14,
+      "verdict": "REVERSED",
+      "runtime_s": 263.3
+    },
+    {
+      "kind": "planted_gbm",
+      "n": 1000,
+      "d": 8,
+      "noise": 0.2,
+      "quantum_acc_mean": 0.5742,
+      "classical_acc_mean": 0.6903999999999999,
+      "mean_delta": -0.11620000000000004,
+      "ci95": [
+        -0.14690247111111618,
+        -0.0854975288888839
+      ],
+      "p_nb": 4.8031205236036204e-08,
+      "verdict": "REVERSED",
+      "runtime_s": 262.5
+    }
+  ]
+}

@@ -136,8 +136,8 @@
       "bytes": 6686
     },
     "bench/revision_r8/make_r8_tables.py": {
-      "sha256": "584f619b7bcd44609d6cabea0124e4c69325aeb3f9fec215cd68300e25e3aacb",
-      "bytes": 50335
+      "sha256": "0da9a5f78a93f45c20798268ad0995d789a5494c21f73ce76d49daa38474dccf",
+      "bytes": 50383
     },
     "bench/revision_r8/make_r8_figures.py": {
       "sha256": "c20376c5081a4a91fc551f152983a040708087acb3f882cfcaf07d61291531a9",

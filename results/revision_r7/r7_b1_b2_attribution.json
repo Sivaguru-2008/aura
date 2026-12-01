@@ -1,0 +1,639 @@
+{
+  "B1_claimed_margin_tests": [
+    {
+      "task": "CKD (Parthasarathi et al.)",
+      "metric": "accuracy",
+      "reported_quantum": 0.992,
+      "reported_best_classical": 0.963,
+      "published_delta": 0.029000000000000026,
+      "retest_mean": -0.09649999999999999,
+      "retest_se": 0.025523375723703428,
+      "df": 24,
+      "retest_ci95": [
+        -0.14917765844404313,
+        -0.043822341555956844
+      ],
+      "t_vs_published": -4.917061181818861,
+      "p_vs_published": 5.1298783430336543e-05,
+      "published_margin_excluded": true,
+      "mde_80pct_power": 0.07454750224141411,
+      "verdict_3way": "Reversed",
+      "note": "Also excludes +0.085 vs RF (p_pub < 1e-6)."
+    },
+    {
+      "task": "Parkinson's Voice (Daga et al.)",
+      "metric": "specificity",
+      "reported_quantum": 0.813,
+      "reported_best_classical": 0.585,
+      "published_delta": 0.22799999999999998,
+      "retest_mean": 0.003333333333333337,
+      "retest_se": 0.12790422487447684,
+      "df": 24,
+      "retest_ci95": [
+        -0.2606480124112468,
+        0.2673146790779135
+      ],
+      "t_vs_published": -1.7565226393979632,
+      "p_vs_published": 0.09175328245894326,
+      "published_margin_excluded": false,
+      "mde_80pct_power": 0.37357677893921165,
+      "verdict_3way": "Inconclusive",
+      "note": "Underpowered under subject-grouped folds (MDE80 = 37.9 pts)."
+    },
+    {
+      "task": "Pima Diabetes (Daga et al.)",
+      "metric": "sensitivity",
+      "reported_quantum": 0.621,
+      "reported_best_classical": 0.553,
+      "published_delta": 0.06799999999999995,
+      "retest_mean": -0.05302585604472397,
+      "retest_se": 0.02765299896012972,
+      "df": 24,
+      "retest_ci95": [
+        -0.11009884082323695,
+        0.00404712873378902
+      ],
+      "t_vs_published": -4.37659062654361,
+      "p_vs_published": 0.00020272714580151418,
+      "published_margin_excluded": true,
+      "mde_80pct_power": 0.08076760786966057,
+      "verdict_3way": "Claimed magnitude excluded",
+      "note": "Re-test CI [-11.0%, +0.4%] excludes published +6.8% margin."
+    },
+    {
+      "task": "Schizophrenia EEG (Aksoy & Cattan)",
+      "metric": "accuracy",
+      "reported_quantum": 1.0,
+      "reported_best_classical": 1.0,
+      "published_delta": 0.0,
+      "retest_mean": -0.07602941176470587,
+      "retest_se": 0.07662500905505608,
+      "df": 24,
+      "retest_ci95": [
+        -0.23417565773817048,
+        0.08211683420875873
+      ],
+      "t_vs_published": -0.9922271162157741,
+      "p_vs_published": 0.33098580158907703,
+      "published_margin_excluded": false,
+      "mde_80pct_power": 0.22380280320738594,
+      "verdict_3way": "Claimed magnitude excluded",
+      "note": "Published claim is 100% accuracy; refuted in 0/200 splits (mean 52.0% vs LR 69.4%)."
+    },
+    {
+      "task": "Glioma Grading (Akpinar & Oduncuoglu)",
+      "metric": "accuracy",
+      "reported_quantum": 0.83,
+      "reported_best_classical": 0.84,
+      "published_delta": -0.010000000000000009,
+      "retest_mean": 0.0019090390647276934,
+      "retest_se": 0.00685325418393698,
+      "df": 24,
+      "retest_ci95": [
+        -0.012235382387971082,
+        0.01605346051742647
+      ],
+      "t_vs_published": 1.7377203216306698,
+      "p_vs_published": 0.09507759811453471,
+      "published_margin_excluded": false,
+      "mde_80pct_power": 0.020016669705784997,
+      "verdict_3way": "Inconclusive",
+      "note": "Author claimed comparable to XGBoost (0.84) and GBM (0.83); re-test agrees."
+    },
+    {
+      "task": "Heart Disease 10% (Ghisoni et al.)",
+      "metric": "accuracy",
+      "reported_quantum": 0.8272,
+      "reported_best_classical": 0.8051,
+      "published_delta": 0.02210000000000001,
+      "retest_mean": -0.026404133998574483,
+      "retest_se": 0.10713796589963596,
+      "df": 24,
+      "retest_ci95": [
+        -0.24752602771458548,
+        0.19471775971743654
+      ],
+      "t_vs_published": -0.4527259183174328,
+      "p_vs_published": 0.654812205704126,
+      "published_margin_excluded": false,
+      "mde_80pct_power": 0.31292364456423755,
+      "verdict_3way": "Inconclusive",
+      "note": "Excluded under uncorrected paired t-CI [-5.43%, +0.14%] (p_pub = 0.0020); conservative NB CI spans [-24.75%, +19.47%].",
+      "uncorrected_ci95": [
+        -0.05425690022458964,
+        0.0014486322274406757
+      ],
+      "uncorrected_p_vs_published": 0.001458596268022186,
+      "uncorrected_margin_excluded": true,
+      "uncorrected_mde_80pct_power": 0.03941621958897539
+    }
+  ],
+  "B2_factorials": {
+    "ckd": {
+      "study": "ckd",
+      "metric": "accuracy",
+      "cells": [
+        {
+          "prep_scope": "global",
+          "comparator": "untuned_rf",
+          "quantum_mean": 0.8575,
+          "comparator_mean": 0.976,
+          "delta": {
+            "mean": -0.1185,
+            "t": -3.752315238852634,
+            "p": 0.000982822368241697,
+            "ci95": [
+              -0.18367895325545863,
+              -0.05332104674454137
+            ]
+          },
+          "folds": 25
+        },
+        {
+          "prep_scope": "global",
+          "comparator": "nested_selected",
+          "quantum_mean": 0.8575,
+          "comparator_mean": 0.971,
+          "delta": {
+            "mean": -0.11349999999999998,
+            "t": -3.5617704074341527,
+            "p": 0.0015808743423660937,
+            "ci95": [
+              -0.17926855326099828,
+              -0.04773144673900166
+            ]
+          },
+          "folds": 25
+        },
+        {
+          "prep_scope": "in_fold",
+          "comparator": "untuned_rf",
+          "quantum_mean": 0.8690000000000001,
+          "comparator_mean": 0.976,
+          "delta": {
+            "mean": -0.107,
+            "t": -4.9039077142566345,
+            "p": 5.304000581659633e-05,
+            "ci95": [
+              -0.15203289192253377,
+              -0.061967108077466235
+            ]
+          },
+          "folds": 25
+        },
+        {
+          "prep_scope": "in_fold",
+          "comparator": "nested_selected",
+          "quantum_mean": 0.8690000000000001,
+          "comparator_mean": 0.971,
+          "delta": {
+            "mean": -0.10200000000000004,
+            "t": -4.262040996123897,
+            "p": 0.0002712350738079582,
+            "ci95": [
+              -0.1513936246689118,
+              -0.05260637533108828
+            ]
+          },
+          "folds": 25
+        }
+      ]
+    },
+    "glioma": {
+      "study": "glioma",
+      "metric": "accuracy",
+      "cells": [
+        {
+          "prep_scope": "global",
+          "comparator": "untuned_svc",
+          "quantum_mean": 0.8469917308240663,
+          "comparator_mean": 0.8469660678642714,
+          "delta": {
+            "mean": 2.566295979469668e-05,
+            "t": 0.0011631758397577954,
+            "p": 0.9990815347323811,
+            "ci95": [
+              -0.04550979608001927,
+              0.04556112199960866
+            ]
+          },
+          "folds": 25
+        },
+        {
+          "prep_scope": "global",
+          "comparator": "nested_selected",
+          "quantum_mean": 0.8469917308240663,
+          "comparator_mean": 0.8584160250926719,
+          "delta": {
+            "mean": -0.01142429426860565,
+            "t": -0.6299590288845922,
+            "p": 0.5346736025962204,
+            "ci95": [
+              -0.048853053009215844,
+              0.02600446447200454
+            ]
+          },
+          "folds": 25
+        },
+        {
+          "prep_scope": "in_fold",
+          "comparator": "untuned_svc",
+          "quantum_mean": 0.8472255489021956,
+          "comparator_mean": 0.8472055888223554,
+          "delta": {
+            "mean": 1.996007984032655e-05,
+            "t": 0.0009056040112127556,
+            "p": 0.9992849181705534,
+            "ci95": [
+              -0.04546965741562847,
+              0.04550957757530913
+            ]
+          },
+          "folds": 25
+        },
+        {
+          "prep_scope": "in_fold",
+          "comparator": "nested_selected",
+          "quantum_mean": 0.8472255489021956,
+          "comparator_mean": 0.858418876532649,
+          "delta": {
+            "mean": -0.011193327630453376,
+            "t": -0.6201482753004893,
+            "p": 0.5410043910547265,
+            "ci95": [
+              -0.04844553604001488,
+              0.02605888077910812
+            ]
+          },
+          "folds": 25
+        }
+      ]
+    },
+    "heart_qnn": {
+      "study": "heart_qnn",
+      "metric": "accuracy",
+      "cells": [
+        {
+          "stopping": "test_cost",
+          "comparator": "untuned_nn",
+          "quantum_mean": 0.7376942266571633,
+          "comparator_mean": 0.7255143739605607,
+          "delta": {
+            "mean": 0.012179852696602515,
+            "t": 0.19678466544181808,
+            "p": 0.8456529896732179,
+            "ci95": [
+              -0.11556374157645588,
+              0.13992344696966091
+            ]
+          },
+          "folds": 25
+        },
+        {
+          "stopping": "test_cost",
+          "comparator": "nested_selected",
+          "quantum_mean": 0.7376942266571633,
+          "comparator_mean": 0.7677773818009028,
+          "delta": {
+            "mean": -0.03008315514373959,
+            "t": -0.5250769143215087,
+            "p": 0.6043470545612543,
+            "ci95": [
+              -0.14832979470629998,
+              0.0881634844188208
+            ]
+          },
+          "folds": 25
+        },
+        {
+          "stopping": "val_split",
+          "comparator": "untuned_nn",
+          "quantum_mean": 0.712856973152768,
+          "comparator_mean": 0.7255143739605607,
+          "delta": {
+            "mean": -0.012657400807792828,
+            "t": -0.16358015800470718,
+            "p": 0.8714313858556602,
+            "ci95": [
+              -0.1723564232308014,
+              0.14704162161521575
+            ]
+          },
+          "folds": 25
+        },
+        {
+          "stopping": "val_split",
+          "comparator": "nested_selected",
+          "quantum_mean": 0.712856973152768,
+          "comparator_mean": 0.7677773818009028,
+          "delta": {
+            "mean": -0.05492040864813493,
+            "t": -0.7839219800818081,
+            "p": 0.4407545814916854,
+            "ci95": [
+              -0.1995140739527869,
+              0.08967325665651701
+            ]
+          },
+          "folds": 25
+        }
+      ]
+    },
+    "eeg_qsvm": {
+      "study": "eeg_qsvm",
+      "metric": "accuracy",
+      "cells": [
+        {
+          "cv_unit": "epoch_5s",
+          "comparator": "untuned_svm",
+          "quantum_mean": 0.6779843357470077,
+          "comparator_mean": 0.7146741539825625,
+          "delta": {
+            "mean": -0.036689818235554894,
+            "t": -2.152068491574237,
+            "p": 0.04166376063173261,
+            "ci95": [
+              -0.0718764600079844,
+              -0.0015031764631253872
+            ]
+          },
+          "folds": 25
+        },
+        {
+          "cv_unit": "epoch_5s",
+          "comparator": "nested_selected",
+          "quantum_mean": 0.6779843357470077,
+          "comparator_mean": 0.7091424067779912,
+          "delta": {
+            "mean": -0.031158071030983683,
+            "t": -2.1232820589253016,
+            "p": 0.04423698004235434,
+            "ci95": [
+              -0.06144471981305838,
+              -0.0008714222489089873
+            ]
+          },
+          "folds": 25
+        },
+        {
+          "cv_unit": "subject",
+          "comparator": "untuned_svm",
+          "quantum_mean": 0.5044117647058823,
+          "comparator_mean": 0.6572058823529412,
+          "delta": {
+            "mean": -0.15279411764705883,
+            "t": -2.6817353620046642,
+            "p": 0.013040845030392451,
+            "ci95": [
+              -0.2703864662825538,
+              -0.03520176901156383
+            ]
+          },
+          "folds": 25
+        },
+        {
+          "cv_unit": "subject",
+          "comparator": "nested_selected",
+          "quantum_mean": 0.5044117647058823,
+          "comparator_mean": 0.681470588235294,
+          "delta": {
+            "mean": -0.17705882352941177,
+            "t": -2.340801575920821,
+            "p": 0.027882728569146795,
+            "ci95": [
+              -0.33317263298895566,
+              -0.020945014069867873
+            ]
+          },
+          "folds": 25
+        }
+      ]
+    }
+  },
+  "B2_linear_attribution": {
+    "stack_parkinsons": {
+      "symmetric_baseline_delta": -0.03949999999999981,
+      "paper_cell_delta": 0.282,
+      "symmetric_cell_delta": 0.03666666666666667,
+      "total_manufactured_gap": 0.2453333333333333,
+      "main_effects": {
+        "comparator": {
+          "beta": 0.14983333333333318,
+          "se": 0.07269697419211711
+        },
+        "cv_unit": {
+          "beta": 0.1189999999999999,
+          "se": 0.07269697419211711
+        },
+        "pca_scope": {
+          "beta": -0.01083333333333337,
+          "se": 0.07269697419211711
+        }
+      }
+    },
+    "stack_pima": {
+      "symmetric_baseline_delta": -0.05660256410256408,
+      "paper_cell_delta": 0.14840455840455843,
+      "symmetric_cell_delta": -0.05960113960113961,
+      "total_manufactured_gap": 0.20800569800569804,
+      "main_effects": {
+        "comparator": {
+          "beta": 0.1958831908831909,
+          "se": 0.026771845585658267
+        },
+        "pca_scope": {
+          "beta": 0.012122507122507136,
+          "se": 0.026771845585658267
+        }
+      }
+    },
+    "ckd": {
+      "symmetric_baseline_delta": -0.10200000000000005,
+      "paper_cell_delta": -0.1185,
+      "symmetric_cell_delta": -0.10200000000000004,
+      "total_manufactured_gap": -0.01649999999999996,
+      "main_effects": {
+        "comparator": {
+          "beta": -0.005000000000000003,
+          "se": 0.027665929332544272
+        },
+        "prep_scope": {
+          "beta": -0.011499999999999984,
+          "se": 0.027665929332544272
+        }
+      }
+    },
+    "glioma": {
+      "symmetric_baseline_delta": -0.011252495009980034,
+      "paper_cell_delta": 2.566295979469668e-05,
+      "symmetric_cell_delta": -0.011193327630453376,
+      "total_manufactured_gap": 0.011218990590248073,
+      "main_effects": {
+        "comparator": {
+          "beta": 0.011331622469347023,
+          "se": 0.020169393400564298
+        },
+        "prep_scope": {
+          "beta": -0.00011263187909895152,
+          "se": 0.020169393400564298
+        }
+      }
+    },
+    "heart_qnn": {
+      "symmetric_baseline_delta": -0.05492040864813491,
+      "paper_cell_delta": 0.012179852696602515,
+      "symmetric_cell_delta": -0.05492040864813493,
+      "total_manufactured_gap": 0.06710026134473744,
+      "main_effects": {
+        "comparator": {
+          "beta": 0.0422630078403421,
+          "se": 0.06709848911510133
+        },
+        "stopping": {
+          "beta": 0.024837253504395338,
+          "se": 0.06709848911510133
+        }
+      }
+    },
+    "eeg_qsvm": {
+      "symmetric_baseline_delta": -0.1696097102576807,
+      "paper_cell_delta": -0.036689818235554894,
+      "symmetric_cell_delta": -0.17705882352941177,
+      "total_manufactured_gap": 0.14036900529385687,
+      "main_effects": {
+        "comparator": {
+          "beta": 0.009366479338890885,
+          "se": 0.048666441712252866
+        },
+        "cv_unit": {
+          "beta": 0.131002525954966,
+          "se": 0.048666441712252866
+        }
+      }
+    }
+  },
+  "B2_meta_analysis": {
+    "untuned_comparator": {
+      "k_studies": 6,
+      "studies": [
+        {
+          "study": "stack_parkinsons",
+          "beta": 0.14983333333333318,
+          "se": 0.07269697419211711
+        },
+        {
+          "study": "stack_pima",
+          "beta": 0.1958831908831909,
+          "se": 0.026771845585658267
+        },
+        {
+          "study": "ckd",
+          "beta": -0.005000000000000003,
+          "se": 0.027665929332544272
+        },
+        {
+          "study": "glioma",
+          "beta": 0.011331622469347023,
+          "se": 0.020169393400564298
+        },
+        {
+          "study": "heart_qnn",
+          "beta": 0.0422630078403421,
+          "se": 0.06709848911510133
+        },
+        {
+          "study": "eeg_qsvm",
+          "beta": 0.009366479338890885,
+          "se": 0.048666441712252866
+        }
+      ],
+      "mu_re": 0.0647460353213831,
+      "se_re": 0.040862158914919046,
+      "ci95": [
+        -0.015343796151858241,
+        0.14483586679462443
+      ],
+      "tau2": 0.008009087399164313,
+      "I2_pct": 87.40332522447079,
+      "Q": 39.6930149352843
+    },
+    "global_preprocessing": {
+      "k_studies": 4,
+      "studies": [
+        {
+          "study": "stack_parkinsons",
+          "beta": -0.01083333333333337,
+          "se": 0.07269697419211711
+        },
+        {
+          "study": "stack_pima",
+          "beta": 0.012122507122507136,
+          "se": 0.026771845585658267
+        },
+        {
+          "study": "ckd",
+          "beta": -0.011499999999999984,
+          "se": 0.027665929332544272
+        },
+        {
+          "study": "glioma",
+          "beta": -0.00011263187909895152,
+          "se": 0.020169393400564298
+        }
+      ],
+      "mu_re": -8.186675139897661e-05,
+      "se_re": 0.013672835214488581,
+      "ci95": [
+        -0.026880623771796595,
+        0.02671689026899864
+      ],
+      "tau2": 0.0,
+      "I2_pct": 0.0,
+      "Q": 0.400022194349375
+    },
+    "subject_leakage": {
+      "k_studies": 2,
+      "studies": [
+        {
+          "study": "stack_parkinsons",
+          "beta": 0.1189999999999999,
+          "se": 0.07269697419211711
+        },
+        {
+          "study": "eeg_qsvm",
+          "beta": 0.131002525954966,
+          "se": 0.048666441712252866
+        }
+      ],
+      "mu_re": 0.12728816027367507,
+      "se_re": 0.040441042001357994,
+      "ci95": [
+        0.0480237179510134,
+        0.20655260259633673
+      ],
+      "tau2": 0.0,
+      "I2_pct": 0.0,
+      "Q": 0.018823402317306753
+    },
+    "test_set_stopping": {
+      "k_studies": 1,
+      "studies": [
+        {
+          "study": "heart_qnn",
+          "beta": 0.024837253504395338,
+          "se": 0.06709848911510133
+        }
+      ],
+      "mu_re": 0.024837253504395338,
+      "se_re": 0.06709848911510133,
+      "ci95": [
+        -0.10667578516120327,
+        0.15635029216999394
+      ],
+      "tau2": 0.0,
+      "I2_pct": 0.0,
+      "Q": 0.0
+    }
+  },
+  "runtime_seconds": 1566.0
+}

@@ -1,0 +1,53 @@
+\begin{tabular}{l c c c c c c}
+\toprule
+\textbf{Data-Generating Process} & \textbf{$n$} & \textbf{Noise} & \textbf{Trained $\Delta$ (95\% CI)} & \textbf{Oracle VQC $\Delta$} & \textbf{MDE$_{80}$} & \textbf{Verdict} \\
+\midrule
+PQK & 300 & 0\% & +17.40\% [+5.1, +29.7] & --- & --- & SURVIVES \\
+PQK & 300 & 10\% & +20.40\% [+11.9, +28.9] & --- & --- & SURVIVES \\
+PQK & 300 & 20\% & +17.60\% [+9.7, +25.5] & --- & --- & SURVIVES \\
+PQK & 1000 & 0\% & +26.60\% [+22.4, +30.8] & --- & --- & SURVIVES \\
+PQK & 1000 & 10\% & +16.44\% [+12.5, +20.4] & --- & --- & SURVIVES \\
+PQK & 1000 & 20\% & +11.78\% [+7.5, +16.0] & --- & --- & SURVIVES \\
+VQC & 300 & 0\% & $-$0.33\% [$-$10.6, +9.9] & +27.80\% & 23.1 pp & NOT SUPPORTED \\
+VQC & 300 & 10\% & $-$3.60\% [$-$13.6, +6.4] & +26.00\% & 17.5 pp & NOT SUPPORTED \\
+VQC & 300 & 20\% & $-$0.80\% [$-$13.0, +11.4] & +18.13\% & 18.7 pp & NOT SUPPORTED \\
+VQC & 1000 & 0\% & +3.60\% [$-$1.5, +8.7] & +30.46\% & 13.2 pp & NOT SUPPORTED \\
+VQC & 1000 & 10\% & +0.98\% [$-$4.6, +6.5] & +26.70\% & 13.9 pp & NOT SUPPORTED \\
+VQC & 1000 & 20\% & +0.54\% [$-$5.2, +6.3] & +19.10\% & 13.3 pp & NOT SUPPORTED \\
+GBM & 300 & 0\% & $-$30.33\% [$-$36.1, $-$24.6] & --- & --- & REVERSED \\
+GBM & 300 & 10\% & $-$22.07\% [$-$31.0, $-$13.2] & --- & --- & REVERSED \\
+GBM & 300 & 20\% & $-$7.20\% [$-$14.8, +0.4] & --- & --- & NOT SUPPORTED \\
+GBM & 1000 & 0\% & $-$32.98\% [$-$35.0, $-$30.9] & --- & --- & REVERSED \\
+GBM & 1000 & 10\% & $-$23.80\% [$-$27.0, $-$20.6] & --- & --- & REVERSED \\
+GBM & 1000 & 20\% & $-$11.62\% [$-$14.7, $-$8.5] & --- & --- & REVERSED \\
+\multicolumn{7}{l}{\small \textit{Planted-VQC Pauli--Fourier spectrum:} Walsh order-1 = 0.59\%, order $\ge 2$ = 99.41\% (continuous additive $R^2 = 2.49$\%).} \\
+\midrule
+\multicolumn{7}{l}{\textbf{B. Benjamini--Hochberg FDR Across All Post-Hoc Tests ($m=24$)}} \\
+\multicolumn{5}{l}{\textbf{Post-Hoc Test}} & \textbf{Raw $p$} & \textbf{BH $q$-value} \\
+\midrule
+\multicolumn{5}{l}{5-class C1: Default VQC vs PoE (yu0)} & 1.96e-87 & 1.17e-86 \\
+\multicolumn{5}{l}{5-class C1: Default VQC vs PoE (yu1)} & 1.78e-25 & 4.28e-25 \\
+\multicolumn{5}{l}{5-class C1b: Ring CNOT vs No-CNOT (10 seeds)} & 4.18e-02 & 5.28e-02 \\
+\multicolumn{5}{l}{5-class C2: Tuned VQC vs PoE TOST (yu0)} & 2.29e-80 & 1.10e-79 \\
+\multicolumn{5}{l}{5-class C2: Tuned VQC vs Gated TOST (yu0)} & $<10^{-100}$ & $<10^{-100}$ \\
+\multicolumn{5}{l}{5-class C2: Tuned VQC vs PoE TOST (yu1)} & 1.38e-56 & 4.74e-56 \\
+\multicolumn{5}{l}{5-class C2 10-seed: VQC vs PoE TOST} & 1.08e-06 & 1.61e-06 \\
+\multicolumn{5}{l}{5-class C2 10-seed: VQC vs Gated TOST} & 5.35e-08 & 8.57e-08 \\
+\multicolumn{5}{l}{5-class M2: VQC vs Order-2 Fourier LR} & 2.42e-49 & 7.26e-49 \\
+\multicolumn{5}{l}{5-class 16q PCA: VQC vs LR} & $<10^{-100}$ & $<10^{-100}$ \\
+\multicolumn{5}{l}{Diabetes EHR (B5): VQC vs PoE TOST} & $<10^{-100}$ & $<10^{-100}$ \\
+\multicolumn{5}{l}{Diabetes EHR (B5): VQC vs Order-1 Fourier LR} & 2.73e-13 & 5.45e-13 \\
+\multicolumn{5}{l}{C4 Shot noise vs PoE (NLL)} & 1.77e-14 & 3.85e-14 \\
+\multicolumn{5}{l}{C4 FakeMarrakesh uncal vs PoE (NLL)} & 2.45e-67 & 9.80e-67 \\
+\multicolumn{5}{l}{C4 FakeMarrakesh recal vs PoE (NLL)} & 1.60e-47 & 4.26e-47 \\
+\multicolumn{5}{l}{CheXpert 5-class macro 10-seed TOST} & 8.47e-01 & 8.47e-01 \\
+\multicolumn{5}{l}{Fairness HC3: Sex interaction} & 2.18e-02 & 3.08e-02 \\
+\multicolumn{5}{l}{Fairness HC3: Age joint Wald} & 1.98e-09 & 3.39e-09 \\
+\multicolumn{5}{l}{Fairness HC3: Age linear trend} & 8.42e-13 & 1.55e-12 \\
+\multicolumn{5}{l}{Checklist B3: 20 classical vs 10 QML (total)} & 3.86e-02 & 5.15e-02 \\
+\multicolumn{5}{l}{Checklist B3: 20 classical vs 10 QML (core)} & 4.63e-02 & 5.29e-02 \\
+\multicolumn{5}{l}{Checklist B3: 10 SciRep vs 10 QML (total)} & 1.34e-01 & 1.40e-01 \\
+\multicolumn{5}{l}{Checklist B3: 12 SciRep vs 10 QML (total)} & 8.66e-02 & 9.44e-02 \\
+\multicolumn{5}{l}{Checklist B3: 12 SciRep vs 10 QML (core)} & 4.44e-02 & 5.29e-02 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,70 @@
+{
+  "study": "ckd",
+  "metric": "accuracy",
+  "cells": [
+    {
+      "prep_scope": "global",
+      "comparator": "untuned_rf",
+      "quantum_mean": 0.8575,
+      "comparator_mean": 0.976,
+      "delta": {
+        "mean": -0.1185,
+        "t": -3.752315238852634,
+        "p": 0.000982822368241697,
+        "ci95": [
+          -0.18367895325545863,
+          -0.05332104674454137
+        ]
+      },
+      "folds": 25
+    },
+    {
+      "prep_scope": "global",
+      "comparator": "nested_selected",
+      "quantum_mean": 0.8575,
+      "comparator_mean": 0.971,
+      "delta": {
+        "mean": -0.11349999999999998,
+        "t": -3.5617704074341527,
+        "p": 0.0015808743423660937,
+        "ci95": [
+          -0.17926855326099828,
+          -0.04773144673900166
+        ]
+      },
+      "folds": 25
+    },
+    {
+      "prep_scope": "in_fold",
+      "comparator": "untuned_rf",
+      "quantum_mean": 0.8690000000000001,
+      "comparator_mean": 0.976,
+      "delta": {
+        "mean": -0.107,
+        "t": -4.9039077142566345,
+        "p": 5.304000581659633e-05,
+        "ci95": [
+          -0.15203289192253377,
+          -0.061967108077466235
+        ]
+      },
+      "folds": 25
+    },
+    {
+      "prep_scope": "in_fold",
+      "comparator": "nested_selected",
+      "quantum_mean": 0.8690000000000001,
+      "comparator_mean": 0.971,
+      "delta": {
+        "mean": -0.10200000000000004,
+        "t": -4.262040996123897,
+        "p": 0.0002712350738079582,
+        "ci95": [
+          -0.1513936246689118,
+          -0.05260637533108828
+        ]
+      },
+      "folds": 25
+    }
+  ]
+}

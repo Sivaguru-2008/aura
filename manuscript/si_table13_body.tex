@@ -1,0 +1,21 @@
+\begin{tabular}{p{3.4cm} l c c c c c c}
+\toprule
+\textbf{Clinical Task (Study)} & \textbf{Quantum} & \textbf{Metric} & \textbf{Published $\Delta$} & \textbf{Symmetric $\Delta$ (95\% NB CI)} & \textbf{Claim Excl.? ($p_{\text{pub}}$)} & \textbf{MDE$_{80}$} & \textbf{3-Way Verdict} \\
+\midrule
+CKD (Parthasarathi) & VQC (4q) & Acc. & +2.9\% & $-$9.65\% [$-$14.9, $-$4.4] & Yes ($5.13 \times 10^{-5}$) & 7.5\% & \textbf{Reversed} \\
+PD Voice (Daga, 32 subj.) & QKL Stack (10q) & Spec. & +22.8\% & +0.33\% [$-$26.1, +26.7] & No ($9.18 \times 10^{-2}$) & 37.4\% & Inconclusive \\
+Diabetes (Daga) & QKL Stack (8q) & Sens. & +6.8\% & $-$5.30\% [$-$11.0, +0.4] & Yes ($2.03 \times 10^{-4}$) & 8.1\% & Margin excluded \\
+Schiz. EEG (Aksoy) & QSVM (10q) & Acc. & 100\% (claim) & $-$7.60\% [$-$23.4, +8.2] & Yes ($0/200$) & 22.4\% & Margin excluded \\
+Glioma TCGA (Akpinar) & VQC (5q) & Acc. & $-1.0$ (comp.)\textsuperscript{\dag} & +0.19\% [$-$1.2, +1.6] & Comp. & 2.0\% & Inconclusive \\
+Heart 10\% (Ghisoni) & QNN (11q) & Acc. & +2.2\% & $-$2.64\% [$-$24.8, +19.5] & No ($6.55 \times 10^{-1}$) & 31.3\% & Inconclusive \\
+Heart Fail. (Tudisco) & Reup. QNN (5q) & F1 & +2.0\% & $-$10.76\% [$-$21.3, $-$0.2] & Yes ($1.99 \times 10^{-2}$) & 14.9\% & \textbf{Reversed} \\
+Diabetes (Tudisco) & QSVM (6q) & F1 & +0.8\% & $-$9.16\% [$-$14.4, $-$4.0] & Yes ($5.94 \times 10^{-4}$) & 7.4\% & \textbf{Reversed} \\
+PD Telemon. (Li, 42 subj.) & VQC (6q) & Acc. & +1.2\% & +0.89\% [$-$6.4, +8.2] & No ($9.31 \times 10^{-1}$) & 10.4\% & Inconclusive \\
+Cleveland (Abdulsalam) & Bag-QSVC (5q) & Acc. & +4.9\% & $-$6.14\% [$-$12.0, $-$0.3] & Yes ($6.67 \times 10^{-4}$) & 8.3\% & \textbf{Reversed} \\
+\midrule
+Glioma MRI (BraTS, $N=111$) & IQP QKL (10q) & AUROC & --- & $-0.0217$ [$-0.0543, +0.0109$] & --- & --- & Inconclusive \\
+\textbf{Descriptive RE ($k=10$ tasks)} & --- & mixed & --- & \textbf{$-$5.23\% [$-$9.03, $-$1.44]} & \textbf{6/10 excl.} & $I^2=73.9\%$ & \textbf{0/10 QML gain} \\
+\multicolumn{8}{l}{\small \textit{T5 pooling sensitivity:} accuracy-only ($k=6$): $-$3.83\% [$-$8.53, +0.87] ($I^2=73.3\%$); standardised $\Delta/\text{SE}$ ($k=10$): $-$1.37 [$-$2.29, $-$0.44] ($I^2=47.4\%$);} \\
+\multicolumn{8}{l}{\small drop duplicate Pima ($k=9$): $-$4.55\% [$-$8.39, $-$0.71] or $-$5.25\% [$-$9.54, $-$0.96]; LOO range [$-$6.78\%, $-$4.45\%] (10/10 excl.\ 0).} \\
+\bottomrule
+\end{tabular}

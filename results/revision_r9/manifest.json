@@ -1,0 +1,347 @@
+{
+  "description": "R9 input/source/output SHA-256 provenance manifest",
+  "sources": {
+    "bench/revision_r9/recompute_tost_logspace.py": {
+      "sha256": "c0ef3f37f750d65c87c1cf2e3363b8b1cf9b0ac31f0d3882cef43479b11563ef",
+      "bytes": 1955
+    },
+    "bench/revision_r9/audit_s3b_log.py": {
+      "sha256": "34808bfa119bac1dcf6a69cafdc6f34a521886860e79c92c53942a2e957e03ad",
+      "bytes": 2486
+    },
+    "bench/revision_r9/fetch_b3_qml_fulltexts.py": {
+      "sha256": "9649f4d3cc66482cc44449db89790ce6ceb8e216498eba940c659c5a473f2687",
+      "bytes": 5107
+    },
+    "bench/revision_r9/score_b3_qml_regex.py": {
+      "sha256": "8db34b9229f215e505617eade6515ecdc47c81175f24ee0e02fdcfb902c554b3",
+      "bytes": 5262
+    },
+    "bench/revision_r9/update_r9_manuscript.py": {
+      "sha256": "c98371862fa61848ce846cf15d53e2838114094d27d8a4485911327ac3a74f9a",
+      "bytes": 17814
+    },
+    "bench/revision_r9/build_submission.py": {
+      "sha256": "52654e682c77784c410b97a997a88c765612e6b903ac466e2d1d5b5dd1865a55",
+      "bytes": 3435
+    },
+    "bench/revision_r9/verify_r9_manifest.py": {
+      "sha256": "b897511089b0323ad5c755bf029a9ed0c57454966d0bb67bb9fef1c23c450c9c",
+      "bytes": 3811
+    },
+    "bench/revision_r7/score_b3_classical_20.py": {
+      "sha256": "c47dade3b25b2b7a05d0f3d129f97cbd4b7fe817149233aef66deed681daccfb",
+      "bytes": 13542
+    },
+    "bench/revision_r8/make_r8_tables.py": {
+      "sha256": "83fbe275acad0b5505d74deaecdc8d8829849094f6889159d231e302eaeade3d",
+      "bytes": 52534
+    },
+    "bench/revision_r8/make_r8_figures.py": {
+      "sha256": "38a08806b7efa2be4bb3ad6d0da0622b013e578fb1713fb90ac7d9833927d3c7",
+      "bytes": 26481
+    },
+    "bench/revision_r8/sync_manuscript.py": {
+      "sha256": "03dd615a9fddd87f6e764506c863323f7344258f6ce8bd64b62f7f50660da7af",
+      "bytes": 1671
+    },
+    "reproduce_paper.py": {
+      "sha256": "573de6dce150414f7b28c39ef1717493b2a2843d82d96b28ad7965dda41f3019",
+      "bytes": 8047
+    },
+    "aura/artifacts/v6/C2_probs_canonical.npz": {
+      "sha256": "99ba7e3e1007c1239d304803a937db4c68e68a22cf666b3e40cc7e40052739bb",
+      "bytes": 7761009
+    },
+    "results/revision_r7/r7_b3_classical_scores.json": {
+      "sha256": "6c35fa86bcecfd3d6852b73f18b1767847a2fdb7fbb6edb85a0ce6db16765993",
+      "bytes": 26279
+    },
+    "results/revision_r8/b3_venue_matched.json": {
+      "sha256": "3d180c231792f0bab048e1ff6747a802d7bcc5fbdcca420cae4b462726be3026",
+      "bytes": 10688
+    },
+    "results/revision_r7/r7_b4_prisma_summary.json": {
+      "sha256": "f80ad4f27ced3d45b4fd30a12cd776216fb1efe828553b8342650ede318e28d3",
+      "bytes": 11591
+    },
+    "bench/field_audit/search/s3_decisions.csv": {
+      "sha256": "d0dace3f8441c016f14f4b1883f1e0b653b252a11ddbfdb3542654264e47f979",
+      "bytes": 4745
+    },
+    "R9_HUMAN_TODO.md": {
+      "sha256": "9b146284c8caf8df314e8c0d9f7c26b9358f862911ed7299db71f5ef1dd0a483",
+      "bytes": 9151
+    },
+    "CHANGELOG_R9.md": {
+      "sha256": "c1c2af20d740c7456c5f1dc40f61410e70efe802c3f67632b8b702a97355ff92",
+      "bytes": 7367
+    },
+    "E:/AURA/manuscript/manuscript.tex": {
+      "sha256": "9d173aba35d4fb48993bcfe4ddf89136bcc7abbd846cad8f167d771238bbc33a",
+      "bytes": 47131
+    },
+    "E:/AURA/manuscript/supplementary_information.tex": {
+      "sha256": "f0231361f42bc7645f600718acb0071d8c0bb84eda0c40878b30d264d0052f55",
+      "bytes": 38354
+    }
+  },
+  "artifacts": {
+    "results/revision_r9/p_tost_logspace.json": {
+      "sha256": "957bf8b43263a42657b745286aa4d170d9045613fcaec5a8ee42e919454673c8",
+      "bytes": 1121
+    },
+    "results/revision_r9/b3_qml_fulltext_manifest.json": {
+      "sha256": "c87fb0393a666b261e6cf69c908971bd3c35d5bb948d21777c026fade1b9335a",
+      "bytes": 5253
+    },
+    "results/revision_r9/b3_qml_regex.json": {
+      "sha256": "364b488e8f850fea5ab6f4702de134411c81380308f565e304a9539e57c4d1b7",
+      "bytes": 13151
+    },
+    "results/revision_r9/b3_manual_vs_regex.json": {
+      "sha256": "32f89bd997a3ba235a5b3a74b320fe76820ff3b977a7ea447a2850c3cb4b6aa8",
+      "bytes": 27672
+    },
+    "results/revision_r9/s3b_log_audit.json": {
+      "sha256": "58d0b7786f3f6fd83577bdee0da5e4ac8bd020458db49d56c8c7fb1310ebc1c0",
+      "bytes": 15193
+    },
+    "results/revision_r9/prereg_timestamps.json": {
+      "sha256": "480e3ed50b82876c2c3dfbcd42d7cf1f5a2de217bd587fc8eece350cdd2c5cf6",
+      "bytes": 1143
+    },
+    "E:/AURA/aura-main/results/revision_r9/b3_qml_fulltext_inputs/abdulsalam_et_al_2023.html": {
+      "sha256": "6cfe90f74bf184c976275dea8b61a08097431b4db4489783e200a3729e57a0a6",
+      "bytes": 156932
+    },
+    "E:/AURA/aura-main/results/revision_r9/b3_qml_fulltext_inputs/akpinar_oduncuoglu_2025.json": {
+      "sha256": "69afe6aa683f387ff8f02856a681adf3cdef782e135c84cee331d90077bdbea0",
+      "bytes": 219481
+    },
+    "E:/AURA/aura-main/results/revision_r9/b3_qml_fulltext_inputs/aksoy_cattan_2024.json": {
+      "sha256": "192f966c16b02f8a5620b380c3acaa3c0ab185dc12f52cfecbb0ea4a3bbdbf49",
+      "bytes": 168004
+    },
+    "E:/AURA/aura-main/results/revision_r9/b3_qml_fulltext_inputs/chen_et_al_2026.html": {
+      "sha256": "d20f48b5c7b770fc2b3a2eb299272bd61ea7280ccdece37c6efe0301dad76063",
+      "bytes": 160229
+    },
+    "E:/AURA/aura-main/results/revision_r9/b3_qml_fulltext_inputs/daga_et_al_2026.pdf": {
+      "sha256": "7db7548784f3d8144d9eff8f5de0b71375e9a212a9598a0a84c9ec7459911cdb",
+      "bytes": 6849444
+    },
+    "E:/AURA/aura-main/results/revision_r9/b3_qml_fulltext_inputs/ghisoni_et_al_2026.json": {
+      "sha256": "185031660c0a188b8f34f4eaa01ca4c961e3e3bf055cda7f9fc1283778685af3",
+      "bytes": 168435
+    },
+    "E:/AURA/aura-main/results/revision_r9/b3_qml_fulltext_inputs/jahin_et_al_2025.html": {
+      "sha256": "bdd8283a5526690a41665c5eacc5ab4d628c8910a30f1091131d3d141cb2b43d",
+      "bytes": 573192
+    },
+    "E:/AURA/aura-main/results/revision_r9/b3_qml_fulltext_inputs/li_et_al_2026.pdf": {
+      "sha256": "ab8636364c90885b6f42d969fee1e84801ac145b7aaf8f900d3ec0a40f1fb61d",
+      "bytes": 2912134
+    },
+    "E:/AURA/aura-main/results/revision_r9/b3_qml_fulltext_inputs/parthasarathi_et_al_2025.json": {
+      "sha256": "48e0fa0070e368925747d40a6c107288a20c3ee6e89c79339ed53d5cf032c335",
+      "bytes": 135508
+    },
+    "E:/AURA/aura-main/results/revision_r9/b3_qml_fulltext_inputs/PMC12852685.json": {
+      "sha256": "185031660c0a188b8f34f4eaa01ca4c961e3e3bf055cda7f9fc1283778685af3",
+      "bytes": 168435
+    },
+    "E:/AURA/aura-main/results/revision_r9/b3_qml_fulltext_inputs/PMC13110830_retrieval_160229.bin": {
+      "sha256": "e04f842efa26834729c0954130eaeed1153f99bd0df5b52158309271e1ba771d",
+      "bytes": 160229
+    },
+    "E:/AURA/aura-main/results/revision_r9/b3_qml_fulltext_inputs/PMC13110830_retrieval_168435.bin": {
+      "sha256": "185031660c0a188b8f34f4eaa01ca4c961e3e3bf055cda7f9fc1283778685af3",
+      "bytes": 168435
+    },
+    "E:/AURA/aura-main/results/revision_r9/b3_qml_fulltext_inputs/PMC13110830_retrieval_21411.bin": {
+      "sha256": "60658687cf0423644df168403941816396be2ba7c252b019c4c68ea5f05f0f65",
+      "bytes": 21411
+    },
+    "E:/AURA/aura-main/results/revision_r9/b3_qml_fulltext_inputs/PMC13110830_retrieval_6140.bin": {
+      "sha256": "478f38e0765ee9c406831bb2fc27e8019ac5227c20c6b28ca0de582d8449354a",
+      "bytes": 6140
+    },
+    "E:/AURA/aura-main/results/revision_r9/b3_qml_fulltext_inputs/tudisco_et_al_2025.html": {
+      "sha256": "4afeb9ed263959721701b604903f2eba8da7a13eeefbf907d7056724d7cab30b",
+      "bytes": 177383
+    },
+    "E:/AURA/aura-main/results/revision_r9/b3_qml_regex_xml/abdulsalam_et_al_2023.xml": {
+      "sha256": "0556dbb8e3f84c0db4bbfda8969d25b103ca661283a907895576e2332e992fdb",
+      "bytes": 53713
+    },
+    "E:/AURA/aura-main/results/revision_r9/b3_qml_regex_xml/akpinar_oduncuoglu_2025.xml": {
+      "sha256": "75e8e97d63ecc098fcdd9d56bac4713df76563acab52b3ee977f3fb6b34db40b",
+      "bytes": 110960
+    },
+    "E:/AURA/aura-main/results/revision_r9/b3_qml_regex_xml/aksoy_cattan_2024.xml": {
+      "sha256": "c216a02cac63e0b0f93d6b8502c31620a52e7f7ffbca3610895a77d361ddd3a0",
+      "bytes": 61073
+    },
+    "E:/AURA/aura-main/results/revision_r9/b3_qml_regex_xml/chen_et_al_2026.xml": {
+      "sha256": "23838b8db6a5bdf7c730d1409e419f8cb143abb2c5ced866a917a2a2c1b95f29",
+      "bytes": 32025
+    },
+    "E:/AURA/aura-main/results/revision_r9/b3_qml_regex_xml/daga_et_al_2026.xml": {
+      "sha256": "9715a4c676d33d618a3dedb15e86d0e07e9ca4d250c2d150076e8e0be0ca4740",
+      "bytes": 140483
+    },
+    "E:/AURA/aura-main/results/revision_r9/b3_qml_regex_xml/ghisoni_et_al_2026.xml": {
+      "sha256": "14036bb8b3f8e1296daec17896561a08c875d12928eb947741e61ac6198c4eeb",
+      "bytes": 79537
+    },
+    "E:/AURA/aura-main/results/revision_r9/b3_qml_regex_xml/jahin_et_al_2025.xml": {
+      "sha256": "d6c926e5a9a3a6706511ada7768b45ebd9e9c32b7130a02d362e49e2e9acc251",
+      "bytes": 151437
+    },
+    "E:/AURA/aura-main/results/revision_r9/b3_qml_regex_xml/li_et_al_2026.xml": {
+      "sha256": "2b0adb650a48dfb7cb66ddbed317b1db521232b7c8f88b4eecf2e63cedff3a4f",
+      "bytes": 146039
+    },
+    "E:/AURA/aura-main/results/revision_r9/b3_qml_regex_xml/parthasarathi_et_al_2025.xml": {
+      "sha256": "32b0d3a358a7d77c63328efc29b27a4c90be91bbc1f611748f490c28206f08c9",
+      "bytes": 62770
+    },
+    "E:/AURA/aura-main/results/revision_r9/b3_qml_regex_xml/tudisco_et_al_2025.xml": {
+      "sha256": "e2e4d9684a238687ab7b05b4d0d1bbd250ce6f54ee85b39d4881d0d2186d4c29",
+      "bytes": 34344
+    },
+    "E:\\AURA\\aura-main\\manuscript\\table1_body.tex": {
+      "sha256": "4c901d9a0af5f2601eca23f7170744be6f2c87469f5bc1a9b71ee885a2573aea",
+      "bytes": 2241
+    },
+    "E:\\AURA\\aura-main\\manuscript\\table2_body.tex": {
+      "sha256": "66e33dad9f98d1da13512cece53939586c1e7af15b19dbf3dd7cb7c88e79ae86",
+      "bytes": 1452
+    },
+    "E:\\AURA\\aura-main\\manuscript\\table3_body.tex": {
+      "sha256": "e43ce26e6521fd52c51be4c5975ea63d9421ff0c85740143e6c7ef49679489b5",
+      "bytes": 3821
+    },
+    "E:\\AURA\\aura-main\\manuscript\\table4_body.tex": {
+      "sha256": "242806d2f4984784a893a00fe40d0ae559777d8d9a9575a9ad527b203434ffbd",
+      "bytes": 2578
+    },
+    "E:\\AURA\\aura-main\\manuscript\\si_table1_body.tex": {
+      "sha256": "094dca407dac32f6406e0976e1f59419600c839f83205b4b3ffb093df0735178",
+      "bytes": 2081
+    },
+    "E:\\AURA\\aura-main\\manuscript\\si_table2_body.tex": {
+      "sha256": "1c8a3d68708e805ff68a334e8d6b22e3e9e579ed30d49c80df6c17f433d4242b",
+      "bytes": 1047
+    },
+    "E:\\AURA\\aura-main\\manuscript\\si_table3_body.tex": {
+      "sha256": "9dcec2ce77b1f872f564a0982b5716d198fc1c643ae8a9f5a86da509b22a861f",
+      "bytes": 2290
+    },
+    "E:\\AURA\\aura-main\\manuscript\\si_table4_body.tex": {
+      "sha256": "7086e13a46d122e204232281c633b61ebfbdf45a954d6907cfcfb84d7a79fb53",
+      "bytes": 2306
+    },
+    "E:\\AURA\\aura-main\\manuscript\\si_table5_body.tex": {
+      "sha256": "ce78bf7752433ef0111e5e600b912fccd5373c3caf08a644268d9611299d7c1e",
+      "bytes": 1878
+    },
+    "E:\\AURA\\aura-main\\manuscript\\si_table6_body.tex": {
+      "sha256": "cbc534a10a18e7f9cbbc1482788c41d89c40d64d38a1b58b7f76416bd39448d4",
+      "bytes": 2087
+    },
+    "E:\\AURA\\aura-main\\manuscript\\si_table7_body.tex": {
+      "sha256": "9d01d4611f758a49b70032aa399355b9c203e885d0c7d1bf9754c8acff11a0d1",
+      "bytes": 1036
+    },
+    "E:\\AURA\\aura-main\\manuscript\\si_table8_body.tex": {
+      "sha256": "bccd1a4cd15da8ee94a619352528491cabc52e5af3e9861b89df90efbc0e758c",
+      "bytes": 1529
+    },
+    "E:\\AURA\\aura-main\\manuscript\\si_table8_note.tex": {
+      "sha256": "decbe335a8ece1294b2534c1245a6f2b6a36d429ca7a8dcb4bdbcbac9fe90207",
+      "bytes": 147
+    },
+    "E:\\AURA\\aura-main\\manuscript\\si_table9_body.tex": {
+      "sha256": "5527e29a4e274c3db2b7dbd652bb3139a128250311dfd97572a97ce813a22f21",
+      "bytes": 1014
+    },
+    "E:\\AURA\\aura-main\\manuscript\\si_table10_body.tex": {
+      "sha256": "9f8cbcc031256ae495db43626e7d8a67db7bf64ab3ec7a6346117921ba0354ea",
+      "bytes": 2130
+    },
+    "E:\\AURA\\aura-main\\manuscript\\si_table11_body.tex": {
+      "sha256": "c48224d6c576fcb86e2987c4c12bfae9da03f8d53bcbff938ab466520f9b6503",
+      "bytes": 1418
+    },
+    "E:\\AURA\\aura-main\\manuscript\\si_table12_body.tex": {
+      "sha256": "07c406000b24fa5d67e7191f7073bdfc7f7b35d844c2048a1637f9e04052974f",
+      "bytes": 1169
+    },
+    "E:\\AURA\\aura-main\\manuscript\\si_confusion.tex": {
+      "sha256": "b6ea36ad1e46ce3f375415c7bacd217caae044c99c2e926ff236321bd90b9676",
+      "bytes": 781
+    },
+    "E:\\AURA\\aura-main\\manuscript\\manuscript.tex": {
+      "sha256": "9d173aba35d4fb48993bcfe4ddf89136bcc7abbd846cad8f167d771238bbc33a",
+      "bytes": 47131
+    },
+    "E:\\AURA\\aura-main\\manuscript\\supplementary_information.tex": {
+      "sha256": "f0231361f42bc7645f600718acb0071d8c0bb84eda0c40878b30d264d0052f55",
+      "bytes": 38354
+    },
+    "E:\\AURA\\aura-main\\manuscript\\manuscript.pdf": {
+      "sha256": "0aeb21a367b2cca2ecabf7ca9c8a2c4c27b83bf86659cf092d64ac90cddfdcaa",
+      "bytes": 769477
+    },
+    "E:\\AURA\\aura-main\\manuscript\\supplementary_information.pdf": {
+      "sha256": "66f6fb5dd138c8808a1b0c122dcb589aa5c5431468e3ab22f5a88413111ba8f1",
+      "bytes": 508525
+    },
+    "manuscript/fig_r8_attribution.pdf": {
+      "sha256": "fe8e4dab7a24da50fdd2d03d23b472f6fd74332eb8ea5486a9d4e69ab407c1b7",
+      "bytes": 70618
+    },
+    "manuscript/fig_r8_attribution.png": {
+      "sha256": "507315c157e56b362c9e7276866934b175c1a3dcc93e5e2bfea5259c9dc1b902",
+      "bytes": 392287
+    },
+    "manuscript/fig_r8_confirmatory.pdf": {
+      "sha256": "2eb9b387679ac0a2dd5c89dc48ac736f0fe9bd3edc86f700446cbfa1aadc78a3",
+      "bytes": 69674
+    },
+    "manuscript/fig_r8_confirmatory.png": {
+      "sha256": "3efae1aa338b3559e26036fee451cd9ec8ed2edf1fc450ba001c5729ab8fe4d3",
+      "bytes": 463132
+    },
+    "manuscript/fig_r8_mechanisms.pdf": {
+      "sha256": "77f73d0ff49690bfb21a5e4e85cd92d3965576e55ee1eb398184b7e6bb635d24",
+      "bytes": 73374
+    },
+    "manuscript/fig_r8_mechanisms.png": {
+      "sha256": "988ffbee030c4ab12ddfdff746348ae4255400a4975fa4bd66632800d3afba7f",
+      "bytes": 354138
+    },
+    "manuscript/fig_r8_clinical_fairness.pdf": {
+      "sha256": "8515f8c364e0dcd68c01aa3449e82371a16e4a3e314c2b239d9c854fe07a60df",
+      "bytes": 71027
+    },
+    "manuscript/fig_r8_clinical_fairness.png": {
+      "sha256": "97437a936b87b997820aaddd7e8b1f391147350606b504f1df3fcb2ecfd39c8b",
+      "bytes": 666796
+    },
+    "manuscript/fig_r8_prisma_2020.pdf": {
+      "sha256": "7c7b4a9e08e42247d025450af69d36b2ce7fa7adf388057ecb962e6d50cc3828",
+      "bytes": 39185
+    },
+    "manuscript/fig_r8_prisma_2020.png": {
+      "sha256": "fc1a9d7fb3ddb975119a80898b4455dde3af7456bef11db81c0bfbc4e9c7ee06",
+      "bytes": 289769
+    },
+    "results/revision_r9/submission_package_R9.zip": {
+      "sha256": "17b98f31e065f6ca4164b088a1a79f6cf68b9ca1fd57bc656541fc2c10742b2a",
+      "bytes": 1608801
+    }
+  }
+}

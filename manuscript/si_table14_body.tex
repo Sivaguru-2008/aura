@@ -1,0 +1,22 @@
+\begin{tabular}{p{4.3cm} c c c c c}
+\toprule
+\textbf{Diagnosis / Subgroup ($n$)} & \textbf{$\Delta$NLL (VQC $-$ PoE)} & \textbf{TPR: VQC vs PoE (\%)} & \textbf{TP Diff.} & \textbf{$\Delta$NB at $p_t=0.20$ (95\% CI)} & \textbf{$\Delta$NB at $p_t=0.05$} \\
+\midrule
+\multicolumn{6}{l}{\textbf{A. Per-Diagnosis Subgroup Decomposition (5-Class CheXpert, $N=56{,}534$)}} \\
+Normal ($n=17,692$) & +0.0028 [+0.0013, +0.0043] & 76.64 vs 78.67 & -358 & $-$0.0003 [$-$0.0010, +0.0004] & $-$0.0002 \\
+Pneumonia ($n=17,052$) & $-$0.0194 [$-$0.0205, $-$0.0183] & 50.66 vs 48.03 & +448 & +0.0001 [$-$0.0006, +0.0007] & 0.0000 \\
+Heart Failure ($n=16,490$) & +0.0145 [+0.0132, +0.0159] & 48.54 vs 49.08 & -89 & 0.0000 [$-$0.0006, +0.0007] & +0.0007 \\
+Lung lesion ($n=2,192$) & +0.1050 [+0.0965, +0.1129] & 3.83 vs 5.66 & -40 & $-$0.0001 [$-$0.0004, +0.0002] & +0.0014 \\
+Pneumothorax ($n=3,108$) & $-$0.0907 [$-$0.0959, $-$0.0856] & 13.42 vs 11.87 & +48 & +0.0003 [$-$0.0001, +0.0006] & $-$0.0014 \\
+\textbf{Class-Balanced Macro (Checkpoint)} & \textbf{+0.0024 [+0.0005, +0.0044]} & --- & --- & $p_{\text{TOST}}=2.46 \times 10^{-14}$ (equiv.\ holds) & --- \\
+\textbf{Class-Balanced Macro (10 Seeds)} & \textbf{+0.0180 [+0.0014, +0.0346]} & --- & --- & $p_{\text{TOST}}=0.847$ (equiv.\ fails) & --- \\
+\midrule
+\multicolumn{6}{l}{\textbf{B. Demographic Fairness Slices (Sex \& Age, CheXpert $N=56{,}533$ / $56{,}534$; all $|\Delta\text{NLL}| < 0.007$ nats)}} \\
+Female ($n=25,375$) & $-$0.0005 [$-$0.0019, +0.0008] & HF: 47.6 vs 48.8 & LL: 4.0 vs 6.0 & HF $\Delta\text{NB}_{.20}=-0.0002$ & LL $\Delta\text{NB}_{.05}=+0.0020$ \\
+Male ($n=31,158$) & $-$0.0026 [$-$0.0037, $-$0.0014] & HF: 49.4 vs 49.4 & LL: 3.7 vs 5.3 & HF $\Delta\text{NB}_{.20}=+0.0002$ & LL $\Delta\text{NB}_{.05}=+0.0010$ \\
+Age $<40$ ($n=8,472$) & $-$0.0069 [$-$0.0088, $-$0.0050] & HF: 34.2 vs 33.9 & LL: 4.9 vs 6.2 & HF $\Delta\text{NB}_{.20}=+0.0005$ & LL $\Delta\text{NB}_{.05}=-0.0016$ \\
+Age 40--65 ($n=23,379$) & $-$0.0024 [$-$0.0036, $-$0.0012] & HF: 42.4 vs 42.2 & LL: 3.8 vs 6.1 & HF $\Delta\text{NB}_{.20}=-0.0001$ & LL $\Delta\text{NB}_{.05}=+0.0012$ \\
+Age $>65$ ($n=24,683$) & +0.0009 [$-$0.0006, +0.0023] & HF: 55.2 vs 56.4 & LL: 3.7 vs 5.2 & HF $\Delta\text{NB}_{.20}=0.0000$ & LL $\Delta\text{NB}_{.05}=+0.0027$ \\
+\multicolumn{6}{l}{\small \textit{HC3 interaction tests:} Sex (Male $-$ Female) $= $-$0.0020$ ($p=0.0218$); Age band joint Wald $\chi^2_2 = 40.08$ ($p=1.98 \times 10^{-9}$); Age slope $= +0.0017 / 10\text{ yr}$ ($p=8.42 \times 10^{-13}$).} \\
+\bottomrule
+\end{tabular}

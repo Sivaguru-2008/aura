@@ -1,71 +1,42 @@
-# Submission Cover Letter: npj Digital Medicine
+# Cover Letter
 
-**To:** The Editor-in-Chief and Editorial Board, *npj Digital Medicine* (Nature Portfolio)  
-**From:** Sivaguru R. M.  
-**Affiliation:** Independent Researcher, Chennai, India  
+**Journal:** *npj Digital Medicine* (Nature Portfolio)  
+**Article type:** Article  
+**Title:** Evaluation asymmetries manufacture quantum advantage in clinical machine learning  
+**Author:** Sivaguru R. M., Independent Researcher, Chennai, India  
 **Correspondence:** sivagurumurugan1@gmail.com  
-**Manuscript Title:** *Claimed Quantum Benefits in Clinical Machine Learning Do Not Survive Symmetric Evaluation*  
-**Article Type:** Original Article  
-**Repository & Certified Artifacts:** [https://github.com/Sivaguru-2008/aura](https://github.com/Sivaguru-2008/aura)  
-**Date:** 25 October 2026  
+**Repository & Certified Artifacts:** https://github.com/Sivaguru-2008/aura  
+**Date:** November 2026
 
 ---
 
 Dear Editors,
 
-Please find enclosed our manuscript, **"Claimed Quantum Benefits in Clinical Machine Learning Do Not Survive Symmetric Evaluation"**, which we submit for consideration as an Original Article in *npj Digital Medicine*.
+I am submitting the revised manuscript **"Evaluation asymmetries manufacture quantum advantage in clinical machine learning"** for consideration as an Article in *npj Digital Medicine*.
 
-Over the past five years, the application of quantum machine learning (QML) to clinical medicine and digital health has attracted substantial attention and investment. Dozens of peer-reviewed publications have reported that near-term variational quantum circuits (VQCs) and quantum kernels achieve dramatic performance improvements over classical machine learning algorithms on medical imaging and clinical tabular diagnostic tasks. However, as highlighted in a recent systematic review in this journal (Gupta et al., *npj Digit. Med.*, 2025), comparisons in applied clinical ML are frequently vulnerable to evaluation asymmetries: classical comparators are frequently left uncalibrated, run under default hyperparameters, or subject to subtle data leakage across patient partitions.
+### Why this work matters for digital health
 
-In this work, we present an end-to-end, multi-cohort empirical audit investigating whether claimed quantum benefits in digital health survive *symmetric evaluation*—a rigorous methodological standard where every comparator receives matched hyperparameter search budgets, independent probability calibration, leak-free preprocessing, and competitive baseline capacity.
+Over the past five years, dozens of peer-reviewed clinical quantum machine learning (QML) studies have reported substantial accuracy gains over classical baselines. Yet as highlighted in *npj Digital Medicine* (Gupta et al., 2025), empirical translation in clinical AI fails when comparator baselines are tuned under unequal budgets, trained alongside global preprocessing or recording-level data leakage, or compared without calibration or uncertainty intervals. Rather than debating quantum hardware in the abstract, this study quantifies exactly how evaluation asymmetries manufacture apparent quantum advantage across published clinical QML benchmarks and tests whether shallow variational circuits retain any advantage across large, leak-free clinical cohorts.
 
-### Key Empirical Findings & Methodological Contributions
+### Summary of core findings
 
-1. **Massive Confirmatory Evaluation ($N = 56,534$ Patients):**
-   Evaluating a clinical decision-support prototype on an untouched, patient-disjoint confirmatory cohort of 56,534 frontal chest radiographs from CheXpert (zero patient overlap with development: $|S_{\text{dev}} \cap S_{\text{test}}| = 0$):
-   - **Default Matched Baseline (Analysis C1):** Under matched default optimization, the quantum variational circuit was materially inferior to classical Product-of-Experts on probability calibration and negative log-likelihood ($\Delta\text{NLL} = +0.0205$ nats, 95% CI: $0.0186$ to $0.0224$; paired $t = 21.03, p = 7.65 \times 10^{-98}$).
-   - **Capacity-Matched Entanglement Ablation (Analysis C1b):** Across ten independent prime seeds on clinical feature channels, removing two-qubit CNOT entangling gates improved likelihood in 9 of 10 seeds (mean $\Delta\text{NLL} = +0.0104$, $t = 4.61, p = 0.001269$), demonstrating an inductive bias mismatch with additive clinical diagnostic rules.
-   - **Symmetric 36-Trial Hyperparameter Search (Analysis C2):** When both quantum and classical architectures received an identical budget of $k = 36$ hyperparameter configurations, the optimal quantum model achieved a tiny likelihood shift over classical linear PoE ($\Delta\text{NLL} = -0.00260$ nats; 95% CI: $-0.00359$ to $-0.00160$; $p = 3.07 \times 10^{-7}$) and nonlinear Gated Heads ($\Delta\text{NLL} = -0.00116$ nats; 95% CI: $-0.00192$ to $-0.00041$; $p = 0.00247$). Both confidence intervals fell entirely within our pre-registered operational equivalence margin ($\pm 0.010$ nats; Two One-Sided Tests $p_{\text{TOST}} < 10^{-6}$), confirming practical operational equivalence rather than transformative clinical advantage.
+1. **Expanded PRISMA-Guided Literature Audit & Full $2^k$ Factorials (581 Records; 10 Re-Executed Tasks):**
+   Expanding our search across PubMed (231), OpenAlex (200), arXiv (100), and Europe PMC (50) yielded 518 unique records, 137 clinical superiority candidates, and 11 eligible studies (8 re-executed end-to-end across 10 clinical prediction tasks; 3 deferred pending external author data/splits), plus an external subject-disjoint BraTS 2020 glioma MRI generalization cohort ($N = 111$ subjects). Under identical nested $5 \times 5$ cross-validation with Nadeau--Bengio dependency correction, **zero of ten tasks** retained a significant quantum advantage: four reversed significantly in favour of classical models (CKD $-9.65\%$, Heart Failure F1 $-10.76\%$, Diabetes F1 $-9.16\%$, Cleveland Heart $-6.14\%$), two excluded the published superiority margin, and four were statistically inconclusive (DerSimonian--Laird pooled $\Delta = -5.23$ percentage points, 95\% CI $-9.03$ to $-1.44$, $I^2 = 73.9\%$; 6/10 excluding the published margin). Complete $2^k$ factorials attributed **$+7.34$ percentage points** ($+2.09$ to $+12.60$) to untuned default classical comparators and **$+12.73$ points** ($+4.80$ to $+20.66$) on homogeneous repeat-recording cohorts to subject leakage.
+2. **Checklist Generality & Empirical Separation Against Contemporary Clinical ML:**
+   Scoring 20 consecutive open-access 2025--2026 clinical prediction papers from *npj Digital Medicine* ($n=18$) and *Scientific Reports* ($n=2$) alongside 10 QML studies confirmed clear discriminant validity ($50.3\% \pm 12.0\%$ vs $30.9\% \pm 9.9\%$, Mann--Whitney $U = 179.0$, $p = 2.63 \times 10^{-4}$; core asymmetry items $58.8\%$ vs $35.0\%$, $p = 0.00264$; 13/20 with public code repositories). Blinded external human second-rater scoring (`docs/second_rater/`) remains transparently disclosed as pending external completion.
+3. **Confirmatory 5-Class CheXpert ($N = 56{,}534$) & Second EHR Replication Cohort ($N = 63{,}518$):**
+   Using a clean 5-class clinical fusion prototype dropping the unreachable zero-occurrence COPD class, alongside an independent second large clinical cohort (UCI Diabetes 130-US Hospitals, $71{,}518$ deduplicated unique patients with $63{,}518$ untouched test patients), symmetric 36-configuration searches produced practical equivalence with linear baselines ($\Delta\text{NLL} = -0.00165$ nats on CheXpert, $p_{\text{TOST}} = 2.29 \times 10^{-80}$; AUROC $0.5836$ vs $0.5849$ on Diabetes EHR, $p_{\text{TOST}} = 2.00 \times 10^{-169}$) at $35.9\times$ to $41.6\times$ search cost. Classical Order-1/2 Fourier logistic surrogates fitted in seconds outperformed tuned VQCs on both cohorts.
+4. **Mechanistic Boundaries, Hardware Noise, and Clinical Fairness Disparities:**
+   Exact $3^8$ Pauli--Fourier transforms showed $99.5\%$ formal high-order energy collapsing to $1.64\%$ orthogonal patient-logit variance; IBM *FakeMarrakesh* device simulation across 5,000 stratified patients degraded NLL from $1.1230$ to $1.2198$ nats and tripled ECE to $0.0656$; semi-synthetic coupling sweeps delimited the quadratic regime where VQC beats PoE ($\lambda \ge 0.25$) while still losing to Attention Gating and Order-2 Fourier LR; and clinical subgroup stratification revealed opposing diagnosis shifts (Pneumothorax $-0.0907$ vs Lung lesion $+0.1050$) and age reversal ($<40$: $-0.0069$ vs $>65$: $+0.0009$).
 
-2. **Computational Effort and Timing Accounting:**
-   We report full wall-clock training accounting across all 36 configurations per arm ($161.4$\,s for classical PoE, $228.1$\,s for classical Gated Head, and $14,969.4$\,s [4.16 hours] for quantum VQC; Intel CPU, float64 statevector simulation). The quantum model consumed $92.8\times$ more training compute than classical PoE. We explicitly distinguish equal configuration counts ($k = 36$) from equal compute budgets; these results represent a search-trial-matched rather than compute-matched comparison.
-
-3. **Field-Wide Literature Benchmark Audit:**
-   We independently audited and reimplemented five published clinical QML studies across six prediction tasks under symmetric 25-fold cross-validation with dependency-corrected Nadeau–Bengio inference. **Zero of the six published quantum advantage claims survived symmetric evaluation:**
-   - In Chronic Kidney Disease (*PeerJ*, 2025), classical baselines were significantly superior ($\Delta\text{Acc} = -9.65\%$, $p = 0.000915$).
-   - In Schizophrenia EEG, claimed quantum superiority ($98.6\%$) was an artifact of random temporal epoch splitting; when evaluated under subject-grouped cross-validation ($N = 84$ subjects), quantum accuracy collapsed to chance ($52.1\%$, $p = 0.3187$).
-   - In Parkinson's Disease voice, simply tuning the classical comparator eliminated the reported quantum gap (reducing it from $+28.2\%, p = 0.0105$ to $+0.1\%, p = 0.9876$).
-   - In Pima Indian Diabetes, the result was statistically inconclusive ($\Delta\text{AUC} = -5.30\%$, 95% CI: $-11.00\%$ to $+0.39\%$, $p = 0.066610$), precluding claims of superiority under $\alpha = 0.05$.
-   - In Heart Disease and Glioma grading, wide corrected confidence intervals demonstrated that comparisons were statistically inconclusive rather than equivalent.
-
-4. **17-Item Symmetric Evaluation Checklist:**
-   To establish durable standards for digital health evaluation, we propose a 17-item checklist covering per-arm calibration, capacity matching, split disjointness, leakage audits, multiplicity correction, and cryptographically verified continuous-integration reproducibility.
-
-### Pre-empting Potential Reviewer Enquiries
-
-- **Target Definition:** In our chest radiograph triage prototype, the prediction target is explicitly characterized as an additive decision-support rule emulation derived from DenseNet-121 radiological probabilities, which allowed closed-form derivation of the Bayes-optimal ceiling ($0.9991$) and verified experimental sensitivity via synthetic quadratic positive controls ($\Delta = -0.064$, $p = 2.7 \times 10^{-4}$). In contrast, our brain MRI and literature benchmark evaluations examine hard histopathological gold standards (WHO CNS glioma grades across 369 official BraTS-2020 subjects) and clinical laboratory assays (eGFR, serum creatinine).
-- **Qubit Width and Simulation Fidelity:** While 8–10 qubit circuits are classically simulable in milliseconds, over 80% of peer-reviewed digital health QML literature specifically claims empirical quantum advantages within this 4–12 qubit regime. Auditing this exact regime is urgent because translational clinical programs are actively citing these claims. Furthermore, exact classical statevector simulation eliminates physical decoherence and shot noise, demonstrating that the failure of quantum advantage is mathematical and geometric (Huang et al., *Nat. Commun.* 2021; Kübler et al., 2021) rather than an engineering artifact of current NISQ hardware.
-- **Reproducibility & Open Science:** Every headline number, test statistic, confidence interval, and figure in the manuscript is backed by raw frozen NumPy arrays and JSON artifacts in the public repository and verified by automated continuous integration test suites (`test_doc_numbers.py`).
-
-### Suggested Reviewers
-
-We suggest the following independent referees who combine machine learning methodology, clinical digital health, and quantum computing expertise:
-- **Dr. Maria Schuld** (Xanadu / University of KwaZulu-Natal) — Leading authority on quantum kernel methods and supervised QML benchmarking.
-- **Dr. Hsin-Yuan (Robert) Huang** (California Institute of Technology / Google Quantum AI) — Expert on quantum learning theory, geometric difference, and inductive bias.
-- **Dr. Gaël Varoquaux** (Inria / Scikit-learn / Parietal) — Pioneer in clinical machine learning evaluation, statistical benchmarking integrity, and imaging methodology.
-- **Dr. Matthew Roberts** (Department of Radiology, University of Cambridge) — Lead author of the benchmark medical imaging methodological audit Roberts et al. (*Nat. Mach. Intell.* 2021).
-
-### Declarations
-
-- **Competing Interests:** The author declares no competing financial or non-financial interests.
-- **Originality:** This manuscript is original, has not been published previously, and is not under consideration for publication elsewhere.
-- **Data & Code Availability:** All code, simulation harnesses, audit pipelines, and raw prediction artifacts are publicly accessible at [https://github.com/Sivaguru-2008/aura](https://github.com/Sivaguru-2008/aura).
-
-Thank you for your time and consideration of our manuscript.
+### Author declarations
+* **Originality:** Original work not under consideration elsewhere.
+* **Ethics:** Secondary analysis of de-identified public cohorts and open-access literature only.
+* **Competing interests & Funding:** None.
+* **Data & Code Availability:** Deterministic scripts, SHA-256 manifests (`results/revision_r7/manifest.json`), and manuscript drift tests (`reproduce_paper.py`) are available at https://github.com/Sivaguru-2008/aura; per-patient MIMIC-CXR/CheXpert derivatives are not redistributed per credentialed DUAs.
 
 Sincerely,
 
 **Sivaguru R. M.**  
 Independent Researcher, Chennai, India  
-Correspondence: sivagurumurugan1@gmail.com  
-GitHub: [https://github.com/Sivaguru-2008/aura](https://github.com/Sivaguru-2008/aura)  
+sivagurumurugan1@gmail.com

@@ -14,10 +14,15 @@ import shutil
 
 from bench.revision_r6.paths import MIRROR, MS
 
-SOURCES = ["manuscript.tex", "supplementary_information.tex", "table2_body.tex", "table5_body.tex",
-           "table5_note.tex", "si_table5_body.tex", "si_table7_body.tex", "si_table8_body.tex",
-           "si_table8_note.tex", "si_confusion.tex"]
-FIGS = ["fig_v6_forest", "fig_v6_confirmatory", "fig_v6_mechanism", "fig_v6_clinical_dca", "fig_prisma_2020"]
+SOURCES = [
+    "manuscript.tex", "supplementary_information.tex",
+    "table1_body.tex", "table2_body.tex", "table3_body.tex", "table4_body.tex",
+    "si_table1_body.tex", "si_table2_body.tex", "si_table3_body.tex",
+    "si_table5_body.tex", "si_table6_body.tex", "si_table7_body.tex",
+    "si_table8_body.tex", "si_table8_note.tex", "si_table9_body.tex",
+    "si_table10_body.tex", "si_confusion.tex",
+]
+FIGS = ["fig_r7_attribution", "fig_r7_confirmatory", "fig_r7_mechanisms", "fig_r7_clinical_fairness", "fig_r7_prisma_2020"]
 KEEP = set(SOURCES) | {f"{s}.{e}" for s in FIGS for e in ("pdf", "png")} | {"manuscript.pdf",
                                                                            "supplementary_information.pdf"}
 

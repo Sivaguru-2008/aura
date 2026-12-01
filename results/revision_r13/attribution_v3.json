@@ -1,0 +1,403 @@
+{
+  "overall_retest_meta": {
+    "k_studies": 10,
+    "studies": [
+      {
+        "study": "CKD (Parthasarathi et al.)",
+        "beta": -0.09649999999999999,
+        "se": 0.025523375723703428
+      },
+      {
+        "study": "Parkinson's Voice (Daga et al.)",
+        "beta": 0.003333333333333337,
+        "se": 0.12790422487447684
+      },
+      {
+        "study": "Pima Diabetes (Daga et al.)",
+        "beta": -0.05302585604472397,
+        "se": 0.02765299896012972
+      },
+      {
+        "study": "Schizophrenia EEG (Aksoy & Cattan)",
+        "beta": -0.07602941176470587,
+        "se": 0.07662500905505608
+      },
+      {
+        "study": "Glioma Grading (Akpinar & Oduncuoglu)",
+        "beta": 0.0019090390647276934,
+        "se": 0.00685325418393698
+      },
+      {
+        "study": "Heart Disease 10% (Ghisoni et al.)",
+        "beta": -0.026404133998574483,
+        "se": 0.10713796589963596
+      },
+      {
+        "study": "Heart Failure (Tudisco et al.)",
+        "beta": -0.10761577735312873,
+        "se": 0.05118373032322368
+      },
+      {
+        "study": "Diabetes QSVM (Tudisco et al.)",
+        "beta": -0.09162001333183423,
+        "se": 0.025204236678548743
+      },
+      {
+        "study": "Parkinson's Telemonitoring (Li et al.)",
+        "beta": 0.008883961000343967,
+        "se": 0.03545305786812107
+      },
+      {
+        "study": "Cleveland Heart (Abdulsalam et al.)",
+        "beta": -0.06137704918032789,
+        "se": 0.02830376091689705
+      }
+    ],
+    "mu_re": -0.05233471292652678,
+    "se_re": 0.01937954239471039,
+    "ci95": [
+      -0.09031861602015914,
+      -0.014350809832894412
+    ],
+    "tau2": 0.0020875504134109032,
+    "I2_pct": 73.89886063441207,
+    "Q": 34.48125338109075,
+    "pi95": [
+      -0.16678123762494884,
+      0.0621118117718953
+    ]
+  },
+  "per_task_pure_main_effects": {
+    "ckd": {
+      "task": "CKD (Parthasarathi et al.)",
+      "metric": "accuracy",
+      "main_effects": {
+        "comparator": {
+          "beta": -0.004999999999999963,
+          "se": 0.03238569643119217
+        },
+        "prep_scope": {
+          "beta": -0.01149999999999994,
+          "se": 0.0398522662467268
+        }
+      },
+      "sum_main_effects_E": -0.016499999999999904
+    },
+    "stack_parkinsons": {
+      "task": "Parkinson's Voice (Daga et al.)",
+      "metric": "specificity",
+      "main_effects": {
+        "comparator": {
+          "beta": 0.016666666666666656,
+          "se": 0.1902885236219521
+        },
+        "cv_unit": {
+          "beta": -0.04333333333333334,
+          "se": 0.13852034436309035
+        },
+        "pca_scope": {
+          "beta": -0.10000000000000002,
+          "se": 0.17770137247015785
+        }
+      },
+      "sum_main_effects_E": -0.1266666666666667
+    },
+    "stack_pima": {
+      "task": "Pima Diabetes (Daga et al.)",
+      "metric": "sensitivity",
+      "main_effects": {
+        "comparator": {
+          "beta": 0.2018803418803419,
+          "se": 0.03832149931197058
+        },
+        "pca_scope": {
+          "beta": 0.01811965811965812,
+          "se": 0.040655804370811885
+        }
+      },
+      "sum_main_effects_E": 0.22000000000000003
+    },
+    "eeg_qsvm": {
+      "task": "Schizophrenia EEG (Aksoy & Cattan)",
+      "metric": "accuracy",
+      "main_effects": {
+        "comparator": {
+          "beta": 0.004705882352941157,
+          "se": 0.1114040798926338
+        },
+        "cv_unit": {
+          "beta": 0.06908197075194787,
+          "se": 0.07765056910522668
+        }
+      },
+      "sum_main_effects_E": 0.07378785310488903
+    },
+    "glioma": {
+      "task": "Glioma Grading (Akpinar & Oduncuoglu)",
+      "metric": "accuracy",
+      "main_effects": {
+        "comparator": {
+          "beta": 0.003806672369546611,
+          "se": 0.009722834538321205
+        },
+        "prep_scope": {
+          "beta": -0.0016666666666666741,
+          "se": 0.0109670687682755
+        }
+      },
+      "sum_main_effects_E": 0.002140005702879937
+    },
+    "heart_qnn": {
+      "task": "Heart Disease 10% (Ghisoni et al.)",
+      "metric": "accuracy",
+      "main_effects": {
+        "comparator": {
+          "beta": 0.01986338797814208,
+          "se": 0.1557755897066071
+        },
+        "stopping": {
+          "beta": 0.02400570206699928,
+          "se": 0.12611934111054557
+        }
+      },
+      "sum_main_effects_E": 0.04386909004514136
+    },
+    "tudisco_heart_failure": {
+      "task": "Heart Failure (Tudisco et al.)",
+      "metric": "f1",
+      "main_effects": {
+        "comparator": {
+          "beta": 0.14788070062237849,
+          "se": 0.07987528843626843
+        },
+        "prep_scope": {
+          "beta": -0.01096071377926712,
+          "se": 0.06908249549042134
+        }
+      },
+      "sum_main_effects_E": 0.13691998684311135
+    },
+    "tudisco_diabetes": {
+      "task": "Diabetes QSVM (Tudisco et al.)",
+      "metric": "f1",
+      "main_effects": {
+        "comparator": {
+          "beta": 0.051967035123104806,
+          "se": 0.035431909599214585
+        },
+        "prep_scope": {
+          "beta": -0.0029194479877899526,
+          "se": 0.03136645990987481
+        }
+      },
+      "sum_main_effects_E": 0.04904758713531485
+    },
+    "li_pd_telemon": {
+      "task": "Parkinson's Telemonitoring (Li et al.)",
+      "metric": "accuracy",
+      "main_effects": {
+        "comparator": {
+          "beta": -0.03700817024339356,
+          "se": 0.052656299556530034
+        },
+        "cv_unit": {
+          "beta": -0.40210949291523757,
+          "se": 0.03829748613270923
+        }
+      },
+      "sum_main_effects_E": -0.4391176631586311
+    },
+    "abdulsalam_cleveland": {
+      "task": "Cleveland Heart (Abdulsalam et al.)",
+      "metric": "accuracy",
+      "main_effects": {
+        "comparator": {
+          "beta": -0.0013989071038251338,
+          "se": 0.04357768584761127
+        },
+        "prep_scope": {
+          "beta": 0.0013224043715847067,
+          "se": 0.05091066579006948
+        }
+      },
+      "sum_main_effects_E": -7.650273224042714e-05
+    }
+  },
+  "B2_meta_analysis_10tasks": {
+    "untuned_comparator": {
+      "k_studies": 10,
+      "studies": [
+        {
+          "study": "ckd",
+          "beta": -0.004999999999999963,
+          "se": 0.03238569643119217
+        },
+        {
+          "study": "stack_parkinsons",
+          "beta": 0.016666666666666656,
+          "se": 0.1902885236219521
+        },
+        {
+          "study": "stack_pima",
+          "beta": 0.2018803418803419,
+          "se": 0.03832149931197058
+        },
+        {
+          "study": "eeg_qsvm",
+          "beta": 0.004705882352941157,
+          "se": 0.1114040798926338
+        },
+        {
+          "study": "glioma",
+          "beta": 0.003806672369546611,
+          "se": 0.009722834538321205
+        },
+        {
+          "study": "heart_qnn",
+          "beta": 0.01986338797814208,
+          "se": 0.1557755897066071
+        },
+        {
+          "study": "tudisco_heart_failure",
+          "beta": 0.14788070062237849,
+          "se": 0.07987528843626843
+        },
+        {
+          "study": "tudisco_diabetes",
+          "beta": 0.051967035123104806,
+          "se": 0.035431909599214585
+        },
+        {
+          "study": "li_pd_telemon",
+          "beta": -0.03700817024339356,
+          "se": 0.052656299556530034
+        },
+        {
+          "study": "abdulsalam_cleveland",
+          "beta": -0.0013989071038251338,
+          "se": 0.04357768584761127
+        }
+      ],
+      "mu_re": 0.04173698712821866,
+      "se_re": 0.025970017140602073,
+      "ci95": [
+        -0.0091642464673614,
+        0.09263822072379872
+      ],
+      "tau2": 0.003488795190959856,
+      "I2_pct": 70.45398647371212,
+      "Q": 30.460962159894972,
+      "pi95": [
+        -0.10705366529151839,
+        0.1905276395479557
+      ],
+      "pi_note": "reported"
+    },
+    "global_preprocessing": {
+      "k_studies": 7,
+      "studies": [
+        {
+          "study": "ckd",
+          "beta": -0.01149999999999994,
+          "se": 0.0398522662467268
+        },
+        {
+          "study": "stack_parkinsons",
+          "beta": -0.10000000000000002,
+          "se": 0.17770137247015785
+        },
+        {
+          "study": "stack_pima",
+          "beta": 0.01811965811965812,
+          "se": 0.040655804370811885
+        },
+        {
+          "study": "glioma",
+          "beta": -0.0016666666666666741,
+          "se": 0.0109670687682755
+        },
+        {
+          "study": "tudisco_heart_failure",
+          "beta": -0.01096071377926712,
+          "se": 0.06908249549042134
+        },
+        {
+          "study": "tudisco_diabetes",
+          "beta": -0.0029194479877899526,
+          "se": 0.03136645990987481
+        },
+        {
+          "study": "abdulsalam_cleveland",
+          "beta": 0.0013224043715847067,
+          "se": 0.05091066579006948
+        }
+      ],
+      "mu_re": -0.0016132670432421347,
+      "se_re": 0.009452384620648633,
+      "ci95": [
+        -0.02013994089971345,
+        0.016913406813229184
+      ],
+      "tau2": 0.0,
+      "I2_pct": 0.0,
+      "Q": 0.6270599568907713,
+      "pi95": [
+        -0.025911395252529563,
+        0.022684861166045296
+      ],
+      "pi_note": "reported"
+    },
+    "subject_leakage": {
+      "k_studies": 3,
+      "studies": [
+        {
+          "study": "stack_parkinsons",
+          "beta": -0.04333333333333334,
+          "se": 0.13852034436309035
+        },
+        {
+          "study": "eeg_qsvm",
+          "beta": 0.06908197075194787,
+          "se": 0.07765056910522668
+        },
+        {
+          "study": "li_pd_telemon",
+          "beta": -0.40210949291523757,
+          "se": 0.03829748613270923
+        }
+      ],
+      "mu_re": -0.13362872107799137,
+      "se_re": 0.18012271151310733,
+      "ci95": [
+        -0.4866692356436817,
+        0.219411793487699
+      ],
+      "tau2": 0.0889932403600536,
+      "I2_pct": 93.95892080361344,
+      "Q": 33.106667451012534,
+      "pi95": null,
+      "pi_note": "not informative (k < 4)"
+    },
+    "test_set_stopping": {
+      "k_studies": 1,
+      "studies": [
+        {
+          "study": "heart_qnn",
+          "beta": 0.02400570206699928,
+          "se": 0.12611934111054557
+        }
+      ],
+      "mu_re": 0.02400570206699928,
+      "se_re": 0.12611934111054557,
+      "ci95": [
+        -0.22318820650967003,
+        0.2711996106436686
+      ],
+      "tau2": 0.0,
+      "I2_pct": 0.0,
+      "Q": 0.0,
+      "pi95": null,
+      "pi_note": "not informative (k < 4)"
+    }
+  }
+}

@@ -51,6 +51,8 @@ def _auth() -> dict[str, str]:
     "/v1/cases",
     "/v1/cases/CASE-1",
     "/v1/cases/CASE-1/geometry",
+    "/v1/agent/runs",
+    "/v1/agent/runs/RUN-abc",
     "/v1/cases/CASE-1/neuroview",
     "/v1/cases/CASE-1/chat",
     "/v1/cases/CASE-1/discussion",

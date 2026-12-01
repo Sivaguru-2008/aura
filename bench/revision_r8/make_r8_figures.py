@@ -86,6 +86,7 @@ def make_fig1():
     b12 = _load(R7 / "r7_b1_b2_merged_10tasks.json")
     b3 = _load(R7 / "r7_b3_classical_scores.json")
     b3_vm = _load(R8 / "b3_venue_matched.json")
+    b3_r9 = _load(ROOT / "results" / "revision_r9" / "b3_qml_regex.json")
 
     fig, axes = plt.subplots(1, 3, figsize=(13.8, 4.9), gridspec_kw={"width_ratios": [1.15, 1.2, 0.9]})
     plt.subplots_adjust(wspace=0.40)
@@ -170,26 +171,27 @@ def make_fig1():
     # Panel c: B3 Checklist Compliance (QML vs 20 Classical + 12 Venue-Matched Sci Rep)
     ax = axes[2]
     cl_pct = [r["pct_yes"] for r in b3["classical_papers"]]
-    qm_pct = [r["pct_yes"] for r in b3["qml_studies"]]
-    vm_pct = [r["pct_yes"] for r in b3_vm["new_scirep_papers"]] + [
-        r["pct_yes"] for r in b3["classical_papers"] if "sci" in r["journal"].lower()
-    ]
+    qm_pct = [r["pct_yes"] for r in b3_r9["qml_studies"]]
+    vm10_pct = [r["pct_yes"] for r in b3_vm["new_scirep_papers"]]
+    vm12_pct = vm10_pct + [r["pct_yes"] for r in b3["classical_papers"] if "scientific reports" in r["journal"].lower()]
 
-    xs = np.array([0, 1, 2])
-    means = [np.mean(qm_pct), np.mean(vm_pct), np.mean(cl_pct)]
-    sds = [np.std(qm_pct, ddof=1), np.std(vm_pct, ddof=1), np.std(cl_pct, ddof=1)]
-    cols = [RED, TEAL, BLUE]
+    xs = np.array([0, 1, 2, 3])
+    means = [np.mean(qm_pct), np.mean(vm10_pct), np.mean(vm12_pct), np.mean(cl_pct)]
+    sds = [np.std(qm_pct, ddof=1), np.std(vm10_pct, ddof=1), np.std(vm12_pct, ddof=1), np.std(cl_pct, ddof=1)]
+    cols = [RED, TEAL, TEAL, BLUE]
     ax.bar(xs, means, yerr=sds, width=0.62, color=cols, alpha=0.85, capsize=3, error_kw={"lw": 1.1})
     rng = np.random.default_rng(7)
-    for x0, vals in zip(xs, [qm_pct, vm_pct, cl_pct]):
+    for x0, vals in zip(xs, [qm_pct, vm10_pct, vm12_pct, cl_pct]):
         ax.scatter(x0 + rng.uniform(-0.14, 0.14, len(vals)), vals, color=DARK, s=13, alpha=0.72, zorder=4)
     ax.set_xticks(xs)
-    ax.set_xticklabels(["QML\n(n=10)", "Sci Rep Cl.\n(n=12)", "npj/SR Cl.\n(n=20)"])
+    ax.set_xticklabels(["QML regex\n(n=10)", "Sci Rep Cl.\n(n=10)", "Sci Rep Cl.\n(n=12)", "npj/SR Cl.\n(n=20)"])
     ax.set_ylabel("17-item checklist compliance (%)")
     ax.set_ylim(0, 88)
-    p_tot = b3["discriminant_validity"]["total_compliance_p"]
-    p_vm = b3_vm["scirep_all_12_vs_qml_10"]["p_total_onesided"]
-    ax.set_title(f"c | Checklist (p={p_tot:.1e}; SciRep p={p_vm:.1e})")
+    comparisons = b3_r9["method_matched_comparisons"]
+    p_tot = comparisons["all_20_classical_vs_10_qml"]["p_total_one_sided"]
+    p_vm10 = comparisons["10_venue_matched_scientific_reports_vs_10_qml"]["p_total_one_sided"]
+    p_vm12 = comparisons["all_12_scientific_reports_classical_vs_10_qml"]["p_total_one_sided"]
+    ax.set_title(f"c | Regex-matched checklist (p20={p_tot:.2e}; p10={p_vm10:.2e}; p12={p_vm12:.2e})")
 
     _save(fig, "fig_r8_attribution")
 
@@ -423,7 +425,7 @@ def make_fig4():
     ax.set_xlabel("$\\Delta$NLL (VQC minus PoE, nats)")
     p_sex = fair_int["sex_interaction_male_vs_female"]["p_interaction"]
     p_age = fair_int["age_band_interaction_ref_lt40"]["p_joint_chi2"]
-    ax.set_title(f"b | Fairness (Sex p={p_sex:.3f}; Age band p={p_age:.1e})")
+    ax.set_title(f"b | Fairness (Sex p={p_sex:.2e}; Age band p={p_age:.2e})")
     ax.text(0.0, 0.05, "All |ΔNLL| < 0.007\n(inside ±0.010 margin)", transform=ax.transAxes,
             fontsize=6.5, bbox=dict(boxstyle="round,pad=0.3", fc="white", ec=GRAY, alpha=0.9))
 

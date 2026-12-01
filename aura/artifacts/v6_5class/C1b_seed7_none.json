@@ -1,0 +1,19 @@
+{
+  "n_qubits": 7,
+  "n_layers": 3,
+  "scale": 1.0,
+  "sd": 0.1,
+  "lr": 0.05,
+  "seed": 7,
+  "labels": "y_u0",
+  "entangler": "none",
+  "max_epochs": 30,
+  "patience": 999,
+  "file": "C1b_seed7_none.npz",
+  "best_calibration_nll": Infinity,
+  "best_epoch": 30,
+  "epochs_run": 30,
+  "stopped_early": false,
+  "parameters": 82,
+  "seconds": 101.91
+}

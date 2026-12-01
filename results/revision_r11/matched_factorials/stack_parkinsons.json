@@ -1,0 +1,142 @@
+{
+  "study": "stack_parkinsons",
+  "metric": "specificity",
+  "cells": [
+    {
+      "cv_unit": "recording",
+      "pca_scope": "global",
+      "comparator": "untuned_rbf",
+      "quantum_mean": 0.8475555555555556,
+      "comparator_mean": 0.5577777777777778,
+      "delta": {
+        "mean": 0.2897777777777778,
+        "t": 3.5510754443170667,
+        "p": 0.0016233949248347715,
+        "ci95": [
+          0.12135783060249594,
+          0.45819772495305966
+        ]
+      },
+      "folds": 25
+    },
+    {
+      "cv_unit": "recording",
+      "pca_scope": "global",
+      "comparator": "nested_selected",
+      "quantum_mean": 0.8475555555555556,
+      "comparator_mean": 0.7822222222222222,
+      "delta": {
+        "mean": 0.06533333333333333,
+        "t": 1.0521651608077764,
+        "p": 0.30320269885497564,
+        "ci95": [
+          -0.06282275633371995,
+          0.1934894230003866
+        ]
+      },
+      "folds": 25
+    },
+    {
+      "cv_unit": "recording",
+      "pca_scope": "in_fold",
+      "comparator": "untuned_rbf",
+      "quantum_mean": 0.8395555555555556,
+      "comparator_mean": 0.5742222222222222,
+      "delta": {
+        "mean": 0.26533333333333337,
+        "t": 3.725294531657252,
+        "p": 0.0010516220893277705,
+        "ci95": [
+          0.11833258470393074,
+          0.412334081962736
+        ]
+      },
+      "folds": 25
+    },
+    {
+      "cv_unit": "recording",
+      "pca_scope": "in_fold",
+      "comparator": "nested_selected",
+      "quantum_mean": 0.8395555555555556,
+      "comparator_mean": 0.8795555555555556,
+      "delta": {
+        "mean": -0.04000000000000001,
+        "t": -0.752124881668923,
+        "p": 0.45928939523069956,
+        "ci95": [
+          -0.14976361037535946,
+          0.06976361037535946
+        ]
+      },
+      "folds": 25
+    },
+    {
+      "cv_unit": "subject",
+      "pca_scope": "global",
+      "comparator": "untuned_rbf",
+      "quantum_mean": 0.3866666666666667,
+      "comparator_mean": 0.3833333333333333,
+      "delta": {
+        "mean": 0.0033333333333333283,
+        "t": 0.030016983160509336,
+        "p": 0.9763017335487242,
+        "ci95": [
+          -0.225858982073778,
+          0.23252564874044465
+        ]
+      },
+      "folds": 25
+    },
+    {
+      "cv_unit": "subject",
+      "pca_scope": "global",
+      "comparator": "nested_selected",
+      "quantum_mean": 0.3866666666666667,
+      "comparator_mean": 0.48333333333333334,
+      "delta": {
+        "mean": -0.09666666666666668,
+        "t": -0.7835989719998852,
+        "p": 0.44094054685469936,
+        "ci95": [
+          -0.35127419094853657,
+          0.1579408576152032
+        ]
+      },
+      "folds": 25
+    },
+    {
+      "cv_unit": "subject",
+      "pca_scope": "in_fold",
+      "comparator": "untuned_rbf",
+      "quantum_mean": 0.43333333333333335,
+      "comparator_mean": 0.4133333333333333,
+      "delta": {
+        "mean": 0.019999999999999993,
+        "t": 0.14195386049994999,
+        "p": 0.8883013726773699,
+        "ci95": [
+          -0.2707844216929558,
+          0.31078442169295584
+        ]
+      },
+      "folds": 25
+    },
+    {
+      "cv_unit": "subject",
+      "pca_scope": "in_fold",
+      "comparator": "nested_selected",
+      "quantum_mean": 0.43333333333333335,
+      "comparator_mean": 0.43,
+      "delta": {
+        "mean": 0.003333333333333337,
+        "t": 0.026061166756646367,
+        "p": 0.9794240395943463,
+        "ci95": [
+          -0.2606480124112468,
+          0.2673146790779135
+        ]
+      },
+      "folds": 25
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AURA — Triage Agent</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='6' fill='%2300b368'/%3E%3Ccircle cx='16' cy='16' r='12' fill='none' stroke='%2300b368' stroke-opacity='.35' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/static/css/main.css?v=11">
+<style>
+  body { background: var(--bg); }
+  .h-top { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding: 14px 16px; border-bottom: 1px solid var(--hair); background: #fff; }
+  .h-nav { display: flex; gap: 4px; flex-wrap: wrap; }
+  .nav-link { font-size: 13px; color: var(--dim); text-decoration: none; padding: 6px 10px; border-radius: 8px; }
+  .nav-link:hover { background: rgba(0,0,0,.04); color: var(--ink); }
+  .nav-link.active { background: rgba(0,179,104,.1); color: var(--ink); font-weight: 600; }
+</style>
+<style>
+  .ag-wrap { max-width: 1180px; margin: 0 auto; padding: 28px 16px 64px; }
+  .ag-hero h1 { font-size: clamp(26px, 4vw, 38px); margin: 6px 0 8px; letter-spacing: -0.02em; }
+  .ag-hero p { color: var(--dim); max-width: 760px; line-height: 1.55; margin: 0; }
+  .ag-grid { display: grid; grid-template-columns: 340px 1fr; gap: 20px; margin-top: 24px; align-items: start; }
+  @media (max-width: 880px) { .ag-grid { grid-template-columns: 1fr; } }
+  .card { background: #fff; border: 1px solid var(--hair); border-radius: 14px; padding: 18px; }
+  .card h2 { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--faint); margin: 0 0 12px; font-weight: 600; }
+  label.f { display: block; font-size: 13px; color: var(--dim); margin: 12px 0 6px; }
+  .drop { border: 1.5px dashed rgba(0,0,0,.18); border-radius: 10px; padding: 18px 12px; text-align: center; color: var(--dim); font-size: 13px; cursor: pointer; transition: border-color .2s, background .2s; }
+  .drop.on, .drop:hover { border-color: var(--brand-green); background: rgba(0,179,104,.05); }
+  .drop strong { color: var(--ink); }
+  .files { font-family: var(--mono); font-size: 12px; color: var(--ink); margin-top: 8px; word-break: break-all; }
+  textarea, select { width: 100%; box-sizing: border-box; font: inherit; font-size: 14px; border: 1px solid var(--hair); border-radius: 8px; padding: 9px 10px; background: #fff; color: var(--ink); }
+  textarea { min-height: 92px; resize: vertical; }
+  .btn { margin-top: 14px; width: 100%; border: 0; border-radius: 10px; padding: 12px; font: inherit; font-weight: 600; background: var(--ink); color: #fff; cursor: pointer; }
+  .btn:disabled { opacity: .45; cursor: default; }
+  .hint { font-size: 12px; color: var(--faint); margin-top: 10px; line-height: 1.5; }
+  .guard { margin-top: 16px; font-size: 12.5px; color: var(--dim); line-height: 1.55; }
+  .guard li { margin-bottom: 4px; }
+  .runs a { display: flex; justify-content: space-between; gap: 8px; font-size: 12.5px; padding: 6px 0; border-top: 1px solid var(--hair); color: var(--ink); text-decoration: none; }
+  .runs a:first-child { border-top: 0; }
+
+  .status { display: flex; gap: 10px; align-items: center; font-size: 13px; color: var(--dim); flex-wrap: wrap; }
+  .pill { display: inline-block; font-size: 11.5px; font-weight: 600; letter-spacing: .04em; padding: 3px 9px; border-radius: 999px; background: rgba(0,0,0,.05); color: var(--dim); }
+  .pill.llm { background: var(--violet-dim); color: var(--violet); }
+  .pill.rule { background: rgba(217,119,6,.1); color: var(--amber); }
+  .pill.policy { background: var(--red-dim); color: var(--red); }
+  .pill.controller { background: var(--cyan-dim); color: var(--cyan); }
+
+  .tl { list-style: none; margin: 14px 0 0; padding: 0; }
+  .tl li { position: relative; padding: 0 0 16px 26px; animation: in .35s var(--ease); }
+  @keyframes in { from { opacity: 0; transform: translateY(6px); } }
+  .tl li::before { content: ""; position: absolute; left: 6px; top: 6px; width: 9px; height: 9px; border-radius: 50%; background: var(--brand-green); }
+  .tl li::after { content: ""; position: absolute; left: 10px; top: 18px; bottom: 0; width: 1px; background: var(--hair); }
+  .tl li:last-child::after { display: none; }
+  .tl li.err::before { background: var(--red); }
+  .tl li.pol::before { background: var(--red); border-radius: 2px; }
+  .tl li.run::before { background: var(--amber); animation: pulse 1s infinite; }
+  @keyframes pulse { 50% { opacity: .3; } }
+  .st-head { display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
+  .st-tool { font-family: var(--mono); font-size: 13.5px; font-weight: 600; color: var(--ink); }
+  .st-ms { font-size: 11.5px; color: var(--faint); font-family: var(--mono); }
+  .st-thought { font-size: 13px; color: var(--dim); margin: 4px 0 0; line-height: 1.5; }
+  .st-res { font-size: 13px; color: var(--ink); margin-top: 6px; line-height: 1.5; }
+  .st-err { font-size: 12.5px; color: var(--red); margin-top: 4px; }
+  details.raw summary { font-size: 11.5px; color: var(--faint); cursor: pointer; margin-top: 4px; }
+  details.raw pre { font-size: 11px; background: #f6f7f9; border-radius: 8px; padding: 10px; overflow: auto; max-height: 260px; }
+
+  .verdict { margin-top: 18px; border-radius: 14px; padding: 18px; border: 1px solid var(--hair); }
+  .verdict.URGENT { background: rgba(220,38,38,.06); border-color: rgba(220,38,38,.35); }
+  .verdict.PRIORITY { background: rgba(217,119,6,.07); border-color: rgba(217,119,6,.35); }
+  .verdict.ROUTINE { background: rgba(0,179,104,.06); border-color: rgba(0,179,104,.3); }
+  .lvl { font-size: 28px; font-weight: 700; letter-spacing: .02em; }
+  .URGENT .lvl { color: var(--red); } .PRIORITY .lvl { color: var(--amber); } .ROUTINE .lvl { color: var(--brand-green); }
+  .verdict p { line-height: 1.6; margin: 10px 0; }
+  .verdict ul { margin: 6px 0 0; padding-left: 18px; font-size: 13px; color: var(--dim); line-height: 1.55; }
+  .meta { font-size: 12.5px; color: var(--dim); display: flex; flex-wrap: wrap; gap: 6px 16px; }
+  .empty { color: var(--faint); font-size: 14px; padding: 40px 0; text-align: center; }
+</style>
+</head>
+<body data-view="agent">
+<header class="h-top no-print">
+  <div class="brand"><span class="brand-core"></span><span class="brand-word">AURA</span><em>agent</em></div>
+  <nav class="h-nav">
+    <a href="/agent" class="nav-link active">Triage Agent</a>
+    <a href="/app" class="nav-link">Console</a>
+    <a href="/history" class="nav-link">History</a>
+    <a href="/quantum" class="nav-link">Quantum Evidence</a>
+  </nav>
+</header>
+
+<main class="ag-wrap">
+  <section class="ag-hero">
+    <p class="eyebrow">RUNS FULLY ON THIS MACHINE · NO PATIENT DATA LEAVES THE HOSPITAL</p>
+    <h1>The triage agent.</h1>
+    <p>Upload a chest X-ray or a brain MRI. A local language model investigates the case with
+       AURA's validated imaging tools, then places it on the radiologist's worklist. Hard rules
+       decide what it may conclude: it cannot lower urgency below what the measurements show,
+       cannot sign a report, and cannot quote a number no tool returned.</p>
+  </section>
+
+  <div class="ag-grid">
+    <aside>
+      <form class="card" id="form">
+        <h2>New study</h2>
+        <div class="drop" id="drop" tabindex="0">
+          <strong>Drop files or click to choose</strong><br>
+          one chest radiograph (PNG / JPG / DICOM), or the four MRI sequences (FLAIR, T1, T1ce, T2)
+          <div class="files" id="fileList"></div>
+        </div>
+        <input type="file" id="file" multiple hidden accept=".png,.jpg,.jpeg,.dcm,.nii,.gz">
+        <label class="f" for="note">Clinical note <span style="color:var(--faint)">(optional)</span></label>
+        <textarea id="note" placeholder="e.g. 72-year-old, known heart failure, BNP raised, no fever."></textarea>
+        <label class="f" for="mod">Modality</label>
+        <select id="mod">
+          <option value="">Detect automatically</option>
+          <option value="chest_xray">Chest X-ray</option>
+          <option value="brain_mri">Brain MRI</option>
+        </select>
+        <button class="btn" id="go" type="submit" disabled>Run agent</button>
+        <ul class="guard">
+          <li><b>Urgency floor</b> — computed from measured values; the model can raise it, never lower it.</li>
+          <li><b>Required checks</b> — safety verdict read, clinical note applied, before it may finish.</li>
+          <li><b>Number grounding</b> — any figure not found in a tool result voids the model's summary.</li>
+          <li><b>No sign-off</b> — every case still goes to a radiologist.</li>
+        </ul>
+      </form>
+      <div class="card" style="margin-top:16px">
+        <h2>Recent runs</h2>
+        <div class="runs" id="runs"><span class="hint">none yet</span></div>
+      </div>
+    </aside>
+
+    <section class="card" id="out">
+      <h2>Agent trace</h2>
+      <div class="status" id="status"></div>
+      <ol class="tl" id="tl"></ol>
+      <div id="verdict"></div>
+      <div class="empty" id="empty">Upload a study to start a run.</div>
+    </section>
+  </div>
+</main>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]));
+let chosen = [], timer = null;
+
+function setFiles(list) {
+  chosen = Array.from(list).slice(0, 4);
+  $("fileList").textContent = chosen.map(f => f.name).join("\n");
+  $("go").disabled = chosen.length === 0;
+}
+$("drop").onclick = () => $("file").click();
+$("drop").onkeydown = (e) => { if (e.key === "Enter" || e.key === " ") $("file").click(); };
+$("file").onchange = (e) => setFiles(e.target.files);
+["dragover","dragenter"].forEach(ev => $("drop").addEventListener(ev, e => { e.preventDefault(); $("drop").classList.add("on"); }));
+["dragleave","drop"].forEach(ev => $("drop").addEventListener(ev, e => { e.preventDefault(); $("drop").classList.remove("on"); }));
+$("drop").addEventListener("drop", e => setFiles(e.dataTransfer.files));
+
+$("form").onsubmit = async (e) => {
+  e.preventDefault();
+  const fd = new FormData();
+  chosen.forEach(f => fd.append("files", f, f.name));
+  if ($("note").value.trim()) fd.append("clinical_note", $("note").value.trim());
+  if ($("mod").value) fd.append("declared_modality", $("mod").value);
+  $("go").disabled = true; $("go").textContent = "Running…";
+  $("tl").innerHTML = ""; $("verdict").innerHTML = ""; $("empty").style.display = "none";
+  $("status").innerHTML = "<span class='pill'>uploading</span>";
+  try {
+    const r = await fetch("/v1/agent/runs", { method: "POST", body: fd, credentials: "same-origin" });
+    const d = await r.json();
+    if (!r.ok) throw new Error(typeof d.detail === "string" ? d.detail : JSON.stringify(d.detail || d));
+    history.replaceState(null, "", "#" + d.run_id);
+    poll(d.run_id);
+  } catch (err) {
+    $("status").innerHTML = `<span class='pill policy'>error</span> ${esc(err.message)}`;
+    resetBtn();
+  }
+};
+function resetBtn() { $("go").disabled = chosen.length === 0; $("go").textContent = "Run agent"; }
+
+function poll(id) {
+  clearTimeout(timer);
+  fetch(`/v1/agent/runs/${encodeURIComponent(id)}`, { credentials: "same-origin" })
+    .then(r => r.ok ? r.json() : Promise.reject(r.status))
+    .then(run => { render(run); if (run.status === "running") timer = setTimeout(() => poll(id), 700); else { resetBtn(); loadRuns(); } })
+    .catch(() => { timer = setTimeout(() => poll(id), 1500); });
+}
+
+const pct = (p) => (p == null ? "—" : Math.round(p * 100) + "%");
+function describe(s) {
+  const r = s.result || {};
+  switch (s.tool) {
+    case "analyze_study": return r.ok ? `Routed to <b>${esc(r.engine)}</b> as ${esc(r.modality)} → case <b>${esc(r.case_id)}</b> (${r.analysis_seconds ?? "?"} s)` : "";
+    case "get_case_summary": {
+      let t = `Top: <b>${esc(r.top_label)}</b> ${pct(r.top_probability)}`;
+      if (r.conformal_set) t += ` · conformal set {${r.conformal_set.map(esc).join(", ")}}`;
+      if (r.tumour_volumes_cm3) t += ` · whole tumour <b>${r.tumour_volumes_cm3.whole_tumor} cm³</b>`;
+      if (r.heads_disagree) t += ` · <span style="color:var(--red)">model heads disagree</span>`;
+      if (r.assurance) t += ` · assurance <b>${esc(r.assurance.verdict)}</b>`;
+      return t;
+    }
+    case "add_clinical_context": return r.top_after ? `Applied ${Object.keys(r.applied).map(esc).join(", ")} → top ${esc(r.top_before.diagnosis)} ${pct(r.top_before.probability)} ⟶ <b>${esc(r.top_after.diagnosis)} ${pct(r.top_after.probability)}</b>` : "";
+    case "locate_findings": return r.location ? `${esc(r.finding)}: ${esc(r.location)}` : "no region above threshold";
+    case "consult_specialists": return (r.opinions || []).map(o => `${esc(o.specialist)} (${pct(o.confidence)})`).join(" · ");
+    case "recommend_next_test": return (r.recommendations || []).map(x => `${esc(x.test)} — ${x.expected_info_gain_bits} bits`).join("<br>") || esc(r.note);
+    case "find_similar_cases": return `${r.count} similar case(s)`;
+    case "triage_decision": return `Floor <b>${esc(r.floor)}</b> · model said <b>${esc(r.llm_level ?? "—")}</b> → <b>${esc(r.level)}</b>`;
+    case "finish": return s.args && s.args.triage_level ? `Model proposes <b>${esc(s.args.triage_level)}</b>` : "";
+  }
+  return "";
+}
+
+function render(run) {
+  const pl = run.planner ? `<span class="pill ${run.planner.startsWith("rule") ? "rule" : "llm"}">${esc(run.planner)}</span>` : "";
+  $("status").innerHTML = `<span class="pill">${esc(run.status)}</span> ${pl} <span class="mono">${esc(run.run_id)}</span>` + (run.case_id ? ` · <a href="/app#${esc(run.case_id)}">${esc(run.case_id)}</a>` : "");
+  const steps = run.steps || [];
+  $("tl").innerHTML = steps.map((s, i) => {
+    const last = i === steps.length - 1 && run.status === "running";
+    const cls = s.error ? "err" : (s.decided_by === "policy" ? "pol" : (last && s.result == null && s.tool ? "run" : ""));
+    const title = s.tool || (s.kind === "planner" ? "planner" : s.kind);
+    const res = describe(s);
+    return `<li class="${cls}"><div class="st-head"><span class="st-tool">${esc(title)}</span>
+      <span class="pill ${esc(s.decided_by)}">${esc(s.decided_by)}</span>${s.ms ? `<span class="st-ms">${s.ms} ms</span>` : ""}</div>
+      ${s.thought ? `<p class="st-thought">${esc(s.thought)}</p>` : ""}
+      ${res ? `<div class="st-res">${res}</div>` : ""}
+      ${s.error ? `<div class="st-err">${esc(s.error)}</div>` : ""}
+      ${s.result || Object.keys(s.args || {}).length ? `<details class="raw"><summary>raw</summary><pre>${esc(JSON.stringify({args: s.args, result: s.result}, null, 2))}</pre></details>` : ""}</li>`;
+  }).join("");
+  const t = run.triage;
+  if (run.status === "failed") $("verdict").innerHTML = `<div class="verdict PRIORITY"><div class="lvl">FAILED</div><p>${esc(run.error)}</p></div>`;
+  else if (t) {
+    $("verdict").innerHTML = `<div class="verdict ${esc(t.level)}">
+      <div class="meta"><span>WORKLIST TRIAGE</span>${t.human_review_required ? "<span style='color:var(--red)'>● human review required</span>" : ""}
+        ${t.overridden_by_policy ? `<span>policy raised the model's ${esc(t.llm_level)}</span>` : ""}
+        <span>summary: ${t.summary_source === "llm" ? "model, number-checked" : "policy (built from tool results)"}</span></div>
+      <div class="lvl">${esc(t.level)}</div>
+      <p>${esc(t.summary)}</p>
+      ${t.next_action ? `<p><b>Next:</b> ${esc(t.next_action)}</p>` : ""}
+      <ul>${(t.floor.reasons || []).map(r => `<li>${esc(r)}</li>`).join("")}</ul>
+      ${t.grounding && (t.grounding.ungrounded_numbers || []).length ? `<p style="font-size:12.5px;color:var(--red)">Ungrounded numbers removed: ${t.grounding.ungrounded_numbers.map(esc).join(", ")}</p>` : ""}
+    </div>`;
+  }
+}
+
+function loadRuns() {
+  fetch("/v1/agent/runs?limit=8", { credentials: "same-origin" }).then(r => r.ok ? r.json() : null).then(d => {
+    if (!d || !d.runs.length) return;
+    $("runs").innerHTML = d.runs.map(r => `<a href="#${esc(r.run_id)}" data-id="${esc(r.run_id)}"><span class="mono">${esc(r.case_id || r.run_id)}</span><span>${esc(r.triage_level || r.status)}</span></a>`).join("");
+    $("runs").querySelectorAll("a").forEach(a => a.onclick = () => { $("empty").style.display = "none"; poll(a.dataset.id); });
+  }).catch(() => {});
+}
+loadRuns();
+if (location.hash.startsWith("#RUN-")) { $("empty").style.display = "none"; poll(location.hash.slice(1)); }
+</script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+\begin{tabular}{l c c l}
+\toprule
+\textbf{Task (Study)} & \textbf{Quantum Configs} & \textbf{Classical Configs} & \textbf{Inner-CV Scheme} \\
+\midrule
+\multicolumn{4}{l}{\textbf{A. Per-Task Tuning Budgets in Literature Audit (M4)}} \\
+CKD (Parthasarathi) & 16 & 16 & 3-fold inner CV \\
+PD Voice (Daga) & 16 & 16 & 3-fold inner CV \\
+Diabetes (Daga) & 16 & 16 & 3-fold inner CV \\
+Schiz. EEG (Aksoy) & 16 & 16 & 3-fold inner CV \\
+Glioma TCGA (Akpinar) & 16 & 16 & 3-fold inner CV \\
+Heart 10\% (Ghisoni) & 16 & 16 & 3-fold inner CV \\
+Heart Fail. (Tudisco) & 32 & 16 & 3-fold inner CV \\
+Diabetes (Tudisco) & 16 & 16 & 3-fold inner CV \\
+PD Telemon. (Li) & 16 & 16 & 3-fold inner CV \\
+Cleveland (Abdulsalam) & 24 & 16 & 3-fold inner CV \\
+\midrule
+\multicolumn{4}{l}{\textbf{B. Classical Tuning-Budget Sensitivity (4, 16, 64 Configs; Quantum Held Fixed)}} \\
+\textbf{Task} & \textbf{Classical Budget} & \textbf{$\Delta$ (95\% NB CI)} & \textbf{Verdict ($p_{\text{NB}}$)} \\
+\midrule
+Tudisco Heart Failure ($Q=32$) & 4 & $-$10.02\% [$-$20.36, +0.33] & NOT SUPPORTED ($p=0.0571$) \\
+Tudisco Heart Failure ($Q=32$) & 16 & $-$10.76\% [$-$21.33, $-$0.20] & REVERSED ($p=0.0462$) \\
+Tudisco Heart Failure ($Q=32$) & 64 & $-$11.41\% [$-$21.66, $-$1.16] & REVERSED ($p=0.0306$) \\
+Abdulsalam Cleveland ($Q=24$) & 4 & $-$5.61\% [$-$11.16, $-$0.05] & REVERSED ($p=0.0482$) \\
+Abdulsalam Cleveland ($Q=24$) & 16 & $-$6.14\% [$-$11.98, $-$0.30] & REVERSED ($p=0.0403$) \\
+Abdulsalam Cleveland ($Q=24$) & 64 & $-$7.13\% [$-$12.63, $-$1.63] & REVERSED ($p=0.0132$) \\
+Ckd ($Q=16$) & 4 & $-$9.75\% [$-$14.95, $-$4.55] & REVERSED ($p=0.0007$) \\
+Ckd ($Q=16$) & 16 & $-$9.65\% [$-$14.92, $-$4.38] & REVERSED ($p=0.0009$) \\
+Ckd ($Q=16$) & 64 & $-$9.45\% [$-$15.02, $-$3.88] & REVERSED ($p=0.0018$) \\
+Stack Pima ($Q=16$) & 4 & $-$1.41\% [$-$8.03, +5.21] & NOT SUPPORTED ($p=0.6644$) \\
+Stack Pima ($Q=16$) & 16 & $-$5.30\% [$-$11.01, +0.40] & NOT SUPPORTED ($p=0.0671$) \\
+Stack Pima ($Q=16$) & 64 & $-$4.70\% [$-$10.93, +1.52] & NOT SUPPORTED ($p=0.1317$) \\
+\bottomrule
+\end{tabular}

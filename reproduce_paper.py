@@ -1,20 +1,8 @@
-"""One command to reproduce the manuscript's numbers.
+"""One command to reproduce the Revision R9 manuscript's numbers and package.
 
-    python reproduce_paper.py            # quick: verify artifacts, rebuild tables + figures, run the drift tests
-    python reproduce_paper.py --full     # also re-run every analysis from cached evidence (hours)
+    python reproduce_paper.py            # rebuild R9 analyses, tables, figures, PDFs, package, and checks
+    python reproduce_paper.py --full     # also re-run R7/R8 experiments end-to-end
     python reproduce_paper.py --list     # print each step and the artifact it writes
-
-Data are not redistributed (MIMIC-CXR and CheXpert require credentialed access). The quick
-mode needs only the released artifacts. The full mode needs the cached evidence tensors,
-which are regenerated from the images by the scripts named in each step and require
-``AURA_MIMIC_ROOT`` and the CheXpert-v1.0-small path in ``chexpert_external.CHEXPERT_ROOT``.
-
-The manuscript directory is resolved by bench/revision_r6/paths.py ($AURA_MANUSCRIPT_DIR, then
-../manuscript, then the in-repo mirror manuscript/). After a --full run, rebuild the manifest with
-``python bench/revision_r5/verify_r5_manifest.py --write`` before the quick steps.
-
-Every step is a subprocess, so a failure names the step and stops the run; nothing is
-skipped silently.
 """
 from __future__ import annotations
 
@@ -26,82 +14,99 @@ import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-PY = sys.executable
-M = "aura.ml.evaluation."
+
+
+def _select_python() -> str:
+    """Prefer a nearby project environment, while preserving portable fallback behavior."""
+    override = os.environ.get("AURA_PYTHON")
+    if override:
+        return override
+    if os.name == "nt":
+        env_names = ("Scripts/python.exe",)
+    else:
+        env_names = ("bin/python",)
+    candidates = [ROOT.parent / "venv", ROOT.parent / ".venv", ROOT / ".venv", ROOT / "venv"]
+    for env_dir in candidates:
+        for name in env_names:
+            candidate = env_dir / name
+            if candidate.is_file():
+                check = subprocess.run(
+                    [str(candidate), "-c", "import numpy, scipy, pandas, sklearn, matplotlib, pypdf, pytest"],
+                    stdout=subprocess.DEVNULL,
+                    stderr=subprocess.DEVNULL,
+                )
+                if check.returncode == 0:
+                    return str(candidate)
+    return sys.executable
+
+
+PY = _select_python()
 
 QUICK = [
-    ("Input provenance: pinned SHA-256 of the fusion evidence and predictions",
-     [PY, "-m", M + "provenance"], "evidence_ledger.json"),
-    ("Artifact manifest: SHA-256 of every result file the paper cites (R5 + R6)",
-     [PY, "bench/revision_r5/verify_r5_manifest.py"], "results/revision_r6/manifest.json"),
-    ("Table 2 (factorial dissections) from factors_*.json",
-     [PY, "-m", "bench.revision_r6.make_table2"], "<manuscript>/table2_body.tex"),
-    ("Supplementary Table 6 (capacity analysis) from v7_capacity.json",
-     [PY, "-m", "bench.revision_r6.make_table5"], "<manuscript>/table5_body.tex, table5_note.tex"),
-    ("Supplementary Tables 5, 7, 8 and confusion matrices from r6_fixes.json / r5_mechanisms.json",
-     [PY, "-m", "bench.revision_r6.make_r6_tables"], "<manuscript>/si_table*_body.tex, si_confusion.tex"),
-    ("Figures 1-4 and Supplementary Figure 1 from the pinned artifacts",
-     [PY, "-m", "bench.revision_r5.make_r5_figures"], "docs/figures/fig_*.{pdf,png} + <manuscript>/"),
-    ("Mirror the submission sources into the repository",
-     [PY, "-m", "bench.revision_r6.sync_manuscript"], "manuscript/"),
-    ("Drift tests: every registered number in manuscript.tex / SI equals its artifact",
+    ("Revision R4 audit trail check (withdrawn artifacts flagged superseded, not cited)",
+     [PY, "bench/revision_r4/verify_manifest.py"], "results/revision_r4/manifest.json"),
+    ("Recompute 6-class C2 TOST tails in log space from frozen predictions",
+     [PY, "bench/revision_r9/recompute_tost_logspace.py"], "results/revision_r9/p_tost_logspace.json"),
+    ("Audit accessible S3(b) screening-log evidence against the PRISMA summary",
+     [PY, "-m", "bench.revision_r9.audit_s3b_log"], "results/revision_r9/s3b_log_audit.json"),
+    ("Apply unchanged R7 regex scorer to saved QML full texts and compute method agreement",
+     [PY, "-m", "bench.revision_r9.score_b3_qml_regex"], "results/revision_r9/b3_qml_regex.json + b3_manual_vs_regex.json"),
+    ("R10-0c: Reconcile all 43 S3(b) hybrid-CNN exclusions across screening records",
+     [PY, "-m", "bench.revision_r10.reconcile_s3b"], "results/revision_r10/s3b_reconciled.json"),
+    ("R11-1: Diagnose R10 100%-explained gap accounting artifact",
+     [PY, "-m", "bench.revision_r11.diagnose_gap_accounting"], "results/revision_r11/gap_accounting_diagnosis.json"),
+    ("R11-2/3: Recompute corner-matched gap accounting and 3-category fidelity",
+     [PY, "-m", "bench.revision_r11.compute_gap_accounting_v2"], "results/revision_r11/{gap_accounting_v2,fidelity_v2}.json"),
+    ("R12-4: Compute S and E 95% CIs and descriptive decomposition flags",
+     [PY, "-m", "bench.revision_r12.compute_gap_accounting_v3"], "results/revision_r12/gap_accounting_v3.json"),
+    ("R13-1: Recompute Table 2 and pooled attribution from corner-matched factorials",
+     [PY, "-m", "bench.revision_r13.compute_attribution_v3"], "results/revision_r13/attribution_v3.json"),
+    ("R12-6: Compute like-for-like representativeness (abstract regex on both groups)",
+     [PY, "-m", "bench.revision_r12.representativeness_v3"], "results/revision_r12/representativeness_v3.json"),
+    ("R10-14: Compute Benjamini-Hochberg FDR across all post-hoc tests",
+     [PY, "-m", "bench.revision_r10.compute_posthoc_fdr"], "results/revision_r10/posthoc_fdr.json"),
+    ("Regenerate all R13 Main Tables 1-3 and Supplementary Tables 1-19 & confusion",
+     [PY, "-m", "bench.revision_r13.make_r13_tables"], "<manuscript>/table*.tex, si_table*.tex"),
+    ("Regenerate R11 Main Figures 1-4 and PRISMA 2020 Supplementary Figure 1",
+     [PY, "-m", "bench.revision_r11.make_r11_figures"], "docs/figures/fig_r10_*.{pdf,png} + <manuscript>/"),
+    ("Compile R11 manuscript/SI, render page 1, and build R11 submission package",
+     [PY, "-m", "bench.revision_r11.build_r11_submission"], "<manuscript>/*.pdf + results/revision_r11/submission_package_R11.zip"),
+    ("Mirror R10 submission sources into repository manuscript/ without moving other files",
+     [PY, "-m", "bench.revision_r8.sync_manuscript"], "manuscript/"),
+    ("Drift checks: verify LaTeX tables/prose & repository mirror against artifacts",
      [PY, "-m", "pytest", "-q", "-p", "no:cacheprovider", "aura/tests/test_manuscript_tex_numbers.py",
       "aura/tests/test_doc_numbers.py"], "(test report)"),
-    ("Revision R4 audit trail: hash check (a1/a2/a3 flagged superseded, not cited)",
-     [PY, "bench/revision_r4/verify_manifest.py"], "results/revision_r4/manifest.json"),
+    ("Write the R9 provenance manifest for sources, inputs, results, PDFs, and package",
+     [PY, "-m", "bench.revision_r9.verify_r9_manifest"], "results/revision_r9/manifest.json"),
 ]
 
 FULL = [
-    ("Matched-optimiser comparison, MIMIC-CXR n=447 (§ Results, Fig 1A)",
-     [PY, "-m", M + "matched_optimiser"], "fusion_matched_optimiser.json"),
-    ("Positive control T1/T2a/T2b", [PY, "-m", M + "nonlinear_control"],
-     "nonlinear_control.json"),
-    ("Revision analyses: TOST, patient bootstrap, re-splits, re-uploading",
-     [PY, "-m", M + "revision_v51", "summarize"], "revision_v51.json"),
-    ("CheXpert frozen transfer (pre-registered)", [PY, "-m", M + "chexpert_external"],
-     "chexpert_external.json"),
-    ("CheXpert out-of-sample evidence E1", [PY, "-m", M + "chexpert_internal", "e1"],
-     "chexpert_internal/E1_*.json"),
-    ("CheXpert out-of-sample evidence E2", [PY, "-m", M + "chexpert_internal", "e2"],
-     "chexpert_internal/E2_*.json"),
-    ("CheXpert out-of-sample summary", [PY, "-m", M + "chexpert_internal", "summarize"],
-     "chexpert_internal.json"),
-    ("v6 simulator verification", [PY, "-m", M + "v6_confirmatory", "simcheck"],
-     "v6/simcheck.json"),
-    ("v6 C1 primary arms (labels: uncertain = negative)",
-     [PY, "-m", M + "v6_confirmatory", "c1", "y_u0"], "v6/C1_y_u0_*"),
-    ("v6 C1 sensitivity arms (uncertain = positive)",
-     [PY, "-m", M + "v6_confirmatory", "c1", "y_u1"], "v6/C1_y_u1_*"),
-    ("v6 C1b entanglement ablation", [PY, "-m", M + "v6_confirmatory", "c1b"],
-     "v6/C1b_*"),
-    ("v6 C2 symmetric search: classical", [PY, "-m", M + "v6_confirmatory", "c2", "classical"],
-     "v6/C2_classical_*"),
-    ("v6 C2 symmetric search: gated", [PY, "-m", M + "v6_confirmatory", "c2", "learnable"],
-     "v6/C2_learnable_*"),
-    ("v6 C2 symmetric search: quantum", [PY, "-m", M + "v6_confirmatory", "c2", "quantum"],
-     "v6/C2_quantum_*"),
-    ("v6 scoring on untouched patients + pre-registered reading",
-     [PY, "-m", M + "v6_confirmatory", "summarize"], "v6_confirmatory.json"),
-    ("v6 mechanism M1-M3", [PY, "-c",
-                            "import subprocess,sys;[subprocess.check_call([sys.executable,'-m',"
-                            "'aura.ml.evaluation.v6_mechanism',k]) for k in ('m1','m2','m3')]"],
-     "v6_mechanism.json"),
-    ("R5 canonical-split re-analysis (Table 4, DCA, y_u1, paired calibration)",
-     [PY, "-m", "bench.revision_r5.run_r5_canonical"], "results/revision_r5/r5_canonical.json"),
-    ("R5 10-seed retraining of the C1/C2 selected configurations (hours)",
-     [PY, "-m", "bench.revision_r5.run_r5_seeds"], "results/revision_r5/r5_seeds.json"),
-    ("R5 mechanisms M1-M3, stress test, Pareto, mean-fold Nadeau-Bengio",
-     [PY, "-m", "bench.revision_r5.run_r5_mechanisms_and_stress"], "results/revision_r5/r5_mechanisms.json"),
-    ("R6 re-analyses requested by the R5 review (no retraining)",
-     [PY, "-m", "bench.revision_r6.run_r6_fixes"], "results/revision_r6/r6_fixes.json"),
-    ("Field audit: re-test of published claims",
-     [PY, "-m", "bench.field_audit.studies", "all"], "bench/field_audit/results/*.json"),
-    ("Field audit: heart QNN symmetric arm at the 10% training fraction",
-     [PY, "-m", "bench.field_audit.run_heart_10pct"], "bench/field_audit/results/heart_qnn.json"),
-    ("Field audit: factor separation F1-F3", [PY, "-c",
-     "import subprocess,sys;[subprocess.check_call([sys.executable,'-m',"
-     "'bench.field_audit.factors',k]) for k in ('parkinsons','pima','eeg')]"],
-     "bench/field_audit/results/factors_*.json"),
+    ("R7 B1/B2 2^k factorials on baseline clinical QML tasks",
+     [PY, "-m", "bench.revision_r7.run_r7_b1_b2_attribution"], "results/revision_r7/r7_b1_b2_attribution.json"),
+    ("R7 B3 20 classical clinical-ML papers checklist evaluation",
+     [PY, "-m", "bench.revision_r7.score_b3_classical_20"], "results/revision_r7/r7_b3_classical_scores.json"),
+    ("R7 B4 expanded PRISMA reconciliation",
+     [PY, "-m", "bench.revision_r7.reconcile_b4_prisma"], "results/revision_r7/r7_b4_prisma_summary.json"),
+    ("R7 B4 Tasks 7-10 clinical QML re-execution",
+     [PY, "-m", "bench.revision_r7.run_r7_b4_new_studies"], "results/revision_r7/r7_b4_new_studies.json"),
+    ("R7 Merge 10-task B1/B2 meta-analysis & predictive validity",
+     [PY, "-m", "bench.revision_r7.merge_b1_b2_10tasks"], "results/revision_r7/r7_b1_b2_merged_10tasks.json"),
+    ("R7 5-class CheXpert sensitivity, 10-seed, multi-label BCE, Table 4, Fairness, M1/M2 & C6",
+     [PY, "-m", "bench.revision_r7.run_r7_chexpert_5class"], "results/revision_r7/r7_chexpert_5class.json"),
+    ("R7 B5 UCI Diabetes 130-US Hospitals EHR replication (N=63,518)",
+     [PY, "-m", "bench.revision_r7.run_r7_b5_ehr_cohort"], "results/revision_r7/r7_b5_ehr_cohort.json"),
+    ("R8 T5 Pooling sensitivity, standardised effect, duplicate-Pima removal & LOO",
+     [PY, "-m", "bench.revision_r8.run_r8_b1_pooling_sensitivity"], "results/revision_r8/b1_pooling_sensitivity.json"),
+    ("R8 T7/T8 Fairness HC3 interaction tests & 10-seed per-class macro breakdown",
+     [PY, "-m", "bench.revision_r8.run_r8_fairness_and_macro"], "results/revision_r8/{fairness_interaction,r8_macro_seed_breakdown}.json"),
+    ("R8 T9 C4 FakeMarrakesh noise ladder with noisy calibration temperature refitting",
+     [PY, "-m", "bench.revision_r8.run_r8_c4_recalibrated"], "results/revision_r8/c4_recalibrated.json"),
+    ("R8 T10 C5 pairwise-interaction sweep (s=0.5 C2-tuned & s=1.0)",
+     [PY, "-m", "bench.revision_r8.run_r8_c5_s05"], "results/revision_r8/c5_s05.json"),
+    ("R8 T17/T18 Fresh zero-cache M2 verification & parameter-count audit",
+     [PY, "-m", "bench.revision_r8.run_r8_m2_verify"], "results/revision_r8/m2_verify.json"),
+    ("R8 X1 Venue-matched Scientific Reports classical checklist sensitivity",
+     [PY, "-m", "bench.revision_r8.run_r8_b3_venue_matched"], "results/revision_r8/b3_venue_matched.json"),
 ]
 
 

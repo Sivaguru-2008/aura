@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>AURA – Architecture & System Design (K! Hacks 4.0)</title>
+<style>
+  :root{
+    --lime:#d4ff3a; --cyan:#2fe6e0; --violet:#9b8cff; --amber:#ffae5c; --rose:#ff6f91;
+    --ink:#e9eef7; --mute:#9aa6bd; --card:rgba(16,22,40,.82); --line:rgba(255,255,255,.10);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1024px;height:585px;overflow:hidden;background:transparent}
+  body{font-family:"Segoe UI","Calibri",system-ui,sans-serif;color:var(--ink)}
+  .slide{position:relative;width:1024px;height:585px;background:url("khacks_template.jpg") 0 0/1024px 585px no-repeat}
+  body.transparent .slide{background:none}
+  body.transparent .sub,body.transparent .strip{display:none}
+
+  /* subtitle replaces "Type Here" */
+  .sub{position:absolute;left:10px;top:136px;width:660px;height:28px;padding:4px 8px;
+       background:linear-gradient(90deg,#141322 0%,#141322 88%,rgba(20,19,34,0) 100%);font-size:12.5px;line-height:20px;color:#fff;white-space:nowrap}
+  .sub b{color:var(--cyan);font-weight:700}
+  .sub i{color:var(--mute);font-style:normal}
+
+  .dia{position:absolute;left:18px;top:176px;width:988px;height:304px}
+  .col{position:absolute;top:0;border-radius:9px;background:var(--card);border:1px solid var(--line);
+       padding:22px 7px 7px;backdrop-filter:blur(2px);display:flex;flex-direction:column;gap:6px}
+  .col .c{flex:1;margin:0;display:flex;flex-direction:column;justify-content:center}
+  .tag{position:absolute;top:-1px;left:-1px;right:-1px;height:16px;border-radius:9px 9px 0 0;
+       font-size:7.6px;font-weight:800;letter-spacing:.9px;text-transform:uppercase;
+       display:flex;align-items:center;justify-content:center;color:#0b0f1d}
+  .c{border-radius:6px;padding:4px 6px;margin-bottom:5px;background:rgba(255,255,255,.045);
+     border:1px solid var(--line);border-left:2.5px solid var(--k,var(--cyan))}
+  .c h4{font-size:9.4px;font-weight:700;line-height:1.15;color:#fff}
+  .c p{font-size:7.4px;line-height:1.25;color:var(--mute);margin-top:1px}
+  .c.hl{background:linear-gradient(135deg,rgba(155,140,255,.22),rgba(47,230,224,.10));border-left-color:var(--violet)}
+
+  .lane{position:absolute;left:262px;width:428px;height:134px;border-radius:9px;background:var(--card);
+        border:1px solid var(--line);padding:21px 8px 8px}
+  .lane .tag{justify-content:flex-start;padding-left:9px}
+  .lane .tag span{font-weight:600;letter-spacing:.3px;text-transform:none;margin-left:6px;opacity:.75}
+  .row{display:flex;gap:14px;height:100%}
+  .row .c{flex:1;margin:0;display:flex;flex-direction:column;justify-content:center;position:relative}
+  .row .c:not(:last-child)::after{content:"";position:absolute;right:-12px;top:50%;margin-top:-4px;
+        border:4px solid transparent;border-left:6px solid var(--k)}
+  .row .c .m{margin-top:3px;font-size:7.2px;font-weight:700;color:var(--k)}
+
+  svg.wires{position:absolute;left:0;top:0;overflow:visible;pointer-events:none}
+  .lbl{font-size:7px;font-weight:700;fill:var(--amber);letter-spacing:.4px}
+
+  .strip{position:absolute;left:338px;top:500px;width:330px;height:62px;display:flex;flex-direction:column;gap:5px}
+  .kpis{display:flex;gap:5px}
+  .kpi{flex:1;text-align:center;border-radius:6px;padding:3px 0;background:rgba(16,22,40,.85);border:1px solid var(--line)}
+  .kpi b{display:block;font-size:12.5px;color:var(--lime);line-height:1.1}
+  .kpi span{font-size:6.6px;color:var(--mute);letter-spacing:.3px}
+  .stack{font-size:7px;color:var(--mute);text-align:center;letter-spacing:.3px}
+  .stack em{font-style:normal;color:var(--ink);font-weight:600}
+</style>
+</head>
+<body>
+<div class="slide">
+
+  <div class="sub"><b>AURA</b> — Adaptive Uncertainty-aware Reasoning Assistant <i>· a clinical copilot that knows what it doesn't know</i></div>
+
+  <div class="dia">
+    <!-- connectors -->
+    <svg class="wires" width="988" height="304" viewBox="0 0 988 304">
+      <defs>
+        <marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#2fe6e0"/></marker>
+        <marker id="o" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#ffae5c"/></marker>
+        <marker id="v" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#9b8cff"/></marker>
+      </defs>
+      <g fill="none" stroke-width="1.4">
+        <path d="M112,140 H126" stroke="#2fe6e0" marker-end="url(#a)"/>
+        <path d="M245,140 C254,140 252,67 260,67" stroke="#2fe6e0" marker-end="url(#a)"/>
+        <path d="M245,140 C254,140 252,219 260,219" stroke="#9b8cff" marker-end="url(#v)"/>
+        <path d="M690,67 C698,67 696,110 704,110" stroke="#2fe6e0" marker-end="url(#a)"/>
+        <path d="M690,219 C698,219 696,170 704,170" stroke="#9b8cff" marker-end="url(#v)"/>
+        <path d="M838,140 H852" stroke="#2fe6e0" marker-end="url(#a)"/>
+        <!-- ACI feedback loop -->
+        <path d="M921,272 V292 H772 V274" stroke="#ffae5c" stroke-dasharray="3 2" marker-end="url(#o)"/>
+      </g>
+      <text class="lbl" x="846" y="301" text-anchor="middle">CLINICIAN FEEDBACK → ADAPTIVE CONFORMAL INFERENCE</text>
+    </svg>
+
+    <!-- A · Intake -->
+    <div class="col" style="left:0;width:112px;height:272px">
+      <div class="tag" style="background:var(--lime)">Intake</div>
+      <div class="c" style="--k:var(--lime)"><h4>Clinician Web App</h4><p>Upload · Agent · History · Quantum views</p></div>
+      <div class="c" style="--k:var(--lime)"><h4>Imaging Study</h4><p>DICOM · NIfTI · NRRD · ZIP · PNG/JPG</p></div>
+      <div class="c" style="--k:var(--lime)"><h4>Clinical Context</h4><p>Symptoms · labs (BNP, WBC) · history</p></div>
+      <div class="c" style="--k:var(--lime)"><h4>Edge / Offline</h4><p>Docker · no cloud · no PHI egress</p></div>
+    </div>
+
+    <!-- B · Gateway -->
+    <div class="col" style="left:128px;width:117px;height:272px">
+      <div class="tag" style="background:var(--cyan)">FastAPI Gateway</div>
+      <div class="c"><h4>Intake Validation</h4><p>Size/aspect rules · SHA-256 hashing · error taxonomy</p></div>
+      <div class="c hl"><h4>Modality Router</h4><p>DICOM tags + pixel geometry → CXR / MRI / reject</p></div>
+      <div class="c"><h4>Event-Bus Pipeline</h4><p>In-process orchestration of engines</p></div>
+      <div class="c"><h4>Pydantic Contracts</h4><p>Strict schemas between every engine</p></div>
+    </div>
+
+    <!-- C · Engines -->
+    <div class="lane" style="top:0">
+      <div class="tag" style="background:var(--cyan)">AURA Thorax<span>Chest X-ray engine</span></div>
+      <div class="row" style="--k:var(--cyan)">
+        <div class="c"><h4>X-ray Gate + DenseNet-121</h4><p>Grayscale 224² · 7 findings</p><div class="m">AUROC 0.821</div></div>
+        <div class="c"><h4>Evidence Encoder</h4><p>Findings + clinical priors → 8-ch vector</p></div>
+        <div class="c hl"><h4>Quantum Fusion</h4><p>8-qubit VQC (PennyLane) ∥ Product-of-Experts · Wasserstein conflict guard · QMBA</p></div>
+        <div class="c"><h4>Clinical Reasoner</h4><p>Guideline likelihood ratios (ACC/AHA, IDSA/ATS)</p></div>
+      </div>
+    </div>
+
+    <div class="lane" style="top:152px">
+      <div class="tag" style="background:var(--violet)">AURA NeuroMind<span>Brain MRI engine</span></div>
+      <div class="row" style="--k:var(--violet)">
+        <div class="c"><h4>Sequence Check</h4><p>FLAIR · T1 · T1CE · T2 · 4-D stacking · 2-D guard</p></div>
+        <div class="c"><h4>MRI Foundation</h4><p>RAS reorient · N4 bias · brain mask · 1 mm³ · normalise</p></div>
+        <div class="c hl"><h4>3D Residual U-Net</h4><p>Multi-task: WT / TC / ET segmentation + presence head</p><div class="m">Dice 0.875</div></div>
+        <div class="c"><h4>NeuroView</h4><p>Tumour volumes (mm³) · best-slice overlays</p></div>
+      </div>
+    </div>
+
+    <!-- D · Safety & Trust -->
+    <div class="col" style="left:706px;width:132px;height:272px">
+      <div class="tag" style="background:var(--amber)">Safety &amp; Trust Layer</div>
+      <div class="c" style="--k:var(--amber)"><h4>Calibration</h4><p>Platt / temperature scaling · ECE 0.023</p></div>
+      <div class="c" style="--k:var(--amber)"><h4>Conformal + OOD</h4><p>Mondrian 90% sets · energy OOD · ensemble epistemics</p></div>
+      <div class="c" style="--k:var(--rose)"><h4>Abstain / Escalate</h4><p>Refuses unsafe claims → human review</p></div>
+      <div class="c" style="--k:var(--amber)"><h4>Explain + Recommend</h4><p>Grad-CAM++ · IG · EVOI next-best test</p></div>
+    </div>
+
+    <!-- E · Output -->
+    <div class="col" style="left:854px;width:134px;height:272px">
+      <div class="tag" style="background:var(--lime)">Clinician Output</div>
+      <div class="c" style="--k:var(--lime)"><h4>Grounded Report</h4><p>Findings · impression · differential · confidence — every sentence tied to evidence</p></div>
+      <div class="c" style="--k:var(--lime)"><h4>Interactive Dashboard</h4><p>Heatmaps · segmentation overlays · uncertainty</p></div>
+      <div class="c" style="--k:var(--lime)"><h4>Sign-off &amp; Audit</h4><p>SQLite case store · provenance trail</p></div>
+    </div>
+  </div>
+
+  <!-- bottom strip between logos -->
+  <div class="strip">
+    <div class="kpis">
+      <div class="kpi"><b>0.821</b><span>CXR macro-AUROC</span></div>
+      <div class="kpi"><b>0.023</b><span>Calibration ECE</span></div>
+      <div class="kpi"><b>0.875</b><span>MRI Dice (BraTS)</span></div>
+      <div class="kpi"><b>100%</b><span>Offline · on-edge</span></div>
+    </div>
+    <div class="stack"><em>Python</em> · FastAPI · <em>PyTorch</em> · PennyLane · Pydantic · pydicom / NiBabel · SQLite · Docker</div>
+  </div>
+</div>
+<script>if(location.search.includes('transparent'))document.body.classList.add('transparent');</script>
+</body>
+</html>
+

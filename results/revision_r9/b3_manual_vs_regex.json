@@ -1,0 +1,1363 @@
+{
+  "label": "method agreement, not inter-rater agreement",
+  "manual_scoring_source": "results/revision_r7/r7_b3_classical_scores.json",
+  "regex_scoring_source": "results/revision_r9/b3_qml_regex.json",
+  "items_including_na_as_category": true,
+  "overall": {
+    "agreement_n": 130,
+    "n": 170,
+    "agreement_pct": 76.47058823529412,
+    "cohen_kappa": 0.5361527967257844
+  },
+  "per_item": {
+    "1": {
+      "agreement_n": 8,
+      "n": 10,
+      "agreement_pct": 80.0
+    },
+    "2": {
+      "agreement_n": 9,
+      "n": 10,
+      "agreement_pct": 90.0
+    },
+    "3": {
+      "agreement_n": 8,
+      "n": 10,
+      "agreement_pct": 80.0
+    },
+    "4": {
+      "agreement_n": 6,
+      "n": 10,
+      "agreement_pct": 60.0
+    },
+    "5": {
+      "agreement_n": 7,
+      "n": 10,
+      "agreement_pct": 70.0
+    },
+    "6": {
+      "agreement_n": 10,
+      "n": 10,
+      "agreement_pct": 100.0
+    },
+    "7": {
+      "agreement_n": 10,
+      "n": 10,
+      "agreement_pct": 100.0
+    },
+    "8": {
+      "agreement_n": 4,
+      "n": 10,
+      "agreement_pct": 40.0
+    },
+    "9": {
+      "agreement_n": 7,
+      "n": 10,
+      "agreement_pct": 70.0
+    },
+    "10": {
+      "agreement_n": 7,
+      "n": 10,
+      "agreement_pct": 70.0
+    },
+    "11": {
+      "agreement_n": 7,
+      "n": 10,
+      "agreement_pct": 70.0
+    },
+    "12": {
+      "agreement_n": 9,
+      "n": 10,
+      "agreement_pct": 90.0
+    },
+    "13": {
+      "agreement_n": 6,
+      "n": 10,
+      "agreement_pct": 60.0
+    },
+    "14": {
+      "agreement_n": 10,
+      "n": 10,
+      "agreement_pct": 100.0
+    },
+    "15": {
+      "agreement_n": 6,
+      "n": 10,
+      "agreement_pct": 60.0
+    },
+    "16": {
+      "agreement_n": 10,
+      "n": 10,
+      "agreement_pct": 100.0
+    },
+    "17": {
+      "agreement_n": 6,
+      "n": 10,
+      "agreement_pct": 60.0
+    }
+  },
+  "per_paper": [
+    {
+      "study": "Parthasarathi et al. (2025)",
+      "manual_pct": 25.0,
+      "regex_pct": 23.5,
+      "manual_n_yes": 4,
+      "regex_n_yes": 4
+    },
+    {
+      "study": "Daga et al. (2026)",
+      "manual_pct": 29.4,
+      "regex_pct": 68.8,
+      "manual_n_yes": 5,
+      "regex_n_yes": 11
+    },
+    {
+      "study": "Aksoy & Cattan (2024)",
+      "manual_pct": 17.6,
+      "regex_pct": 18.8,
+      "manual_n_yes": 3,
+      "regex_n_yes": 3
+    },
+    {
+      "study": "Akpinar & Oduncuoglu (2025)",
+      "manual_pct": 25.0,
+      "regex_pct": 31.2,
+      "manual_n_yes": 4,
+      "regex_n_yes": 5
+    },
+    {
+      "study": "Ghisoni et al. (2026)",
+      "manual_pct": 37.5,
+      "regex_pct": 50.0,
+      "manual_n_yes": 6,
+      "regex_n_yes": 8
+    },
+    {
+      "study": "Jahin et al. (2025)",
+      "manual_pct": 25.0,
+      "regex_pct": 62.5,
+      "manual_n_yes": 4,
+      "regex_n_yes": 10
+    },
+    {
+      "study": "Chen et al. (2026)",
+      "manual_pct": 46.7,
+      "regex_pct": 43.8,
+      "manual_n_yes": 7,
+      "regex_n_yes": 7
+    },
+    {
+      "study": "Tudisco et al. (2025)",
+      "manual_pct": 31.2,
+      "regex_pct": 31.2,
+      "manual_n_yes": 5,
+      "regex_n_yes": 5
+    },
+    {
+      "study": "Li et al. (2026)",
+      "manual_pct": 47.1,
+      "regex_pct": 47.1,
+      "manual_n_yes": 8,
+      "regex_n_yes": 8
+    },
+    {
+      "study": "Abdulsalam et al. (2023)",
+      "manual_pct": 25.0,
+      "regex_pct": 18.8,
+      "manual_n_yes": 4,
+      "regex_n_yes": 3
+    }
+  ],
+  "judgments": [
+    {
+      "study": "Parthasarathi et al. (2025)",
+      "item": 1,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Parthasarathi et al. (2025)",
+      "item": 2,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Parthasarathi et al. (2025)",
+      "item": 3,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Parthasarathi et al. (2025)",
+      "item": 4,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Parthasarathi et al. (2025)",
+      "item": 5,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Parthasarathi et al. (2025)",
+      "item": 6,
+      "manual": "YES",
+      "regex": "YES",
+      "agree": true
+    },
+    {
+      "study": "Parthasarathi et al. (2025)",
+      "item": 7,
+      "manual": "YES",
+      "regex": "YES",
+      "agree": true
+    },
+    {
+      "study": "Parthasarathi et al. (2025)",
+      "item": 8,
+      "manual": "YES",
+      "regex": "YES",
+      "agree": true
+    },
+    {
+      "study": "Parthasarathi et al. (2025)",
+      "item": 9,
+      "manual": "NA",
+      "regex": "NO",
+      "agree": false
+    },
+    {
+      "study": "Parthasarathi et al. (2025)",
+      "item": 10,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Parthasarathi et al. (2025)",
+      "item": 11,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Parthasarathi et al. (2025)",
+      "item": 12,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Parthasarathi et al. (2025)",
+      "item": 13,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Parthasarathi et al. (2025)",
+      "item": 14,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Parthasarathi et al. (2025)",
+      "item": 15,
+      "manual": "YES",
+      "regex": "YES",
+      "agree": true
+    },
+    {
+      "study": "Parthasarathi et al. (2025)",
+      "item": 16,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Parthasarathi et al. (2025)",
+      "item": 17,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Daga et al. (2026)",
+      "item": 1,
+      "manual": "NO",
+      "regex": "YES",
+      "agree": false
+    },
+    {
+      "study": "Daga et al. (2026)",
+      "item": 2,
+      "manual": "NO",
+      "regex": "YES",
+      "agree": false
+    },
+    {
+      "study": "Daga et al. (2026)",
+      "item": 3,
+      "manual": "NO",
+      "regex": "YES",
+      "agree": false
+    },
+    {
+      "study": "Daga et al. (2026)",
+      "item": 4,
+      "manual": "NO",
+      "regex": "YES",
+      "agree": false
+    },
+    {
+      "study": "Daga et al. (2026)",
+      "item": 5,
+      "manual": "YES",
+      "regex": "YES",
+      "agree": true
+    },
+    {
+      "study": "Daga et al. (2026)",
+      "item": 6,
+      "manual": "YES",
+      "regex": "YES",
+      "agree": true
+    },
+    {
+      "study": "Daga et al. (2026)",
+      "item": 7,
+      "manual": "YES",
+      "regex": "YES",
+      "agree": true
+    },
+    {
+      "study": "Daga et al. (2026)",
+      "item": 8,
+      "manual": "NO",
+      "regex": "YES",
+      "agree": false
+    },
+    {
+      "study": "Daga et al. (2026)",
+      "item": 9,
+      "manual": "NO",
+      "regex": "NA",
+      "agree": false
+    },
+    {
+      "study": "Daga et al. (2026)",
+      "item": 10,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Daga et al. (2026)",
+      "item": 11,
+      "manual": "YES",
+      "regex": "YES",
+      "agree": true
+    },
+    {
+      "study": "Daga et al. (2026)",
+      "item": 12,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Daga et al. (2026)",
+      "item": 13,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Daga et al. (2026)",
+      "item": 14,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Daga et al. (2026)",
+      "item": 15,
+      "manual": "YES",
+      "regex": "YES",
+      "agree": true
+    },
+    {
+      "study": "Daga et al. (2026)",
+      "item": 16,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Daga et al. (2026)",
+      "item": 17,
+      "manual": "NO",
+      "regex": "YES",
+      "agree": false
+    },
+    {
+      "study": "Aksoy & Cattan (2024)",
+      "item": 1,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Aksoy & Cattan (2024)",
+      "item": 2,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Aksoy & Cattan (2024)",
+      "item": 3,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Aksoy & Cattan (2024)",
+      "item": 4,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Aksoy & Cattan (2024)",
+      "item": 5,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Aksoy & Cattan (2024)",
+      "item": 6,
+      "manual": "YES",
+      "regex": "YES",
+      "agree": true
+    },
+    {
+      "study": "Aksoy & Cattan (2024)",
+      "item": 7,
+      "manual": "YES",
+      "regex": "YES",
+      "agree": true
+    },
+    {
+      "study": "Aksoy & Cattan (2024)",
+      "item": 8,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Aksoy & Cattan (2024)",
+      "item": 9,
+      "manual": "NO",
+      "regex": "NA",
+      "agree": false
+    },
+    {
+      "study": "Aksoy & Cattan (2024)",
+      "item": 10,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Aksoy & Cattan (2024)",
+      "item": 11,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Aksoy & Cattan (2024)",
+      "item": 12,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Aksoy & Cattan (2024)",
+      "item": 13,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Aksoy & Cattan (2024)",
+      "item": 14,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Aksoy & Cattan (2024)",
+      "item": 15,
+      "manual": "YES",
+      "regex": "YES",
+      "agree": true
+    },
+    {
+      "study": "Aksoy & Cattan (2024)",
+      "item": 16,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Aksoy & Cattan (2024)",
+      "item": 17,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Akpinar & Oduncuoglu (2025)",
+      "item": 1,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Akpinar & Oduncuoglu (2025)",
+      "item": 2,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Akpinar & Oduncuoglu (2025)",
+      "item": 3,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Akpinar & Oduncuoglu (2025)",
+      "item": 4,
+      "manual": "NO",
+      "regex": "YES",
+      "agree": false
+    },
+    {
+      "study": "Akpinar & Oduncuoglu (2025)",
+      "item": 5,
+      "manual": "NO",
+      "regex": "YES",
+      "agree": false
+    },
+    {
+      "study": "Akpinar & Oduncuoglu (2025)",
+      "item": 6,
+      "manual": "YES",
+      "regex": "YES",
+      "agree": true
+    },
+    {
+      "study": "Akpinar & Oduncuoglu (2025)",
+      "item": 7,
+      "manual": "YES",
+      "regex": "YES",
+      "agree": true
+    },
+    {
+      "study": "Akpinar & Oduncuoglu (2025)",
+      "item": 8,
+      "manual": "YES",
+      "regex": "NO",
+      "agree": false
+    },
+    {
+      "study": "Akpinar & Oduncuoglu (2025)",
+      "item": 9,
+      "manual": "NA",
+      "regex": "NA",
+      "agree": true
+    },
+    {
+      "study": "Akpinar & Oduncuoglu (2025)",
+      "item": 10,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Akpinar & Oduncuoglu (2025)",
+      "item": 11,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Akpinar & Oduncuoglu (2025)",
+      "item": 12,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Akpinar & Oduncuoglu (2025)",
+      "item": 13,
+      "manual": "NO",
+      "regex": "YES",
+      "agree": false
+    },
+    {
+      "study": "Akpinar & Oduncuoglu (2025)",
+      "item": 14,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Akpinar & Oduncuoglu (2025)",
+      "item": 15,
+      "manual": "YES",
+      "regex": "NO",
+      "agree": false
+    },
+    {
+      "study": "Akpinar & Oduncuoglu (2025)",
+      "item": 16,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Akpinar & Oduncuoglu (2025)",
+      "item": 17,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Ghisoni et al. (2026)",
+      "item": 1,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Ghisoni et al. (2026)",
+      "item": 2,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Ghisoni et al. (2026)",
+      "item": 3,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Ghisoni et al. (2026)",
+      "item": 4,
+      "manual": "YES",
+      "regex": "NO",
+      "agree": false
+    },
+    {
+      "study": "Ghisoni et al. (2026)",
+      "item": 5,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Ghisoni et al. (2026)",
+      "item": 6,
+      "manual": "YES",
+      "regex": "YES",
+      "agree": true
+    },
+    {
+      "study": "Ghisoni et al. (2026)",
+      "item": 7,
+      "manual": "YES",
+      "regex": "YES",
+      "agree": true
+    },
+    {
+      "study": "Ghisoni et al. (2026)",
+      "item": 8,
+      "manual": "YES",
+      "regex": "YES",
+      "agree": true
+    },
+    {
+      "study": "Ghisoni et al. (2026)",
+      "item": 9,
+      "manual": "NA",
+      "regex": "NA",
+      "agree": true
+    },
+    {
+      "study": "Ghisoni et al. (2026)",
+      "item": 10,
+      "manual": "YES",
+      "regex": "NO",
+      "agree": false
+    },
+    {
+      "study": "Ghisoni et al. (2026)",
+      "item": 11,
+      "manual": "NO",
+      "regex": "YES",
+      "agree": false
+    },
+    {
+      "study": "Ghisoni et al. (2026)",
+      "item": 12,
+      "manual": "NO",
+      "regex": "YES",
+      "agree": false
+    },
+    {
+      "study": "Ghisoni et al. (2026)",
+      "item": 13,
+      "manual": "NO",
+      "regex": "YES",
+      "agree": false
+    },
+    {
+      "study": "Ghisoni et al. (2026)",
+      "item": 14,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Ghisoni et al. (2026)",
+      "item": 15,
+      "manual": "YES",
+      "regex": "YES",
+      "agree": true
+    },
+    {
+      "study": "Ghisoni et al. (2026)",
+      "item": 16,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Ghisoni et al. (2026)",
+      "item": 17,
+      "manual": "NO",
+      "regex": "YES",
+      "agree": false
+    },
+    {
+      "study": "Jahin et al. (2025)",
+      "item": 1,
+      "manual": "NO",
+      "regex": "YES",
+      "agree": false
+    },
+    {
+      "study": "Jahin et al. (2025)",
+      "item": 2,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Jahin et al. (2025)",
+      "item": 3,
+      "manual": "NO",
+      "regex": "YES",
+      "agree": false
+    },
+    {
+      "study": "Jahin et al. (2025)",
+      "item": 4,
+      "manual": "NO",
+      "regex": "YES",
+      "agree": false
+    },
+    {
+      "study": "Jahin et al. (2025)",
+      "item": 5,
+      "manual": "NO",
+      "regex": "YES",
+      "agree": false
+    },
+    {
+      "study": "Jahin et al. (2025)",
+      "item": 6,
+      "manual": "YES",
+      "regex": "YES",
+      "agree": true
+    },
+    {
+      "study": "Jahin et al. (2025)",
+      "item": 7,
+      "manual": "YES",
+      "regex": "YES",
+      "agree": true
+    },
+    {
+      "study": "Jahin et al. (2025)",
+      "item": 8,
+      "manual": "YES",
+      "regex": "NO",
+      "agree": false
+    },
+    {
+      "study": "Jahin et al. (2025)",
+      "item": 9,
+      "manual": "NA",
+      "regex": "NA",
+      "agree": true
+    },
+    {
+      "study": "Jahin et al. (2025)",
+      "item": 10,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Jahin et al. (2025)",
+      "item": 11,
+      "manual": "NO",
+      "regex": "YES",
+      "agree": false
+    },
+    {
+      "study": "Jahin et al. (2025)",
+      "item": 12,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Jahin et al. (2025)",
+      "item": 13,
+      "manual": "NO",
+      "regex": "YES",
+      "agree": false
+    },
+    {
+      "study": "Jahin et al. (2025)",
+      "item": 14,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Jahin et al. (2025)",
+      "item": 15,
+      "manual": "YES",
+      "regex": "YES",
+      "agree": true
+    },
+    {
+      "study": "Jahin et al. (2025)",
+      "item": 16,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Jahin et al. (2025)",
+      "item": 17,
+      "manual": "NO",
+      "regex": "YES",
+      "agree": false
+    },
+    {
+      "study": "Chen et al. (2026)",
+      "item": 1,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Chen et al. (2026)",
+      "item": 2,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Chen et al. (2026)",
+      "item": 3,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Chen et al. (2026)",
+      "item": 4,
+      "manual": "YES",
+      "regex": "YES",
+      "agree": true
+    },
+    {
+      "study": "Chen et al. (2026)",
+      "item": 5,
+      "manual": "YES",
+      "regex": "YES",
+      "agree": true
+    },
+    {
+      "study": "Chen et al. (2026)",
+      "item": 6,
+      "manual": "YES",
+      "regex": "YES",
+      "agree": true
+    },
+    {
+      "study": "Chen et al. (2026)",
+      "item": 7,
+      "manual": "YES",
+      "regex": "YES",
+      "agree": true
+    },
+    {
+      "study": "Chen et al. (2026)",
+      "item": 8,
+      "manual": "YES",
+      "regex": "YES",
+      "agree": true
+    },
+    {
+      "study": "Chen et al. (2026)",
+      "item": 9,
+      "manual": "NA",
+      "regex": "NA",
+      "agree": true
+    },
+    {
+      "study": "Chen et al. (2026)",
+      "item": 10,
+      "manual": "YES",
+      "regex": "YES",
+      "agree": true
+    },
+    {
+      "study": "Chen et al. (2026)",
+      "item": 11,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Chen et al. (2026)",
+      "item": 12,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Chen et al. (2026)",
+      "item": 13,
+      "manual": "NO",
+      "regex": "YES",
+      "agree": false
+    },
+    {
+      "study": "Chen et al. (2026)",
+      "item": 14,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Chen et al. (2026)",
+      "item": 15,
+      "manual": "YES",
+      "regex": "NO",
+      "agree": false
+    },
+    {
+      "study": "Chen et al. (2026)",
+      "item": 16,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Chen et al. (2026)",
+      "item": 17,
+      "manual": "NA",
+      "regex": "NO",
+      "agree": false
+    },
+    {
+      "study": "Tudisco et al. (2025)",
+      "item": 1,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Tudisco et al. (2025)",
+      "item": 2,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Tudisco et al. (2025)",
+      "item": 3,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Tudisco et al. (2025)",
+      "item": 4,
+      "manual": "YES",
+      "regex": "YES",
+      "agree": true
+    },
+    {
+      "study": "Tudisco et al. (2025)",
+      "item": 5,
+      "manual": "NO",
+      "regex": "YES",
+      "agree": false
+    },
+    {
+      "study": "Tudisco et al. (2025)",
+      "item": 6,
+      "manual": "YES",
+      "regex": "YES",
+      "agree": true
+    },
+    {
+      "study": "Tudisco et al. (2025)",
+      "item": 7,
+      "manual": "YES",
+      "regex": "YES",
+      "agree": true
+    },
+    {
+      "study": "Tudisco et al. (2025)",
+      "item": 8,
+      "manual": "YES",
+      "regex": "NO",
+      "agree": false
+    },
+    {
+      "study": "Tudisco et al. (2025)",
+      "item": 9,
+      "manual": "NA",
+      "regex": "NA",
+      "agree": true
+    },
+    {
+      "study": "Tudisco et al. (2025)",
+      "item": 10,
+      "manual": "NO",
+      "regex": "YES",
+      "agree": false
+    },
+    {
+      "study": "Tudisco et al. (2025)",
+      "item": 11,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Tudisco et al. (2025)",
+      "item": 12,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Tudisco et al. (2025)",
+      "item": 13,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Tudisco et al. (2025)",
+      "item": 14,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Tudisco et al. (2025)",
+      "item": 15,
+      "manual": "YES",
+      "regex": "NO",
+      "agree": false
+    },
+    {
+      "study": "Tudisco et al. (2025)",
+      "item": 16,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Tudisco et al. (2025)",
+      "item": 17,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Li et al. (2026)",
+      "item": 1,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Li et al. (2026)",
+      "item": 2,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Li et al. (2026)",
+      "item": 3,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Li et al. (2026)",
+      "item": 4,
+      "manual": "YES",
+      "regex": "YES",
+      "agree": true
+    },
+    {
+      "study": "Li et al. (2026)",
+      "item": 5,
+      "manual": "YES",
+      "regex": "YES",
+      "agree": true
+    },
+    {
+      "study": "Li et al. (2026)",
+      "item": 6,
+      "manual": "YES",
+      "regex": "YES",
+      "agree": true
+    },
+    {
+      "study": "Li et al. (2026)",
+      "item": 7,
+      "manual": "YES",
+      "regex": "YES",
+      "agree": true
+    },
+    {
+      "study": "Li et al. (2026)",
+      "item": 8,
+      "manual": "NO",
+      "regex": "YES",
+      "agree": false
+    },
+    {
+      "study": "Li et al. (2026)",
+      "item": 9,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Li et al. (2026)",
+      "item": 10,
+      "manual": "YES",
+      "regex": "NO",
+      "agree": false
+    },
+    {
+      "study": "Li et al. (2026)",
+      "item": 11,
+      "manual": "YES",
+      "regex": "YES",
+      "agree": true
+    },
+    {
+      "study": "Li et al. (2026)",
+      "item": 12,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Li et al. (2026)",
+      "item": 13,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Li et al. (2026)",
+      "item": 14,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Li et al. (2026)",
+      "item": 15,
+      "manual": "YES",
+      "regex": "YES",
+      "agree": true
+    },
+    {
+      "study": "Li et al. (2026)",
+      "item": 16,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Li et al. (2026)",
+      "item": 17,
+      "manual": "YES",
+      "regex": "YES",
+      "agree": true
+    },
+    {
+      "study": "Abdulsalam et al. (2023)",
+      "item": 1,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Abdulsalam et al. (2023)",
+      "item": 2,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Abdulsalam et al. (2023)",
+      "item": 3,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Abdulsalam et al. (2023)",
+      "item": 4,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Abdulsalam et al. (2023)",
+      "item": 5,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Abdulsalam et al. (2023)",
+      "item": 6,
+      "manual": "YES",
+      "regex": "YES",
+      "agree": true
+    },
+    {
+      "study": "Abdulsalam et al. (2023)",
+      "item": 7,
+      "manual": "YES",
+      "regex": "YES",
+      "agree": true
+    },
+    {
+      "study": "Abdulsalam et al. (2023)",
+      "item": 8,
+      "manual": "YES",
+      "regex": "NO",
+      "agree": false
+    },
+    {
+      "study": "Abdulsalam et al. (2023)",
+      "item": 9,
+      "manual": "NA",
+      "regex": "NA",
+      "agree": true
+    },
+    {
+      "study": "Abdulsalam et al. (2023)",
+      "item": 10,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Abdulsalam et al. (2023)",
+      "item": 11,
+      "manual": "NO",
+      "regex": "YES",
+      "agree": false
+    },
+    {
+      "study": "Abdulsalam et al. (2023)",
+      "item": 12,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Abdulsalam et al. (2023)",
+      "item": 13,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Abdulsalam et al. (2023)",
+      "item": 14,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Abdulsalam et al. (2023)",
+      "item": 15,
+      "manual": "YES",
+      "regex": "NO",
+      "agree": false
+    },
+    {
+      "study": "Abdulsalam et al. (2023)",
+      "item": 16,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    },
+    {
+      "study": "Abdulsalam et al. (2023)",
+      "item": 17,
+      "manual": "NO",
+      "regex": "NO",
+      "agree": true
+    }
+  ]
+}

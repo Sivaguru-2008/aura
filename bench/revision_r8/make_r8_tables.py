@@ -32,6 +32,7 @@ import json
 from pathlib import Path
 
 import numpy as np
+from scipy import stats
 from sklearn.metrics import average_precision_score, roc_auc_score
 
 from bench.revision_r6.paths import MS, ROOT
@@ -72,14 +73,14 @@ def _ms(x: float, nd: int = 4) -> str:
 
 
 def _pval(p: float, math_wrap: bool = True) -> str:
-    if p < 1e-4:
-        exp = int(np.floor(np.log10(max(p, 1e-300))))
-        mant = p / (10 ** exp)
-        inner = rf"{mant:.2f} \times 10^{{{exp}}}"
-    elif p >= 0.995:
-        inner = ">0.99"
+    if p < 1e-100:
+        inner = r"< 10^{-100}"
     else:
-        inner = f"{p:.4f}" if p < 0.05 else f"{p:.3f}"
+        exp = int(np.floor(np.log10(p)))
+        mant = p / (10 ** exp)
+        if mant >= 9.995:
+            mant, exp = mant / 10, exp + 1
+        inner = rf"{mant:.2f} \times 10^{{{exp}}}"
     return f"${inner}$" if math_wrap else inner
 
 
@@ -177,10 +178,10 @@ def make_table2(b12: dict) -> None:
         ("abdulsalam_cleveland", "Cleveland (Abdulsalam)", "Acc."),
     ]
     rows = [
-        r"\begin{tabular}{p{3.4cm} c c c c c c c}",
+        r"\begin{tabular}{p{2.4cm} p{0.8cm} p{2.7cm} p{2.3cm} p{2.5cm} p{2.2cm}}",
         r"\toprule",
-        r"\textbf{Task (Study)} & \textbf{Metric} & \textbf{Paper Cell} & \textbf{Symm. Cell} & "
-        r"\textbf{Comp.} & \textbf{Leakage} & \textbf{Prep.} & \textbf{Stop.} \\",
+        r"\textbf{Task} & \textbf{Metric} & \textbf{Comparator} & \textbf{Leakage} & "
+        r"\textbf{Preprocessing} & \textbf{Stopping} \\",
         r"\midrule",
     ]
     for k, lbl, met in order:
@@ -192,8 +193,7 @@ def make_table2(b12: dict) -> None:
         prep = _pct(me[pk]["beta"], 1) + "\\%" if pk else "---"
         stop = _pct(me["stopping"]["beta"], 1) + "\\%" if "stopping" in me else "---"
         rows.append(
-            f"{lbl} & {met} & {_pct(a['paper_cell_delta'], 1)}\\% & {_pct(a['symmetric_cell_delta'], 1)}\\% & "
-            f"{comp} & {leak} & {prep} & {stop} \\\\"
+            f"{lbl} & {met} & {comp} & {leak} & {prep} & {stop} \\\\"
         )
 
     def _mcell(m):
@@ -204,15 +204,44 @@ def make_table2(b12: dict) -> None:
 
     rows += [
         r"\midrule",
-        rf"\multicolumn{{4}}{{l}}{{\textbf{{Random-Effects Pooled ($k \ge 2$) / Single-Task ($k=1$):}}}} & "
+        rf"\multicolumn{{2}}{{l}}{{\textbf{{Pooled effect (95\% CI)}}}} & "
         rf"{_mcell(meta['untuned_comparator'])} & "
         rf"{_mcell(meta['subject_leakage'])} & {_mcell(meta['global_preprocessing'])} & {stop_cell} \\",
-        rf"\multicolumn{{8}}{{l}}{{\small \textit{{Leakage breakdown:}} primary $k=3$ pool (Voice, EEG, Li) gives {_pct(meta['subject_leakage']['mu_re'], 2)}\% ($I^2={meta['subject_leakage']['I2_pct']:.1f}\%$) because on Li et al.\ (42 subjects), XGBoost memorised participant voiceprints by $+51.0$\,pts ($99.25\%$ vs $48.24\%$), shifting $\Delta$ by $-28.1$\,pts; "
-        rf"homogeneous-pair sensitivity (Voice + EEG, $k=2$) gives {_pct(mu2, 2)}\% [{_pct(mu2 - 1.96 * se2, 2)}, {_pct(mu2 + 1.96 * se2, 2)}] ($I^2=0\%$).}} \\",
         r"\bottomrule",
         r"\end{tabular}",
     ]
     (MS / "table2_body.tex").write_text("\n".join(rows) + "\n", encoding="utf-8")
+
+    # Full task-level decomposition, including confidence intervals, in SI landscape format.
+    full = [
+        r"\begin{tabular}{p{3.0cm} c c c p{3.0cm} p{3.0cm} p{3.0cm} p{3.0cm}}",
+        r"\toprule",
+        r"\textbf{Task} & \textbf{Metric} & \textbf{Paper cell} & \textbf{Symmetric cell} & "
+        r"\textbf{Comparator effect (95\% CI)} & \textbf{Leakage effect (95\% CI)} & "
+        r"\textbf{Preprocessing effect (95\% CI)} & \textbf{Stopping effect (95\% CI)} \\", r"\midrule",
+    ]
+    tcrit = float(stats.t.ppf(0.975, 24))
+    for k, lbl, met in order:
+        a = attr[k]
+        effects = a["main_effects"]
+        def _effect(key):
+            if key not in effects:
+                return "---"
+            e = effects[key]
+            lo, hi = e["beta"] - tcrit * e["se"], e["beta"] + tcrit * e["se"]
+            return f"{_pct(e['beta'], 1)}\\% [{_pct(lo, 1)}, {_pct(hi, 1)}]"
+        prep_key = "pca_scope" if "pca_scope" in effects else "prep_scope"
+        full.append(
+            f"{lbl} & {met} & {_pct(a['paper_cell_delta'], 1)}\\% & {_pct(a['symmetric_cell_delta'], 1)}\\% & "
+            + " & ".join((_effect("comparator"), _effect("cv_unit"), _effect(prep_key), _effect("stopping"))) + r" \\\\")
+    full += [
+        r"\midrule",
+        rf"\multicolumn{{4}}{{l}}{{\textbf{{Random-effects pooled / single-task estimates (95\% CI)}}}} & "
+        rf"{_mcell(meta['untuned_comparator'])} & {_mcell(meta['subject_leakage'])} & "
+        rf"{_mcell(meta['global_preprocessing'])} & {stop_cell} \\",
+        r"\bottomrule", r"\end{tabular}",
+    ]
+    (MS / "si_table12_body.tex").write_text("\n".join(full) + "\n", encoding="utf-8")
 
 
 # --------------------------------------------------------------------------- #
@@ -220,6 +249,7 @@ def make_table2(b12: dict) -> None:
 # --------------------------------------------------------------------------- #
 def make_table3(v6c: dict, c5: dict, b5: dict, m2v: dict) -> None:
     pa = m2v["parameter_audit"]
+    p6_log = _load(ROOT / "results" / "revision_r9" / "p_tost_logspace.json")["contrasts"]
     # 6-class AUROCs & compute from frozen R6 files
     z6 = np.load(V6_DIR / "C2_probs_canonical.npz")
     yte6 = z6["yte"]
@@ -288,7 +318,7 @@ def make_table3(v6c: dict, c5: dict, b5: dict, m2v: dict) -> None:
     rows.append(
         rf"\quad \textit{{C2 (6-class): VQC $-$ PoE / Gated}} & --- & --- & --- & --- & "
         rf"{_s(p6_c2p['tost']['mean_difference'], 5)} [{_s(p6_c2p['ci95'][0], 5)}, {_s(p6_c2p['ci95'][1], 5)}] / {_s(p6_c2g['tost']['mean_difference'], 5)} & "
-        rf"{_pval(p6_c2p['tost']['p_tost'])} / {_pval(p6_c2g['tost']['p_tost'])} & --- \\"
+        rf"{_pval(p6_log['vqc_minus_poe']['p_tost'])} / {_pval(p6_log['vqc_minus_gated']['p_tost'])} & --- \\"
     )
 
     rows += [
@@ -563,7 +593,7 @@ def make_si_tables(v6c: dict, c5: dict, b3: dict, c4r: dict, c5_sweep_r8: dict, 
         c05 = r["contrasts"]["vqc_L6_s0.5_minus_poe"]
         rows8.append(
             f"$\\lambda = {r['lambda']:.2f}$ & {a['poe']['nll']:.4f} & {a['gated']['nll']:.4f} & "
-            f"{a['vqc_L6_s0.5']['nll']:.4f} ({_s(c05['mean'], 3)}) & {a['vqc_s1.0']['nll']:.4f} & "
+            f"{a['vqc_L6_s0.5']['nll']:.4f} ({_s(c05['mean'], 4)}) & {a['vqc_s1.0']['nll']:.4f} & "
             f"{a['trig1_s0.5']['nll']:.4f} & \\textbf{{{a['trig2_s0.5']['nll']:.4f}}} & "
             f"{_s(c10['mean'])} [{_s(c10['ci95'][0])}, {_s(c10['ci95'][1])}] \\\\"
         )
@@ -716,6 +746,7 @@ def make_si_tables(v6c: dict, c5: dict, b3: dict, c4r: dict, c5_sweep_r8: dict, 
     v6_c1b = v6c["C1b"]["seed_level"]
     v6_c2p = v6c["C2"]["primary"]
     v6_c2g = v6c["C2"]["quantum_vs_gated"]
+    p6_log = _load(ROOT / "results" / "revision_r9" / "p_tost_logspace.json")["contrasts"]
     rows3 = [
         r"\begin{tabular}{p{5.0cm} c c c c}", r"\toprule",
         r"\textbf{Comparison / Sensitivity Run} & \textbf{Estimate $\Delta$NLL} & \textbf{95\% CI} & "
@@ -724,8 +755,8 @@ def make_si_tables(v6c: dict, c5: dict, b3: dict, c4r: dict, c5_sweep_r8: dict, 
         f"C1 (6-class): Default VQC $-$ PoE ($y_{{u0}}$) & {_s(v6_c1['tost']['mean_difference'], 5)} & [{_s(v6_c1['ci95'][0], 5)}, {_s(v6_c1['ci95'][1], 5)}] & {_pval(v6_c1['p_two_sided'])} & {_pval(v6_c1['tost']['p_tost'])} \\\\",
         f"C1 (6-class): Default VQC $-$ PoE ($y_{{u1}}$) & {_s(v6_c1_u1['tost']['mean_difference'], 5)} & [{_s(v6_c1_u1['ci95'][0], 5)}, {_s(v6_c1_u1['ci95'][1], 5)}] & {_pval(v6_c1_u1['p_two_sided'])} & {_pval(v6_c1_u1['tost']['p_tost'])} \\\\",
         f"C1b (6-class): Ring CNOT $-$ No-CNOT (10 seeds) & {_s(v6_c1b['mean'], 5)} & [{_s(v6_c1b['ci95_t'][0], 5)}, {_s(v6_c1b['ci95_t'][1], 5)}] & {_pval(v6_c1b['t_p'])} & --- \\\\",
-        f"C2 (6-class): Tuned VQC $-$ Tuned PoE ($y_{{u0}}$) & {_s(v6_c2p['tost']['mean_difference'], 5)} & [{_s(v6_c2p['ci95'][0], 5)}, {_s(v6_c2p['ci95'][1], 5)}] & {_pval(v6_c2p['p_two_sided'])} & {_pval(v6_c2p['tost']['p_tost'])} \\\\",
-        f"C2 (6-class): Tuned VQC $-$ Tuned Gated ($y_{{u0}}$) & {_s(v6_c2g['tost']['mean_difference'], 5)} & [{_s(v6_c2g['ci95'][0], 5)}, {_s(v6_c2g['ci95'][1], 5)}] & {_pval(v6_c2g['p_two_sided'])} & {_pval(v6_c2g['tost']['p_tost'])} \\\\",
+        f"C2 (6-class): Tuned VQC $-$ Tuned PoE ($y_{{u0}}$) & {_s(v6_c2p['tost']['mean_difference'], 5)} & [{_s(v6_c2p['ci95'][0], 5)}, {_s(v6_c2p['ci95'][1], 5)}] & {_pval(v6_c2p['p_two_sided'])} & {_pval(p6_log['vqc_minus_poe']['p_tost'])} \\\\",
+        f"C2 (6-class): Tuned VQC $-$ Tuned Gated ($y_{{u0}}$) & {_s(v6_c2g['tost']['mean_difference'], 5)} & [{_s(v6_c2g['ci95'][0], 5)}, {_s(v6_c2g['ci95'][1], 5)}] & {_pval(v6_c2g['p_two_sided'])} & {_pval(p6_log['vqc_minus_gated']['p_tost'])} \\\\",
         r"\midrule",
         r"\multicolumn{5}{l}{\textbf{B. Post-Hoc Sensitivity: 5-Class CheXpert (COPD dropped, $N=56{,}534$)}} \\",
         f"C1 (5-class): Default VQC $-$ PoE ($y_{{u0}}$) & {_s(c1_0['primary']['tost']['mean'], 5)} & [{_s(c1_0['primary']['tost']['ci95'][0], 5)}, {_s(c1_0['primary']['tost']['ci95'][1], 5)}] & {_pval(c1_0['primary']['tost']['p_two_sided'])} & {_pval(c1_0['primary']['tost']['p_tost'])} \\\\",
@@ -769,8 +800,9 @@ def make_si_tables(v6c: dict, c5: dict, b3: dict, c4r: dict, c5_sweep_r8: dict, 
         r"\midrule",
     ]
     for r in pool_sens["leave_one_out"]:
+        task_lbl = r["dropped_task"].replace("&", r"\&").replace("%", r"\%")
         rows4.append(
-            f"{r['dropped_task']} & {r['dropped_metric']} & {_pct(r['dropped_delta'], 2)}\\% & "
+            f"{task_lbl} & {r['dropped_metric']} & {_pct(r['dropped_delta'], 2)}\\% & "
             f"{_pct(r['mu_re'], 2)}\\% & [{_pct(r['ci95'][0], 2)}, {_pct(r['ci95'][1], 2)}] & {r['I2_pct']:.1f}\\% \\\\"
         )
     rows4 += [r"\bottomrule", r"\end{tabular}"]
